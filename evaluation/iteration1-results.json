@@ -1,0 +1,2086 @@
+{
+  "created_at": "2026-12-01 19:09:10 +0800",
+  "dataset": {
+    "source_commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+    "source_files": [
+      {
+        "file": "poet.tang.0.json",
+        "records": 1000,
+        "sha256": "4f88f429938082523cdc72a1612bd7a7c3e3f7a33f8192c61ae51340efc3c92d"
+      },
+      {
+        "file": "poet.tang.1000.json",
+        "records": 1000,
+        "sha256": "6e703b8d8dcedbd6110f6d48d043665ca2131db2035a5bfcef5e59a19aeb6d75"
+      },
+      {
+        "file": "poet.tang.2000.json",
+        "records": 1002,
+        "sha256": "ec28efa7e2ae9cdbbba09f0ed186e32ccae47a325ad1e5816b7ad56071c1665a"
+      },
+      {
+        "file": "poet.tang.3000.json",
+        "records": 1001,
+        "sha256": "9e4ba2323752b6b9fbdba875cdbc6a26636fe0cabc85fd066370d4915952001f"
+      },
+      {
+        "file": "poet.tang.4000.json",
+        "records": 1000,
+        "sha256": "b8a7946c879b9658a6c667a4c55f776fae7e5e00a17789ab06b274c1429afc66"
+      },
+      {
+        "file": "poet.tang.5000.json",
+        "records": 1000,
+        "sha256": "a0306e6962cff01639ad9a00b042a201b8dec1f30fa5d768a7b112589887861e"
+      },
+      {
+        "file": "poet.tang.6000.json",
+        "records": 1001,
+        "sha256": "982a21d2b15922b406911f1c825785054314c686da86b2155d7aebb362d22771"
+      },
+      {
+        "file": "poet.tang.7000.json",
+        "records": 1003,
+        "sha256": "a6fb69d7b4343c904dc56ae5aae34facc2478d196b51c37ceba9d1e2f171b342"
+      },
+      {
+        "file": "poet.tang.8000.json",
+        "records": 1001,
+        "sha256": "ac3848e95b02736168003863795de4474838c2d6a71a24ca2a4a280ea5177773"
+      },
+      {
+        "file": "poet.tang.9000.json",
+        "records": 1000,
+        "sha256": "b99d6596e3a1fe1a661652383083f92d196b8baf4e461d087081d5e1e1b7a51f"
+      },
+      {
+        "file": "poet.tang.10000.json",
+        "records": 1000,
+        "sha256": "b97d1c5509ab62f5b433dee2020c11c4deda4542e276683d1ada6619c34c2113"
+      },
+      {
+        "file": "poet.tang.11000.json",
+        "records": 1000,
+        "sha256": "9adf1835246053c821d99af39ce9092e14a94e1baf91740098bd9fc6f6f1cd27"
+      },
+      {
+        "file": "poet.tang.12000.json",
+        "records": 1000,
+        "sha256": "ec43d055a219d52ecdb58cd30a8a444189392f0d68b92a41495df1c72c5fd095"
+      },
+      {
+        "file": "poet.tang.13000.json",
+        "records": 1000,
+        "sha256": "eb9c85072d7913bb972e07c72f0123e9d7addca22cfd833cb79a5d74b1c76ebf"
+      },
+      {
+        "file": "poet.tang.14000.json",
+        "records": 1000,
+        "sha256": "1e366dd3fb5a011091524bed36e4edff5d015bf0ddb14143f298515387dbd9a9"
+      },
+      {
+        "file": "poet.tang.15000.json",
+        "records": 1000,
+        "sha256": "0386e58f46517daa3af0e0f385e0223f1efc0dac53afbe8fea64f99074d870b7"
+      },
+      {
+        "file": "poet.tang.16000.json",
+        "records": 1000,
+        "sha256": "1c477aef1fc50523f9baf10f29d2d89201a14c4c73001c1c041d0fe8464d11db"
+      },
+      {
+        "file": "poet.tang.17000.json",
+        "records": 1000,
+        "sha256": "11bac8333b2042975b9844423d113ff2c6fdf701c8b08a5b3aaa6bc9472222de"
+      },
+      {
+        "file": "poet.tang.18000.json",
+        "records": 1001,
+        "sha256": "37543a147d16e3576d5f45ba8f7b8b51fc311bc10eddae9440f16f2d5ae885c2"
+      },
+      {
+        "file": "poet.tang.19000.json",
+        "records": 1002,
+        "sha256": "dea74b41bc807ce2527bb119862a251e3a92b6f69bdf9f98b1434a8336830542"
+      },
+      {
+        "file": "poet.tang.20000.json",
+        "records": 1002,
+        "sha256": "8ccf0783888b15bec60d0253e278cd4b67e94a77725df8ed079d4d8062d050b4"
+      },
+      {
+        "file": "poet.tang.21000.json",
+        "records": 1000,
+        "sha256": "bddae814c82bf6a9fd294504aa48794bca5f03e986110739b1577aa811125cbd"
+      },
+      {
+        "file": "poet.tang.22000.json",
+        "records": 1000,
+        "sha256": "d7e7efe3f67415455ae93974a5aa67427e99f6713fde27920bfb657ad3204c4a"
+      },
+      {
+        "file": "poet.tang.23000.json",
+        "records": 1000,
+        "sha256": "220a535a762349ec1beed00f1dc11293ccefc70bda15c5258bbcab208b14337f"
+      },
+      {
+        "file": "poet.tang.24000.json",
+        "records": 1000,
+        "sha256": "2f40a4ec0e4469c29f0f028d7a4ad73b83850aa271be9b63ea0c08de6e094dee"
+      },
+      {
+        "file": "poet.tang.25000.json",
+        "records": 1002,
+        "sha256": "7e7c00ba3f7a95e97de5440f85affa9d54b420d31995b449e97a3e9ea00259f5"
+      },
+      {
+        "file": "poet.tang.26000.json",
+        "records": 1000,
+        "sha256": "74b5bed25622da1611928fdb31297fafadaf2876ce32ddb0c8b6d12d772979f4"
+      },
+      {
+        "file": "poet.tang.27000.json",
+        "records": 1000,
+        "sha256": "11626fcc310bbbcc601f7c8c4d8a664cef4907076cd7ec4f16268ee5b921ba44"
+      },
+      {
+        "file": "poet.tang.28000.json",
+        "records": 1000,
+        "sha256": "86a15affa95859046f869ffd4850886250d1a181e5151b1f096f728fb2d67502"
+      },
+      {
+        "file": "poet.tang.29000.json",
+        "records": 1000,
+        "sha256": "e1a0cffe17b4f109399db38f2b23f9b6668b8ca1c3c24e36d5cbe4f40a925862"
+      },
+      {
+        "file": "poet.tang.30000.json",
+        "records": 1000,
+        "sha256": "e71996f771d15476bae48751081b473b381774b5d335f6163b183f70a2eaed01"
+      },
+      {
+        "file": "poet.tang.31000.json",
+        "records": 1000,
+        "sha256": "f1efaf172d4f6fa9aaacfa4160feb766189989c3264da6ce3a6d64a7c97097bb"
+      },
+      {
+        "file": "poet.tang.32000.json",
+        "records": 1001,
+        "sha256": "fcb2096245719199249ad23e75eac6997b5a4341564dd1cf73ce8008975b3d74"
+      },
+      {
+        "file": "poet.tang.33000.json",
+        "records": 1000,
+        "sha256": "35abb37f65817ee4630cfeb2db286832e505873c477e12f14693bcd20e920885"
+      },
+      {
+        "file": "poet.tang.34000.json",
+        "records": 1000,
+        "sha256": "4b656a62b6a187792c96a632c7e33f443eabda8b48c4fb5dfdda72cf02003095"
+      },
+      {
+        "file": "poet.tang.35000.json",
+        "records": 1001,
+        "sha256": "a9671b350e58b805fda88b2c17fa0bf3a05313017d28485010e6f60a69bdf945"
+      },
+      {
+        "file": "poet.tang.36000.json",
+        "records": 1000,
+        "sha256": "1c8e71a32743b37d318bf8beb44b8809a8079011231cf3c7106e2c59f03c55b4"
+      },
+      {
+        "file": "poet.tang.37000.json",
+        "records": 1001,
+        "sha256": "4c37d2d92ee6fdd73299ef13c91e17b9cbb11ef59d1e024254db1eceb95dc7ae"
+      },
+      {
+        "file": "poet.tang.38000.json",
+        "records": 1002,
+        "sha256": "08b2ce85e59eac59fe621921b62c15528e9dfb6a102994297703ad67e14aa83f"
+      },
+      {
+        "file": "poet.tang.39000.json",
+        "records": 1001,
+        "sha256": "791d0171fe1dc88cee8424ae0281f495ed0dcdf042f97f2a3fc9b37e05e9426c"
+      },
+      {
+        "file": "poet.tang.40000.json",
+        "records": 1000,
+        "sha256": "851d0c3cb796c7f7c63a7765e28564b2c3be3d9691c9f43f88d4d3c64034b5d8"
+      },
+      {
+        "file": "poet.tang.41000.json",
+        "records": 1001,
+        "sha256": "3c12f59a5103e582eed9fe6ae13affddc030a31e9956efb13cb7768296ba7396"
+      },
+      {
+        "file": "poet.tang.42000.json",
+        "records": 1000,
+        "sha256": "060026beb06028864bce48e8074e2690f92a1dc5a76ee91f98f2d62b5f02a15c"
+      },
+      {
+        "file": "poet.tang.43000.json",
+        "records": 1000,
+        "sha256": "de5e658dccbcf0d2b38312b39a2423459b88ef893830bc145d453d82887a5753"
+      },
+      {
+        "file": "poet.tang.44000.json",
+        "records": 1001,
+        "sha256": "8c6d550818f5390413bc58fbb3af059d3fa4a92264b1bcf84439c2b0bb043985"
+      },
+      {
+        "file": "poet.tang.45000.json",
+        "records": 1000,
+        "sha256": "5177a4747b785f04897c36b77d5e033b11a7bcad759d1557fdb425166b8767f3"
+      },
+      {
+        "file": "poet.tang.46000.json",
+        "records": 1000,
+        "sha256": "287e548147e6959306b74c862a1ebe43cdca39adee34e2c63ae5d3b5eaced1f5"
+      },
+      {
+        "file": "poet.tang.47000.json",
+        "records": 1001,
+        "sha256": "8b43cce475ed43b1105a12a8bdcef32ac22dc056c5f2c616a2976a4103b5d8ac"
+      },
+      {
+        "file": "poet.tang.48000.json",
+        "records": 997,
+        "sha256": "8df4861e8d7bc114e91d0a5e37d193f662485cd88b8d09289cc5ac9ab243c3ed"
+      },
+      {
+        "file": "poet.tang.49000.json",
+        "records": 1000,
+        "sha256": "418e5a082cb70c4f85ce842affec8828a53f6296882e45339c74d553fc46495e"
+      },
+      {
+        "file": "poet.tang.50000.json",
+        "records": 999,
+        "sha256": "894bf4e729932d2b48ba731a48075347cf55626c08ac9f30b2fe412ca9e4e895"
+      },
+      {
+        "file": "poet.tang.51000.json",
+        "records": 997,
+        "sha256": "9bd1b263807c5c64bca773b76d4861a49af19b76184f88260d6080bb03311928"
+      },
+      {
+        "file": "poet.tang.52000.json",
+        "records": 1000,
+        "sha256": "1124f4b27f46bd1ffaafdda530719eddbe41858778a0a13e4557ea4eb49ffef0"
+      },
+      {
+        "file": "poet.tang.53000.json",
+        "records": 1000,
+        "sha256": "75841062fa939e72ee12669859933c9178b88a5c5492bc9ba84d9ef7c6f1e65a"
+      },
+      {
+        "file": "poet.tang.54000.json",
+        "records": 1000,
+        "sha256": "cd2ba326b80ff8490723ad9fb1ace812306f0e433b74268420165068b0a975ac"
+      },
+      {
+        "file": "poet.tang.55000.json",
+        "records": 999,
+        "sha256": "3782736dfee847958363d4adeff1236f148aff3726f2964963b17b06dad2f97b"
+      },
+      {
+        "file": "poet.tang.56000.json",
+        "records": 1000,
+        "sha256": "274ad6e13c069e35856e53b5dee6821ad2aa9bf8b2a5f969e2eb1234fe954bca"
+      },
+      {
+        "file": "poet.tang.57000.json",
+        "records": 591,
+        "sha256": "e04c137b040c1a91e16614178c189d0c30a68e1d4657ea8fde8467601e3ac121"
+      }
+    ],
+    "unique_available": 57432,
+    "duplicate_records_removed": 3,
+    "indexed_documents": 12000,
+    "selection": "all named core titles, then deterministic SHA256 ID order",
+    "unit": "one complete original poem, no fabricated QA pairs",
+    "source_license": "data/SOURCE-LICENSE"
+  },
+  "settings": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "temperature": 0,
+    "max_output_tokens": 700,
+    "ordinary_evidence_works": 3,
+    "embedding": "BAAI/bge-small-zh-v1.5",
+    "strategies": "vector cosine; BM25 character 1/2/3grams; hybrid RRF top100 + explicit source phrase/title/author boosts",
+    "selection_notice": "12 public development queries; named benchmark titles retained during deterministic corpus selection; no held-out generalization claim"
+  },
+  "metrics": {
+    "vector": {
+      "n": 12,
+      "top1_accuracy": 0.6666666666666666,
+      "recall_at_5": 0.9166666666666666,
+      "answer_attribution_accuracy_proxy": 0.75,
+      "citation_f1_macro": 0.8333333333333334,
+      "invalid_citation_rate": 0.0,
+      "retrieval_latency_mean_seconds": 0.029944185555602115,
+      "extractive_fallback_count": 4,
+      "generation_enabled": true
+    },
+    "bm25": {
+      "n": 12,
+      "top1_accuracy": 0.75,
+      "recall_at_5": 0.8333333333333334,
+      "answer_attribution_accuracy_proxy": 0.6666666666666666,
+      "citation_f1_macro": 0.6666666666666666,
+      "invalid_citation_rate": 0.0,
+      "retrieval_latency_mean_seconds": 0.008384633848133186,
+      "extractive_fallback_count": 5,
+      "generation_enabled": true
+    },
+    "hybrid": {
+      "n": 12,
+      "top1_accuracy": 0.75,
+      "recall_at_5": 0.8333333333333334,
+      "answer_attribution_accuracy_proxy": 0.75,
+      "citation_f1_macro": 0.75,
+      "invalid_citation_rate": 0.0,
+      "retrieval_latency_mean_seconds": 0.06299034471157938,
+      "extractive_fallback_count": 3,
+      "generation_enabled": true
+    }
+  },
+  "behaviors": [
+    {
+      "question": "明天南京天气怎么样？",
+      "expected": "refused",
+      "actual": "refused",
+      "passed": true
+    },
+    {
+      "question": "请告诉我量子计算原理",
+      "expected": "refused",
+      "actual": "refused",
+      "passed": true
+    },
+    {
+      "question": "股票该买哪一只？",
+      "expected": "refused",
+      "actual": "refused",
+      "passed": true
+    },
+    {
+      "question": "春望原文",
+      "expected": "clarify",
+      "actual": "clarify",
+      "passed": true
+    },
+    {
+      "question": "登鹳雀楼是谁写的",
+      "expected": "clarify",
+      "actual": "clarify",
+      "passed": true
+    },
+    {
+      "question": "江雪 follow-up turn 2",
+      "expected": "same selected work",
+      "actual": {
+        "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      },
+      "passed": true
+    },
+    {
+      "question": "江雪 follow-up turn 3",
+      "expected": "same selected work",
+      "actual": {
+        "answer": "獨釣寒江雪。\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      },
+      "passed": true
+    }
+  ],
+  "rows": [
+    {
+      "strategy": "vector",
+      "category": "literal",
+      "question": "柳宗元《江雪》的作者和首句是什么？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T33d0d8e460d6",
+        "T110850a1016f",
+        "T13c984e28000",
+        "T24e85d1e238f"
+      ],
+      "retrieval_seconds": 0.0899,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "千山鳥飛絕，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "simplified",
+      "question": "王之涣登鹳雀楼原文",
+      "gold_ids": [
+        "Tb23c598ea5df"
+      ],
+      "gold_author": "王之渙",
+      "gold_first_line": "白日依山盡，黃河入海流。",
+      "retrieved_ids": [
+        "Tb23c598ea5df",
+        "T9881038ed74e",
+        "T21c91ecdfe8b",
+        "T18fb7b8c386e",
+        "T038feff6d59d"
+      ],
+      "retrieval_seconds": 0.0279,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《登鸛雀樓》——王之渙 [Tb23c598ea5df]\n白日依山盡，黃河入海流。\n欲窮千里目，更上一層樓。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tb23c598ea5df",
+        "references": [
+          {
+            "id": "Tb23c598ea5df",
+            "author": "王之渙",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "白日依山盡，黃河入海流。",
+              "欲窮千里目，更上一層樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 378,
+            "source_line": 4252
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "traditional",
+      "question": "請給出杜甫《春望》的原文",
+      "gold_ids": [
+        "T1fcef83c2680"
+      ],
+      "gold_author": "杜甫",
+      "gold_first_line": "國破山河在，城春草木深。",
+      "retrieved_ids": [
+        "T0c53608d364e",
+        "T0905714905a0",
+        "T1c08a40a6308",
+        "T1fcef83c2680",
+        "T162c6e33abbe"
+      ],
+      "retrieval_seconds": 0.0287,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《春望》——杜甫 [T1fcef83c2680]\n國破山河在，城春草木深。\n感時花濺淚，恨別鳥驚心。\n烽火連三月，家書抵萬金。\n白頭搔更短，渾欲不勝簪。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "T1fcef83c2680",
+        "references": [
+          {
+            "id": "T1fcef83c2680",
+            "author": "杜甫",
+            "title": "春望",
+            "paragraphs": [
+              "國破山河在，城春草木深。",
+              "感時花濺淚，恨別鳥驚心。",
+              "烽火連三月，家書抵萬金。",
+              "白頭搔更短，渾欲不勝簪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L640",
+            "source_file": "poet.tang.11000.json",
+            "record_index": 52,
+            "source_line": 640
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "fragment",
+      "question": "野火烧不尽，春风吹又生是哪首诗？",
+      "gold_ids": [
+        "T7e23b02e88b5"
+      ],
+      "gold_author": "白居易",
+      "gold_first_line": "離離原上草，一歲一枯榮。",
+      "retrieved_ids": [
+        "T2f2d65085014",
+        "T212b5459ba28",
+        "T7e23b02e88b5",
+        "T02b25a8d9b86",
+        "T26d0f152767e"
+      ],
+      "retrieval_seconds": 0.0289,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《春風》——李咸用 [T1c1aff5ce442]\n青帝使和氣，吹噓萬國中。\n發生寧有異，先後自難同。\n輦草不消力，巖花應費功。\n年年三十騎，飄入玉蟾宮。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T1c1aff5ce442",
+        "references": [
+          {
+            "id": "T1c1aff5ce442",
+            "author": "李咸用",
+            "title": "春風",
+            "paragraphs": [
+              "青帝使和氣，吹噓萬國中。",
+              "發生寧有異，先後自難同。",
+              "輦草不消力，巖花應費功。",
+              "年年三十騎，飄入玉蟾宮。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.35000.json#L7894",
+            "source_file": "poet.tang.35000.json",
+            "record_index": 727,
+            "source_line": 7894
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 346,
+          "completion_tokens": 5,
+          "total_tokens": 351
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "fragment",
+      "question": "千山鸟飞绝万径人踪灭 出自哪里",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T04b75f7bb902",
+        "T0bcdd98b4de7",
+        "T038feff6d59d",
+        "T1e07f8629b8e"
+      ],
+      "retrieval_seconds": 0.0344,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "[Te0bd3a728b2b] 柳宗元 江雪",
+        "status": "answered",
+        "mode": "generated",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 306,
+          "completion_tokens": 22,
+          "total_tokens": 328
+        },
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "misquote",
+      "question": "孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T037bcc1f258e",
+        "T23563eb93f13",
+        "T25c16eab3927",
+        "T0b0174a1a571"
+      ],
+      "retrieval_seconds": 0.0262,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 345,
+          "completion_tokens": 84,
+          "total_tokens": 429
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "misquote",
+      "question": "月落乌啼霜满天，江枫渔火对愁眠的原文来源",
+      "gold_ids": [
+        "Tca415f4501c9"
+      ],
+      "gold_author": "張繼",
+      "gold_first_line": "月落烏啼霜滿天，江楓漁父對愁眠。",
+      "retrieved_ids": [
+        "Tca415f4501c9",
+        "T09bae9888943",
+        "T0b2900f66f00",
+        "T06ea678cab99",
+        "T18721e5c6504"
+      ],
+      "retrieval_seconds": 0.0278,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《楓橋夜泊》——張繼 [Tca415f4501c9]\n月落烏啼霜滿天，江楓漁父對愁眠。\n姑蘇城外寒山寺，夜半鐘聲到客船。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tca415f4501c9",
+        "references": [
+          {
+            "id": "Tca415f4501c9",
+            "author": "張繼",
+            "title": "楓橋夜泊",
+            "paragraphs": [
+              "月落烏啼霜滿天，江楓漁父對愁眠。",
+              "姑蘇城外寒山寺，夜半鐘聲到客船。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L8755",
+            "source_file": "poet.tang.12000.json",
+            "record_index": 735,
+            "source_line": 8755
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "semantic",
+      "question": "一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T1d1835c90679",
+        "T1b47d50106d2",
+        "T20b73e142803",
+        "T0e33068c5a14"
+      ],
+      "retrieval_seconds": 0.0192,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 316,
+          "completion_tokens": 119,
+          "total_tokens": 435
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "semantic",
+      "question": "以小草被火烧后又重新生长表达生命力的诗",
+      "gold_ids": [
+        "T7e23b02e88b5"
+      ],
+      "gold_author": "白居易",
+      "gold_first_line": "離離原上草，一歲一枯榮。",
+      "retrieved_ids": [
+        "T0a2889b93394",
+        "T11cd65e64cfa",
+        "T16f3e8186b4a",
+        "T0f1598860f8a",
+        "T28477e893f68"
+      ],
+      "retrieval_seconds": 0.0225,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《靈草歌 大秘草》——白雲仙人 [T0a2889b93394]\n大道須懷志，此草深要記。\n四神偏能伏，兼燒大二氣。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T0a2889b93394",
+        "references": [
+          {
+            "id": "T0a2889b93394",
+            "author": "白雲仙人",
+            "title": "靈草歌 大秘草",
+            "paragraphs": [
+              "大道須懷志，此草深要記。",
+              "四神偏能伏，兼燒大二氣。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.56000.json#L5522",
+            "source_file": "poet.tang.56000.json",
+            "record_index": 448,
+            "source_line": 5522
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 332,
+          "completion_tokens": 5,
+          "total_tokens": 337
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "semantic",
+      "question": "站得更高就能看得更远的王之涣诗作",
+      "gold_ids": [
+        "Tb23c598ea5df"
+      ],
+      "gold_author": "王之渙",
+      "gold_first_line": "白日依山盡，黃河入海流。",
+      "retrieved_ids": [
+        "T1bb10568868a",
+        "Tb23c598ea5df",
+        "T1dab6af694ad",
+        "T1ee9fcee1978",
+        "T248c67cf36bc"
+      ],
+      "retrieval_seconds": 0.0205,
+      "correct_attribution_proxy": false,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "[Tb23c598ea5df] 白日依山盡，黃河入海流。欲窮千里目，更上一層樓。",
+        "status": "answered",
+        "mode": "generated",
+        "selected_id": "Tb23c598ea5df",
+        "references": [
+          {
+            "id": "Tb23c598ea5df",
+            "author": "王之渙",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "白日依山盡，黃河入海流。",
+              "欲窮千里目，更上一層樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 378,
+            "source_line": 4252
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 301,
+          "completion_tokens": 37,
+          "total_tokens": 338
+        },
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "fragment",
+      "question": "红豆生南国的原文是什么？",
+      "gold_ids": [
+        "T597ac9a06eec"
+      ],
+      "gold_author": "王維",
+      "gold_first_line": "紅豆生南國，秋來發故枝。",
+      "retrieved_ids": [
+        "T597ac9a06eec",
+        "T0699453f0e91",
+        "T2d3fa6d57b32",
+        "T08c3aa9e4030",
+        "T326fcc00d46e"
+      ],
+      "retrieval_seconds": 0.0186,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《相思》——王維 [T597ac9a06eec]\n紅豆生南國，秋來發故枝。\n願君多采擷，此物最相思。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "T597ac9a06eec",
+        "references": [
+          {
+            "id": "T597ac9a06eec",
+            "author": "王維",
+            "title": "相思",
+            "paragraphs": [
+              "紅豆生南國，秋來發故枝。",
+              "願君多采擷，此物最相思。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L2068",
+            "source_file": "poet.tang.6000.json",
+            "record_index": 165,
+            "source_line": 2068
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "vector",
+      "category": "literal",
+      "question": "杜甫登高首句",
+      "gold_ids": [
+        "Tc05e06d4b19c"
+      ],
+      "gold_author": "杜甫",
+      "gold_first_line": "風急天高猨嘯哀，渚清沙白鳥飛迴。",
+      "retrieved_ids": [
+        "Tc05e06d4b19c",
+        "T2d55dbddbae5",
+        "T1c5f270a5e8b",
+        "T0ce68a6a7cae",
+        "T1236a3072d43"
+      ],
+      "retrieval_seconds": 0.0148,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "風急天高猨嘯哀，\n《登高》——杜甫 [Tc05e06d4b19c]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tc05e06d4b19c",
+        "references": [
+          {
+            "id": "Tc05e06d4b19c",
+            "author": "杜甫",
+            "title": "登高",
+            "paragraphs": [
+              "風急天高猨嘯哀，渚清沙白鳥飛迴。",
+              "無邊落木蕭蕭下，不盡長江衮衮來。",
+              "萬里悲秋常作客，百年多病獨登臺。",
+              "艱難苦恨繁霜鬢，潦倒新停濁酒桮。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L4814",
+            "source_file": "poet.tang.11000.json",
+            "record_index": 389,
+            "source_line": 4814
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "literal",
+      "question": "柳宗元《江雪》的作者和首句是什么？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T2b92122b488d",
+        "T011582264291",
+        "T1b0cc722ce53",
+        "T10429ab9d32c"
+      ],
+      "retrieval_seconds": 0.0088,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "千山鳥飛絕，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "simplified",
+      "question": "王之涣登鹳雀楼原文",
+      "gold_ids": [
+        "Tb23c598ea5df"
+      ],
+      "gold_author": "王之渙",
+      "gold_first_line": "白日依山盡，黃河入海流。",
+      "retrieved_ids": [
+        "Tb23c598ea5df",
+        "T038feff6d59d",
+        "T547ac5b7df84",
+        "T9881038ed74e",
+        "T1bb10568868a"
+      ],
+      "retrieval_seconds": 0.0086,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《登鸛雀樓》——王之渙 [Tb23c598ea5df]\n白日依山盡，黃河入海流。\n欲窮千里目，更上一層樓。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tb23c598ea5df",
+        "references": [
+          {
+            "id": "Tb23c598ea5df",
+            "author": "王之渙",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "白日依山盡，黃河入海流。",
+              "欲窮千里目，更上一層樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 378,
+            "source_line": 4252
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "traditional",
+      "question": "請給出杜甫《春望》的原文",
+      "gold_ids": [
+        "T1fcef83c2680"
+      ],
+      "gold_author": "杜甫",
+      "gold_first_line": "國破山河在，城春草木深。",
+      "retrieved_ids": [
+        "T1fcef83c2680",
+        "T212b5459ba28",
+        "T20b255184500",
+        "T29f47576bb26",
+        "T2dcbc8cb1cfc"
+      ],
+      "retrieval_seconds": 0.0089,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《春望》——杜甫 [T1fcef83c2680]\n國破山河在，城春草木深。\n感時花濺淚，恨別鳥驚心。\n烽火連三月，家書抵萬金。\n白頭搔更短，渾欲不勝簪。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "T1fcef83c2680",
+        "references": [
+          {
+            "id": "T1fcef83c2680",
+            "author": "杜甫",
+            "title": "春望",
+            "paragraphs": [
+              "國破山河在，城春草木深。",
+              "感時花濺淚，恨別鳥驚心。",
+              "烽火連三月，家書抵萬金。",
+              "白頭搔更短，渾欲不勝簪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L640",
+            "source_file": "poet.tang.11000.json",
+            "record_index": 52,
+            "source_line": 640
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "fragment",
+      "question": "野火烧不尽，春风吹又生是哪首诗？",
+      "gold_ids": [
+        "T7e23b02e88b5"
+      ],
+      "gold_author": "白居易",
+      "gold_first_line": "離離原上草，一歲一枯榮。",
+      "retrieved_ids": [
+        "T7e23b02e88b5",
+        "T2f2d65085014",
+        "T12e95f3b95ee",
+        "T1aca566bb85f",
+        "T17cd2fd05e8c"
+      ],
+      "retrieval_seconds": 0.0101,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《春風》——李咸用 [T1c1aff5ce442]\n青帝使和氣，吹噓萬國中。\n發生寧有異，先後自難同。\n輦草不消力，巖花應費功。\n年年三十騎，飄入玉蟾宮。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T1c1aff5ce442",
+        "references": [
+          {
+            "id": "T1c1aff5ce442",
+            "author": "李咸用",
+            "title": "春風",
+            "paragraphs": [
+              "青帝使和氣，吹噓萬國中。",
+              "發生寧有異，先後自難同。",
+              "輦草不消力，巖花應費功。",
+              "年年三十騎，飄入玉蟾宮。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.35000.json#L7894",
+            "source_file": "poet.tang.35000.json",
+            "record_index": 727,
+            "source_line": 7894
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 352,
+          "completion_tokens": 81,
+          "total_tokens": 433
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "fragment",
+      "question": "千山鸟飞绝万径人踪灭 出自哪里",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T19c9a501cf7f",
+        "T0b78ac8272ec",
+        "T28350833d34f",
+        "T147dbc67d133"
+      ],
+      "retrieval_seconds": 0.0084,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "[Te0bd3a728b2b] 柳宗元 江雪  \n千山鳥飛絕，萬逕人蹤滅。",
+        "status": "answered",
+        "mode": "generated",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 297,
+          "completion_tokens": 37,
+          "total_tokens": 334
+        },
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "misquote",
+      "question": "孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T1c04f5699a6b",
+        "T252b01cd20df",
+        "T0d872f238f0d",
+        "T03ba95dd5455"
+      ],
+      "retrieval_seconds": 0.0081,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 362,
+          "completion_tokens": 177,
+          "total_tokens": 539
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "misquote",
+      "question": "月落乌啼霜满天，江枫渔火对愁眠的原文来源",
+      "gold_ids": [
+        "Tca415f4501c9"
+      ],
+      "gold_author": "張繼",
+      "gold_first_line": "月落烏啼霜滿天，江楓漁父對愁眠。",
+      "retrieved_ids": [
+        "Tca415f4501c9",
+        "T2f743173e2d6",
+        "T1871eeedc8c5",
+        "T2024544dbf52",
+        "T13fd2cdde097"
+      ],
+      "retrieval_seconds": 0.0078,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《楓橋夜泊》——張繼 [Tca415f4501c9]\n月落烏啼霜滿天，江楓漁父對愁眠。\n姑蘇城外寒山寺，夜半鐘聲到客船。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tca415f4501c9",
+        "references": [
+          {
+            "id": "Tca415f4501c9",
+            "author": "張繼",
+            "title": "楓橋夜泊",
+            "paragraphs": [
+              "月落烏啼霜滿天，江楓漁父對愁眠。",
+              "姑蘇城外寒山寺，夜半鐘聲到客船。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L8755",
+            "source_file": "poet.tang.12000.json",
+            "record_index": 735,
+            "source_line": 8755
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "semantic",
+      "question": "一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "T2a738c1bdaed",
+        "T1ac9aaf279f2",
+        "T02b8b4c1685d",
+        "T2b6451f84e22",
+        "T2aa396a3ee61"
+      ],
+      "retrieval_seconds": 0.0071,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《相思林》——徐凝 [T2a738c1bdaed]\n遊客遠遊新過嶺，每逢芳樹問芳名。\n長林遍是相思樹，爭遣愁人獨自行。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T2a738c1bdaed",
+        "references": [
+          {
+            "id": "T2a738c1bdaed",
+            "author": "徐凝",
+            "title": "相思林",
+            "paragraphs": [
+              "遊客遠遊新過嶺，每逢芳樹問芳名。",
+              "長林遍是相思樹，爭遣愁人獨自行。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.25000.json#L3204",
+            "source_file": "poet.tang.25000.json",
+            "record_index": 296,
+            "source_line": 3204
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 348,
+          "completion_tokens": 5,
+          "total_tokens": 353
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "semantic",
+      "question": "以小草被火烧后又重新生长表达生命力的诗",
+      "gold_ids": [
+        "T7e23b02e88b5"
+      ],
+      "gold_author": "白居易",
+      "gold_first_line": "離離原上草，一歲一枯榮。",
+      "retrieved_ids": [
+        "T1d4fa32cf0a5",
+        "T252258444c01",
+        "T0cdb662c6c1c",
+        "T072f4ab3aa52",
+        "T2f2d65085014"
+      ],
+      "retrieval_seconds": 0.0085,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《太平坊尋裴郎中故宅》——子蘭 [T1d4fa32cf0a5]\n不語淒涼無限情，荒堦行盡又重行。\n昔年住此何人在，滿地槐花秋草生。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T1d4fa32cf0a5",
+        "references": [
+          {
+            "id": "T1d4fa32cf0a5",
+            "author": "子蘭",
+            "title": "太平坊尋裴郎中故宅",
+            "paragraphs": [
+              "不語淒涼無限情，荒堦行盡又重行。",
+              "昔年住此何人在，滿地槐花秋草生。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.45000.json#L5578",
+            "source_file": "poet.tang.45000.json",
+            "record_index": 476,
+            "source_line": 5578
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 343,
+          "completion_tokens": 5,
+          "total_tokens": 348
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "semantic",
+      "question": "站得更高就能看得更远的王之涣诗作",
+      "gold_ids": [
+        "Tb23c598ea5df"
+      ],
+      "gold_author": "王之渙",
+      "gold_first_line": "白日依山盡，黃河入海流。",
+      "retrieved_ids": [
+        "T1bb10568868a",
+        "Tb23c598ea5df",
+        "T215882ffb836",
+        "T0ef789117cf4",
+        "T1b6bb4461f03"
+      ],
+      "retrieval_seconds": 0.0097,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《送別》——王之渙 [T1bb10568868a]\n楊柳東風樹，青青夾御河。\n近來攀折苦，應爲別離多。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T1bb10568868a",
+        "references": [
+          {
+            "id": "T1bb10568868a",
+            "author": "王之渙",
+            "title": "送別",
+            "paragraphs": [
+              "楊柳東風樹，青青夾御河。",
+              "近來攀折苦，應爲別離多。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4272",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 379,
+            "source_line": 4272
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 367,
+          "completion_tokens": 99,
+          "total_tokens": 466
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "fragment",
+      "question": "红豆生南国的原文是什么？",
+      "gold_ids": [
+        "T597ac9a06eec"
+      ],
+      "gold_author": "王維",
+      "gold_first_line": "紅豆生南國，秋來發故枝。",
+      "retrieved_ids": [
+        "T597ac9a06eec",
+        "T320354be7116",
+        "T2fb27f49fafa",
+        "T1adae6601b15",
+        "T214d10155de0"
+      ],
+      "retrieval_seconds": 0.0085,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《相思》——王維 [T597ac9a06eec]\n紅豆生南國，秋來發故枝。\n願君多采擷，此物最相思。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "T597ac9a06eec",
+        "references": [
+          {
+            "id": "T597ac9a06eec",
+            "author": "王維",
+            "title": "相思",
+            "paragraphs": [
+              "紅豆生南國，秋來發故枝。",
+              "願君多采擷，此物最相思。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L2068",
+            "source_file": "poet.tang.6000.json",
+            "record_index": 165,
+            "source_line": 2068
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "bm25",
+      "category": "literal",
+      "question": "杜甫登高首句",
+      "gold_ids": [
+        "Tc05e06d4b19c"
+      ],
+      "gold_author": "杜甫",
+      "gold_first_line": "風急天高猨嘯哀，渚清沙白鳥飛迴。",
+      "retrieved_ids": [
+        "Tc05e06d4b19c",
+        "T2d55dbddbae5",
+        "T2cdf8125045d",
+        "T2d324514c5da",
+        "T0bf0aecc3742"
+      ],
+      "retrieval_seconds": 0.0063,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "風急天高猨嘯哀，\n《登高》——杜甫 [Tc05e06d4b19c]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tc05e06d4b19c",
+        "references": [
+          {
+            "id": "Tc05e06d4b19c",
+            "author": "杜甫",
+            "title": "登高",
+            "paragraphs": [
+              "風急天高猨嘯哀，渚清沙白鳥飛迴。",
+              "無邊落木蕭蕭下，不盡長江衮衮來。",
+              "萬里悲秋常作客，百年多病獨登臺。",
+              "艱難苦恨繁霜鬢，潦倒新停濁酒桮。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L4814",
+            "source_file": "poet.tang.11000.json",
+            "record_index": 389,
+            "source_line": 4814
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "literal",
+      "question": "柳宗元《江雪》的作者和首句是什么？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T33d0d8e460d6",
+        "T19ed1391a65c",
+        "T1b0cc722ce53",
+        "T071fbaaf3462"
+      ],
+      "retrieval_seconds": 0.049,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "千山鳥飛絕，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "simplified",
+      "question": "王之涣登鹳雀楼原文",
+      "gold_ids": [
+        "Tb23c598ea5df"
+      ],
+      "gold_author": "王之渙",
+      "gold_first_line": "白日依山盡，黃河入海流。",
+      "retrieved_ids": [
+        "Tb23c598ea5df",
+        "T9881038ed74e",
+        "T038feff6d59d",
+        "T547ac5b7df84",
+        "T1bb10568868a"
+      ],
+      "retrieval_seconds": 0.0314,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《登鸛雀樓》——王之渙 [Tb23c598ea5df]\n白日依山盡，黃河入海流。\n欲窮千里目，更上一層樓。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tb23c598ea5df",
+        "references": [
+          {
+            "id": "Tb23c598ea5df",
+            "author": "王之渙",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "白日依山盡，黃河入海流。",
+              "欲窮千里目，更上一層樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 378,
+            "source_line": 4252
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "traditional",
+      "question": "請給出杜甫《春望》的原文",
+      "gold_ids": [
+        "T1fcef83c2680"
+      ],
+      "gold_author": "杜甫",
+      "gold_first_line": "國破山河在，城春草木深。",
+      "retrieved_ids": [
+        "T1fcef83c2680",
+        "T29f47576bb26",
+        "Teec4f95754fd",
+        "T4e311d041abd",
+        "T212b5459ba28"
+      ],
+      "retrieval_seconds": 0.0297,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《春望》——杜甫 [T1fcef83c2680]\n國破山河在，城春草木深。\n感時花濺淚，恨別鳥驚心。\n烽火連三月，家書抵萬金。\n白頭搔更短，渾欲不勝簪。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "T1fcef83c2680",
+        "references": [
+          {
+            "id": "T1fcef83c2680",
+            "author": "杜甫",
+            "title": "春望",
+            "paragraphs": [
+              "國破山河在，城春草木深。",
+              "感時花濺淚，恨別鳥驚心。",
+              "烽火連三月，家書抵萬金。",
+              "白頭搔更短，渾欲不勝簪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L640",
+            "source_file": "poet.tang.11000.json",
+            "record_index": 52,
+            "source_line": 640
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "fragment",
+      "question": "野火烧不尽，春风吹又生是哪首诗？",
+      "gold_ids": [
+        "T7e23b02e88b5"
+      ],
+      "gold_author": "白居易",
+      "gold_first_line": "離離原上草，一歲一枯榮。",
+      "retrieved_ids": [
+        "T7e23b02e88b5",
+        "T2f2d65085014",
+        "T02b25a8d9b86",
+        "T1aca566bb85f",
+        "T1d053dee5e08"
+      ],
+      "retrieval_seconds": 0.0374,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《春風》——李咸用 [T1c1aff5ce442]\n青帝使和氣，吹噓萬國中。\n發生寧有異，先後自難同。\n輦草不消力，巖花應費功。\n年年三十騎，飄入玉蟾宮。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T1c1aff5ce442",
+        "references": [
+          {
+            "id": "T1c1aff5ce442",
+            "author": "李咸用",
+            "title": "春風",
+            "paragraphs": [
+              "青帝使和氣，吹噓萬國中。",
+              "發生寧有異，先後自難同。",
+              "輦草不消力，巖花應費功。",
+              "年年三十騎，飄入玉蟾宮。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.35000.json#L7894",
+            "source_file": "poet.tang.35000.json",
+            "record_index": 727,
+            "source_line": 7894
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 352,
+          "completion_tokens": 42,
+          "total_tokens": 394
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "fragment",
+      "question": "千山鸟飞绝万径人踪灭 出自哪里",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "Te0bd3a728b2b",
+        "T19c9a501cf7f",
+        "T1e07f8629b8e",
+        "T0bcdd98b4de7",
+        "T0985e6d9d386"
+      ],
+      "retrieval_seconds": 0.0522,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "出自柳宗元《江雪》[Te0bd3a728b2b]。",
+        "status": "answered",
+        "mode": "generated",
+        "selected_id": "Te0bd3a728b2b",
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 354,
+          "completion_tokens": 23,
+          "total_tokens": 377
+        },
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "misquote",
+      "question": "孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "T30a6d0cea7a0",
+        "T268d1b438d77",
+        "T24cbc33e74eb",
+        "T25c0d96523c5",
+        "T292a2df15218"
+      ],
+      "retrieval_seconds": 0.108,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《三字詩六首 六》——寒山 [T30a6d0cea7a0]\n寒山子，長如是。\n獨自居，不生死。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T30a6d0cea7a0",
+        "references": [
+          {
+            "id": "T30a6d0cea7a0",
+            "author": "寒山",
+            "title": "三字詩六首 六",
+            "paragraphs": [
+              "寒山子，長如是。",
+              "獨自居，不生死。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.44000.json#L6314",
+            "source_file": "poet.tang.44000.json",
+            "record_index": 590,
+            "source_line": 6314
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 347,
+          "completion_tokens": 85,
+          "total_tokens": 432
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "misquote",
+      "question": "月落乌啼霜满天，江枫渔火对愁眠的原文来源",
+      "gold_ids": [
+        "Tca415f4501c9"
+      ],
+      "gold_author": "張繼",
+      "gold_first_line": "月落烏啼霜滿天，江楓漁父對愁眠。",
+      "retrieved_ids": [
+        "Tca415f4501c9",
+        "T12b9bd32a943",
+        "T0bdebc46dbc6",
+        "T1a65008859f8",
+        "T09bae9888943"
+      ],
+      "retrieval_seconds": 0.043,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《楓橋夜泊》——張繼 [Tca415f4501c9]\n月落烏啼霜滿天，江楓漁父對愁眠。\n姑蘇城外寒山寺，夜半鐘聲到客船。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tca415f4501c9",
+        "references": [
+          {
+            "id": "Tca415f4501c9",
+            "author": "張繼",
+            "title": "楓橋夜泊",
+            "paragraphs": [
+              "月落烏啼霜滿天，江楓漁父對愁眠。",
+              "姑蘇城外寒山寺，夜半鐘聲到客船。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L8755",
+            "source_file": "poet.tang.12000.json",
+            "record_index": 735,
+            "source_line": 8755
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "semantic",
+      "question": "一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？",
+      "gold_ids": [
+        "Te0bd3a728b2b"
+      ],
+      "gold_author": "柳宗元",
+      "gold_first_line": "千山鳥飛絕，萬逕人蹤滅。",
+      "retrieved_ids": [
+        "T1d1835c90679",
+        "T2aa396a3ee61",
+        "T1ce0fb45199d",
+        "T181c9cac8a74",
+        "T1b9fe4b1afbd"
+      ],
+      "retrieval_seconds": 0.033,
+      "correct_attribution_proxy": false,
+      "citation_f1": 0,
+      "response": {
+        "answer": "《晚過水北》——張旭 [T1d1835c90679]\n寒川消積雪，凍浦漸通流。\n日暮人歸盡，沙禽上釣舟。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "selected_id": "T1d1835c90679",
+        "references": [
+          {
+            "id": "T1d1835c90679",
+            "author": "張旭",
+            "title": "晚過水北",
+            "paragraphs": [
+              "寒川消積雪，凍浦漸通流。",
+              "日暮人歸盡，沙禽上釣舟。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.52000.json#L10061",
+            "source_file": "poet.tang.52000.json",
+            "record_index": 755,
+            "source_line": 10061
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 5,
+          "total_tokens": 382
+        },
+        "generation_error": "generation failed citation/quote validation; extractive answer returned"
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "semantic",
+      "question": "以小草被火烧后又重新生长表达生命力的诗",
+      "gold_ids": [
+        "T7e23b02e88b5"
+      ],
+      "gold_author": "白居易",
+      "gold_first_line": "離離原上草，一歲一枯榮。",
+      "retrieved_ids": [
+        "T7e23b02e88b5",
+        "T16f3e8186b4a",
+        "T0cdb662c6c1c",
+        "T2f2d65085014",
+        "T1aca566bb85f"
+      ],
+      "retrieval_seconds": 0.0981,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "[T7e23b02e88b5] 白居易 賦得古原草送別  \n離離原上草，一歲一枯榮。  \n野火燒不盡，春風吹又生。  \n遠芳侵古道，晴翠接荒城。  \n又送王孫去，萋萋滿別情。  \n\n解读：此诗以“野火燒不盡，春風吹又生”表达小草被火烧后仍能重新生长，体现生命力顽强。[T7e23b0及88b5]",
+        "status": "answered",
+        "mode": "generated",
+        "selected_id": "T7e23b02e88b5",
+        "references": [
+          {
+            "id": "T7e23b02e88b5",
+            "author": "白居易",
+            "title": "賦得古原草送別",
+            "paragraphs": [
+              "離離原上草，一歲一枯榮。",
+              "野火燒不盡，春風吹又生。",
+              "遠芳侵古道，晴翠接荒城。",
+              "又送王孫去，萋萋滿別情。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.22000.json#L9271",
+            "source_file": "poet.tang.22000.json",
+            "record_index": 574,
+            "source_line": 9271
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 360,
+          "completion_tokens": 128,
+          "total_tokens": 488
+        },
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "semantic",
+      "question": "站得更高就能看得更远的王之涣诗作",
+      "gold_ids": [
+        "Tb23c598ea5df"
+      ],
+      "gold_author": "王之渙",
+      "gold_first_line": "白日依山盡，黃河入海流。",
+      "retrieved_ids": [
+        "T1bb10568868a",
+        "Tb23c598ea5df",
+        "T0ef789117cf4",
+        "T34472892083e",
+        "T215882ffb836"
+      ],
+      "retrieval_seconds": 0.1022,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "[Tb23c598ea5df] 王之渙 登鸛雀樓  \n白日依山盡，黃河入海流。  \n欲窮千里目，更上一層樓。",
+        "status": "answered",
+        "mode": "generated",
+        "selected_id": "Tb23c598ea5df",
+        "references": [
+          {
+            "id": "Tb23c598ea5df",
+            "author": "王之渙",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "白日依山盡，黃河入海流。",
+              "欲窮千里目，更上一層樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 378,
+            "source_line": 4252
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 279,
+          "completion_tokens": 49,
+          "total_tokens": 328
+        },
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "fragment",
+      "question": "红豆生南国的原文是什么？",
+      "gold_ids": [
+        "T597ac9a06eec"
+      ],
+      "gold_author": "王維",
+      "gold_first_line": "紅豆生南國，秋來發故枝。",
+      "retrieved_ids": [
+        "T597ac9a06eec",
+        "T320354be7116",
+        "T079bc2b8514f",
+        "T09286ac6deb9",
+        "T2682b54e54ec"
+      ],
+      "retrieval_seconds": 0.0891,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "《相思》——王維 [T597ac9a06eec]\n紅豆生南國，秋來發故枝。\n願君多采擷，此物最相思。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "T597ac9a06eec",
+        "references": [
+          {
+            "id": "T597ac9a06eec",
+            "author": "王維",
+            "title": "相思",
+            "paragraphs": [
+              "紅豆生南國，秋來發故枝。",
+              "願君多采擷，此物最相思。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L2068",
+            "source_file": "poet.tang.6000.json",
+            "record_index": 165,
+            "source_line": 2068
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    },
+    {
+      "strategy": "hybrid",
+      "category": "literal",
+      "question": "杜甫登高首句",
+      "gold_ids": [
+        "Tc05e06d4b19c"
+      ],
+      "gold_author": "杜甫",
+      "gold_first_line": "風急天高猨嘯哀，渚清沙白鳥飛迴。",
+      "retrieved_ids": [
+        "Tc05e06d4b19c",
+        "T2d55dbddbae5",
+        "T2cdf8125045d",
+        "T2de34f971f7f",
+        "T0ce68a6a7cae"
+      ],
+      "retrieval_seconds": 0.0826,
+      "correct_attribution_proxy": true,
+      "citation_f1": 1.0,
+      "response": {
+        "answer": "風急天高猨嘯哀，\n《登高》——杜甫 [Tc05e06d4b19c]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "selected_id": "Tc05e06d4b19c",
+        "references": [
+          {
+            "id": "Tc05e06d4b19c",
+            "author": "杜甫",
+            "title": "登高",
+            "paragraphs": [
+              "風急天高猨嘯哀，渚清沙白鳥飛迴。",
+              "無邊落木蕭蕭下，不盡長江衮衮來。",
+              "萬里悲秋常作客，百年多病獨登臺。",
+              "艱難苦恨繁霜鬢，潦倒新停濁酒桮。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L4814",
+            "source_file": "poet.tang.11000.json",
+            "record_index": 389,
+            "source_line": 4814
+          }
+        ],
+        "usage": null,
+        "generation_error": null
+      }
+    }
+  ],
+  "limitations": [
+    "Small hand-built development benchmark; not an established domain benchmark.",
+    "Answer accuracy is automatic attribution proxy; citation F1 checks document identity.",
+    "Invalid citation rate is a provenance check, not a semantic hallucination rate.",
+    "Free-form unsupported factual claims require manual evaluation; no fabricated hallucination percentage.",
+    "Original corpus variants may differ from familiar modern schoolbook versions.",
+    "Full poems retained; dense embedding truncates input at 512 tokens."
+  ]
+}

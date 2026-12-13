@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+onnxruntime==1.23.2
+tokenizers==0.22.2
+fastapi>=0.100
+uvicorn>=0.23
+opencc-python-reimplemented==0.1.7
+requests>=2.28
