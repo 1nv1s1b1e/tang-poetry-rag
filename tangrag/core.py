@@ -23,6 +23,13 @@ def grams(text):
     text=norm(text)
     return [text[i:i+n] for n in (1,2,3) for i in range(len(text)-n+1)]
 
+def title_intent(question,title,author):
+    q=norm(question)
+    if title not in q:return False
+    marked=[norm(x) for x in re.findall(r'《([^》]+)》',question)]
+    if title in marked or author in q or q==title:return True
+    return bool(re.search(re.escape(title)+r'(的)?(原文|作者|首句|末句|是谁|谁写|诗意|赏析|意思|意象|有哪些|表达|写于)',q))
+
 def write_json(path, value):
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(value,ensure_ascii=False,indent=2),encoding='utf8')
@@ -110,7 +117,7 @@ def build_index():
     print(f'BM25 complete: {N} documents, {len(vocab)} terms',flush=True)
     vectors=Encoder().encode([_convert(d['text']) for d in docs])
     np.save(idx/'vectors.npy',vectors)
-    write_json(idx/'metadata.json',{'documents':N,'dimensions':int(vectors.shape[1]),'embedding':'BAAI/bge-small-zh-v1.5 via pinned Xenova int8 ONNX export','export_revision':'75c43b069aac4d136ba6bc1122f995fedcfd2781','pooling':'CLS, L2 normalized, query instruction, CPU','max_embedding_tokens':512,'long_poems':'full original remains available; embedding uses first 512 tokens; lexical uses full text','corpus_sha256':hashlib.sha256((ROOT/'data/documents.jsonl').read_bytes()).hexdigest()})
+    write_json(idx/'metadata.json',{'documents':N,'dimensions':int(vectors.shape[1]),'embedding':'BAAI/bge-small-zh-v1.5 via pinned Xenova int8 ONNX export','export_revision':'75c43b069aac4d136ba6bc1122f995fedcfd2781','pooling':'CLS, L2 normalized, query instruction, ONNX CPU','max_embedding_tokens':512,'long_poems':'full original remains available; embedding uses first 512 tokens; lexical uses full text','corpus_sha256':hashlib.sha256((ROOT/'data/documents.jsonl').read_bytes()).hexdigest()})
     return {'documents':N,'dimensions':vectors.shape[1]}
 
 class Retriever:
@@ -120,6 +127,11 @@ class Retriever:
         self.matrix=sparse.load_npz(ROOT/'data/index/bm25.npz')
         self.vocab=json.loads((ROOT/'data/index/vocabulary.json').read_text(encoding='utf8'))
         self.vectors=np.load(ROOT/'data/index/vectors.npy',mmap_mode='r') if dense else None
+        metadata=json.loads((ROOT/'data/index/metadata.json').read_text(encoding='utf8'))
+        actual=hashlib.sha256((ROOT/'data/documents.jsonl').read_bytes()).hexdigest()
+        if metadata['corpus_sha256']!=actual or self.matrix.shape!=(len(self.docs),len(self.vocab)) or (dense and self.vectors.shape!=(len(self.docs),metadata['dimensions'])):
+            raise RuntimeError('Corpus/index mismatch; run bash build.sh before serving')
+        self.normalized={d['id']:(norm(d['title']),norm(d['author']),[norm(p) for paragraph in d['paragraphs'] for p in re.split(r'[，。！？；,.!?;]',paragraph) if norm(p)]) for d in self.docs}
         self.encoder=None
     def search(self,q,k=5,strategy='hybrid'):
         from scipy import sparse
@@ -137,13 +149,13 @@ class Retriever:
                     scores[rank]+=1/(60+np.arange(1,len(rank)+1))
                 nq=norm(q)
                 for i,d in enumerate(self.docs):
-                    title=norm(d['title']);author=norm(d['author'])
-                    if len(title)>=2 and title in nq:scores[i]+=.025
+                    title,author,paragraphs=self.normalized[d['id']]
+                    if len(title)>=2 and title in nq and title_intent(q,title,author):scores[i]+=.025
                     if author in nq:scores[i]+=.012
-                    if any(len(norm(p))>=5 and norm(p) in nq for p in d['paragraphs']): scores[i]+=.04
+                    if any(len(p)>=5 and p in nq for p in paragraphs): scores[i]+=.04
         else:raise ValueError('strategy must be vector, bm25, or hybrid')
         ids=np.argsort(-scores)[:k]
-        return [dict(self.docs[i],score=round(float(scores[i]),6),lexical_score=round(float(lexical[i]),4)) for i in ids]
+        return [dict(self.docs[i],score=round(float(scores[i]),6),lexical_score=round(float(lexical[i]),4),dense_similarity=round(float(dense[i]),4) if strategy!='bm25' else None) for i in ids]
 
 def chat_completion(messages,max_tokens=700):
     base=os.environ.get('TANGRAG_API_BASE','http://127.0.0.1:8000/v1')
@@ -179,13 +191,16 @@ class Assistant:
             return 'verified',attribution+('\n首句：'+clauses[0] if '首句' in q else '')
         if '原文' in q and not re.search('解释|赏析|诗意|意思|意象|情感|为什么',q):
             return 'verified',attribution+'\n'+'\n'.join(work['paragraphs'])
+        if re.search('出自|哪首|哪个作品|来源',q) and any(len(norm(s))>=5 and norm(s) in q for s in clauses):
+            return 'verified',attribution+'\n'+'\n'.join(work['paragraphs'])
         return None,None
     def ask(self,question,selected_id=None,history=None,generate=True,strategy='hybrid'):
         q=norm(question);docs=self.retriever.docs
         if not q or len(q)>3000:return {'answer':'请输入一条不超过3000字的唐诗问题。','status':'refused','references':[]}
-        if re.search('天气|股票|股价|编程|写代码|身份证|明天|餐厅|足球|量子计算|疫苗|药物|退税',q):
+        if re.search('天气|股票|股价|编程|写代码|身份证|明天|餐厅|足球|量子计算|疫苗|药物|退税|红烧肉|菜谱|买彩票',q):
             return {'answer':'知识库只含唐诗原文，无法据此回答这个问题。','status':'refused','references':[]}
-        explicit=[d for d in docs if len(norm(d['title']))>=2 and norm(d['title']) in q]
+        cached=self.retriever.normalized
+        explicit=[d for d in docs if len(cached[d['id']][0])>=2 and cached[d['id']][0] in q and title_intent(question,cached[d['id']][0],cached[d['id']][1])]
         # Prefer the longest title so 《送别》 does not hijack 《山中送别》.
         if explicit:
             longest=max(len(norm(d['title'])) for d in explicit);explicit=[d for d in explicit if len(norm(d['title']))==longest]
@@ -221,13 +236,20 @@ class Assistant:
                 result=chat_completion([{'role':'system','content':system},{'role':'user','content':f'此前用户问题：{prior}\n原文证据：\n{context}\n本次问题：{question}'}])
                 candidate=result['choices'][0]['message']['content'];usage=result.get('usage')
                 citations=set(re.findall(r'\[(T[0-9a-f]{12})\]',candidate))
+                bracketed=re.findall(r'\[([^\]\n]+)\]',candidate)
+                valid_syntax=all(s in {d['id'] for d in evidence} for s in bracketed)
                 quotations=re.findall(r'[“「]([^”」]{5,})[”」]',candidate)
-                valid_quotes=all(norm(s) in norm('\n'.join(d['text'] for d in evidence)) for s in quotations)
-                if citations and citations.issubset({d['id'] for d in evidence}) and valid_quotes and not re.search(r'https?://',candidate):answer=candidate;mode='generated'
+                cited_text=re.sub(r'\s','', '\n'.join(d['text'] for d in evidence if d['id'] in citations))
+                valid_quotes=all(re.sub(r'\s','',s) in cited_text for s in quotations)
+                if citations and citations.issubset({d['id'] for d in evidence}) and valid_syntax and valid_quotes and not re.search(r'https?://',candidate):answer=candidate;mode='generated'
                 else:error='generation failed citation/quote validation; extractive answer returned'
             except Exception as exc:error=f'{type(exc).__name__}: {exc}'
         # Only show references actually cited; model never controls URLs or source metadata.
         cited=set(re.findall(r'\[(T[0-9a-f]{12})\]',answer))
-        return {'answer':answer,'status':'answered','mode':mode,'selected_id':best['id'],'references':[r for r in refs if r['id'] in cited],'usage':usage,'generation_error':error}
+        confident=bool(explicit or follow or any(len(p)>=5 and p in q for p in cached[best['id']][2]))
+        status='answered' if mode=='generated' or confident else 'uncertain'
+        if status=='uncertain':answer='未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n'+answer
+        selected=next(iter(cited)) if len(cited)==1 and status=='answered' else None
+        return {'answer':answer,'status':status,'mode':mode,'selected_id':selected,'references':[r for r in refs if r['id'] in cited],'usage':usage,'generation_error':error}
     @staticmethod
     def reference(d):return {k:d[k] for k in ['id','author','title','paragraphs','url','source_file','record_index','source_line']}

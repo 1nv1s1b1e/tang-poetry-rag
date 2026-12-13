@@ -18,3 +18,5 @@ reports/recall_curve.svg
 *.tar.gz
 *.log
 .env
+
+reports/current.md

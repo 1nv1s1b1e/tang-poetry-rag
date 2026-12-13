@@ -43,6 +43,24 @@ evaluation/iteration1-results.json 是历史真实实测归档，不由本次运
 
 为尽量对应首轮已存在的 verified-extraction，另借入中间包的 factual 与调用入口；这项整合不会改变检索排名，但无法保证与首轮事实处理实现完全相同。详见 PROVENANCE.md。
 
+## 第二次迭代 v0.2.0
+
+当前核心采用现存最终源码，保留明确标题意图、半句匹配、事实抽取、引用与逐字引文校验、不确定候选、多轮与索引一致性检查。对外配置改为通用本机后端地址；去除机器部署路径。相对于还原标签的差异不等于历史两次实测的所有差异，详见 PROVENANCE.md。
+
+第二轮真实 JSON 在 evaluation/iteration2-results.json：hybrid Top1 10/12、Recall@5 11/12、引用 F1 11/12；vector Top1 8/12。两次原始 HTML 分别为 reports/iteration1-report.html 与 reports/iteration2-report.html，最终中文报告为 reports/课程实验报告.md，曲线为 reports/recall-iteration2.svg。evaluation/archived-long-context.json 与 archived-long-answer.json 保留真实长上下文结果；移除 tokenizer 的机器绝对路径，不改变 token 用量、回答、耗时及验证结果。
+
+长上下文需额外指定 TANGRAG_TOKENIZER 为生成模型 tokenizer.json 所在目录：
+
+```sh
+python -m tangrag long-context
+python -m tangrag ask-long --question "柳宗元江雪表达了什么意象？"
+python -m tangrag prepare-sft
+```
+
+tokenizer 估算与后端 usage 分开记录。长定位仅验证复制定位能力，不能视为复杂长文推理准确率。prepare-sft 仅准备可追溯抽取示范，不运行训练。
+
+本次复核见 VALIDATION.md。归档指标由原始逐例记录重算；本次没有接入生成模型或重跑长上下文，不据此宣称新的生成成绩。
+
 ## 许可
 
 语料上游 MIT 许可保存在 data/SOURCE-LICENSE，仅适用于上游资料。编码器遵循上游模型许可；下载脚本指向固定公开来源。项目代码暂无额外授权声明；公开前由作者决定其代码许可证。

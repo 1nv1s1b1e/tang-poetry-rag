@@ -1,0 +1,46 @@
+{
+  "question": "请比较柳宗元江雪和王维山居秋暝中的山水意象，并引用原文",
+  "answer": "[T5fe40b59c1a2] 王維 山居秋暝  \n空山新雨後，天氣晚來秋。  \n明月松間照，清泉石上流。  \n竹喧歸浣女，蓮動下漁舟。  \n隨意春芳歇，王孫自可留。\n\n[Te0bd3a728b2b] 柳宗元 江雪  \n千山鳥飛絕，萬逕人蹤滅。  \n孤舟蓑笠翁，獨釣寒江雪。\n\n原文逐字复制，解释标为一种读法：  \n\n王維《山居秋暝》中“明月松間照，清泉石上流”描繪了山間月光穿透松林、清泉在石上潺潺流動的景象，呈現出一種寧靜、清幽、人與自然和諧共處的山水意象。  \n\n柳宗元《江雪》中“千山鳥飛絕，萬逕人蹤滅”則描繪了萬山空寂、無鳥飛、無人跡的荒寒景象，展現出一種孤絕、冷寂、人與自然疏離的山水意象。  \n\n兩詩皆以山水為背景，但王維之山水充滿生機與動態，柳宗元之山水則呈現出死寂與孤獨，意象風格迥異。",
+  "mode": "long-context-generated",
+  "generation_validation_passed": true,
+  "references": [
+    {
+      "id": "T5fe40b59c1a2",
+      "author": "王維",
+      "title": "山居秋暝",
+      "paragraphs": [
+        "空山新雨後，天氣晚來秋。",
+        "明月松間照，清泉石上流。",
+        "竹喧歸浣女，蓮動下漁舟。",
+        "隨意春芳歇，王孫自可留。"
+      ],
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L129",
+      "source_file": "poet.tang.6000.json",
+      "record_index": 11,
+      "source_line": 129
+    },
+    {
+      "id": "Te0bd3a728b2b",
+      "author": "柳宗元",
+      "title": "江雪",
+      "paragraphs": [
+        "千山鳥飛絕，萬逕人蹤滅。",
+        "孤舟蓑笠翁，獨釣寒江雪。"
+      ],
+      "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+      "source_file": "poet.tang.18000.json",
+      "record_index": 671,
+      "source_line": 9172
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 35532,
+    "completion_tokens": 312,
+    "total_tokens": 35844
+  },
+  "measured_input_over_32768": true,
+  "evidence_works": 380,
+  "input_sha256": "c536417c76c48ac910291f66b0e543f39f7a6bf325d9c366824132ee7ba4b431",
+  "seconds": 22.777,
+  "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims."
+}

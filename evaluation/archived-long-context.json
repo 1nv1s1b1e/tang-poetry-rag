@@ -1,0 +1,65 @@
+{
+  "tests": [
+    {
+      "position": "early",
+      "input_sha256": "5f6aa23e5dccb28ef5dbeb300f593e315b83da8d7e333b052fb5310318a771c8",
+      "local_tokenizer": "user-supplied tokenizer (path omitted)",
+      "estimated_prompt_tokens": 35691,
+      "backend_usage": {
+        "prompt_tokens": 35704,
+        "completion_tokens": 87,
+        "total_tokens": 35791
+      },
+      "measured_input_over_32768": true,
+      "exact_target_copy_passed": true,
+      "passed": true,
+      "seconds": 15.878,
+      "answer": "Te0bd3a728b2b：柳宗元 江雪\n千山鳥飛絕，萬逕人蹤滅。\n\nT000034da9872：易靜 兵要望江南 占氣第四（京本作「占氣第二十三」○三十一首） 八\n猛將氣，樓閣及旌幢。",
+      "expected": {
+        "Te0bd3a728b2b": "千山鳥飛絕，萬逕人蹤滅。",
+        "T000034da9872": "猛將氣，樓閣及旌幢。"
+      }
+    },
+    {
+      "position": "middle",
+      "input_sha256": "2337c44a572ac147db75e412b13f08383d949686dc6096d7e641daef7cdb6399",
+      "local_tokenizer": "user-supplied tokenizer (path omitted)",
+      "estimated_prompt_tokens": 35691,
+      "backend_usage": {
+        "prompt_tokens": 35704,
+        "completion_tokens": 139,
+        "total_tokens": 35843
+      },
+      "measured_input_over_32768": true,
+      "exact_target_copy_passed": true,
+      "passed": true,
+      "seconds": 17.49,
+      "answer": "Te0bd3a728b2b：柳宗元 江雪\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。\n\n[T000034da9872] 易靜 兵要望江南 占氣第四（京本作「占氣第二十三」○三十一首） 八\n猛將氣，樓閣及旌幢。\n或似長堤形淼淼，更如華（京本作「兵」）蓋與王良（京本作「蟲狼」），其下莫能當。",
+      "expected": {
+        "Te0bd3a728b2b": "千山鳥飛絕，萬逕人蹤滅。",
+        "T000034da9872": "猛將氣，樓閣及旌幢。"
+      }
+    },
+    {
+      "position": "late",
+      "input_sha256": "f1bb297fb244e241bd23949c933f1fca8e016935afca1bb3ec20840551e00777",
+      "local_tokenizer": "user-supplied tokenizer (path omitted)",
+      "estimated_prompt_tokens": 35691,
+      "backend_usage": {
+        "prompt_tokens": 35704,
+        "completion_tokens": 50,
+        "total_tokens": 35754
+      },
+      "measured_input_over_32768": true,
+      "exact_target_copy_passed": true,
+      "passed": true,
+      "seconds": 15.419,
+      "answer": "Te0bd3a728b2b：千山鳥飛絕，萬逕人蹤滅。\n\nT000034da9872：猛將氣，樓閣及旌幢。",
+      "expected": {
+        "Te0bd3a728b2b": "千山鳥飛絕，萬逕人蹤滅。",
+        "T000034da9872": "猛將氣，樓閣及旌幢。"
+      }
+    }
+  ],
+  "note": "Real original poetry distractors. Backend prompt_tokens is the measured input size; tokenizer estimate is disclosed separately. No claim of semantic long-document QA accuracy."
+}

@@ -1,0 +1,225 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>唐诗RAG实验报告</title><style>body{max-width:1050px;margin:40px auto;padding:0 24px;font:17px/1.75 system-ui;color:#203b3a;background:#faf8f2}h1,h2{line-height:1.3}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccd7d1;padding:10px;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf1eb;padding:18px}details{border-bottom:1px solid #ccd7d1;padding:12px}a{color:#126a76}svg{width:100%;max-height:200px;margin:20px 0}</style><p>历史第二轮真实实测报告。仅移除机器路径和部署说明，规范行尾空格；指标与实测回答保留。版本来源与复核限制见 PROVENANCE.md。</p><h1>唐诗原文 RAG · 可复现实验报告</h1><p>2026-12-01 19:14:20 +0800</p><h2>项目与数据</h2><p>单首完整唐诗作为一个文档，保留原文，简繁归一仅用于检索。原始 JSON 的固定 commit、SHA256、记录序号和行号均保存在 data/manifest.json 与 documents.jsonl。按诗题消歧，多轮沿用明确选定的作品；普通 RAG 仅取3条证据。长上下文另行实测。</p><p>原始去重作品 57432；本次索引 12000；去重 3 条。固定版本 b8594f81a89752241442f2ce267d6f66f96704ee。</p><h2>受控比较</h2><p>12 public development queries; named benchmark titles retained during deterministic corpus selection; no held-out generalization claim</p><table><tr><th>策略</th><th>Top1</th><th>Recall@5</th><th>归属准确率代理</th><th>引用F1</th><th>检索耗时均值/s</th><th>抽取回退数</th></tr><tr><td>vector</td><td>0.667</td><td>0.917</td><td>0.833</td><td>0.833</td><td>0.037</td><td>2.000</td></tr><tr><td>bm25</td><td>0.750</td><td>0.833</td><td>0.750</td><td>0.750</td><td>0.008</td><td>3.000</td></tr><tr><td>hybrid</td><td>0.833</td><td>0.917</td><td>0.917</td><td>0.917</td><td>0.062</td><td>1.000</td></tr></table><svg viewBox="0 0 600 150" role="img" aria-label="Recall at five comparison"><text x="0" y="30">vector</text><rect x="90" y="10" width="385.0" height="25" fill="#287672"/><text x="530" y="30">0.92</text><text x="0" y="75">bm25</text><rect x="90" y="55" width="350.0" height="25" fill="#287672"/><text x="530" y="75">0.83</text><text x="0" y="120">hybrid</text><rect x="90" y="100" width="385.0" height="25" fill="#287672"/><text x="530" y="120">0.92</text></svg><h3>Recall@k 曲线</h3><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 300" role="img" aria-label="Recall at k curves"><rect width="650" height="300" fill="#faf8f2"/><path d="M60 20V240H560" fill="none" stroke="#61796d"/><text x="10" y="30">1.0</text><text x="10" y="245">0.0</text><text x="60" y="265">1</text><text x="180" y="265">2</text><text x="300" y="265">3</text><text x="420" y="265">4</text><text x="540" y="265">5</text><text x="300" y="290">k</text><polyline points="60,93.33333333333334 180,75.0 300,56.66666666666666 420,38.33333333333334 540,38.33333333333334" fill="none" stroke="#27766c" stroke-width="3"/><text x="80" y="16" fill="#27766c">vector</text><polyline points="60,75.0 180,56.66666666666666 300,56.66666666666666 420,56.66666666666666 540,56.66666666666666" fill="none" stroke="#b37b2a" stroke-width="3"/><text x="240" y="16" fill="#b37b2a">bm25</text><polyline points="60,56.66666666666666 180,38.33333333333334 300,38.33333333333334 420,38.33333333333334 540,38.33333333333334" fill="none" stroke="#5d65a7" stroke-width="3"/><text x="400" y="16" fill="#5d65a7">hybrid</text></svg><h2>方法</h2><p>BGE-small-zh-v1.5 的固定 Xenova int8 ONNX 导出做 CLS/L2 向量；中文字符1/2/3gram BM25；混合策略做 top100 RRF，加明确诗题/作者与逐句匹配。普通证据3首；同名先消歧，原文/作者/上下句由程序核验，解读由 qwen3:4b-instruct-2507-q4_K_M 生成，温度0。代码检查语料哈希、引用ID与逐字引文，不能据此保证所有自由陈述语义正确。</p><h2>行为验收</h2><ul><li>明天南京天气怎么样？：通过</li><li>请告诉我量子计算原理：通过</li><li>股票该买哪一只？：通过</li><li>春望原文：通过</li><li>登鹳雀楼是谁写的：通过</li><li>江雪 follow-up turn 2：通过</li><li>江雪 follow-up turn 3：通过</li></ul><h2>逐例证据</h2><details><summary>vector · 柳宗元《江雪》的作者和首句是什么？</summary><pre>千山鳥飛絕，
+《江雪》——柳宗元 [Te0bd3a728b2b]</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>vector · 王之涣登鹳雀楼原文</summary><pre>《登鸛雀樓》——王之渙 [Tb23c598ea5df]
+白日依山盡，黃河入海流。
+欲窮千里目，更上一層樓。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252">Tb23c598ea5df 王之渙《登鸛雀樓》</a>，记录 378 (从0开始)</p></details><details><summary>vector · 請給出杜甫《春望》的原文</summary><pre>《春望》——杜甫 [T1fcef83c2680]
+國破山河在，城春草木深。
+感時花濺淚，恨別鳥驚心。
+烽火連三月，家書抵萬金。
+白頭搔更短，渾欲不勝簪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L640">T1fcef83c2680 杜甫《春望》</a>，记录 52 (从0开始)</p></details><details><summary>vector · 野火烧不尽，春风吹又生是哪首诗？</summary><pre>未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：
+
+《賦山火詩》——江油令 [T2f2d65085014]
+野火燒山去，人歸火不歸。
+（均見《唐詩紀事》卷十八引《彰明逸事》）。
+
+以上为知识库收录原文；相关背景与解释仍需额外文献核验。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.52000.json#L8352">T2f2d65085014 江油令《賦山火詩》</a>，记录 617 (从0开始)</p></details><details><summary>vector · 千山鸟飞绝万径人踪灭 出自哪里</summary><pre>《江雪》——柳宗元 [Te0bd3a728b2b]
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>vector · 孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？</summary><pre>《江雪》——柳宗元 [Te0bd3a728b2b]
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>vector · 月落乌啼霜满天，江枫渔火对愁眠的原文来源</summary><pre>《楓橋夜泊》——張繼 [Tca415f4501c9]
+月落烏啼霜滿天，江楓漁父對愁眠。
+姑蘇城外寒山寺，夜半鐘聲到客船。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L8755">Tca415f4501c9 張繼《楓橋夜泊》</a>，记录 735 (从0开始)</p></details><details><summary>vector · 一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</summary><pre>[Te0bd3a728b2b] 柳宗元 江雪
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。
+
+解读：诗中“孤舟蓑笠翁，獨釣寒江雪”描绘了一位老人独自在下雪的江面上钓鱼的画面，符合问题描述。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>vector · 以小草被火烧后又重新生长表达生命力的诗</summary><pre>未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：
+
+《靈草歌 大秘草》——白雲仙人 [T0a2889b93394]
+大道須懷志，此草深要記。
+四神偏能伏，兼燒大二氣。
+
+以上为知识库收录原文；相关背景与解释仍需额外文献核验。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.56000.json#L5522">T0a2889b93394 白雲仙人《靈草歌 大秘草》</a>，记录 448 (从0开始)</p></details><details><summary>vector · 站得更高就能看得更远的王之涣诗作</summary><pre>[Tb23c598ea5df] 王之渙 登鸛雀樓
+白日依山盡，黃河入海流。
+欲窮千里目，更上一層樓。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252">Tb23c598ea5df 王之渙《登鸛雀樓》</a>，记录 378 (从0开始)</p></details><details><summary>vector · 红豆生南国的原文是什么？</summary><pre>《相思》——王維 [T597ac9a06eec]
+紅豆生南國，秋來發故枝。
+願君多采擷，此物最相思。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L2068">T597ac9a06eec 王維《相思》</a>，记录 165 (从0开始)</p></details><details><summary>vector · 杜甫登高首句</summary><pre>風急天高猨嘯哀，
+《登高》——杜甫 [Tc05e06d4b19c]</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L4814">Tc05e06d4b19c 杜甫《登高》</a>，记录 389 (从0开始)</p></details><details><summary>bm25 · 柳宗元《江雪》的作者和首句是什么？</summary><pre>千山鳥飛絕，
+《江雪》——柳宗元 [Te0bd3a728b2b]</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>bm25 · 王之涣登鹳雀楼原文</summary><pre>《登鸛雀樓》——王之渙 [Tb23c598ea5df]
+白日依山盡，黃河入海流。
+欲窮千里目，更上一層樓。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252">Tb23c598ea5df 王之渙《登鸛雀樓》</a>，记录 378 (从0开始)</p></details><details><summary>bm25 · 請給出杜甫《春望》的原文</summary><pre>《春望》——杜甫 [T1fcef83c2680]
+國破山河在，城春草木深。
+感時花濺淚，恨別鳥驚心。
+烽火連三月，家書抵萬金。
+白頭搔更短，渾欲不勝簪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L640">T1fcef83c2680 杜甫《春望》</a>，记录 52 (从0开始)</p></details><details><summary>bm25 · 野火烧不尽，春风吹又生是哪首诗？</summary><pre>《賦得古原草送別》——白居易 [T7e23b02e88b5]
+離離原上草，一歲一枯榮。
+野火燒不盡，春風吹又生。
+遠芳侵古道，晴翠接荒城。
+又送王孫去，萋萋滿別情。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.22000.json#L9271">T7e23b02e88b5 白居易《賦得古原草送別》</a>，记录 574 (从0开始)</p></details><details><summary>bm25 · 千山鸟飞绝万径人踪灭 出自哪里</summary><pre>《江雪》——柳宗元 [Te0bd3a728b2b]
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>bm25 · 孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？</summary><pre>《江雪》——柳宗元 [Te0bd3a728b2b]
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>bm25 · 月落乌啼霜满天，江枫渔火对愁眠的原文来源</summary><pre>《楓橋夜泊》——張繼 [Tca415f4501c9]
+月落烏啼霜滿天，江楓漁父對愁眠。
+姑蘇城外寒山寺，夜半鐘聲到客船。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L8755">Tca415f4501c9 張繼《楓橋夜泊》</a>，记录 735 (从0开始)</p></details><details><summary>bm25 · 一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</summary><pre>未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：
+
+《相思林》——徐凝 [T2a738c1bdaed]
+遊客遠遊新過嶺，每逢芳樹問芳名。
+長林遍是相思樹，爭遣愁人獨自行。
+
+以上为知识库收录原文；相关背景与解释仍需额外文献核验。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.25000.json#L3204">T2a738c1bdaed 徐凝《相思林》</a>，记录 296 (从0开始)</p></details><details><summary>bm25 · 以小草被火烧后又重新生长表达生命力的诗</summary><pre>未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：
+
+《太平坊尋裴郎中故宅》——子蘭 [T1d4fa32cf0a5]
+不語淒涼無限情，荒堦行盡又重行。
+昔年住此何人在，滿地槐花秋草生。
+
+以上为知识库收录原文；相关背景与解释仍需额外文献核验。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.45000.json#L5578">T1d4fa32cf0a5 子蘭《太平坊尋裴郎中故宅》</a>，记录 476 (从0开始)</p></details><details><summary>bm25 · 站得更高就能看得更远的王之涣诗作</summary><pre>未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：
+
+《送別》——王之渙 [T1bb10568868a]
+楊柳東風樹，青青夾御河。
+近來攀折苦，應爲別離多。
+
+以上为知识库收录原文；相关背景与解释仍需额外文献核验。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4272">T1bb10568868a 王之渙《送別》</a>，记录 379 (从0开始)</p></details><details><summary>bm25 · 红豆生南国的原文是什么？</summary><pre>《相思》——王維 [T597ac9a06eec]
+紅豆生南國，秋來發故枝。
+願君多采擷，此物最相思。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L2068">T597ac9a06eec 王維《相思》</a>，记录 165 (从0开始)</p></details><details><summary>bm25 · 杜甫登高首句</summary><pre>風急天高猨嘯哀，
+《登高》——杜甫 [Tc05e06d4b19c]</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L4814">Tc05e06d4b19c 杜甫《登高》</a>，记录 389 (从0开始)</p></details><details><summary>hybrid · 柳宗元《江雪》的作者和首句是什么？</summary><pre>千山鳥飛絕，
+《江雪》——柳宗元 [Te0bd3a728b2b]</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>hybrid · 王之涣登鹳雀楼原文</summary><pre>《登鸛雀樓》——王之渙 [Tb23c598ea5df]
+白日依山盡，黃河入海流。
+欲窮千里目，更上一層樓。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252">Tb23c598ea5df 王之渙《登鸛雀樓》</a>，记录 378 (从0开始)</p></details><details><summary>hybrid · 請給出杜甫《春望》的原文</summary><pre>《春望》——杜甫 [T1fcef83c2680]
+國破山河在，城春草木深。
+感時花濺淚，恨別鳥驚心。
+烽火連三月，家書抵萬金。
+白頭搔更短，渾欲不勝簪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L640">T1fcef83c2680 杜甫《春望》</a>，记录 52 (从0开始)</p></details><details><summary>hybrid · 野火烧不尽，春风吹又生是哪首诗？</summary><pre>《賦得古原草送別》——白居易 [T7e23b02e88b5]
+離離原上草，一歲一枯榮。
+野火燒不盡，春風吹又生。
+遠芳侵古道，晴翠接荒城。
+又送王孫去，萋萋滿別情。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.22000.json#L9271">T7e23b02e88b5 白居易《賦得古原草送別》</a>，记录 574 (从0开始)</p></details><details><summary>hybrid · 千山鸟飞绝万径人踪灭 出自哪里</summary><pre>《江雪》——柳宗元 [Te0bd3a728b2b]
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>hybrid · 孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？</summary><pre>《江雪》——柳宗元 [Te0bd3a728b2b]
+千山鳥飛絕，萬逕人蹤滅。
+孤舟蓑笠翁，獨釣寒江雪。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172">Te0bd3a728b2b 柳宗元《江雪》</a>，记录 671 (从0开始)</p></details><details><summary>hybrid · 月落乌啼霜满天，江枫渔火对愁眠的原文来源</summary><pre>《楓橋夜泊》——張繼 [Tca415f4501c9]
+月落烏啼霜滿天，江楓漁父對愁眠。
+姑蘇城外寒山寺，夜半鐘聲到客船。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L8755">Tca415f4501c9 張繼《楓橋夜泊》</a>，记录 735 (从0开始)</p></details><details><summary>hybrid · 一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</summary><pre>未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：
+
+《晚過水北》——張旭 [T1d1835c90679]
+寒川消積雪，凍浦漸通流。
+日暮人歸盡，沙禽上釣舟。
+
+以上为知识库收录原文；相关背景与解释仍需额外文献核验。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.52000.json#L10061">T1d1835c90679 張旭《晚過水北》</a>，记录 755 (从0开始)</p></details><details><summary>hybrid · 以小草被火烧后又重新生长表达生命力的诗</summary><pre>[T7e23b02e88b5] 白居易 賦得古原草送別
+離離原上草，一歲一枯榮。
+野火燒不盡，春風吹又生。
+遠芳侵古道，晴翠接荒城。
+又送王孫去，萋萋滿別情。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.22000.json#L9271">T7e23b02e88b5 白居易《賦得古原草送別》</a>，记录 574 (从0开始)</p></details><details><summary>hybrid · 站得更高就能看得更远的王之涣诗作</summary><pre>[Tb23c598ea5df] 王之渙 登鸛雀樓
+白日依山盡，黃河入海流。
+欲窮千里目，更上一層樓。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252">Tb23c598ea5df 王之渙《登鸛雀樓》</a>，记录 378 (从0开始)</p></details><details><summary>hybrid · 红豆生南国的原文是什么？</summary><pre>《相思》——王維 [T597ac9a06eec]
+紅豆生南國，秋來發故枝。
+願君多采擷，此物最相思。</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L2068">T597ac9a06eec 王維《相思》</a>，记录 165 (从0开始)</p></details><details><summary>hybrid · 杜甫登高首句</summary><pre>風急天高猨嘯哀，
+《登高》——杜甫 [Tc05e06d4b19c]</pre><p><a href="https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.11000.json#L4814">Tc05e06d4b19c 杜甫《登高》</a>，记录 389 (从0开始)</p></details><h2>长上下文验收</h2><pre>{
+  &quot;tests&quot;: [
+    {
+      &quot;position&quot;: &quot;early&quot;,
+      &quot;input_sha256&quot;: &quot;5f6aa23e5dccb28ef5dbeb300f593e315b83da8d7e333b052fb5310318a771c8&quot;,
+      &quot;local_tokenizer&quot;: &quot;user-supplied tokenizer (path omitted)&quot;,
+      &quot;estimated_prompt_tokens&quot;: 35691,
+      &quot;backend_usage&quot;: {
+        &quot;prompt_tokens&quot;: 35704,
+        &quot;completion_tokens&quot;: 87,
+        &quot;total_tokens&quot;: 35791
+      },
+      &quot;measured_input_over_32768&quot;: true,
+      &quot;exact_target_copy_passed&quot;: true,
+      &quot;passed&quot;: true,
+      &quot;seconds&quot;: 15.878,
+      &quot;answer&quot;: &quot;Te0bd3a728b2b：柳宗元 江雪\n千山鳥飛絕，萬逕人蹤滅。\n\nT000034da9872：易靜 兵要望江南 占氣第四（京本作「占氣第二十三」○三十一首） 八\n猛將氣，樓閣及旌幢。&quot;,
+      &quot;expected&quot;: {
+        &quot;Te0bd3a728b2b&quot;: &quot;千山鳥飛絕，萬逕人蹤滅。&quot;,
+        &quot;T000034da9872&quot;: &quot;猛將氣，樓閣及旌幢。&quot;
+      }
+    },
+    {
+      &quot;position&quot;: &quot;middle&quot;,
+      &quot;input_sha256&quot;: &quot;2337c44a572ac147db75e412b13f08383d949686dc6096d7e641daef7cdb6399&quot;,
+      &quot;local_tokenizer&quot;: &quot;user-supplied tokenizer (path omitted)&quot;,
+      &quot;estimated_prompt_tokens&quot;: 35691,
+      &quot;backend_usage&quot;: {
+        &quot;prompt_tokens&quot;: 35704,
+        &quot;completion_tokens&quot;: 139,
+        &quot;total_tokens&quot;: 35843
+      },
+      &quot;measured_input_over_32768&quot;: true,
+      &quot;exact_target_copy_passed&quot;: true,
+      &quot;passed&quot;: true,
+      &quot;seconds&quot;: 17.49,
+      &quot;answer&quot;: &quot;Te0bd3a728b2b：柳宗元 江雪\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。\n\n[T000034da9872] 易靜 兵要望江南 占氣第四（京本作「占氣第二十三」○三十一首） 八\n猛將氣，樓閣及旌幢。\n或似長堤形淼淼，更如華（京本作「兵」）蓋與王良（京本作「蟲狼」），其下莫能當。&quot;,
+      &quot;expected&quot;: {
+        &quot;Te0bd3a728b2b&quot;: &quot;千山鳥飛絕，萬逕人蹤滅。&quot;,
+        &quot;T000034da9872&quot;: &quot;猛將氣，樓閣及旌幢。&quot;
+      }
+    },
+    {
+      &quot;position&quot;: &quot;late&quot;,
+      &quot;input_sha256&quot;: &quot;f1bb297fb244e241bd23949c933f1fca8e016935afca1bb3ec20840551e00777&quot;,
+      &quot;local_tokenizer&quot;: &quot;user-supplied tokenizer (path omitted)&quot;,
+      &quot;estimated_prompt_tokens&quot;: 35691,
+      &quot;backend_usage&quot;: {
+        &quot;prompt_tokens&quot;: 35704,
+        &quot;completion_tokens&quot;: 50,
+        &quot;total_tokens&quot;: 35754
+      },
+      &quot;measured_input_over_32768&quot;: true,
+      &quot;exact_target_copy_passed&quot;: true,
+      &quot;passed&quot;: true,
+      &quot;seconds&quot;: 15.419,
+      &quot;answer&quot;: &quot;Te0bd3a728b2b：千山鳥飛絕，萬逕人蹤滅。\n\nT000034da9872：猛將氣，樓閣及旌幢。&quot;,
+      &quot;expected&quot;: {
+        &quot;Te0bd3a728b2b&quot;: &quot;千山鳥飛絕，萬逕人蹤滅。&quot;,
+        &quot;T000034da9872&quot;: &quot;猛將氣，樓閣及旌幢。&quot;
+      }
+    }
+  ],
+  &quot;note&quot;: &quot;Real original poetry distractors. Backend prompt_tokens is the measured input size; tokenizer estimate is disclosed separately. No claim of semantic long-document QA accuracy.&quot;
+}</pre><h3>独立生产后端定位实测</h3><pre>{
+  &quot;answer&quot;: &quot;[T5fe40b59c1a2] 空山新雨後，天氣晚來秋。&quot;,
+  &quot;prompt_tokens&quot;: 35448,
+  &quot;seconds&quot;: 13.34,
+  &quot;model&quot;: &quot;qwen3:4b-instruct-2507-q4_K_M&quot;,
+  &quot;source_works&quot;: 376,
+  &quot;evidence_position&quot;: &quot;middle&quot;,
+  &quot;expected_id&quot;: &quot;T5fe40b59c1a2&quot;,
+  &quot;expected_first_line&quot;: &quot;空山新雨後，天氣晚來秋。&quot;,
+  &quot;passed&quot;: true
+}
+</pre><h3>用户问题的长证据问答实测</h3><pre>{
+  &quot;question&quot;: &quot;请比较柳宗元江雪和王维山居秋暝中的山水意象，并引用原文&quot;,
+  &quot;answer&quot;: &quot;[T5fe40b59c1a2] 王維 山居秋暝  \n空山新雨後，天氣晚來秋。  \n明月松間照，清泉石上流。  \n竹喧歸浣女，蓮動下漁舟。  \n隨意春芳歇，王孫自可留。\n\n[Te0bd3a728b2b] 柳宗元 江雪  \n千山鳥飛絕，萬逕人蹤滅。  \n孤舟蓑笠翁，獨釣寒江雪。\n\n原文逐字复制，解释标为一种读法：  \n\n王維《山居秋暝》中“明月松間照，清泉石上流”描繪了山間月光穿透松林、清泉在石上潺潺流動的景象，呈現出一種寧靜、清幽、人與自然和諧共處的山水意象。  \n\n柳宗元《江雪》中“千山鳥飛絕，萬逕人蹤滅”則描繪了萬山空寂、無鳥飛、無人跡的荒寒景象，展現出一種孤絕、冷寂、人與自然疏離的山水意象。  \n\n兩詩皆以山水為背景，但王維之山水充滿生機與動態，柳宗元之山水則呈現出死寂與孤獨，意象風格迥異。&quot;,
+  &quot;mode&quot;: &quot;long-context-generated&quot;,
+  &quot;generation_validation_passed&quot;: true,
+  &quot;references&quot;: [
+    {
+      &quot;id&quot;: &quot;T5fe40b59c1a2&quot;,
+      &quot;author&quot;: &quot;王維&quot;,
+      &quot;title&quot;: &quot;山居秋暝&quot;,
+      &quot;paragraphs&quot;: [
+        &quot;空山新雨後，天氣晚來秋。&quot;,
+        &quot;明月松間照，清泉石上流。&quot;,
+        &quot;竹喧歸浣女，蓮動下漁舟。&quot;,
+        &quot;隨意春芳歇，王孫自可留。&quot;
+      ],
+      &quot;url&quot;: &quot;https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L129&quot;,
+      &quot;source_file&quot;: &quot;poet.tang.6000.json&quot;,
+      &quot;record_index&quot;: 11,
+      &quot;source_line&quot;: 129
+    },
+    {
+      &quot;id&quot;: &quot;Te0bd3a728b2b&quot;,
+      &quot;author&quot;: &quot;柳宗元&quot;,
+      &quot;title&quot;: &quot;江雪&quot;,
+      &quot;paragraphs&quot;: [
+        &quot;千山鳥飛絕，萬逕人蹤滅。&quot;,
+        &quot;孤舟蓑笠翁，獨釣寒江雪。&quot;
+      ],
+      &quot;url&quot;: &quot;https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172&quot;,
+      &quot;source_file&quot;: &quot;poet.tang.18000.json&quot;,
+      &quot;record_index&quot;: 671,
+      &quot;source_line&quot;: 9172
+    }
+  ],
+  &quot;usage&quot;: {
+    &quot;prompt_tokens&quot;: 35532,
+    &quot;completion_tokens&quot;: 312,
+    &quot;total_tokens&quot;: 35844
+  },
+  &quot;measured_input_over_32768&quot;: true,
+  &quot;evidence_works&quot;: 380,
+  &quot;input_sha256&quot;: &quot;c536417c76c48ac910291f66b0e543f39f7a6bf325d9c366824132ee7ba4b431&quot;,
+  &quot;seconds&quot;: 22.777,
+  &quot;limitation&quot;: &quot;Citation and quote validation do not establish semantic correctness of free-form claims.&quot;
+}</pre><h2>限制与下一步</h2><ul><li>Small hand-built development benchmark; not an established domain benchmark.</li><li>Answer accuracy is automatic attribution proxy; citation F1 checks document identity.</li><li>Invalid citation rate is a provenance check, not a semantic hallucination rate.</li><li>Free-form unsupported factual claims require manual evaluation; no fabricated hallucination percentage.</li><li>Original corpus variants may differ from familiar modern schoolbook versions.</li><li>Full poems retained; dense embedding truncates input at 512 tokens.</li></ul><p>未来：增加独立人工标注测试集、用两名评审核验诗意解释、比较 embedding 与重排、扩展长诗分块检索，按需做 LoRA。可选微调脚本只准备可追溯训练数据，不宣称已训练或提升。</p><h2>运行与部署</h2><p>Web Demo 默认监听 127.0.0.1:7860；步骤见 README.md。归档结果见 evaluation/iteration2-results.json。</p></html>
