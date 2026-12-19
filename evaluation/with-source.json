@@ -1,0 +1,188 @@
+[
+  {
+    "question": "记得有首诗，笳声让我想起边关。能查查哪首诗的正文里既有“胡笳”又有“关山”吗？",
+    "required_terms": [
+      "胡笳",
+      "关山"
+    ],
+    "term_document_counts": [
+      8,
+      53
+    ],
+    "joint_document_count": 2,
+    "gold_ids": [
+      "T15f655dd6d94",
+      "T22822530f1d8"
+    ]
+  },
+  {
+    "question": "露水和捣衣的声音让我想起一首诗，能查查出处吗？我记得“砧杵”和“白露”两个词都在原诗里，请按这两个词一起核对。",
+    "required_terms": [
+      "砧杵",
+      "白露"
+    ],
+    "term_document_counts": [
+      13,
+      45
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T0db708fd6120"
+    ]
+  },
+  {
+    "question": "想找一首写船和沙滩上水鸟的诗。原文要同时写到“客船”和“沙鸟”，能帮我查下出处吗？",
+    "required_terms": [
+      "客船",
+      "沙鸟"
+    ],
+    "term_document_counts": [
+      5,
+      7
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T3069da6507fa"
+    ]
+  },
+  {
+    "question": "闻着茶的香气，望见天上的云。我想找的那首诗里有“茶香”，也有“白云”，哪首的诗句里这两个词都能找到？",
+    "required_terms": [
+      "茶香",
+      "白云"
+    ],
+    "term_document_counts": [
+      5,
+      267
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T2defcf6c79dc"
+    ]
+  },
+  {
+    "question": "我记得有摘莲的场景，水里还有成双的鸟。能帮我找找原诗吗？“采莲”和“鸳鸯”要在同一首的正文里出现，隔几句也行。",
+    "required_terms": [
+      "采莲",
+      "鸳鸯"
+    ],
+    "term_document_counts": [
+      18,
+      82
+    ],
+    "joint_document_count": 3,
+    "gold_ids": [
+      "T06c7c82785ef",
+      "T1c08f9ce0613",
+      "T21438d882177"
+    ]
+  },
+  {
+    "question": "天色渐晚时渡口的景象让我想起一首诗，诗名是什么？请只找诗句里同时用了“渡头”和“日暮”这两个词的。",
+    "required_terms": [
+      "渡头",
+      "日暮"
+    ],
+    "term_document_counts": [
+      30,
+      102
+    ],
+    "joint_document_count": 2,
+    "gold_ids": [
+      "T0add8efbf578",
+      "T1859cae90ce6"
+    ]
+  },
+  {
+    "question": "月亮快落下去了，还有人在赶路。有没有一首诗原文既写了“月落”又写了“行客”？两个词都得对得上。",
+    "required_terms": [
+      "月落",
+      "行客"
+    ],
+    "term_document_counts": [
+      30,
+      23
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T32dd78be0fad"
+    ]
+  },
+  {
+    "question": "想查一首让我联想到旧时宫苑的诗，印象里还有苔藓。哪首诗正文里有“宫殿”和“青苔”这两个原词？",
+    "required_terms": [
+      "宫殿",
+      "青苔"
+    ],
+    "term_document_counts": [
+      25,
+      27
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T27ccd5010340"
+    ]
+  },
+  {
+    "question": "月色和琴音，我只记得这点线索了。请帮我查一下出处，原诗中“琴声”和“明月”缺一不可。",
+    "required_terms": [
+      "琴声",
+      "明月"
+    ],
+    "term_document_counts": [
+      9,
+      197
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T286a3440252b"
+    ]
+  },
+  {
+    "question": "有首诗写农户和庄稼，能帮忙找一下吗？我记得诗句里用的是“田家”和“禾黍”，这两个词必须都在原文中。",
+    "required_terms": [
+      "田家",
+      "禾黍"
+    ],
+    "term_document_counts": [
+      15,
+      14
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T1afe591b049b"
+    ]
+  },
+  {
+    "question": "旅人投宿的地方，清早传来鸡叫。能查到哪首诗的原文同时包含“孤馆”和“鸡唱”吗？",
+    "required_terms": [
+      "孤馆",
+      "鸡唱"
+    ],
+    "term_document_counts": [
+      7,
+      4
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T308fe1c5f561"
+    ]
+  },
+  {
+    "question": "我记得有首诗写江面上一条孤零零的船。能帮我对一下出处吗？只算正文里“孤舟”和“江水”两个词都出现的。",
+    "required_terms": [
+      "孤舟",
+      "江水"
+    ],
+    "term_document_counts": [
+      71,
+      72
+    ],
+    "joint_document_count": 3,
+    "gold_ids": [
+      "T0059c71aad6d",
+      "T1cc5cbfc295c",
+      "T29e6f7649b86"
+    ]
+  }
+]

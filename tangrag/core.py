@@ -7,6 +7,7 @@ import re
 import urllib.request
 import numpy as np
 
+from .evidence import QUOTE, checked_citations, matching_works, required_terms, select_passage
 from .rerank import Reranker, candidate_indices
 
 ROOT = pathlib.Path(os.environ.get('TANGRAG_ROOT', pathlib.Path(__file__).resolve().parents[1]))
@@ -214,15 +215,82 @@ class Retriever:
             hits.append(hit)
         return hits
 
-def chat_completion(messages,max_tokens=700):
+def chat_completion(messages,max_tokens=700, *, schema=None):
     base=os.environ.get('TANGRAG_API_BASE','http://127.0.0.1:8000/v1')
     model=os.environ.get('TANGRAG_MODEL','qwen3:4b-instruct-2507-q4_K_M')
     payload={'model':model,'messages':messages,'temperature':0,'max_tokens':max_tokens,'stream':False}
+    if schema is not None:
+        payload['response_format'] = {
+            'type': 'json_schema',
+            'json_schema': {'name': 'selection', 'strict': True, 'schema': schema},
+        }
     req=urllib.request.Request(base+'/chat/completions',json.dumps(payload).encode(),{'Content-Type':'application/json'})
     with urllib.request.urlopen(req,timeout=180) as response:return json.load(response)
 
 class Assistant:
     def __init__(self,retriever=None):self.retriever=retriever or Retriever()
+
+    @staticmethod
+    def _choices(docs):
+        return [{'id': doc['id'], 'author': doc['author'], 'title': doc['title'],
+                 'preview': doc['paragraphs'][0]} for doc in docs]
+
+    def _literal_lookup(self, question, terms):
+        normalized = [norm(term) for term in terms]
+        context = norm(QUOTE.sub(' ', question))
+        titles = {norm(title) for title in re.findall(r'《([^》]+)》', question)}
+        matches = list(matching_works(self.retriever, normalized, context, titles))
+        if not matches:
+            return {'answer': '按这些条件，在当前诗库里没有找到同时写有' + '、'.join(terms) + '的作品。',
+                    'status': 'refused', 'mode': 'literal-search', 'references': [],
+                    'selected_id': None, 'match_count': 0}
+        shown = matches[:5]
+        answer = [f'共找到 {len(matches)} 首。' + ('下面列出前 5 首。' if len(matches) > 5 else '')]
+        refs = []
+        for work in shown:
+            indices = []
+            missing = set(normalized)
+            for position, paragraph in enumerate(work['paragraphs'], 1):
+                clauses = [norm(part) for part in re.split(r'[，。！？；,.!?;]', paragraph)]
+                found = {term for term in missing if any(term in clause for clause in clauses)}
+                if found:
+                    indices.append(position)
+                    missing -= found
+                if not missing:
+                    break
+            quote = '\n'.join(work['paragraphs'][number - 1] for number in indices)
+            answer.append(f"《{work['title']}》——{work['author']} [{work['id']}]\n{quote}")
+            refs.append(dict(self.reference(work), evidence_indices=indices))
+        result = {'answer': '\n\n'.join(answer), 'status': 'answered', 'mode': 'literal-search',
+                  'references': refs, 'selected_id': shown[0]['id'] if len(matches) == 1 else None,
+                  'match_count': len(matches)}
+        if len(shown) > 1:
+            result['candidates'] = self._choices(shown)
+        return result
+
+    def _scene_lookup(self, question, candidates):
+        try:
+            choice, usage, reason = select_passage(question, candidates, chat_completion)
+        except (OSError, ValueError, KeyError, TypeError, IndexError) as error:
+            return {'status': 'uncertain', 'mode': 'source-choice', 'references': [],
+                    'selected_id': None, 'candidates': self._choices(candidates),
+                    'answer': '模型暂时无法核对出处，请从候选原诗中选择。',
+                    'generation_error': type(error).__name__, 'selection': 'unavailable'}
+        if choice is None:
+            return {'status': 'uncertain', 'mode': 'source-choice', 'references': [],
+                    'selected_id': None, 'candidates': self._choices(candidates),
+                    'answer': '还不能确定是哪一首。可以从下面的候选中选择，或再补一句线索。',
+                    'usage': usage, 'selection': reason}
+        work, number = choice
+        attribution = f"《{work['title']}》——{work['author']} [{work['id']}]"
+        if re.search('全文|全诗|原文|整首', norm(question)):
+            quote = '\n'.join(work['paragraphs'])
+        else:
+            quote = work['paragraphs'][number - 1]
+        return {'status': 'answered', 'mode': 'source-choice', 'answer': attribution + '\n' + quote,
+                'selected_id': work['id'], 'references': [dict(self.reference(work), evidence_indices=[number])],
+                'usage': usage, 'selection': reason, 'evidence_index': number}
+
     @staticmethod
     def factual(question,work,history):
         """Resolve exact factual/line questions from source; do not let a generator guess a line."""
@@ -254,7 +322,11 @@ class Assistant:
     def ask(self,question,selected_id=None,history=None,generate=True,strategy='hybrid'):
         q=norm(question);docs=self.retriever.docs
         if not q or len(q)>3000:return {'answer':'请输入一条不超过3000字的唐诗问题。','status':'refused','references':[]}
-        if re.search('天气|股票|股价|编程|写代码|身份证|明天|餐厅|足球|量子计算|疫苗|药物|退税|红烧肉|菜谱|买彩票',q):
+        terms = required_terms(question)
+        if terms:
+            return self._literal_lookup(question, terms)
+        weather_request = re.search('天气|明天', q) and not re.search('诗|句|原文|出处|出自|《', question)
+        if weather_request or re.search('股票|股价|编程|写代码|身份证|餐厅|足球|量子计算|疫苗|药物|退税|红烧肉|菜谱|买彩票', q):
             return {'answer':'知识库只含唐诗原文，无法据此回答这个问题。','status':'refused','references':[]}
         cached=self.retriever.normalized
         explicit=[d for d in docs if len(cached[d['id']][0])>=2 and cached[d['id']][0] in q and title_intent(question,cached[d['id']][0],cached[d['id']][1])]
@@ -274,6 +346,10 @@ class Assistant:
             evidence=[preferred]+[d for d in evidence if d['id']!=preferred['id']]
         elif follow:evidence=[chosen]+[d for d in evidence if d['id']!=chosen['id']]
         if not explicit and not follow:
+            if (generate and 'rerank_score' in evidence[0] and
+                    not re.search('赏析|解读|解释|意思|意境|创作背景|生平|哪年|年代|典故|比较|对比|续写|'
+                                  '创作时间|写作背景|历史背景|上一句|下一句|首句|末句|第一句|最后一句', q)):
+                return self._scene_lookup(question, evidence)
             shared=max((len(set(grams(question)) & set(grams(d['text']))) for d in evidence),default=0)
             if shared<2 or max((d.get('lexical_score',0) for d in evidence),default=0)<2:
                 return {'answer':'没有找到足够相关的唐诗原文，无法可靠回答。请补充诗题、作者或诗句。','status':'refused','references':[]}
@@ -293,13 +369,7 @@ class Assistant:
             try:
                 result=chat_completion([{'role':'system','content':system},{'role':'user','content':f'此前用户问题：{prior}\n原文证据：\n{context}\n本次问题：{question}'}])
                 candidate=result['choices'][0]['message']['content'];usage=result.get('usage')
-                citations=set(re.findall(r'\[(T[0-9a-f]{12})\]',candidate))
-                bracketed=re.findall(r'\[([^\]\n]+)\]',candidate)
-                valid_syntax=all(s in {d['id'] for d in evidence} for s in bracketed)
-                quotations=re.findall(r'[“「]([^”」]{5,})[”」]',candidate)
-                cited_text=re.sub(r'\s','', '\n'.join(d['text'] for d in evidence if d['id'] in citations))
-                valid_quotes=all(re.sub(r'\s','',s) in cited_text for s in quotations)
-                if citations and citations.issubset({d['id'] for d in evidence}) and valid_syntax and valid_quotes and not re.search(r'https?://',candidate):answer=candidate;mode='generated'
+                if checked_citations(candidate, evidence):answer=candidate;mode='generated'
                 else:error='generation failed citation/quote validation; extractive answer returned'
             except Exception as exc:error=f'{type(exc).__name__}: {exc}'
         # Only show references actually cited; model never controls URLs or source metadata.
@@ -312,11 +382,7 @@ class Assistant:
                   'references': [ref for ref in refs if ref['id'] in cited],
                   'usage': usage, 'generation_error': error}
         if status == 'uncertain':
-            result['candidates'] = [
-                {'id': doc['id'], 'author': doc['author'], 'title': doc['title'],
-                 'preview': doc['paragraphs'][0]}
-                for doc in candidates
-            ]
+            result['candidates'] = self._choices(candidates)
         return result
     @staticmethod
     def reference(d):return {k:d[k] for k in ['id','author','title','paragraphs','url','source_file','record_index','source_line']}

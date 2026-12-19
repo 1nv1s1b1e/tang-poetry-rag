@@ -5,8 +5,10 @@
 .excerpt{display:block;font-size:14px;color:#496056}
 header a{white-space:nowrap}
 .assistant{overflow-wrap:anywhere}
+.refs mark{background:#f4dc97;color:inherit}
 </style></head><body><div class="wrap"><header><div><div class="brand">诗有出处 · 言有所据</div><h1>唐诗原文助教</h1><p class="intro">输入诗句或描述记得的画面，查找原诗和出处。</p></div><a href="/comparison" target="_blank" rel="noopener">第三、四版检索对比 ↗</a></header><main><section><div id="messages" class="messages"><p class="intro">查到诗后可以接着问作者或上下句。</p></div><form id="form"><label for="question" class="label">你的问题</label><textarea id="question" placeholder="例如：柳宗元《江雪》有哪些意象？" required maxlength="3000"></textarea><div class="actions"><button id="send">发送</button><button type="button" class="secondary" id="reset">新对话</button><span id="busy" class="status" role="status"></span></div></form></section><aside>
 <h2>从这里开始</h2>
+<button class="sample">找一首原文里同时有“松间”和“石上”的诗</button>
 <button class="sample">雨过天晴，湖边山杏开得像零星的红点，新绿的水草在湖面上却连成一片。谁写过这样的春景？</button>
 <button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
 <button class="sample">柳宗元《江雪》的原文</button><button class="sample">登鹳雀楼是谁写的？</button><button class="sample">野火烧不尽出自哪首诗？</button>
@@ -56,7 +58,13 @@ function addSources(entry, references) {
         source.href = work.url;
         source.target = '_blank';
         source.rel = 'noopener';
-        details.append(summary, node('pre', work.paragraphs.join('\n')), source,
+        const original = node('pre');
+        const highlighted = new Set(work.evidence_indices || []);
+        work.paragraphs.forEach((line, index) => {
+            if (index) original.append('\n');
+            original.append(highlighted.has(index + 1) ? node('mark', line) : line);
+        });
+        details.append(summary, original, source,
             node('p', work.source_file + ' · 记录 ' + work.record_index + '（从 0 开始） · 行 ' + work.source_line));
         sources.append(details);
     }
@@ -93,19 +101,26 @@ async function ask(text, selected, displayText) {
             body: JSON.stringify({question: text, session_id: sid, selected_id: selected || null,
                                   strategy: strategy.value})
         });
-        if (!response.ok) throw Error('服务暂时无法回答，请稍后再试。');
         const data = await response.json();
+        if (!response.ok) throw Error(typeof data.detail === 'string' ? data.detail : '服务暂时无法回答，请稍后再试。');
         sid = data.session_id;
         const uncertain = data.status === 'uncertain' && data.candidates?.length;
-        const entry = article('assistant', uncertain ? '我还拿不准是哪首，看看这几首里有没有你记得的？' : data.answer);
+        const entry = article('assistant', uncertain && data.mode === 'extractive'
+            ? '我还拿不准是哪首，看看这几首里有没有你记得的？' : data.answer);
         if (uncertain) {
             addChoices(entry, data.candidates, false, text);
         } else {
-            if (data.mode) {
-                entry.append(node('p', data.mode === 'generated' ? '根据原文生成 · 可展开来源' : '原文摘录 · 可展开来源', 'status'));
+            if (data.references?.length) {
+                const note = {
+                    generated: '根据原文生成 · 可展开来源',
+                    'source-choice': '已按原文摘录 · 展开查看所引诗句',
+                    'literal-search': '正文逐词核对 · 展开查看命中位置'
+                };
+                entry.append(node('p', note[data.mode] || '原文摘录 · 可展开来源', 'status'));
             }
             addSources(entry, data.references || []);
             addChoices(entry, data.options || [], true, text);
+            addChoices(entry, data.candidates || [], false, text);
         }
         entry.scrollIntoView({behavior:'smooth', block:'nearest'});
     } catch (error) {

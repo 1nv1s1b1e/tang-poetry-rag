@@ -2,6 +2,29 @@
 
 本地独立课程项目。普通问答支持原文检索、同名消歧、多轮作品选择、来源引用和生成失败时抽取回退。仅收录代码、小型测量与文档，语料与模型按需下载。
 
+## 第五次迭代 v0.5.0
+
+只记得“雨点打在枯荷上”时，选网页的“原诗重排”，模型从前五首候选里选作品和原文段号。网页按这两个编号显示原诗，点开出处就能看见所选的一联。这个功能需要支持 JSON Schema 结构化输出的生成后端，连不上时仍可点选候选。
+
+明确要求几个词同时出现时，给每个词加引号。例如“找一首原文里同时有‘松间’和‘石上’的诗”。程序直接查 12,000 首正文，题名和作者不作为词语命中。支持 2 到 6 个中文词，简繁归一，最多列前 5 首。单个词需要完整落在一句内，不处理同义改写。没有命中只说明当前诗库里未找到。
+
+![展开出处核对原诗](reports/iteration5-source.png)
+
+```sh
+python -m tangrag ask --question "找一首同时写有“温泉”和“客舍”的诗"
+python -m scripts.compare_retrieval --rerank --answers --split audit --output runtime/audit.json
+python -m scripts.evaluate_terms --base-url http://127.0.0.1:7860 --output runtime/terms.json
+python -m scripts.verify_evidence
+```
+
+设好 `TANGRAG_TOKENIZER` 后，可以在命令行比较两到四首指定作品。用书名号标出题目，遇到同名诗请在题目前写明作者。
+
+```sh
+python -m tangrag ask-long --question "请比较柳宗元江雪和王维山居秋暝中的山水意象，并引用原文"
+```
+
+这次先从 35,532 个输入 token 中选出各诗的段号，再把两联交给模型写一段解读。两次的用量分开记录。[长上下文实测](evaluation/iteration5-comparison.json) · [24 道新题](evaluation/scene-audit.json) · [回答和出处](evaluation/iteration5-audit-v5.json) · [多词查找示例](reports/iteration5-terms.png) · [复核说明](VALIDATION.md)
+
 ## 第四次迭代 v0.4.0
 
 遇到只记得画面的问题，先取第三版混合检索和向量检索各 20 首、BM25 前 10 首，去重后最多 50 首。再用 [BGE reranker](https://huggingface.co/BAAI/bge-reranker-base) 把问题和每首候选诗放在一起打分。问句里已有明确题名或完整的五字以上诗句时，直接用第三版的排名。重排只改变候选顺序。回答仍用原索引里的诗文和来源。

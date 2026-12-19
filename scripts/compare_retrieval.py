@@ -15,16 +15,18 @@ from tangrag.rerank import REVISION
 
 SCENE_SHA256 = '5320ed70b033407e11e2a2a22d19a6e549f4a892cc7b7ae06413020bd5142e44'
 HOLDOUT_SHA256 = '89c7d76c966ef13c4f5709d4b00a1fdde0252f2d461e4e6f4a1692f54fedb007'
+AUDIT_SHA256 = 'c411cea8f24bda73d3ea3d14dc98757bbac123a525e0601c3f1bbeb5fc628d8e'
 STRATEGIES = ('vector', 'bm25', 'hybrid_v2', 'hybrid')
 VALIDATION_FALLBACK = 'generation failed citation/quote validation; extractive answer returned'
 DEFAULT_OUTPUT = ROOT / 'runtime/compare-retrieval.json'
 
 
-def scene_cases(by_id, dev, *, holdout=False):
-    name, count, checksum = (
-        ('scene-holdout.json', 36, HOLDOUT_SHA256) if holdout
-        else ('scene-queries.json', 24, SCENE_SHA256)
-    )
+def scene_cases(by_id, dev, *, split='scene'):
+    name, count, checksum = {
+        'scene': ('scene-queries.json', 24, SCENE_SHA256),
+        'holdout': ('scene-holdout.json', 36, HOLDOUT_SHA256),
+        'audit': ('scene-audit.json', 24, AUDIT_SHA256),
+    }[split]
     raw = (ROOT / 'evaluation' / name).read_bytes()
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError(f'{name} checksum mismatch')
@@ -52,8 +54,11 @@ def datasets_for(retriever, split, include_holdout):
     if split != 'dev':
         scene = scene_cases(retriever.by_id, dev)
         datasets['scene'] = scene
-        if include_holdout:
-            datasets['holdout'] = scene_cases(retriever.by_id, dev + scene, holdout=True)
+        if include_holdout or split == 'audit':
+            datasets['holdout'] = scene_cases(retriever.by_id, dev + scene, split='holdout')
+        if split == 'audit':
+            previous = dev + scene + datasets['holdout']
+            datasets['audit'] = scene_cases(retriever.by_id, previous, split='audit')
     return datasets if split == 'all' else {split: datasets[split]}
 
 
@@ -64,6 +69,9 @@ def score_answer(output, gold):
     cited = list(dict.fromkeys(ref['id'] for ref in output['references']))
     hits = len(gold.intersection(cited))
     response = {k: output.get(k) for k in ('status', 'mode', 'answer', 'usage', 'generation_error')}
+    for key in ('selection', 'evidence_index'):
+        if key in output:
+            response[key] = output[key]
     response.update(cited_ids=cited, answered_with_gold=output['status'] == 'answered' and hits > 0,
                     citation_f1=2 * hits / (len(cited) + hits) if hits else 0)
     return response
@@ -122,7 +130,8 @@ def save(path, result):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--split', choices=('dev', 'scene', 'holdout', 'all'), default='all')
+    parser.add_argument('--split', choices=('dev', 'scene', 'holdout', 'audit', 'all'), default='all',
+                        help='Use audit explicitly to run the independent verification set')
     parser.add_argument('--rerank', action='store_true', help='Compare v0.3 hybrid with rerank and include holdout')
     parser.add_argument('--answers', action='store_true', help='Also run each hybrid or reranked answer')
     parser.add_argument('--output', type=Path, default=DEFAULT_OUTPUT)
@@ -136,6 +145,8 @@ def main():
         result['scene_sha256'] = SCENE_SHA256
     if 'holdout' in datasets:
         result['holdout_sha256'] = HOLDOUT_SHA256
+    if 'audit' in datasets:
+        result['audit_sha256'] = AUDIT_SHA256
     strategies = STRATEGIES
     if args.rerank:
         strategies = ('vector', 'bm25', 'hybrid', 'rerank')

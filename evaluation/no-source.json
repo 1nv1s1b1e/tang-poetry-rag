@@ -1,0 +1,146 @@
+[
+  {
+    "question": "记得有首边塞诗，远处起了烟，还能听见笛子。能查查哪首诗的正文里既有“羌笛”又有“狼烟”吗？",
+    "required_terms": [
+      "羌笛",
+      "狼烟"
+    ],
+    "term_document_counts": [
+      11,
+      2
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "夜里有人在灯下听人捣衣，这个画面出自哪首诗？我记得“砧声”和“孤灯”两个词都在原诗里，请按这两个词一起核对。",
+    "required_terms": [
+      "砧声",
+      "孤灯"
+    ],
+    "term_document_counts": [
+      4,
+      25
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "想找一首写船靠岸时看见乌鸦的诗。原文要同时写到“落帆”和“寒鸦”，能帮我查下出处吗？",
+    "required_terms": [
+      "落帆",
+      "寒鸦"
+    ],
+    "term_document_counts": [
+      8,
+      9
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "山里煮茶，松林里有风声。我想找的那首诗里有“松风”，也有“茶烟”，哪首的诗句里这两个词都能找到？",
+    "required_terms": [
+      "松风",
+      "茶烟"
+    ],
+    "term_document_counts": [
+      26,
+      4
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "我记得有人划船采莲，附近还有水鸟。能帮我找找原诗吗？“白鹭”和“莲舟”要在同一首的正文里出现，隔几句也行。",
+    "required_terms": [
+      "白鹭",
+      "莲舟"
+    ],
+    "term_document_counts": [
+      13,
+      5
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "夕阳照着渡口的那首诗叫什么？请只找诗句里同时用了“古渡”和“斜晖”这两个词的。",
+    "required_terms": [
+      "古渡",
+      "斜晖"
+    ],
+    "term_document_counts": [
+      8,
+      12
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "天还没亮就骑马赶路，抬头还能看见月亮。有没有一首诗原文既写了“残月”又写了“马蹄”？两个词都得对得上。",
+    "required_terms": [
+      "残月",
+      "马蹄"
+    ],
+    "term_document_counts": [
+      39,
+      31
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "想查一首写旧宫殿荒凉景象的诗，印象里角落都结了网。哪首诗正文里有“行宫”和“蛛网”这两个原词？",
+    "required_terms": [
+      "行宫",
+      "蛛网"
+    ],
+    "term_document_counts": [
+      6,
+      4
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "烛光下有人弹瑟，我只记得这个场景了。请帮我查一下出处，原诗中“锦瑟”和“红烛”缺一不可。",
+    "required_terms": [
+      "锦瑟",
+      "红烛"
+    ],
+    "term_document_counts": [
+      2,
+      22
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "有首田园诗写村里的草房和庄稼，能帮忙找一下吗？我记得诗句里用的是“茅屋”和“桑麻”，这两个词必须都在原文中。",
+    "required_terms": [
+      "茅屋",
+      "桑麻"
+    ],
+    "term_document_counts": [
+      20,
+      12
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "旅人住在郊外的客店，清早听见鸡叫。能查到哪首诗的原文同时包含“野店”和“鸡声”吗？",
+    "required_terms": [
+      "野店",
+      "鸡声"
+    ],
+    "term_document_counts": [
+      6,
+      9
+    ],
+    "joint_document_count": 0
+  },
+  {
+    "question": "我记得有首诗写坐小船经过山峡，听见两岸猿啼。能帮我对一下出处吗？只算正文里“轻舟”和“猿声”两个词都出现的。",
+    "required_terms": [
+      "轻舟",
+      "猿声"
+    ],
+    "term_document_counts": [
+      20,
+      9
+    ],
+    "joint_document_count": 0
+  }
+]

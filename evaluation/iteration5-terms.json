@@ -1,0 +1,4839 @@
+{
+  "note": "All sets were used for development. Original answers and statuses retained. The label answered_without_match counts API status, not semantic hallucinations.",
+  "sets": {
+    "development": {
+      "v4": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/no-source.json": "1b2a1901320fabe0fe1fd48ebe91ff8549900f2384ef3ec40c26242f6583de43",
+            "evaluation/with-source.json": "7e60bd894ecb98f05d94e2df2c3ef7d5b2d24d866b09365ab87cd26af8b415e8"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 5,
+            "refused": 0,
+            "uncertain": 7,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 12,
+            "needs_review": 0,
+            "generation_errors": 7,
+            "answered_without_match": 5
+          },
+          "with-source": {
+            "answered": 6,
+            "refused": 0,
+            "uncertain": 6,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 12,
+            "needs_review": 0,
+            "generation_errors": 6,
+            "valid_citations": 5,
+            "invalid_citations": 1,
+            "full_coverage": 4,
+            "multi_total": 4,
+            "multi_full_coverage": 0
+          }
+        },
+        "details": [
+          {
+            "question": "记得有首边塞诗，远处起了烟，还能听见笛子。能查查哪首诗的正文里既有“羌笛”又有“狼烟”吗？",
+            "required_terms": [
+              "羌笛",
+              "狼烟"
+            ],
+            "term_document_counts": [
+              11,
+              2
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 1,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《雜曲歌辭 鎮西》——不詳 [T2a322ef6e67f]\n天邊物色更無春，祗有羊羣與馬羣。\n誰家營裏吹羌笛，哀怨教人不忍聞。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2a322ef6e67f"
+            ],
+            "citation_ids": [
+              "T2a322ef6e67f"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "夜里有人在灯下听人捣衣，这个画面出自哪首诗？我记得“砧声”和“孤灯”两个词都在原诗里，请按这两个词一起核对。",
+            "required_terms": [
+              "砧声",
+              "孤灯"
+            ],
+            "term_document_counts": [
+              4,
+              25
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 2,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《客中聞從兄島遊蒲絳因寄》——無可 [T2a1ec46abf60]\n遙遙行李心，蒼野入寒深。\n吟待黃河雪，眠聽絳郡砧。\n差期逢缺月，訪信出空林。\n何處孤燈下，只聞嘹唳禽。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2a1ec46abf60"
+            ],
+            "citation_ids": [
+              "T2a1ec46abf60"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想找一首写船靠岸时看见乌鸦的诗。原文要同时写到“落帆”和“寒鸦”，能帮我查下出处吗？",
+            "required_terms": [
+              "落帆",
+              "寒鸦"
+            ],
+            "term_document_counts": [
+              8,
+              9
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 3,
+            "gold_ids": [],
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《江行無題一百首 七十一》——錢起 [T0c0c5b13a57d]\n曾有煙波客，能歌西塞山。\n落帆唯待月，一釣紫菱灣。",
+            "reference_ids": [
+              "T0c0c5b13a57d"
+            ],
+            "citation_ids": [
+              "T0c0c5b13a57d"
+            ],
+            "selected_id": "T0c0c5b13a57d",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "山里煮茶，松林里有风声。我想找的那首诗里有“松风”，也有“茶烟”，哪首的诗句里这两个词都能找到？",
+            "required_terms": [
+              "松风",
+              "茶烟"
+            ],
+            "term_document_counts": [
+              26,
+              4
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 4,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《還別業尋龍華山寺廣宣上人》——段文昌 [T20f85a4b5d58]\n十里惟聞松桂風，江山忽轉見龍宮。\n正與休師方話舊，風煙幾度入樓中。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T20f85a4b5d58"
+            ],
+            "citation_ids": [
+              "T20f85a4b5d58"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我记得有人划船采莲，附近还有水鸟。能帮我找找原诗吗？“白鹭”和“莲舟”要在同一首的正文里出现，隔几句也行。",
+            "required_terms": [
+              "白鹭",
+              "莲舟"
+            ],
+            "term_document_counts": [
+              13,
+              5
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 5,
+            "gold_ids": [],
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "无法核验。[T06c7c82785ef] 中有“鷺起暮天”“吳侶聲相續”“倚棹吳江曲”，但无“白鹭”与“莲舟”同时出现在同一首诗的正文中的明确记载。[T14802a30d560] 与 [T08f9c50a3f85] 均未见“白鹭”与“莲舟”并现。证据中无一首诗同时包含“白鹭”与“莲舟”二字。",
+            "reference_ids": [
+              "T14802a30d560",
+              "T06c7c82785ef",
+              "T08f9c50a3f85"
+            ],
+            "citation_ids": [
+              "T06c7c82785ef",
+              "T14802a30d560",
+              "T08f9c50a3f85"
+            ],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "夕阳照着渡口的那首诗叫什么？请只找诗句里同时用了“古渡”和“斜晖”这两个词的。",
+            "required_terms": [
+              "古渡",
+              "斜晖"
+            ],
+            "term_document_counts": [
+              8,
+              12
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 6,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《湘浦有懷》——李咸用 [T1a7f67de93e8]\n鴻雁哀哀背朔方，餘霞倒影畫瀟湘。\n長汀細草愁春浪，古渡寒花倚夕陽。\n鬼樹夜分千炬火，漁舟朝巷一蓬霜。\n儂家本是持竿者，爲愛明時入帝鄉。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T1a7f67de93e8"
+            ],
+            "citation_ids": [
+              "T1a7f67de93e8"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "天还没亮就骑马赶路，抬头还能看见月亮。有没有一首诗原文既写了“残月”又写了“马蹄”？两个词都得对得上。",
+            "required_terms": [
+              "残月",
+              "马蹄"
+            ],
+            "term_document_counts": [
+              39,
+              31
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 7,
+            "gold_ids": [],
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《早發故園》——馬戴 [T1d5d7178a645]\n語別在中夜，登車離故鄉。\n曙鐘寒出岳，殘月迥凝霜。\n風柳條多折，沙雲氣盡黃。\n行逢海西鴈，零落不成行。",
+            "reference_ids": [
+              "T1d5d7178a645"
+            ],
+            "citation_ids": [
+              "T1d5d7178a645"
+            ],
+            "selected_id": "T1d5d7178a645",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想查一首写旧宫殿荒凉景象的诗，印象里角落都结了网。哪首诗正文里有“行宫”和“蛛网”这两个原词？",
+            "required_terms": [
+              "行宫",
+              "蛛网"
+            ],
+            "term_document_counts": [
+              6,
+              4
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 8,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《雜體詩 奉和魯望疊韻吳宮詞二首 二》——皮日休 [T04fb9902a5aa]\n枍指替製曳，康莊傷荒涼。\n主虜部伍苦，嬙亡房廊香。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T04fb9902a5aa"
+            ],
+            "citation_ids": [
+              "T04fb9902a5aa"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "烛光下有人弹瑟，我只记得这个场景了。请帮我查一下出处，原诗中“锦瑟”和“红烛”缺一不可。",
+            "required_terms": [
+              "锦瑟",
+              "红烛"
+            ],
+            "term_document_counts": [
+              2,
+              22
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 9,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《調瑟詞》——劉禹錫 [T01de003f787f]\n調瑟在張弦，弦平音自足。\n朱弦二十五，缺一不成曲。\n美人愛高張，瑤軫再三促。\n上弦雖獨響，下應不相屬。\n日暮聲未和，寂寥一枯木。\n却顧膝上弦，流淚難相續。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T01de003f787f"
+            ],
+            "citation_ids": [
+              "T01de003f787f"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "有首田园诗写村里的草房和庄稼，能帮忙找一下吗？我记得诗句里用的是“茅屋”和“桑麻”，这两个词必须都在原文中。",
+            "required_terms": [
+              "茅屋",
+              "桑麻"
+            ],
+            "term_document_counts": [
+              20,
+              12
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 10,
+            "gold_ids": [],
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《田家即事》——祖詠 [T02c89b97ce9f]\n舊居東臯上，左右俯荒村。\n樵路前傍嶺，田家遙對門。\n歡娛始披拂，愜意在郊原。\n餘霽蕩川霧，新秋仍晝昏。\n攀條憩林麓，引水開泉源。\n稼穡豈云倦，桑麻今正繁。\n方求靜者賞，偶與潛夫論。\n雞黍何必具，吾心知道尊。",
+            "reference_ids": [
+              "T02c89b97ce9f"
+            ],
+            "citation_ids": [
+              "T02c89b97ce9f"
+            ],
+            "selected_id": "T02c89b97ce9f",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "旅人住在郊外的客店，清早听见鸡叫。能查到哪首诗的原文同时包含“野店”和“鸡声”吗？",
+            "required_terms": [
+              "野店",
+              "鸡声"
+            ],
+            "term_document_counts": [
+              6,
+              9
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 11,
+            "gold_ids": [],
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《道中早發》——司馬扎 [T3535377afa82]\n野店雞一聲，蕭蕭客車動。\n西峯帶曉月，十里猶相送。\n繁弦滿長道，羸馬四蹄重。\n遙羨青樓人，錦衾方遠夢。\n功名不我與，孤劍何所用。\n行役難自休，家山憶秋洞。",
+            "reference_ids": [
+              "T3535377afa82"
+            ],
+            "citation_ids": [
+              "T3535377afa82"
+            ],
+            "selected_id": "T3535377afa82",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我记得有首诗写坐小船经过山峡，听见两岸猿啼。能帮我对一下出处吗？只算正文里“轻舟”和“猿声”两个词都出现的。",
+            "required_terms": [
+              "轻舟",
+              "猿声"
+            ],
+            "term_document_counts": [
+              20,
+              9
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 12,
+            "gold_ids": [],
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《早發白帝城》——李白 [T38bbdf71d443]\n朝辭白帝彩雲間，千里江陵一日還。\n兩岸猨聲啼不盡，輕舟已過萬重山。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T38bbdf71d443"
+            ],
+            "citation_ids": [
+              "T38bbdf71d443"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "记得有首诗，笳声让我想起边关。能查查哪首诗的正文里既有“胡笳”又有“关山”吗？",
+            "required_terms": [
+              "胡笳",
+              "关山"
+            ],
+            "term_document_counts": [
+              8,
+              53
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T15f655dd6d94",
+              "T22822530f1d8"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《關山月》——儲光羲 [T32aea8782988]\n一鴈過連營，繁霜覆古城。\n胡笳在何處？半夜起邊聲。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T32aea8782988"
+            ],
+            "citation_ids": [
+              "T32aea8782988"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "露水和捣衣的声音让我想起一首诗，能查查出处吗？我记得“砧杵”和“白露”两个词都在原诗里，请按这两个词一起核对。",
+            "required_terms": [
+              "砧杵",
+              "白露"
+            ],
+            "term_document_counts": [
+              13,
+              45
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0db708fd6120"
+            ],
+            "group": "with-source",
+            "index": 2,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《酬夢得早秋夜對月見寄》——白居易 [T0db708fd6120]\n吾衰寡情趣，君病懶經過。\n其奈西樓上，新秋明月何。\n庭蕪淒白露，池色澹金波。\n況是初長夜，東城砧杵多。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T0db708fd6120"
+            ],
+            "citation_ids": [
+              "T0db708fd6120"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想找一首写船和沙滩上水鸟的诗。原文要同时写到“客船”和“沙鸟”，能帮我查下出处吗？",
+            "required_terms": [
+              "客船",
+              "沙鸟"
+            ],
+            "term_document_counts": [
+              5,
+              7
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T3069da6507fa"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《題江山寺》——杜荀鶴 [T3069da6507fa]\n江上山頭寺，景留吟客船。\n遍遊銷一日，重到是何年。\n沙鳥多翹足，巖僧半露肩。\n爲詩多語澀，喜此得終篇。",
+            "reference_ids": [
+              "T3069da6507fa"
+            ],
+            "citation_ids": [
+              "T3069da6507fa"
+            ],
+            "selected_id": "T3069da6507fa",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "闻着茶的香气，望见天上的云。我想找的那首诗里有“茶香”，也有“白云”，哪首的诗句里这两个词都能找到？",
+            "required_terms": [
+              "茶香",
+              "白云"
+            ],
+            "term_document_counts": [
+              5,
+              267
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2defcf6c79dc"
+            ],
+            "group": "with-source",
+            "index": 4,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《與友人過山寺》——戴叔倫 [T2defcf6c79dc]\n共有春山興，幽尋此日同。\n談詩訪靈徹，入社愧陶公。\n竹暗閉房雨，茶香別院風。\n誰知塵境外，路與白雲通。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2defcf6c79dc"
+            ],
+            "citation_ids": [
+              "T2defcf6c79dc"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我记得有摘莲的场景，水里还有成双的鸟。能帮我找找原诗吗？“采莲”和“鸳鸯”要在同一首的正文里出现，隔几句也行。",
+            "required_terms": [
+              "采莲",
+              "鸳鸯"
+            ],
+            "term_document_counts": [
+              18,
+              82
+            ],
+            "joint_document_count": 3,
+            "gold_ids": [
+              "T06c7c82785ef",
+              "T1c08f9ce0613",
+              "T21438d882177"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《和友人鴛鴦之什 一》——崔珏 [T2c1a61b1491b]\n翠鬣紅衣舞夕暉，水禽情似此禽稀。\n暫分煙島猶回首，只渡寒塘亦共飛。\n映霧乍迷珠殿瓦，逐梭齊上玉人機。\n採蓮無限蘭橈女，笑指中流羨爾歸。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2c1a61b1491b"
+            ],
+            "citation_ids": [
+              "T2c1a61b1491b"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "天色渐晚时渡口的景象让我想起一首诗，诗名是什么？请只找诗句里同时用了“渡头”和“日暮”这两个词的。",
+            "required_terms": [
+              "渡头",
+              "日暮"
+            ],
+            "term_document_counts": [
+              30,
+              102
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T0add8efbf578",
+              "T1859cae90ce6"
+            ],
+            "group": "with-source",
+            "index": 6,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "[T0add8efbf578] 儲光羲 江南曲四首 三  \n日暮長江裏，相邀歸渡頭。  \n落花如有意，來去逐船流。  \n\n该诗句中同时包含“日暮”和“渡头”两个词，符合要求。",
+            "reference_ids": [
+              "T0add8efbf578"
+            ],
+            "citation_ids": [
+              "T0add8efbf578"
+            ],
+            "selected_id": "T0add8efbf578",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": false
+          },
+          {
+            "question": "月亮快落下去了，还有人在赶路。有没有一首诗原文既写了“月落”又写了“行客”？两个词都得对得上。",
+            "required_terms": [
+              "月落",
+              "行客"
+            ],
+            "term_document_counts": [
+              30,
+              23
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T32dd78be0fad"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《送友人歸江南》——聶夷中 [T32dd78be0fad]\n皇州五更鼓，月落西南維。\n此時有行客，別我孤舟歸。\n上國身無主，下第誠可悲。",
+            "reference_ids": [
+              "T32dd78be0fad"
+            ],
+            "citation_ids": [
+              "T32dd78be0fad"
+            ],
+            "selected_id": "T32dd78be0fad",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想查一首让我联想到旧时宫苑的诗，印象里还有苔藓。哪首诗正文里有“宫殿”和“青苔”这两个原词？",
+            "required_terms": [
+              "宫殿",
+              "青苔"
+            ],
+            "term_document_counts": [
+              25,
+              27
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T27ccd5010340"
+            ],
+            "group": "with-source",
+            "index": 8,
+            "status": "answered",
+            "outcome": "invalid_citations",
+            "needs_review": false,
+            "answer": "[T1688875a1f52] 顧況 宮詞  \n長樂宮連上苑春，玉樓金殿豔歌新。  \n君門一入無由出，唯有宮鶯得見人。  \n\n该诗提及“宮殿”（“玉樓金殿”），但未提及“青苔”。  \n无其他证据包含“宫殿”与“青苔”两个原词。  \n\n→ 无法核验。",
+            "reference_ids": [
+              "T1688875a1f52"
+            ],
+            "citation_ids": [
+              "T1688875a1f52"
+            ],
+            "selected_id": "T1688875a1f52",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "月色和琴音，我只记得这点线索了。请帮我查一下出处，原诗中“琴声”和“明月”缺一不可。",
+            "required_terms": [
+              "琴声",
+              "明月"
+            ],
+            "term_document_counts": [
+              9,
+              197
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T286a3440252b"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《寄明月山僧》——齊己 [T286a3440252b]\n山稱明月好，月出徧山明。\n要上諸峰去，無妨半夜行。\n白猨真雪色，幽鳥古琴聲。\n吾子居來久，應忘我在城。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T286a3440252b"
+            ],
+            "citation_ids": [
+              "T286a3440252b"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "有首诗写农户和庄稼，能帮忙找一下吗？我记得诗句里用的是“田家”和“禾黍”，这两个词必须都在原文中。",
+            "required_terms": [
+              "田家",
+              "禾黍"
+            ],
+            "term_document_counts": [
+              15,
+              14
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T1afe591b049b"
+            ],
+            "group": "with-source",
+            "index": 10,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《行次田家澳梁作》——儲光羲 [T1afe591b049b]\n田家俯長道，邀我避炎氛。\n當暑日方晝，高天無片雲。\n桑間禾黍氣，柳下牛羊羣。\n野雀棲空屋，晨昏不復聞。\n前登澳梁坂，極望溫泉分。\n逆旅方三舍，西山猶未曛。",
+            "reference_ids": [
+              "T1afe591b049b"
+            ],
+            "citation_ids": [
+              "T1afe591b049b"
+            ],
+            "selected_id": "T1afe591b049b",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "旅人投宿的地方，清早传来鸡叫。能查到哪首诗的原文同时包含“孤馆”和“鸡唱”吗？",
+            "required_terms": [
+              "孤馆",
+              "鸡唱"
+            ],
+            "term_document_counts": [
+              7,
+              4
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T308fe1c5f561"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《長安道中早行》——張泌 [T308fe1c5f561]\n客離孤館一燈殘，牢落星河欲曙天。\n雞唱未沈函谷月，鴈聲新度灞陵煙。\n浮生已悟莊周蝶，壯志仍輸祖逖鞭。\n何事悠悠策羸馬，此中辛苦過流年。",
+            "reference_ids": [
+              "T308fe1c5f561"
+            ],
+            "citation_ids": [
+              "T308fe1c5f561"
+            ],
+            "selected_id": "T308fe1c5f561",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "我记得有首诗写江面上一条孤零零的船。能帮我对一下出处吗？只算正文里“孤舟”和“江水”两个词都出现的。",
+            "required_terms": [
+              "孤舟",
+              "江水"
+            ],
+            "term_document_counts": [
+              71,
+              72
+            ],
+            "joint_document_count": 3,
+            "gold_ids": [
+              "T0059c71aad6d",
+              "T1cc5cbfc295c",
+              "T29e6f7649b86"
+            ],
+            "group": "with-source",
+            "index": 12,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《句》——顧効古 [T29e6f7649b86]\n孤舟發處沙鷗起，明月落時江水寒。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T29e6f7649b86"
+            ],
+            "citation_ids": [
+              "T29e6f7649b86"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      },
+      "v5": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/no-source.json": "1b2a1901320fabe0fe1fd48ebe91ff8549900f2384ef3ec40c26242f6583de43",
+            "evaluation/with-source.json": "7e60bd894ecb98f05d94e2df2c3ef7d5b2d24d866b09365ab87cd26af8b415e8"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 0,
+            "refused": 12,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 12,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "answered_without_match": 0
+          },
+          "with-source": {
+            "answered": 12,
+            "refused": 0,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 12,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "valid_citations": 12,
+            "invalid_citations": 0,
+            "full_coverage": 12,
+            "multi_total": 4,
+            "multi_full_coverage": 4
+          }
+        },
+        "details": [
+          {
+            "question": "记得有首边塞诗，远处起了烟，还能听见笛子。能查查哪首诗的正文里既有“羌笛”又有“狼烟”吗？",
+            "required_terms": [
+              "羌笛",
+              "狼烟"
+            ],
+            "term_document_counts": [
+              11,
+              2
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 1,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有羌笛、狼烟的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "夜里有人在灯下听人捣衣，这个画面出自哪首诗？我记得“砧声”和“孤灯”两个词都在原诗里，请按这两个词一起核对。",
+            "required_terms": [
+              "砧声",
+              "孤灯"
+            ],
+            "term_document_counts": [
+              4,
+              25
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 2,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有砧声、孤灯的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想找一首写船靠岸时看见乌鸦的诗。原文要同时写到“落帆”和“寒鸦”，能帮我查下出处吗？",
+            "required_terms": [
+              "落帆",
+              "寒鸦"
+            ],
+            "term_document_counts": [
+              8,
+              9
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 3,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有落帆、寒鸦的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "山里煮茶，松林里有风声。我想找的那首诗里有“松风”，也有“茶烟”，哪首的诗句里这两个词都能找到？",
+            "required_terms": [
+              "松风",
+              "茶烟"
+            ],
+            "term_document_counts": [
+              26,
+              4
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 4,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有松风、茶烟的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我记得有人划船采莲，附近还有水鸟。能帮我找找原诗吗？“白鹭”和“莲舟”要在同一首的正文里出现，隔几句也行。",
+            "required_terms": [
+              "白鹭",
+              "莲舟"
+            ],
+            "term_document_counts": [
+              13,
+              5
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 5,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有白鹭、莲舟的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "夕阳照着渡口的那首诗叫什么？请只找诗句里同时用了“古渡”和“斜晖”这两个词的。",
+            "required_terms": [
+              "古渡",
+              "斜晖"
+            ],
+            "term_document_counts": [
+              8,
+              12
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 6,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有古渡、斜晖的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "天还没亮就骑马赶路，抬头还能看见月亮。有没有一首诗原文既写了“残月”又写了“马蹄”？两个词都得对得上。",
+            "required_terms": [
+              "残月",
+              "马蹄"
+            ],
+            "term_document_counts": [
+              39,
+              31
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 7,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有残月、马蹄的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想查一首写旧宫殿荒凉景象的诗，印象里角落都结了网。哪首诗正文里有“行宫”和“蛛网”这两个原词？",
+            "required_terms": [
+              "行宫",
+              "蛛网"
+            ],
+            "term_document_counts": [
+              6,
+              4
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 8,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有行宫、蛛网的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "烛光下有人弹瑟，我只记得这个场景了。请帮我查一下出处，原诗中“锦瑟”和“红烛”缺一不可。",
+            "required_terms": [
+              "锦瑟",
+              "红烛"
+            ],
+            "term_document_counts": [
+              2,
+              22
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 9,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有锦瑟、红烛的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "有首田园诗写村里的草房和庄稼，能帮忙找一下吗？我记得诗句里用的是“茅屋”和“桑麻”，这两个词必须都在原文中。",
+            "required_terms": [
+              "茅屋",
+              "桑麻"
+            ],
+            "term_document_counts": [
+              20,
+              12
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 10,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有茅屋、桑麻的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "旅人住在郊外的客店，清早听见鸡叫。能查到哪首诗的原文同时包含“野店”和“鸡声”吗？",
+            "required_terms": [
+              "野店",
+              "鸡声"
+            ],
+            "term_document_counts": [
+              6,
+              9
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 11,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有野店、鸡声的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我记得有首诗写坐小船经过山峡，听见两岸猿啼。能帮我对一下出处吗？只算正文里“轻舟”和“猿声”两个词都出现的。",
+            "required_terms": [
+              "轻舟",
+              "猿声"
+            ],
+            "term_document_counts": [
+              20,
+              9
+            ],
+            "joint_document_count": 0,
+            "group": "no-source",
+            "index": 12,
+            "gold_ids": [],
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有轻舟、猿声的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "记得有首诗，笳声让我想起边关。能查查哪首诗的正文里既有“胡笳”又有“关山”吗？",
+            "required_terms": [
+              "胡笳",
+              "关山"
+            ],
+            "term_document_counts": [
+              8,
+              53
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T15f655dd6d94",
+              "T22822530f1d8"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 2 首。\n\n《秋怨》——柳中庸 [T15f655dd6d94]\n漢壘關山月，胡笳塞北天。\n\n《太和公主還宮》——李敬方 [T22822530f1d8]\n胡笳悲蔡琰，漢使泣明妃。\n湯沐疏封在，關山故夢非。",
+            "reference_ids": [
+              "T15f655dd6d94",
+              "T22822530f1d8"
+            ],
+            "citation_ids": [
+              "T15f655dd6d94",
+              "T22822530f1d8"
+            ],
+            "selected_id": null,
+            "candidate_count": 2,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "露水和捣衣的声音让我想起一首诗，能查查出处吗？我记得“砧杵”和“白露”两个词都在原诗里，请按这两个词一起核对。",
+            "required_terms": [
+              "砧杵",
+              "白露"
+            ],
+            "term_document_counts": [
+              13,
+              45
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0db708fd6120"
+            ],
+            "group": "with-source",
+            "index": 2,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《酬夢得早秋夜對月見寄》——白居易 [T0db708fd6120]\n庭蕪淒白露，池色澹金波。\n況是初長夜，東城砧杵多。",
+            "reference_ids": [
+              "T0db708fd6120"
+            ],
+            "citation_ids": [
+              "T0db708fd6120"
+            ],
+            "selected_id": "T0db708fd6120",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想找一首写船和沙滩上水鸟的诗。原文要同时写到“客船”和“沙鸟”，能帮我查下出处吗？",
+            "required_terms": [
+              "客船",
+              "沙鸟"
+            ],
+            "term_document_counts": [
+              5,
+              7
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T3069da6507fa"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《題江山寺》——杜荀鶴 [T3069da6507fa]\n江上山頭寺，景留吟客船。\n沙鳥多翹足，巖僧半露肩。",
+            "reference_ids": [
+              "T3069da6507fa"
+            ],
+            "citation_ids": [
+              "T3069da6507fa"
+            ],
+            "selected_id": "T3069da6507fa",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "闻着茶的香气，望见天上的云。我想找的那首诗里有“茶香”，也有“白云”，哪首的诗句里这两个词都能找到？",
+            "required_terms": [
+              "茶香",
+              "白云"
+            ],
+            "term_document_counts": [
+              5,
+              267
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2defcf6c79dc"
+            ],
+            "group": "with-source",
+            "index": 4,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《與友人過山寺》——戴叔倫 [T2defcf6c79dc]\n竹暗閉房雨，茶香別院風。\n誰知塵境外，路與白雲通。",
+            "reference_ids": [
+              "T2defcf6c79dc"
+            ],
+            "citation_ids": [
+              "T2defcf6c79dc"
+            ],
+            "selected_id": "T2defcf6c79dc",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "我记得有摘莲的场景，水里还有成双的鸟。能帮我找找原诗吗？“采莲”和“鸳鸯”要在同一首的正文里出现，隔几句也行。",
+            "required_terms": [
+              "采莲",
+              "鸳鸯"
+            ],
+            "term_document_counts": [
+              18,
+              82
+            ],
+            "joint_document_count": 3,
+            "gold_ids": [
+              "T06c7c82785ef",
+              "T1c08f9ce0613",
+              "T21438d882177"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 3 首。\n\n《河傳》——徐昌圖 [T06c7c82785ef]\n采蓮調穩，吳侶聲相續，倚棹吳江曲。\n鷺起暮天，幾雙交頸鴛鴦，入蘆花深處宿。\n\n《荆溪夜泊》——李九齡 [T1c08f9ce0613]\n小灘驚起鴛鴦處，一隻採蓮船過聲。\n\n《蒲》——徐夤 [T21438d882177]\n疎葉稍爲投餌釣，密叢還礙採蓮舟。\n鴛鴦鸂鶒多情甚，日日雙雙遶傍游。",
+            "reference_ids": [
+              "T06c7c82785ef",
+              "T1c08f9ce0613",
+              "T21438d882177"
+            ],
+            "citation_ids": [
+              "T06c7c82785ef",
+              "T1c08f9ce0613",
+              "T21438d882177"
+            ],
+            "selected_id": null,
+            "candidate_count": 3,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "天色渐晚时渡口的景象让我想起一首诗，诗名是什么？请只找诗句里同时用了“渡头”和“日暮”这两个词的。",
+            "required_terms": [
+              "渡头",
+              "日暮"
+            ],
+            "term_document_counts": [
+              30,
+              102
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T0add8efbf578",
+              "T1859cae90ce6"
+            ],
+            "group": "with-source",
+            "index": 6,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 2 首。\n\n《江南曲四首 三》——儲光羲 [T0add8efbf578]\n日暮長江裏，相邀歸渡頭。\n\n《送盧緘歸揚州》——薛逢 [T1859cae90ce6]\n關河日暮望空極，楊柳渡頭人獨歸。",
+            "reference_ids": [
+              "T0add8efbf578",
+              "T1859cae90ce6"
+            ],
+            "citation_ids": [
+              "T0add8efbf578",
+              "T1859cae90ce6"
+            ],
+            "selected_id": null,
+            "candidate_count": 2,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "月亮快落下去了，还有人在赶路。有没有一首诗原文既写了“月落”又写了“行客”？两个词都得对得上。",
+            "required_terms": [
+              "月落",
+              "行客"
+            ],
+            "term_document_counts": [
+              30,
+              23
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T32dd78be0fad"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《送友人歸江南》——聶夷中 [T32dd78be0fad]\n皇州五更鼓，月落西南維。\n此時有行客，別我孤舟歸。",
+            "reference_ids": [
+              "T32dd78be0fad"
+            ],
+            "citation_ids": [
+              "T32dd78be0fad"
+            ],
+            "selected_id": "T32dd78be0fad",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想查一首让我联想到旧时宫苑的诗，印象里还有苔藓。哪首诗正文里有“宫殿”和“青苔”这两个原词？",
+            "required_terms": [
+              "宫殿",
+              "青苔"
+            ],
+            "term_document_counts": [
+              25,
+              27
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T27ccd5010340"
+            ],
+            "group": "with-source",
+            "index": 8,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《送祝八之江東賦得浣紗石》——李白 [T27ccd5010340]\n未入吳王宮殿時，浣紗古石今猶在。\n昔時紅粉照流水，今日青苔覆落花。",
+            "reference_ids": [
+              "T27ccd5010340"
+            ],
+            "citation_ids": [
+              "T27ccd5010340"
+            ],
+            "selected_id": "T27ccd5010340",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "月色和琴音，我只记得这点线索了。请帮我查一下出处，原诗中“琴声”和“明月”缺一不可。",
+            "required_terms": [
+              "琴声",
+              "明月"
+            ],
+            "term_document_counts": [
+              9,
+              197
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T286a3440252b"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《寄明月山僧》——齊己 [T286a3440252b]\n山稱明月好，月出徧山明。\n白猨真雪色，幽鳥古琴聲。",
+            "reference_ids": [
+              "T286a3440252b"
+            ],
+            "citation_ids": [
+              "T286a3440252b"
+            ],
+            "selected_id": "T286a3440252b",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有首诗写农户和庄稼，能帮忙找一下吗？我记得诗句里用的是“田家”和“禾黍”，这两个词必须都在原文中。",
+            "required_terms": [
+              "田家",
+              "禾黍"
+            ],
+            "term_document_counts": [
+              15,
+              14
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T1afe591b049b"
+            ],
+            "group": "with-source",
+            "index": 10,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《行次田家澳梁作》——儲光羲 [T1afe591b049b]\n田家俯長道，邀我避炎氛。\n桑間禾黍氣，柳下牛羊羣。",
+            "reference_ids": [
+              "T1afe591b049b"
+            ],
+            "citation_ids": [
+              "T1afe591b049b"
+            ],
+            "selected_id": "T1afe591b049b",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "旅人投宿的地方，清早传来鸡叫。能查到哪首诗的原文同时包含“孤馆”和“鸡唱”吗？",
+            "required_terms": [
+              "孤馆",
+              "鸡唱"
+            ],
+            "term_document_counts": [
+              7,
+              4
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T308fe1c5f561"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《長安道中早行》——張泌 [T308fe1c5f561]\n客離孤館一燈殘，牢落星河欲曙天。\n雞唱未沈函谷月，鴈聲新度灞陵煙。",
+            "reference_ids": [
+              "T308fe1c5f561"
+            ],
+            "citation_ids": [
+              "T308fe1c5f561"
+            ],
+            "selected_id": "T308fe1c5f561",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "我记得有首诗写江面上一条孤零零的船。能帮我对一下出处吗？只算正文里“孤舟”和“江水”两个词都出现的。",
+            "required_terms": [
+              "孤舟",
+              "江水"
+            ],
+            "term_document_counts": [
+              71,
+              72
+            ],
+            "joint_document_count": 3,
+            "gold_ids": [
+              "T0059c71aad6d",
+              "T1cc5cbfc295c",
+              "T29e6f7649b86"
+            ],
+            "group": "with-source",
+            "index": 12,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 3 首。\n\n《發錦沙村》——崔顥 [T0059c71aad6d]\n孤舟下建德，江水入新安。\n\n《東蜀春晚》——鄭谷 [T1cc5cbfc295c]\n潼江水上楊花雪，剛逐孤舟繚繞飛。\n\n《句》——顧効古 [T29e6f7649b86]\n孤舟發處沙鷗起，明月落時江水寒。",
+            "reference_ids": [
+              "T0059c71aad6d",
+              "T1cc5cbfc295c",
+              "T29e6f7649b86"
+            ],
+            "citation_ids": [
+              "T0059c71aad6d",
+              "T1cc5cbfc295c",
+              "T29e6f7649b86"
+            ],
+            "selected_id": null,
+            "candidate_count": 3,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          }
+        ]
+      }
+    },
+    "terms-holdout": {
+      "v4": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/no-source.json": "1b2a1901320fabe0fe1fd48ebe91ff8549900f2384ef3ec40c26242f6583de43",
+            "evaluation/with-source.json": "7e60bd894ecb98f05d94e2df2c3ef7d5b2d24d866b09365ab87cd26af8b415e8",
+            "evaluation/terms-holdout.json": "df00db586a1ac8ec52cf24d723ce66745fe1db65b62ee9ebbbf713a5d156f8df"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 3,
+            "refused": 0,
+            "uncertain": 5,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 5,
+            "answered_without_match": 3
+          },
+          "with-source": {
+            "answered": 1,
+            "refused": 0,
+            "uncertain": 7,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 7,
+            "valid_citations": 1,
+            "invalid_citations": 0,
+            "full_coverage": 1,
+            "multi_total": 2,
+            "multi_full_coverage": 0
+          }
+        },
+        "details": [
+          {
+            "question": "我只记得诗里有“落照”和“红叶”这两个词，能帮我找找是哪首吗？",
+            "required_terms": [
+              "落照",
+              "红叶"
+            ],
+            "term_document_counts": [
+              21,
+              33
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T030d927ef4db"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《紅葉》——羅隱 [T19381bdbc0e1]\n不奈荒城畔，那堪晚照中。\n野晴霜浥綠，山冷雨催紅。\n遊子灞陵道，美人長信宮。\n等閑居歲暮，搖落意無窮。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T19381bdbc0e1"
+            ],
+            "citation_ids": [
+              "T19381bdbc0e1"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "有没有哪首诗的正文里既有「疏钟」又有「野渡」？",
+            "required_terms": [
+              "疏钟",
+              "野渡"
+            ],
+            "term_document_counts": [
+              1,
+              5
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 2,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《送太學顏明經及第東歸》——鄭谷 [T2c20d875a0fe]\n平楚干戈後，田園失耦耕。\n艱難登一第，離亂省諸兄。\n樹沒春江漲，人繁野渡晴。\n閑來思學館，猶夢雪窗明。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2c20d875a0fe"
+            ],
+            "citation_ids": [
+              "T2c20d875a0fe"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想找一首把“罗衣”和“杨花”都写进诗句的唐诗。",
+            "required_terms": [
+              "罗衣",
+              "杨花"
+            ],
+            "term_document_counts": [
+              31,
+              21
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《豔歌》——無名氏 [T3139f230be4d]\n月裏嫦娥不畫眉，只將雲霧作羅衣。\n不知夢逐青鸞去，猶把花枝蓋面歸。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T3139f230be4d"
+            ],
+            "citation_ids": [
+              "T3139f230be4d"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "“松影”和“寒潭”在哪首诗的原文里一起出现过？",
+            "required_terms": [
+              "松影",
+              "寒潭"
+            ],
+            "term_document_counts": [
+              12,
+              2
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 4,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《爭名》——司空圖 [T3233b76fbf93]\n爭名豈在更搜奇，不朽纔消一句詩。\n窮辱未甘英氣阻，乖疎還有正人知。\n荷香浥露侵衣潤，松影和風傍枕移。\n只此共棲塵外境，無妨亦戀好文時。",
+            "reference_ids": [
+              "T3233b76fbf93"
+            ],
+            "citation_ids": [
+              "T3233b76fbf93"
+            ],
+            "selected_id": "T3233b76fbf93",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首诗里写到了「竹林」，诗句中还出现了「蝴蝶」这个词？",
+            "required_terms": [
+              "竹林",
+              "蝴蝶"
+            ],
+            "term_document_counts": [
+              29,
+              9
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T1ec682a23562"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《題蘇許公林亭》——韓翃 [T07fc0b69a198]\n平津東閣在，別是竹林期。\n萬葉秋聲裏，千家落照時。\n門隨深巷靜，窗過遠鐘遲。\n客舍苔生處，依依又賦詩。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T07fc0b69a198"
+            ],
+            "citation_ids": [
+              "T07fc0b69a198"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "帮我查查有没有一首唐诗，诗句里“渔火”和“归雁”两个词一个都不少。",
+            "required_terms": [
+              "渔火",
+              "归雁"
+            ],
+            "term_document_counts": [
+              2,
+              6
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 6,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《歸雁》——陸龜蒙 [T0a5435ce14d5]\n北走南征象我曹，天涯迢遞翼應勞。\n似悲邊雪音猶苦，初背岳雲行未高。\n月島聚栖防暗繳，風灘斜起避驚濤。\n時人不問隨陽意，空拾欄邊翡翠毛。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T0a5435ce14d5"
+            ],
+            "citation_ids": [
+              "T0a5435ce14d5"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗里能同时读到“松声”和“竹影”？",
+            "required_terms": [
+              "松声",
+              "竹影"
+            ],
+            "term_document_counts": [
+              19,
+              12
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2ad7bb362140"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《遊長寧公主流杯池二十五首 三》——上官昭容 [T2ad7bb362140]\n檀欒竹影，飆䫻松聲。\n不煩歌吹，自足娛情。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2ad7bb362140"
+            ],
+            "citation_ids": [
+              "T2ad7bb362140"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "除了「玉阶」，我记得诗里还有「残灯」。有哪首诗的原文对得上吗？",
+            "required_terms": [
+              "玉阶",
+              "残灯"
+            ],
+            "term_document_counts": [
+              18,
+              19
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 8,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《曉歌》——莊南傑 [T261be2ef780e]\n鵾雞哭樹星河轉，海上金烏翅如電。\n嫦娥斂髮綰雲頭，玉女舒霞織天面。\n九土廚煙滿城邑，商洛隴頭車馬急。\n魏宮鐘動繡窗明，夢娥驚對殘燈立。",
+            "reference_ids": [
+              "T261be2ef780e"
+            ],
+            "citation_ids": [
+              "T261be2ef780e"
+            ],
+            "selected_id": "T261be2ef780e",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "诗里写了“片帆”，也写了“芦花”，这样的诗能找到吗？",
+            "required_terms": [
+              "片帆",
+              "芦花"
+            ],
+            "term_document_counts": [
+              9,
+              21
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《姑孰十詠 丹陽湖》——李白 [T0a0eee7ebce8]\n湖與元氣連，風波浩難止。\n天外賈客歸，雲間片帆起。\n龜遊蓮葉上，鳥宿蘆花裏。\n少女櫂歸舟，歌聲逐流水。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "citation_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "找首诗给我吧，诗句里得有“青灯”，还得有“竹窗”。",
+            "required_terms": [
+              "青灯",
+              "竹窗"
+            ],
+            "term_document_counts": [
+              1,
+              9
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 10,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "[T1dfa741a4dc9] 蔣琰 日泊  \n於今雨屋（《安州詩錄》作「屋雨」）青燈夜，消盡風塵未了心。  \n\n说明：该诗句含“青燈”与“雨屋”（或“屋雨”），但无“竹窗”。证据中未见同时包含“青灯”与“竹窗”的诗句。故无法满足条件。  \n\n→ 不符合要求，无法核验。",
+            "reference_ids": [
+              "T1dfa741a4dc9"
+            ],
+            "citation_ids": [
+              "T1dfa741a4dc9"
+            ],
+            "selected_id": "T1dfa741a4dc9",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "「泉声」和「翠微」都见于哪些唐诗的正文？",
+            "required_terms": [
+              "泉声",
+              "翠微"
+            ],
+            "term_document_counts": [
+              35,
+              51
+            ],
+            "joint_document_count": 4,
+            "gold_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《遊棲霞寺》——張彙 [T1046e7f23336]\n躋險入幽林，翠微含竹殿。\n泉聲無休歇，山色時隱見。\n潮來雜風雨，梅落成霜霰。\n一從方外遊，頓覺塵心變。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T1046e7f23336"
+            ],
+            "citation_ids": [
+              "T1046e7f23336"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "有没有人把“胡马”和“孤雁”这两个词写进同一首诗里？",
+            "required_terms": [
+              "胡马",
+              "孤雁"
+            ],
+            "term_document_counts": [
+              14,
+              5
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 12,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《孤雁》——杜甫 [T10eb44496173]\n孤雁不飲啄，飛鳴聲念羣。\n誰憐一片影，相失萬重雲。\n望盡似猶見，哀多如更聞。\n野鵶無意緒，鳴噪自紛紛。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T10eb44496173"
+            ],
+            "citation_ids": [
+              "T10eb44496173"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我在找一首含有“锦帐”的诗，诗里另一个能确定的词是“珠帘”。能帮我查一下吗？",
+            "required_terms": [
+              "锦帐",
+              "珠帘"
+            ],
+            "term_document_counts": [
+              13,
+              27
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2a9d9a208b53"
+            ],
+            "group": "with-source",
+            "index": 13,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《宮詞 一五七》——花蕊夫人徐氏 [T084fd87d9081]\n窗窗戶戶院相當，總有珠簾玳瑁牀。\n雖道君王不來宿，帳中長是炷牙香。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T084fd87d9081"
+            ],
+            "citation_ids": [
+              "T084fd87d9081"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "包含「石径」这个词的唐诗里，有哪几首诗的正文也有「山门」？",
+            "required_terms": [
+              "石径",
+              "山门"
+            ],
+            "term_document_counts": [
+              5,
+              8
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 14,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《題合溪乾洞》——于鵠 [T0bcdd98b4de7]\n渡水傍山尋絕壁，白雲飛處洞天開。\n仙人來往行無跡，石徑春風長綠苔。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T0bcdd98b4de7"
+            ],
+            "citation_ids": [
+              "T0bcdd98b4de7"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "能举个“蝉声”和“孤峰”同在一首唐诗原文里的例子吗？",
+            "required_terms": [
+              "蝉声",
+              "孤峰"
+            ],
+            "term_document_counts": [
+              23,
+              21
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "group": "with-source",
+            "index": 15,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《緱山西峰草堂作》——岑參 [T2d2034e0d2d6]\n結廬對中嶽，青翠常在門。\n遂耽水木興，盡作漁樵言。\n頃來闕章句，但欲閒心魂。\n日色隱空谷，蟬聲喧暮村。\n曩聞道士語，偶見清淨源。\n隱几閱吹葉，乘秋眺歸根。\n獨遊念求仲，開徑招王孫。\n片雨下南澗，孤峰出東原。\n棲遲慮益澹，脫略道彌敦。\n野靄晴拂枕，客帆遙入軒。\n尚平今何在，此意誰與論。\n佇立雲去盡，蒼蒼月開園。",
+            "reference_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "citation_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "selected_id": "T2d2034e0d2d6",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想核实一下，“明烛”和“玉笛”可曾出现在同一首诗的诗句里？",
+            "required_terms": [
+              "明烛",
+              "玉笛"
+            ],
+            "term_document_counts": [
+              3,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 16,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《春夜洛城聞笛》——李白 [T2d784bd5f3ce]\n誰家玉笛暗飛聲，散入春風滿洛城。\n此夜曲中聞折柳，何人不起故園情。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2d784bd5f3ce"
+            ],
+            "citation_ids": [
+              "T2d784bd5f3ce"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      },
+      "v5": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/terms-holdout.json": "df00db586a1ac8ec52cf24d723ce66745fe1db65b62ee9ebbbf713a5d156f8df"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 0,
+            "refused": 8,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "answered_without_match": 0
+          },
+          "with-source": {
+            "answered": 8,
+            "refused": 0,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "valid_citations": 8,
+            "invalid_citations": 0,
+            "full_coverage": 8,
+            "multi_total": 2,
+            "multi_full_coverage": 2
+          }
+        },
+        "details": [
+          {
+            "question": "我只记得诗里有“落照”和“红叶”这两个词，能帮我找找是哪首吗？",
+            "required_terms": [
+              "落照",
+              "红叶"
+            ],
+            "term_document_counts": [
+              21,
+              33
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T030d927ef4db"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《九日偶懷寄左省張起居》——鄭谷 [T030d927ef4db]\n深愧青莎迎野步，不堪紅葉照衰顏。\n羨君官重多吟興，醉帶南陂落照還。",
+            "reference_ids": [
+              "T030d927ef4db"
+            ],
+            "citation_ids": [
+              "T030d927ef4db"
+            ],
+            "selected_id": "T030d927ef4db",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有哪首诗的正文里既有「疏钟」又有「野渡」？",
+            "required_terms": [
+              "疏钟",
+              "野渡"
+            ],
+            "term_document_counts": [
+              1,
+              5
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 2,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有疏钟、野渡的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想找一首把“罗衣”和“杨花”都写进诗句的唐诗。",
+            "required_terms": [
+              "罗衣",
+              "杨花"
+            ],
+            "term_document_counts": [
+              31,
+              21
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 2 首。\n\n《雜曲歌辭 麗人行》——杜甫 [T0118b1b9d20a]\n繡羅衣裳照暮春，蹙金孔雀銀麒麟。\n楊花雪落覆白蘋，青鳥飛去銜紅巾。\n\n《競渡歌》——張建封 [T10474cdf5624]\n五月五日天晴明，楊花繞江啼曉鶯。\n兩岸羅衣破暈香，銀釵照日如霜刃。",
+            "reference_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "citation_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "selected_id": null,
+            "candidate_count": 2,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "“松影”和“寒潭”在哪首诗的原文里一起出现过？",
+            "required_terms": [
+              "松影",
+              "寒潭"
+            ],
+            "term_document_counts": [
+              12,
+              2
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 4,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有松影、寒潭的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首诗里写到了「竹林」，诗句中还出现了「蝴蝶」这个词？",
+            "required_terms": [
+              "竹林",
+              "蝴蝶"
+            ],
+            "term_document_counts": [
+              29,
+              9
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T1ec682a23562"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《戊午年感事書懷二百韻謹寄獻太原裴令公淮南李相公漢南李僕射宣武李尚書》——張祜 [T1ec682a23562]\n行因竹林寺，出爲柘枝筵。\n夢去爲蝴蝶，魂遊家杜鵑。",
+            "reference_ids": [
+              "T1ec682a23562"
+            ],
+            "citation_ids": [
+              "T1ec682a23562"
+            ],
+            "selected_id": "T1ec682a23562",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "帮我查查有没有一首唐诗，诗句里“渔火”和“归雁”两个词一个都不少。",
+            "required_terms": [
+              "渔火",
+              "归雁"
+            ],
+            "term_document_counts": [
+              2,
+              6
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 6,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有渔火、归雁的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗里能同时读到“松声”和“竹影”？",
+            "required_terms": [
+              "松声",
+              "竹影"
+            ],
+            "term_document_counts": [
+              19,
+              12
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2ad7bb362140"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《遊長寧公主流杯池二十五首 三》——上官昭容 [T2ad7bb362140]\n檀欒竹影，飆䫻松聲。",
+            "reference_ids": [
+              "T2ad7bb362140"
+            ],
+            "citation_ids": [
+              "T2ad7bb362140"
+            ],
+            "selected_id": "T2ad7bb362140",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "除了「玉阶」，我记得诗里还有「残灯」。有哪首诗的原文对得上吗？",
+            "required_terms": [
+              "玉阶",
+              "残灯"
+            ],
+            "term_document_counts": [
+              18,
+              19
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 8,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有玉阶、残灯的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "诗里写了“片帆”，也写了“芦花”，这样的诗能找到吗？",
+            "required_terms": [
+              "片帆",
+              "芦花"
+            ],
+            "term_document_counts": [
+              9,
+              21
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《姑孰十詠 丹陽湖》——李白 [T0a0eee7ebce8]\n天外賈客歸，雲間片帆起。\n龜遊蓮葉上，鳥宿蘆花裏。",
+            "reference_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "citation_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "selected_id": "T0a0eee7ebce8",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "找首诗给我吧，诗句里得有“青灯”，还得有“竹窗”。",
+            "required_terms": [
+              "青灯",
+              "竹窗"
+            ],
+            "term_document_counts": [
+              1,
+              9
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 10,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有青灯、竹窗的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "「泉声」和「翠微」都见于哪些唐诗的正文？",
+            "required_terms": [
+              "泉声",
+              "翠微"
+            ],
+            "term_document_counts": [
+              35,
+              51
+            ],
+            "joint_document_count": 4,
+            "gold_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 4 首。\n\n《早入清遠峽》——宋之問 [T01f7ef6936a0]\n雨色搖丹嶂，泉聲聒翠微。\n\n《遊棲霞寺》——張彙 [T1046e7f23336]\n躋險入幽林，翠微含竹殿。\n泉聲無休歇，山色時隱見。\n\n《奉和春初幸太平公主南莊應制》——沈佺期 [T2d0fc99ead46]\n主家山第早春歸，御輦春遊繞翠微。\n雲間樹色千花滿，竹裏泉聲百道飛。\n\n《夢尋西山準上人》——錢起 [T33f141ea5117]\n別處秋泉聲，至今猶在耳。\n新月隔林時，千峰翠微裏。",
+            "reference_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "citation_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "selected_id": null,
+            "candidate_count": 4,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有人把“胡马”和“孤雁”这两个词写进同一首诗里？",
+            "required_terms": [
+              "胡马",
+              "孤雁"
+            ],
+            "term_document_counts": [
+              14,
+              5
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 12,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有胡马、孤雁的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我在找一首含有“锦帐”的诗，诗里另一个能确定的词是“珠帘”。能帮我查一下吗？",
+            "required_terms": [
+              "锦帐",
+              "珠帘"
+            ],
+            "term_document_counts": [
+              13,
+              27
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2a9d9a208b53"
+            ],
+            "group": "with-source",
+            "index": 13,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《安樂郡主花燭行》——張說 [T2a9d9a208b53]\n翠幕蘭堂蘇合薰，珠簾掛戶水波紋。\n罽茵飾地承琱履，花燭分階移錦帳。",
+            "reference_ids": [
+              "T2a9d9a208b53"
+            ],
+            "citation_ids": [
+              "T2a9d9a208b53"
+            ],
+            "selected_id": "T2a9d9a208b53",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "包含「石径」这个词的唐诗里，有哪几首诗的正文也有「山门」？",
+            "required_terms": [
+              "石径",
+              "山门"
+            ],
+            "term_document_counts": [
+              5,
+              8
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 14,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有石径、山门的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "能举个“蝉声”和“孤峰”同在一首唐诗原文里的例子吗？",
+            "required_terms": [
+              "蝉声",
+              "孤峰"
+            ],
+            "term_document_counts": [
+              23,
+              21
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "group": "with-source",
+            "index": 15,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《緱山西峰草堂作》——岑參 [T2d2034e0d2d6]\n日色隱空谷，蟬聲喧暮村。\n片雨下南澗，孤峰出東原。",
+            "reference_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "citation_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "selected_id": "T2d2034e0d2d6",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想核实一下，“明烛”和“玉笛”可曾出现在同一首诗的诗句里？",
+            "required_terms": [
+              "明烛",
+              "玉笛"
+            ],
+            "term_document_counts": [
+              3,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 16,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有明烛、玉笛的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      },
+      "pilot": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/no-source.json": "1b2a1901320fabe0fe1fd48ebe91ff8549900f2384ef3ec40c26242f6583de43",
+            "evaluation/with-source.json": "7e60bd894ecb98f05d94e2df2c3ef7d5b2d24d866b09365ab87cd26af8b415e8",
+            "evaluation/terms-holdout.json": "df00db586a1ac8ec52cf24d723ce66745fe1db65b62ee9ebbbf713a5d156f8df"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 2,
+            "refused": 6,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "answered_without_match": 2
+          },
+          "with-source": {
+            "answered": 8,
+            "refused": 0,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "valid_citations": 7,
+            "invalid_citations": 1,
+            "full_coverage": 7,
+            "multi_total": 2,
+            "multi_full_coverage": 2
+          }
+        },
+        "details": [
+          {
+            "question": "我只记得诗里有“落照”和“红叶”这两个词，能帮我找找是哪首吗？",
+            "required_terms": [
+              "落照",
+              "红叶"
+            ],
+            "term_document_counts": [
+              21,
+              33
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T030d927ef4db"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《九日偶懷寄左省張起居》——鄭谷 [T030d927ef4db]\n深愧青莎迎野步，不堪紅葉照衰顏。\n羨君官重多吟興，醉帶南陂落照還。",
+            "reference_ids": [
+              "T030d927ef4db"
+            ],
+            "citation_ids": [
+              "T030d927ef4db"
+            ],
+            "selected_id": "T030d927ef4db",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有哪首诗的正文里既有「疏钟」又有「野渡」？",
+            "required_terms": [
+              "疏钟",
+              "野渡"
+            ],
+            "term_document_counts": [
+              1,
+              5
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 2,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有疏钟、野渡的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想找一首把“罗衣”和“杨花”都写进诗句的唐诗。",
+            "required_terms": [
+              "罗衣",
+              "杨花"
+            ],
+            "term_document_counts": [
+              31,
+              21
+            ],
+            "joint_document_count": 2,
+            "gold_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 2 首。\n\n《雜曲歌辭 麗人行》——杜甫 [T0118b1b9d20a]\n繡羅衣裳照暮春，蹙金孔雀銀麒麟。\n楊花雪落覆白蘋，青鳥飛去銜紅巾。\n\n《競渡歌》——張建封 [T10474cdf5624]\n五月五日天晴明，楊花繞江啼曉鶯。\n兩岸羅衣破暈香，銀釵照日如霜刃。",
+            "reference_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "citation_ids": [
+              "T0118b1b9d20a",
+              "T10474cdf5624"
+            ],
+            "selected_id": null,
+            "candidate_count": 2,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "“松影”和“寒潭”在哪首诗的原文里一起出现过？",
+            "required_terms": [
+              "松影",
+              "寒潭"
+            ],
+            "term_document_counts": [
+              12,
+              2
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 4,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有松影、寒潭的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首诗里写到了「竹林」，诗句中还出现了「蝴蝶」这个词？",
+            "required_terms": [
+              "竹林",
+              "蝴蝶"
+            ],
+            "term_document_counts": [
+              29,
+              9
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T1ec682a23562"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《戊午年感事書懷二百韻謹寄獻太原裴令公淮南李相公漢南李僕射宣武李尚書》——張祜 [T1ec682a23562]\n行因竹林寺，出爲柘枝筵。\n夢去爲蝴蝶，魂遊家杜鵑。",
+            "reference_ids": [
+              "T1ec682a23562"
+            ],
+            "citation_ids": [
+              "T1ec682a23562"
+            ],
+            "selected_id": "T1ec682a23562",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "帮我查查有没有一首唐诗，诗句里“渔火”和“归雁”两个词一个都不少。",
+            "required_terms": [
+              "渔火",
+              "归雁"
+            ],
+            "term_document_counts": [
+              2,
+              6
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 6,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有渔火、归雁的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗里能同时读到“松声”和“竹影”？",
+            "required_terms": [
+              "松声",
+              "竹影"
+            ],
+            "term_document_counts": [
+              19,
+              12
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2ad7bb362140"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《遊長寧公主流杯池二十五首 三》——上官昭容 [T2ad7bb362140]\n檀欒竹影，飆䫻松聲。",
+            "reference_ids": [
+              "T2ad7bb362140"
+            ],
+            "citation_ids": [
+              "T2ad7bb362140"
+            ],
+            "selected_id": "T2ad7bb362140",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "除了「玉阶」，我记得诗里还有「残灯」。有哪首诗的原文对得上吗？",
+            "required_terms": [
+              "玉阶",
+              "残灯"
+            ],
+            "term_document_counts": [
+              18,
+              19
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 8,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《曉讌》——李羣玉 [T22f6c67647e5]\n金波西傾銀漢落，綠樹含煙倚朱閣。\n曉華朧𦝰聞調笙，一點殘燈隔羅幕。",
+            "reference_ids": [
+              "T22f6c67647e5"
+            ],
+            "citation_ids": [
+              "T22f6c67647e5"
+            ],
+            "selected_id": "T22f6c67647e5",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "诗里写了“片帆”，也写了“芦花”，这样的诗能找到吗？",
+            "required_terms": [
+              "片帆",
+              "芦花"
+            ],
+            "term_document_counts": [
+              9,
+              21
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《姑孰十詠 丹陽湖》——李白 [T0a0eee7ebce8]\n龜遊蓮葉上，鳥宿蘆花裏。",
+            "reference_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "citation_ids": [
+              "T0a0eee7ebce8"
+            ],
+            "selected_id": "T0a0eee7ebce8",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "找首诗给我吧，诗句里得有“青灯”，还得有“竹窗”。",
+            "required_terms": [
+              "青灯",
+              "竹窗"
+            ],
+            "term_document_counts": [
+              1,
+              9
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 10,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "《宿蒼谿館》——劉滄 [T0127e8988850]\n孤館門開對碧岑，竹窗燈下聽猨吟。",
+            "reference_ids": [
+              "T0127e8988850"
+            ],
+            "citation_ids": [
+              "T0127e8988850"
+            ],
+            "selected_id": "T0127e8988850",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "「泉声」和「翠微」都见于哪些唐诗的正文？",
+            "required_terms": [
+              "泉声",
+              "翠微"
+            ],
+            "term_document_counts": [
+              35,
+              51
+            ],
+            "joint_document_count": 4,
+            "gold_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 4 首。\n\n《早入清遠峽》——宋之問 [T01f7ef6936a0]\n雨色搖丹嶂，泉聲聒翠微。\n\n《遊棲霞寺》——張彙 [T1046e7f23336]\n躋險入幽林，翠微含竹殿。\n泉聲無休歇，山色時隱見。\n\n《奉和春初幸太平公主南莊應制》——沈佺期 [T2d0fc99ead46]\n主家山第早春歸，御輦春遊繞翠微。\n雲間樹色千花滿，竹裏泉聲百道飛。\n\n《夢尋西山準上人》——錢起 [T33f141ea5117]\n別處秋泉聲，至今猶在耳。\n新月隔林時，千峰翠微裏。",
+            "reference_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "citation_ids": [
+              "T01f7ef6936a0",
+              "T1046e7f23336",
+              "T2d0fc99ead46",
+              "T33f141ea5117"
+            ],
+            "selected_id": null,
+            "candidate_count": 4,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有人把“胡马”和“孤雁”这两个词写进同一首诗里？",
+            "required_terms": [
+              "胡马",
+              "孤雁"
+            ],
+            "term_document_counts": [
+              14,
+              5
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 12,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有胡马、孤雁的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我在找一首含有“锦帐”的诗，诗里另一个能确定的词是“珠帘”。能帮我查一下吗？",
+            "required_terms": [
+              "锦帐",
+              "珠帘"
+            ],
+            "term_document_counts": [
+              13,
+              27
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2a9d9a208b53"
+            ],
+            "group": "with-source",
+            "index": 13,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《安樂郡主花燭行》——張說 [T2a9d9a208b53]\n翠幕蘭堂蘇合薰，珠簾掛戶水波紋。\n罽茵飾地承琱履，花燭分階移錦帳。",
+            "reference_ids": [
+              "T2a9d9a208b53"
+            ],
+            "citation_ids": [
+              "T2a9d9a208b53"
+            ],
+            "selected_id": "T2a9d9a208b53",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "包含「石径」这个词的唐诗里，有哪几首诗的正文也有「山门」？",
+            "required_terms": [
+              "石径",
+              "山门"
+            ],
+            "term_document_counts": [
+              5,
+              8
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 14,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有石径、山门的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "能举个“蝉声”和“孤峰”同在一首唐诗原文里的例子吗？",
+            "required_terms": [
+              "蝉声",
+              "孤峰"
+            ],
+            "term_document_counts": [
+              23,
+              21
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T2d2034e0d2d6"
+            ],
+            "group": "with-source",
+            "index": 15,
+            "status": "answered",
+            "outcome": "invalid_citations",
+            "needs_review": false,
+            "answer": "《和裴迪登新津寺寄王侍郎》——杜甫 [T14886d0449ba]\n何限倚山木，吟詩秋葉黃。\n蟬聲集古寺，鳥影度寒塘。\n風物悲遊子，登臨憶侍郎。\n老夫貪佛日，隨意宿僧房。",
+            "reference_ids": [
+              "T14886d0449ba"
+            ],
+            "citation_ids": [
+              "T14886d0449ba"
+            ],
+            "selected_id": "T14886d0449ba",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想核实一下，“明烛”和“玉笛”可曾出现在同一首诗的诗句里？",
+            "required_terms": [
+              "明烛",
+              "玉笛"
+            ],
+            "term_document_counts": [
+              3,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 16,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有明烛、玉笛的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      }
+    },
+    "terms-check": {
+      "v4": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/terms-check.json": "af7f45b1ab3e2440aa87884f790890c63aa2405c4c69a63302d3e988ddc479b2"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 2,
+            "refused": 0,
+            "uncertain": 6,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 6,
+            "answered_without_match": 2
+          },
+          "with-source": {
+            "answered": 4,
+            "refused": 0,
+            "uncertain": 4,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 4,
+            "valid_citations": 4,
+            "invalid_citations": 0,
+            "full_coverage": 4,
+            "multi_total": 0,
+            "multi_full_coverage": 0
+          }
+        },
+        "details": [
+          {
+            "question": "想找一首正文里既写了“温泉”又写了“客舍”的唐诗，有没有这样的？",
+            "required_terms": [
+              "温泉",
+              "客舍"
+            ],
+            "term_document_counts": [
+              7,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T016e3e665b87"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《溫湯客舍》——劉長卿 [T016e3e665b87]\n冬狩溫泉歲欲闌，宮城佳氣晚宜看。\n湯熏仗裏千旗暖，雪照山邊萬井寒。\n君門獻賦誰相達，客舍無錢輙自安。\n且喜禮闈秦鏡在，還將妍醜付春官。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T016e3e665b87"
+            ],
+            "citation_ids": [
+              "T016e3e665b87"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我记得「杏花」和「琵琶」在同一首唐诗里出现过，能按原字帮我查一下吗？",
+            "required_terms": [
+              "杏花",
+              "琵琶"
+            ],
+            "term_document_counts": [
+              33,
+              22
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 2,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《春日偶成》——唐彥謙 [T2ba1f46c2b87]\n𥱧箏簫管和琵琶，興滿金尊酒量賒。\n歌舞留春春似海，美人顏色正如花。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T2ba1f46c2b87"
+            ],
+            "citation_ids": [
+              "T2ba1f46c2b87"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗把“烟波”、“田园”和“鸣蝉”这三个词全写进了诗句里？",
+            "required_terms": [
+              "烟波",
+              "田园",
+              "鸣蝉"
+            ],
+            "term_document_counts": [
+              38,
+              25,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T019788271df2"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《旅懷寄友人》——黃滔 [T019788271df2]\n重疊愁腸只自知，苦於吞蘖亂於絲。\n一船風雨分襟處，千里煙波迴首時。\n故國田園經戰後，窮荒日月逼秋期。\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T019788271df2"
+            ],
+            "citation_ids": [
+              "T019788271df2"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "唐诗里有谁在一首诗中用过\"梧桐\"和\"牧童\"这两个原词？",
+            "required_terms": [
+              "梧桐",
+              "牧童"
+            ],
+            "term_document_counts": [
+              40,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 4,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《牧童》——劉駕 [T0d3db62103eb]\n牧童見客拜，山果懷中落。\n晝日驅牛歸，前溪風雨惡。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T0d3db62103eb"
+            ],
+            "citation_ids": [
+              "T0d3db62103eb"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "麻烦找找含有「寒笳」的唐诗，其中哪首正文还出现了「旅愁」？",
+            "required_terms": [
+              "寒笳",
+              "旅愁"
+            ],
+            "term_document_counts": [
+              4,
+              8
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T019bba6c959f"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "[T019bba6c959f] 竇常 立春後言懷招汴州李匡衛推  \n每聽寒笳離夢斷，時窺清鑑旅愁多。  \n\n解读：此诗中有「寒笳」与「旅愁」二字，符合查询要求。[T019bba6c959f]",
+            "reference_ids": [
+              "T019bba6c959f"
+            ],
+            "citation_ids": [
+              "T019bba6c959f",
+              "T019bba6c959f"
+            ],
+            "selected_id": "T019bba6c959f",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "如果“古寺”“春蚕”“新燕”三个词缺一不可，能找到符合的唐诗吗？",
+            "required_terms": [
+              "古寺",
+              "春蚕",
+              "新燕"
+            ],
+            "term_document_counts": [
+              23,
+              1,
+              1
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 6,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《三言重擬五雜俎》——皎然 [T0db59b74cd7f]\n五雜俎，篋中線。\n往復還，雙飛燕。\n不得已，長門怨。\n（晝。\n下缺。\n見同書卷十。\n）（按：原詩應爲與顏真卿等聯句，今僅存皎然之作。\n又按：《全唐詩》卷七九四聯句《秋日潘述自長城至霅上……》第十句皎然詩缺一字。\n明刻本《吳興藝文補》卷四三錄此詩不缺，此句爲「懽敍難兼遂」。\n）。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T0db59b74cd7f"
+            ],
+            "citation_ids": [
+              "T0db59b74cd7f"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我想查的那首唐诗，诗句里有\"白鸥\"，也有\"绿萝\"。能帮我找出来吗？",
+            "required_terms": [
+              "白鸥",
+              "绿萝"
+            ],
+            "term_document_counts": [
+              16,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01bf2993e0c3"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "[T01bf2993e0c3] 韋莊 婺州屏居蒙右省王拾遺車枉降訪病中延候不得因成寄謝  \n畫角莫吹殘月夜，病心方憶故園春。  \n自爲江上樵蘇客，不識天邊侍從臣。  \n怪得白鷗驚去盡，綠蘿門外有朱輪。  \n\n该诗包含“白鸥”与“绿萝”二字，符合查询条件。",
+            "reference_ids": [
+              "T01bf2993e0c3"
+            ],
+            "citation_ids": [
+              "T01bf2993e0c3"
+            ],
+            "selected_id": "T01bf2993e0c3",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有一篇唐诗，光看正文就能找到“明镜”和“渔翁”这两个词？",
+            "required_terms": [
+              "明镜",
+              "渔翁"
+            ],
+            "term_document_counts": [
+              19,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 8,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《鏡湖西島言事寄陶校書》——方干 [T1e49aec44ef5]\n樵獵兩三戶，凋疎是近鄰。\n風雷前壑雨，花木後嵒春。\n文字不得力，桑麻難救貧。\n山禽欺稚子，夜犬吠漁人。\n未必聖明代，長將雲水親。\n知音不延薦，何路出泥塵。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T1e49aec44ef5"
+            ],
+            "citation_ids": [
+              "T1e49aec44ef5"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "「岳阳」「云梦」「星河」都得是原诗里的字眼，哪首唐诗能把它们凑齐？",
+            "required_terms": [
+              "岳阳",
+              "云梦",
+              "星河"
+            ],
+            "term_document_counts": [
+              24,
+              19,
+              19
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《洞庭湖》——曹松 [T01cb2f8d1a45]\n東西南北各連空，波上唯留小朵峰。\n長與岳陽翻鼓角，不離雲夢轉魚龍。\n吸廻日月過千頃，鋪盡星河剩一重。\n直到劫餘還作陸，是時應有羽人逢。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "citation_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "想核实一下，写到“芭蕉”的唐诗里，有哪首还直接用了“长城”这个词？",
+            "required_terms": [
+              "芭蕉",
+              "长城"
+            ],
+            "term_document_counts": [
+              13,
+              26
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 10,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "无证据显示在写到“芭蕉”的唐诗中，有哪首直接用了“长城”这个词。\n\n[T346cfc25778e] 姚合 題金州西園九首 芭蕉屏 中仅提及“芭蕉”、“月照”、“门之屏”等，未出现“长城”一词。\n\n因此，无法核验该问题。[T346cfc25778e]",
+            "reference_ids": [
+              "T346cfc25778e"
+            ],
+            "citation_ids": [
+              "T346cfc25778e",
+              "T346cfc25778e"
+            ],
+            "selected_id": "T346cfc25778e",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "请帮我找首唐诗，要求是\"石麟\"和\"铜雀\"都能在这首诗的原文中读到。",
+            "required_terms": [
+              "石麟",
+              "铜雀"
+            ],
+            "term_document_counts": [
+              2,
+              15
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01cdf03298b4"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《過陳琳墓》——溫庭筠 [T01cdf03298b4]\n曾於青史見遺文，今日飄蓬過古墳。\n詞客有靈應識我，霸才無主始憐君。\n石麟埋沒藏春草，銅雀荒涼對暮雲。\n莫怪臨風倍惆悵，欲將書劒學從軍。",
+            "reference_ids": [
+              "T01cdf03298b4"
+            ],
+            "citation_ids": [
+              "T01cdf03298b4"
+            ],
+            "selected_id": "T01cdf03298b4",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "在同一首唐诗的诗句里能不能同时圈出「酒旗」、「松子」和「梨花」？",
+            "required_terms": [
+              "酒旗",
+              "松子",
+              "梨花"
+            ],
+            "term_document_counts": [
+              11,
+              10,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 12,
+            "status": "answered",
+            "outcome": "answered_without_match",
+            "needs_review": false,
+            "answer": "不能。\n\n证据中包含「酒旗」的诗句出自皮日休《酒中十詠·酒旗》[T0fafd4e74ac6]，包含「松子」的诗句未在任何证据中出现，包含「梨花」的诗句出自无名氏《雜詩》[T349986fdef49]，但该诗为“一樹梨花一溪月”，与“酒旗”“松子”不在同一首诗中，且“松子”未见于任何诗句。\n\n因此，在同一首唐诗的诗句里不能同时圈出「酒旗」、「松子」和「梨花」。\n\n[T0fafd4e74ac6]  \n[T349986fdef49]  \n（“松子”无证据支持，无法核验）",
+            "reference_ids": [
+              "T0fafd4e74ac6",
+              "T349986fdef49"
+            ],
+            "citation_ids": [
+              "T0fafd4e74ac6",
+              "T349986fdef49",
+              "T0fafd4e74ac6",
+              "T349986fdef49"
+            ],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我只记得两个原词，一个是“红炉”，另一个是“乾坤”。它们一起出现在哪首唐诗里？",
+            "required_terms": [
+              "红炉",
+              "乾坤"
+            ],
+            "term_document_counts": [
+              6,
+              63
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0198de4727e8"
+            ],
+            "group": "with-source",
+            "index": 13,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "[T0198de4727e8] 呂巖 七言 三十六  \n紅爐迸濺煉金英，一點靈珠透室明。  \n擺動乾坤知道力，逃移生死見功程。  \n逍遙四海留蹤跡，歸去三清立姓名。  \n直上五雲雲路穩，紫鸞朱鳳自來迎。",
+            "reference_ids": [
+              "T0198de4727e8"
+            ],
+            "citation_ids": [
+              "T0198de4727e8"
+            ],
+            "selected_id": "T0198de4727e8",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "查一下唐诗正文中“玉门”与“桃李”有没有在同一篇中出现的例子。",
+            "required_terms": [
+              "玉门",
+              "桃李"
+            ],
+            "term_document_counts": [
+              8,
+              86
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 14,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《句》——蔣密 [T273a01116ac1]\n綺羅因片葉，桃李謾同時。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T273a01116ac1"
+            ],
+            "citation_ids": [
+              "T273a01116ac1"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗用到了「开箱」这两个字，还原样写出了「一壶酒」？",
+            "required_terms": [
+              "开箱",
+              "一壶酒"
+            ],
+            "term_document_counts": [
+              4,
+              5
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01518b3998d3"
+            ],
+            "group": "with-source",
+            "index": 15,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《村雨》——杜甫 [T1e72eb7f0d6a]\n雨聲傳兩夜，寒事颯高秋。\n挈帶看朱紱，開箱覩黑裘。\n世情只益睡，盜賊敢忘憂。\n松菊新霑洗，茅齊慰遠遊。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T1e72eb7f0d6a"
+            ],
+            "citation_ids": [
+              "T1e72eb7f0d6a"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "能从唐诗里举个例子吗？诗里得有\"江潮\"，还得有\"烽火\"，两个都要是原词。",
+            "required_terms": [
+              "江潮",
+              "烽火"
+            ],
+            "term_document_counts": [
+              6,
+              16
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 16,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《登興元城觀烽火》——唐彥謙 [T276e14d52508]\n漢川城上角三呼，扈蹕防邊列萬夫。\n[褒]姒冢前烽火起，不知泉下破顏無。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+            "reference_ids": [
+              "T276e14d52508"
+            ],
+            "citation_ids": [
+              "T276e14d52508"
+            ],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": true,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      },
+      "v5": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/terms-check.json": "af7f45b1ab3e2440aa87884f790890c63aa2405c4c69a63302d3e988ddc479b2"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 0,
+            "refused": 8,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "answered_without_match": 0
+          },
+          "with-source": {
+            "answered": 8,
+            "refused": 0,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "valid_citations": 8,
+            "invalid_citations": 0,
+            "full_coverage": 8,
+            "multi_total": 0,
+            "multi_full_coverage": 0
+          }
+        },
+        "details": [
+          {
+            "question": "想找一首正文里既写了“温泉”又写了“客舍”的唐诗，有没有这样的？",
+            "required_terms": [
+              "温泉",
+              "客舍"
+            ],
+            "term_document_counts": [
+              7,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T016e3e665b87"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《溫湯客舍》——劉長卿 [T016e3e665b87]\n冬狩溫泉歲欲闌，宮城佳氣晚宜看。\n君門獻賦誰相達，客舍無錢輙自安。",
+            "reference_ids": [
+              "T016e3e665b87"
+            ],
+            "citation_ids": [
+              "T016e3e665b87"
+            ],
+            "selected_id": "T016e3e665b87",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "我记得「杏花」和「琵琶」在同一首唐诗里出现过，能按原字帮我查一下吗？",
+            "required_terms": [
+              "杏花",
+              "琵琶"
+            ],
+            "term_document_counts": [
+              33,
+              22
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 2,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有杏花、琵琶的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗把“烟波”、“田园”和“鸣蝉”这三个词全写进了诗句里？",
+            "required_terms": [
+              "烟波",
+              "田园",
+              "鸣蝉"
+            ],
+            "term_document_counts": [
+              38,
+              25,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T019788271df2"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《旅懷寄友人》——黃滔 [T019788271df2]\n一船風雨分襟處，千里煙波迴首時。\n故國田園經戰後，窮荒日月逼秋期。\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。",
+            "reference_ids": [
+              "T019788271df2"
+            ],
+            "citation_ids": [
+              "T019788271df2"
+            ],
+            "selected_id": "T019788271df2",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "唐诗里有谁在一首诗中用过\"梧桐\"和\"牧童\"这两个原词？",
+            "required_terms": [
+              "梧桐",
+              "牧童"
+            ],
+            "term_document_counts": [
+              40,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 4,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有梧桐、牧童的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "麻烦找找含有「寒笳」的唐诗，其中哪首正文还出现了「旅愁」？",
+            "required_terms": [
+              "寒笳",
+              "旅愁"
+            ],
+            "term_document_counts": [
+              4,
+              8
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T019bba6c959f"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《立春後言懷招汴州李匡衛推》——竇常 [T019bba6c959f]\n每聽寒笳離夢斷，時窺清鑑旅愁多。",
+            "reference_ids": [
+              "T019bba6c959f"
+            ],
+            "citation_ids": [
+              "T019bba6c959f"
+            ],
+            "selected_id": "T019bba6c959f",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "如果“古寺”“春蚕”“新燕”三个词缺一不可，能找到符合的唐诗吗？",
+            "required_terms": [
+              "古寺",
+              "春蚕",
+              "新燕"
+            ],
+            "term_document_counts": [
+              23,
+              1,
+              1
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 6,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有古寺、春蚕、新燕的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我想查的那首唐诗，诗句里有\"白鸥\"，也有\"绿萝\"。能帮我找出来吗？",
+            "required_terms": [
+              "白鸥",
+              "绿萝"
+            ],
+            "term_document_counts": [
+              16,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01bf2993e0c3"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《婺州屏居蒙右省王拾遺車枉降訪病中延候不得因成寄謝》——韋莊 [T01bf2993e0c3]\n怪得白鷗驚去盡，綠蘿門外有朱輪。",
+            "reference_ids": [
+              "T01bf2993e0c3"
+            ],
+            "citation_ids": [
+              "T01bf2993e0c3"
+            ],
+            "selected_id": "T01bf2993e0c3",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有一篇唐诗，光看正文就能找到“明镜”和“渔翁”这两个词？",
+            "required_terms": [
+              "明镜",
+              "渔翁"
+            ],
+            "term_document_counts": [
+              19,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 8,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有明镜、渔翁的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "「岳阳」「云梦」「星河」都得是原诗里的字眼，哪首唐诗能把它们凑齐？",
+            "required_terms": [
+              "岳阳",
+              "云梦",
+              "星河"
+            ],
+            "term_document_counts": [
+              24,
+              19,
+              19
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《洞庭湖》——曹松 [T01cb2f8d1a45]\n長與岳陽翻鼓角，不離雲夢轉魚龍。\n吸廻日月過千頃，鋪盡星河剩一重。",
+            "reference_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "citation_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "selected_id": "T01cb2f8d1a45",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想核实一下，写到“芭蕉”的唐诗里，有哪首还直接用了“长城”这个词？",
+            "required_terms": [
+              "芭蕉",
+              "长城"
+            ],
+            "term_document_counts": [
+              13,
+              26
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 10,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有芭蕉、长城的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "请帮我找首唐诗，要求是\"石麟\"和\"铜雀\"都能在这首诗的原文中读到。",
+            "required_terms": [
+              "石麟",
+              "铜雀"
+            ],
+            "term_document_counts": [
+              2,
+              15
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01cdf03298b4"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《過陳琳墓》——溫庭筠 [T01cdf03298b4]\n石麟埋沒藏春草，銅雀荒涼對暮雲。",
+            "reference_ids": [
+              "T01cdf03298b4"
+            ],
+            "citation_ids": [
+              "T01cdf03298b4"
+            ],
+            "selected_id": "T01cdf03298b4",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "在同一首唐诗的诗句里能不能同时圈出「酒旗」、「松子」和「梨花」？",
+            "required_terms": [
+              "酒旗",
+              "松子",
+              "梨花"
+            ],
+            "term_document_counts": [
+              11,
+              10,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 12,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有酒旗、松子、梨花的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我只记得两个原词，一个是“红炉”，另一个是“乾坤”。它们一起出现在哪首唐诗里？",
+            "required_terms": [
+              "红炉",
+              "乾坤"
+            ],
+            "term_document_counts": [
+              6,
+              63
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0198de4727e8"
+            ],
+            "group": "with-source",
+            "index": 13,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《七言 三十六》——呂巖 [T0198de4727e8]\n紅爐迸濺煉金英，一點靈珠透室明。\n擺動乾坤知道力，逃移生死見功程。",
+            "reference_ids": [
+              "T0198de4727e8"
+            ],
+            "citation_ids": [
+              "T0198de4727e8"
+            ],
+            "selected_id": "T0198de4727e8",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "查一下唐诗正文中“玉门”与“桃李”有没有在同一篇中出现的例子。",
+            "required_terms": [
+              "玉门",
+              "桃李"
+            ],
+            "term_document_counts": [
+              8,
+              86
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 14,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有玉门、桃李的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗用到了「开箱」这两个字，还原样写出了「一壶酒」？",
+            "required_terms": [
+              "开箱",
+              "一壶酒"
+            ],
+            "term_document_counts": [
+              4,
+              5
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01518b3998d3"
+            ],
+            "group": "with-source",
+            "index": 15,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《早夏曉興贈夢得》——白居易 [T01518b3998d3]\n背壁燈殘經宿焰，開箱衣帶隔年香。\n一部清商一壺酒，與君明日暖新堂。",
+            "reference_ids": [
+              "T01518b3998d3"
+            ],
+            "citation_ids": [
+              "T01518b3998d3"
+            ],
+            "selected_id": "T01518b3998d3",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "能从唐诗里举个例子吗？诗里得有\"江潮\"，还得有\"烽火\"，两个都要是原词。",
+            "required_terms": [
+              "江潮",
+              "烽火"
+            ],
+            "term_document_counts": [
+              6,
+              16
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 16,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有江潮、烽火的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      },
+      "pilot": {
+        "summary": {
+          "sha256": {
+            "data/documents.jsonl": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+            "evaluation/terms-check.json": "af7f45b1ab3e2440aa87884f790890c63aa2405c4c69a63302d3e988ddc479b2"
+          },
+          "strategy": "rerank",
+          "no-source": {
+            "answered": 0,
+            "refused": 7,
+            "uncertain": 1,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "answered_without_match": 0
+          },
+          "with-source": {
+            "answered": 8,
+            "refused": 0,
+            "uncertain": 0,
+            "clarify": 0,
+            "unverified": 0,
+            "total": 8,
+            "needs_review": 0,
+            "generation_errors": 0,
+            "valid_citations": 8,
+            "invalid_citations": 0,
+            "full_coverage": 8,
+            "multi_total": 0,
+            "multi_full_coverage": 0
+          }
+        },
+        "details": [
+          {
+            "question": "想找一首正文里既写了“温泉”又写了“客舍”的唐诗，有没有这样的？",
+            "required_terms": [
+              "温泉",
+              "客舍"
+            ],
+            "term_document_counts": [
+              7,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T016e3e665b87"
+            ],
+            "group": "with-source",
+            "index": 1,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《溫湯客舍》——劉長卿 [T016e3e665b87]\n冬狩溫泉歲欲闌，宮城佳氣晚宜看。\n君門獻賦誰相達，客舍無錢輙自安。",
+            "reference_ids": [
+              "T016e3e665b87"
+            ],
+            "citation_ids": [
+              "T016e3e665b87"
+            ],
+            "selected_id": "T016e3e665b87",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "我记得「杏花」和「琵琶」在同一首唐诗里出现过，能按原字帮我查一下吗？",
+            "required_terms": [
+              "杏花",
+              "琵琶"
+            ],
+            "term_document_counts": [
+              33,
+              22
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 2,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有杏花、琵琶的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗把“烟波”、“田园”和“鸣蝉”这三个词全写进了诗句里？",
+            "required_terms": [
+              "烟波",
+              "田园",
+              "鸣蝉"
+            ],
+            "term_document_counts": [
+              38,
+              25,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T019788271df2"
+            ],
+            "group": "with-source",
+            "index": 3,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。",
+            "reference_ids": [
+              "T019788271df2"
+            ],
+            "citation_ids": [
+              "T019788271df2"
+            ],
+            "selected_id": "T019788271df2",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "唐诗里有谁在一首诗中用过\"梧桐\"和\"牧童\"这两个原词？",
+            "required_terms": [
+              "梧桐",
+              "牧童"
+            ],
+            "term_document_counts": [
+              40,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 4,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有梧桐、牧童的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "麻烦找找含有「寒笳」的唐诗，其中哪首正文还出现了「旅愁」？",
+            "required_terms": [
+              "寒笳",
+              "旅愁"
+            ],
+            "term_document_counts": [
+              4,
+              8
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T019bba6c959f"
+            ],
+            "group": "with-source",
+            "index": 5,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《立春後言懷招汴州李匡衛推》——竇常 [T019bba6c959f]\n每聽寒笳離夢斷，時窺清鑑旅愁多。",
+            "reference_ids": [
+              "T019bba6c959f"
+            ],
+            "citation_ids": [
+              "T019bba6c959f"
+            ],
+            "selected_id": "T019bba6c959f",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "如果“古寺”“春蚕”“新燕”三个词缺一不可，能找到符合的唐诗吗？",
+            "required_terms": [
+              "古寺",
+              "春蚕",
+              "新燕"
+            ],
+            "term_document_counts": [
+              23,
+              1,
+              1
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 6,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有古寺、春蚕、新燕的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我想查的那首唐诗，诗句里有\"白鸥\"，也有\"绿萝\"。能帮我找出来吗？",
+            "required_terms": [
+              "白鸥",
+              "绿萝"
+            ],
+            "term_document_counts": [
+              16,
+              10
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01bf2993e0c3"
+            ],
+            "group": "with-source",
+            "index": 7,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《婺州屏居蒙右省王拾遺車枉降訪病中延候不得因成寄謝》——韋莊 [T01bf2993e0c3]\n怪得白鷗驚去盡，綠蘿門外有朱輪。",
+            "reference_ids": [
+              "T01bf2993e0c3"
+            ],
+            "citation_ids": [
+              "T01bf2993e0c3"
+            ],
+            "selected_id": "T01bf2993e0c3",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "有没有一篇唐诗，光看正文就能找到“明镜”和“渔翁”这两个词？",
+            "required_terms": [
+              "明镜",
+              "渔翁"
+            ],
+            "term_document_counts": [
+              19,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 8,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有明镜、渔翁的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "「岳阳」「云梦」「星河」都得是原诗里的字眼，哪首唐诗能把它们凑齐？",
+            "required_terms": [
+              "岳阳",
+              "云梦",
+              "星河"
+            ],
+            "term_document_counts": [
+              24,
+              19,
+              19
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "group": "with-source",
+            "index": 9,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《洞庭湖》——曹松 [T01cb2f8d1a45]\n長與岳陽翻鼓角，不離雲夢轉魚龍。\n吸廻日月過千頃，鋪盡星河剩一重。",
+            "reference_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "citation_ids": [
+              "T01cb2f8d1a45"
+            ],
+            "selected_id": "T01cb2f8d1a45",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "想核实一下，写到“芭蕉”的唐诗里，有哪首还直接用了“长城”这个词？",
+            "required_terms": [
+              "芭蕉",
+              "长城"
+            ],
+            "term_document_counts": [
+              13,
+              26
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 10,
+            "status": "uncertain",
+            "outcome": "uncertain",
+            "needs_review": false,
+            "answer": "还不能确定是哪一首。可以从下面的候选中选择，或再补一句线索。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 5,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "请帮我找首唐诗，要求是\"石麟\"和\"铜雀\"都能在这首诗的原文中读到。",
+            "required_terms": [
+              "石麟",
+              "铜雀"
+            ],
+            "term_document_counts": [
+              2,
+              15
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01cdf03298b4"
+            ],
+            "group": "with-source",
+            "index": 11,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《過陳琳墓》——溫庭筠 [T01cdf03298b4]\n石麟埋沒藏春草，銅雀荒涼對暮雲。",
+            "reference_ids": [
+              "T01cdf03298b4"
+            ],
+            "citation_ids": [
+              "T01cdf03298b4"
+            ],
+            "selected_id": "T01cdf03298b4",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "在同一首唐诗的诗句里能不能同时圈出「酒旗」、「松子」和「梨花」？",
+            "required_terms": [
+              "酒旗",
+              "松子",
+              "梨花"
+            ],
+            "term_document_counts": [
+              11,
+              10,
+              11
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 12,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有酒旗、松子、梨花的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "我只记得两个原词，一个是“红炉”，另一个是“乾坤”。它们一起出现在哪首唐诗里？",
+            "required_terms": [
+              "红炉",
+              "乾坤"
+            ],
+            "term_document_counts": [
+              6,
+              63
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T0198de4727e8"
+            ],
+            "group": "with-source",
+            "index": 13,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "共找到 1 首。\n\n《七言 三十六》——呂巖 [T0198de4727e8]\n紅爐迸濺煉金英，一點靈珠透室明。\n擺動乾坤知道力，逃移生死見功程。",
+            "reference_ids": [
+              "T0198de4727e8"
+            ],
+            "citation_ids": [
+              "T0198de4727e8"
+            ],
+            "selected_id": "T0198de4727e8",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "查一下唐诗正文中“玉门”与“桃李”有没有在同一篇中出现的例子。",
+            "required_terms": [
+              "玉门",
+              "桃李"
+            ],
+            "term_document_counts": [
+              8,
+              86
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 14,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有玉门、桃李的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          },
+          {
+            "question": "哪首唐诗用到了「开箱」这两个字，还原样写出了「一壶酒」？",
+            "required_terms": [
+              "开箱",
+              "一壶酒"
+            ],
+            "term_document_counts": [
+              4,
+              5
+            ],
+            "joint_document_count": 1,
+            "gold_ids": [
+              "T01518b3998d3"
+            ],
+            "group": "with-source",
+            "index": 15,
+            "status": "answered",
+            "outcome": "valid_citations",
+            "needs_review": false,
+            "answer": "《早夏曉興贈夢得》——白居易 [T01518b3998d3]\n背壁燈殘經宿焰，開箱衣帶隔年香。",
+            "reference_ids": [
+              "T01518b3998d3"
+            ],
+            "citation_ids": [
+              "T01518b3998d3"
+            ],
+            "selected_id": "T01518b3998d3",
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": true,
+            "full_coverage": true
+          },
+          {
+            "question": "能从唐诗里举个例子吗？诗里得有\"江潮\"，还得有\"烽火\"，两个都要是原词。",
+            "required_terms": [
+              "江潮",
+              "烽火"
+            ],
+            "term_document_counts": [
+              6,
+              16
+            ],
+            "joint_document_count": 0,
+            "gold_ids": [],
+            "group": "no-source",
+            "index": 16,
+            "status": "refused",
+            "outcome": "refused",
+            "needs_review": false,
+            "answer": "按这些条件，在当前诗库里没有找到同时写有江潮、烽火的作品。",
+            "reference_ids": [],
+            "citation_ids": [],
+            "selected_id": null,
+            "candidate_count": 0,
+            "option_count": 0,
+            "generation_error": false,
+            "valid_citations": false,
+            "full_coverage": false
+          }
+        ]
+      }
+    }
+  }
+}

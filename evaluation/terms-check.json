@@ -1,0 +1,234 @@
+[
+  {
+    "question": "想找一首正文里既写了“温泉”又写了“客舍”的唐诗，有没有这样的？",
+    "required_terms": [
+      "温泉",
+      "客舍"
+    ],
+    "term_document_counts": [
+      7,
+      10
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T016e3e665b87"
+    ]
+  },
+  {
+    "question": "我记得「杏花」和「琵琶」在同一首唐诗里出现过，能按原字帮我查一下吗？",
+    "required_terms": [
+      "杏花",
+      "琵琶"
+    ],
+    "term_document_counts": [
+      33,
+      22
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "哪首唐诗把“烟波”、“田园”和“鸣蝉”这三个词全写进了诗句里？",
+    "required_terms": [
+      "烟波",
+      "田园",
+      "鸣蝉"
+    ],
+    "term_document_counts": [
+      38,
+      25,
+      10
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T019788271df2"
+    ]
+  },
+  {
+    "question": "唐诗里有谁在一首诗中用过\"梧桐\"和\"牧童\"这两个原词？",
+    "required_terms": [
+      "梧桐",
+      "牧童"
+    ],
+    "term_document_counts": [
+      40,
+      11
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "麻烦找找含有「寒笳」的唐诗，其中哪首正文还出现了「旅愁」？",
+    "required_terms": [
+      "寒笳",
+      "旅愁"
+    ],
+    "term_document_counts": [
+      4,
+      8
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T019bba6c959f"
+    ]
+  },
+  {
+    "question": "如果“古寺”“春蚕”“新燕”三个词缺一不可，能找到符合的唐诗吗？",
+    "required_terms": [
+      "古寺",
+      "春蚕",
+      "新燕"
+    ],
+    "term_document_counts": [
+      23,
+      1,
+      1
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "我想查的那首唐诗，诗句里有\"白鸥\"，也有\"绿萝\"。能帮我找出来吗？",
+    "required_terms": [
+      "白鸥",
+      "绿萝"
+    ],
+    "term_document_counts": [
+      16,
+      10
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T01bf2993e0c3"
+    ]
+  },
+  {
+    "question": "有没有一篇唐诗，光看正文就能找到“明镜”和“渔翁”这两个词？",
+    "required_terms": [
+      "明镜",
+      "渔翁"
+    ],
+    "term_document_counts": [
+      19,
+      11
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "「岳阳」「云梦」「星河」都得是原诗里的字眼，哪首唐诗能把它们凑齐？",
+    "required_terms": [
+      "岳阳",
+      "云梦",
+      "星河"
+    ],
+    "term_document_counts": [
+      24,
+      19,
+      19
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T01cb2f8d1a45"
+    ]
+  },
+  {
+    "question": "想核实一下，写到“芭蕉”的唐诗里，有哪首还直接用了“长城”这个词？",
+    "required_terms": [
+      "芭蕉",
+      "长城"
+    ],
+    "term_document_counts": [
+      13,
+      26
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "请帮我找首唐诗，要求是\"石麟\"和\"铜雀\"都能在这首诗的原文中读到。",
+    "required_terms": [
+      "石麟",
+      "铜雀"
+    ],
+    "term_document_counts": [
+      2,
+      15
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T01cdf03298b4"
+    ]
+  },
+  {
+    "question": "在同一首唐诗的诗句里能不能同时圈出「酒旗」、「松子」和「梨花」？",
+    "required_terms": [
+      "酒旗",
+      "松子",
+      "梨花"
+    ],
+    "term_document_counts": [
+      11,
+      10,
+      11
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "我只记得两个原词，一个是“红炉”，另一个是“乾坤”。它们一起出现在哪首唐诗里？",
+    "required_terms": [
+      "红炉",
+      "乾坤"
+    ],
+    "term_document_counts": [
+      6,
+      63
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T0198de4727e8"
+    ]
+  },
+  {
+    "question": "查一下唐诗正文中“玉门”与“桃李”有没有在同一篇中出现的例子。",
+    "required_terms": [
+      "玉门",
+      "桃李"
+    ],
+    "term_document_counts": [
+      8,
+      86
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "哪首唐诗用到了「开箱」这两个字，还原样写出了「一壶酒」？",
+    "required_terms": [
+      "开箱",
+      "一壶酒"
+    ],
+    "term_document_counts": [
+      4,
+      5
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T01518b3998d3"
+    ]
+  },
+  {
+    "question": "能从唐诗里举个例子吗？诗里得有\"江潮\"，还得有\"烽火\"，两个都要是原词。",
+    "required_terms": [
+      "江潮",
+      "烽火"
+    ],
+    "term_document_counts": [
+      6,
+      16
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  }
+]

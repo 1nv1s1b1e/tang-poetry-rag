@@ -1,0 +1,230 @@
+[
+  {
+    "question": "我只记得诗里有“落照”和“红叶”这两个词，能帮我找找是哪首吗？",
+    "required_terms": [
+      "落照",
+      "红叶"
+    ],
+    "term_document_counts": [
+      21,
+      33
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T030d927ef4db"
+    ]
+  },
+  {
+    "question": "有没有哪首诗的正文里既有「疏钟」又有「野渡」？",
+    "required_terms": [
+      "疏钟",
+      "野渡"
+    ],
+    "term_document_counts": [
+      1,
+      5
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "想找一首把“罗衣”和“杨花”都写进诗句的唐诗。",
+    "required_terms": [
+      "罗衣",
+      "杨花"
+    ],
+    "term_document_counts": [
+      31,
+      21
+    ],
+    "joint_document_count": 2,
+    "gold_ids": [
+      "T0118b1b9d20a",
+      "T10474cdf5624"
+    ]
+  },
+  {
+    "question": "“松影”和“寒潭”在哪首诗的原文里一起出现过？",
+    "required_terms": [
+      "松影",
+      "寒潭"
+    ],
+    "term_document_counts": [
+      12,
+      2
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "哪首诗里写到了「竹林」，诗句中还出现了「蝴蝶」这个词？",
+    "required_terms": [
+      "竹林",
+      "蝴蝶"
+    ],
+    "term_document_counts": [
+      29,
+      9
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T1ec682a23562"
+    ]
+  },
+  {
+    "question": "帮我查查有没有一首唐诗，诗句里“渔火”和“归雁”两个词一个都不少。",
+    "required_terms": [
+      "渔火",
+      "归雁"
+    ],
+    "term_document_counts": [
+      2,
+      6
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "哪首唐诗里能同时读到“松声”和“竹影”？",
+    "required_terms": [
+      "松声",
+      "竹影"
+    ],
+    "term_document_counts": [
+      19,
+      12
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T2ad7bb362140"
+    ]
+  },
+  {
+    "question": "除了「玉阶」，我记得诗里还有「残灯」。有哪首诗的原文对得上吗？",
+    "required_terms": [
+      "玉阶",
+      "残灯"
+    ],
+    "term_document_counts": [
+      18,
+      19
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "诗里写了“片帆”，也写了“芦花”，这样的诗能找到吗？",
+    "required_terms": [
+      "片帆",
+      "芦花"
+    ],
+    "term_document_counts": [
+      9,
+      21
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T0a0eee7ebce8"
+    ]
+  },
+  {
+    "question": "找首诗给我吧，诗句里得有“青灯”，还得有“竹窗”。",
+    "required_terms": [
+      "青灯",
+      "竹窗"
+    ],
+    "term_document_counts": [
+      1,
+      9
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "「泉声」和「翠微」都见于哪些唐诗的正文？",
+    "required_terms": [
+      "泉声",
+      "翠微"
+    ],
+    "term_document_counts": [
+      35,
+      51
+    ],
+    "joint_document_count": 4,
+    "gold_ids": [
+      "T01f7ef6936a0",
+      "T1046e7f23336",
+      "T2d0fc99ead46",
+      "T33f141ea5117"
+    ]
+  },
+  {
+    "question": "有没有人把“胡马”和“孤雁”这两个词写进同一首诗里？",
+    "required_terms": [
+      "胡马",
+      "孤雁"
+    ],
+    "term_document_counts": [
+      14,
+      5
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "我在找一首含有“锦帐”的诗，诗里另一个能确定的词是“珠帘”。能帮我查一下吗？",
+    "required_terms": [
+      "锦帐",
+      "珠帘"
+    ],
+    "term_document_counts": [
+      13,
+      27
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T2a9d9a208b53"
+    ]
+  },
+  {
+    "question": "包含「石径」这个词的唐诗里，有哪几首诗的正文也有「山门」？",
+    "required_terms": [
+      "石径",
+      "山门"
+    ],
+    "term_document_counts": [
+      5,
+      8
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  },
+  {
+    "question": "能举个“蝉声”和“孤峰”同在一首唐诗原文里的例子吗？",
+    "required_terms": [
+      "蝉声",
+      "孤峰"
+    ],
+    "term_document_counts": [
+      23,
+      21
+    ],
+    "joint_document_count": 1,
+    "gold_ids": [
+      "T2d2034e0d2d6"
+    ]
+  },
+  {
+    "question": "想核实一下，“明烛”和“玉笛”可曾出现在同一首诗的诗句里？",
+    "required_terms": [
+      "明烛",
+      "玉笛"
+    ],
+    "term_document_counts": [
+      3,
+      11
+    ],
+    "joint_document_count": 0,
+    "gold_ids": []
+  }
+]

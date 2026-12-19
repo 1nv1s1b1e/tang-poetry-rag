@@ -1,5 +1,6 @@
 import hashlib,html,json,os,re,time,urllib.request
 from .core import ROOT,Assistant,Retriever,load_docs,norm,write_json,chat_completion
+from .evidence import checked_citations
 
 # A small transparent development benchmark, not an unseen academic test set.
 # Gold work identities are resolved against the pinned original and written to cases.json.
@@ -158,30 +159,147 @@ def long_context():
     if path.exists():render_report(json.loads(path.read_text(encoding='utf8')))
     return {'tests':results}
 
+def comparison_targets(question, docs, normalized=None):
+    """Resolve each explicit title independently, in the order requested."""
+    marked = list(dict.fromkeys(norm(name) for name in re.findall('《([^》]+)》', question)))
+    query = norm(question)
+    groups = {}
+    for doc in docs:
+        if normalized is None:
+            title, author = norm(doc['title']), norm(doc['author'])
+        else:
+            title, author = normalized[doc['id']][:2]
+        if marked:
+            if title not in marked:
+                continue
+        elif len(title) < 2 or author + title not in query:
+            continue
+        groups.setdefault(title, []).append(doc)
+    if marked and set(marked) != groups.keys():
+        return []
+    names = marked or sorted(groups, key=query.index)
+    resolved = []
+    for title in names:
+        choices = groups[title]
+        named = [doc for doc in choices if norm(doc['author']) + title in query]
+        if not marked and not named:
+            continue
+        if len(named or choices) != 1:
+            return []
+        resolved.append((named or choices)[0])
+    return resolved if 2 <= len(resolved) <= 4 else []
+
+
+def compare_passages(question, evidence, targets):
+    """Copy citations from the source even when generation misses part of the comparison."""
+    fields = {f'passage_{position}': {'type': 'integer', 'minimum': 0,
+                                     'maximum': len(work['paragraphs'])}
+              for position, work in enumerate(targets, 1)}
+    schema = {'type': 'object', 'properties': fields, 'required': list(fields),
+              'additionalProperties': False}
+    keys = [f'passage_{position}' for position in range(1, len(targets) + 1)]
+    mapping = '\n'.join(f"{key} 对应 [{work['id']}] 《{work['title']}》"
+                        for key, work in zip(keys, targets))
+    prompt = '原文证据：\n' + evidence + '\n问题：' + question + '\n' + mapping
+    system = '从证据中为每首指定的诗挑最贴合问题的一段，按括号中的段号填写，无法确定填 0。仅返回段号。'
+    usage = {}
+    reading_usage = {}
+    try:
+        response = chat_completion([{'role': 'system', 'content': system},
+                                    {'role': 'user', 'content': prompt}], 100, schema=schema)
+        usage = response.get('usage') or {}
+        choice = json.loads(response['choices'][0]['message']['content'])
+        numbers = [choice[key] for key in keys]
+        valid = set(choice) == set(fields) and all(
+            type(number) is int and 1 <= number <= len(work['paragraphs'])
+            for number, work in zip(numbers, targets))
+        if valid:
+            lines = '\n'.join(f"{work['author']}《{work['title']}》 {work['paragraphs'][number - 1]}"
+                              for number, work in zip(numbers, targets))
+            analysis = chat_completion([
+                {'role': 'system', 'content': '只根据提供的诗句，用简洁自然的简体中文比较这些诗的景物和感受。'
+                 '写一小段约八十字的解读。不要引用原句，不用任何引号，不加标题或网址，原文由系统另附。'
+                 '不要推断作者生平或写作背景。'},
+                {'role': 'user', 'content': '原诗选段：\n' + lines + '\n问题（程序会附原诗）：' + question},
+            ], 240)
+            reading_usage = analysis.get('usage') or {}
+            reading = analysis['choices'][0]['message']['content'].strip()
+            valid = (0 < len(reading) <= 200 and
+                     not re.search(r"""[\[\]“”‘’「」『』"']|https?://""", reading, re.I))
+    except (KeyError, TypeError, AttributeError, OSError, ValueError, IndexError):
+        valid = False
+    parts, references = [], []
+    for position, work in enumerate(targets):
+        reference = Assistant.reference(work)
+        if valid:
+            number = numbers[position]
+            reference['evidence_indices'] = [number]
+            text = work['paragraphs'][number - 1]
+        else:
+            text = '\n'.join(work['paragraphs'])
+        parts.append(f"《{work['title']}》——{work['author']} [{work['id']}]\n{text}")
+        references.append(reference)
+    parts.append('一种读法：' + reading if valid else '这次未能核对全部选段，先列出各首原文。')
+    return prompt, '\n\n'.join(parts), references, usage, reading_usage, valid
+
+
 def ask_long(question):
     """User-callable long evidence QA; measured context, fixed source references."""
     from tokenizers import Tokenizer
     from pathlib import Path
     r=Retriever();agent=Assistant(r)
-    policy=agent.ask(question,generate=False)
-    if policy['status'] in ('refused','clarify'):return policy
+    comparing = re.search('比较|对比|异同|相同点|不同点', norm(question))
+    targets = comparison_targets(question, r.docs, r.normalized) if comparing else []
+    if comparing and not targets and len(re.findall('《([^》]+)》', question)) >= 2:
+        return {'status': 'clarify', 'answer': '有诗名未收录或对应多首作品，请核对题名，补充作者并指定两到四首诗。',
+                'references': []}
+    policy = agent.ask(question, generate=False)
+    if policy['status'] == 'refused' or (policy['status'] == 'clarify' and not targets) or policy.get('mode') == 'literal-search':
+        return policy
     tokenizer_path=os.environ['TANGRAG_TOKENIZER']
     tokenizer=Tokenizer.from_file(str(Path(tokenizer_path)/'tokenizer.json'))
-    top=r.search(question,5,'hybrid');seen={d['id'] for d in top}
+    target_ids = {work['id'] for work in targets}
+    top = targets + [work for work in r.search(question, 5, 'hybrid') if work['id'] not in target_ids]
+    seen = {work['id'] for work in top}
     ordered=top+[d for d in r.docs if d['id'] not in seen]
     blocks=[];used=[];count=0
     for d in ordered:
-        block=f'[{d["id"]}] {d["text"]}\n'
-        blocks.append(block);used.append(d);count+=len(tokenizer.encode(block).ids)
-        if count>35400:break
-    system='你是唐诗原文助教。只依据证据回答，找不到就说不确定。原句逐字复制，解释标为一种读法。年代生平等无证据事实不要猜。引用真实作品ID如 [Txxxxxxxxxxxx]，不得生成网址。'
-    prompt='原文证据：\n'+'\n'.join(blocks)+'\n用户问题：'+question
-    start=time.perf_counter();response=chat_completion([{'role':'system','content':system},{'role':'user','content':prompt}],1000)
-    answer=response['choices'][0]['message']['content'];cited=set(re.findall(r'\[(T[0-9a-f]{12})\]',answer));valid={d['id'] for d in used}
-    quotes=re.findall(r'[“「]([^”」]{5,})[”」]',answer);cited_text=re.sub(r'\s','','\n'.join(d['text'] for d in used if d['id'] in cited))
-    bracketed=re.findall(r'\[([^\]\n]+)\]',answer)
-    verified=bool(cited) and cited<=valid and all(s in valid for s in bracketed) and not re.search(r'https?://',answer) and all(re.sub(r'\s','',s) in cited_text for s in quotes)
-    output={'question':question,'answer':answer if verified else policy['answer'],'mode':'long-context-generated' if verified else 'verified-extraction-fallback','generation_validation_passed':verified,'references':[agent.reference(r.by_id[x]) for x in sorted(cited)] if verified else policy['references'],'usage':response.get('usage'),'measured_input_over_32768':response.get('usage',{}).get('prompt_tokens',0)>32768,'evidence_works':len(used),'input_sha256':hashlib.sha256(prompt.encode()).hexdigest(),'seconds':round(time.perf_counter()-start,3),'limitation':'Citation and quote validation do not establish semantic correctness of free-form claims.'}
+        if d['id'] in target_ids:
+            numbered = '\n'.join(f'({index}){line}' for index, line in enumerate(d['paragraphs'], 1))
+            block = f"[{d['id']}] {d['author']}《{d['title']}》\n{numbered}\n"
+        else:
+            block = f'[{d["id"]}] {d["text"]}\n'
+        blocks.append(block)
+        used.append(d)
+        count += len(tokenizer.encode(block).ids)
+        if count > 35400:
+            break
+    start = time.perf_counter()
+    if targets:
+        if not target_ids <= {work['id'] for work in used}:
+            return {'status': 'clarify', 'answer': '所选原诗超过输入长度，请减少比较的作品。', 'references': []}
+        prompt, answer, references, usage, reading_usage, verified = compare_passages(question, '\n'.join(blocks), targets)
+    else:
+        system = '你是唐诗原文助教。只依据证据回答，找不到就说不确定。原句逐字复制，解释标为一种读法。年代生平等无证据事实不要猜。引用真实作品ID如 [Txxxxxxxxxxxx]，不得生成网址。'
+        prompt = '原文证据：\n' + '\n'.join(blocks) + '\n用户问题：' + question
+        response = chat_completion([{'role': 'system', 'content': system},
+                                    {'role': 'user', 'content': prompt}], 1000)
+        answer = response['choices'][0]['message']['content']
+        cited = checked_citations(answer, used)
+        verified = bool(cited)
+        usage = response.get('usage') or {}
+        references = [agent.reference(r.by_id[wid]) for wid in sorted(cited)] if verified else policy['references']
+        if not verified:
+            answer = policy['answer']
+    output = {'question': question, 'answer': answer,
+              'mode': 'long-context-generated' if verified else 'verified-extraction-fallback',
+              'generation_validation_passed': verified, 'references': references, 'usage': usage,
+              'measured_input_over_32768': usage.get('prompt_tokens', 0) > 32768,
+              'evidence_works': len(used), 'input_sha256': hashlib.sha256(prompt.encode()).hexdigest(),
+              'seconds': round(time.perf_counter() - start, 3),
+              'limitation': 'Citation and quote validation do not establish semantic correctness of free-form claims.'}
+    if targets:
+        output['reading_usage'] = reading_usage
     write_json(ROOT/'evaluation/last_long_answer.json',output)
     return output
 
