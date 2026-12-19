@@ -5,13 +5,15 @@
 .excerpt{display:block;font-size:14px;color:#496056}
 header a{white-space:nowrap}
 .assistant{overflow-wrap:anywhere}
-</style></head><body><div class="wrap"><header><div><div class="brand">诗有出处 · 言有所据</div><h1>唐诗原文助教</h1><p class="intro">输入诗句或描述记得的画面，查找原诗和出处。</p></div><a href="/comparison" target="_blank" rel="noopener">24 道新题对比 ↗</a></header><main><section><div id="messages" class="messages"><p class="intro">查到诗后可以接着问作者或上下句。</p></div><form id="form"><label for="question" class="label">你的问题</label><textarea id="question" placeholder="例如：柳宗元《江雪》有哪些意象？" required maxlength="3000"></textarea><div class="actions"><button id="send">发送</button><button type="button" class="secondary" id="reset">新对话</button><span id="busy" class="status" role="status"></span></div></form></section><aside>
+</style></head><body><div class="wrap"><header><div><div class="brand">诗有出处 · 言有所据</div><h1>唐诗原文助教</h1><p class="intro">输入诗句或描述记得的画面，查找原诗和出处。</p></div><a href="/comparison" target="_blank" rel="noopener">第三、四版检索对比 ↗</a></header><main><section><div id="messages" class="messages"><p class="intro">查到诗后可以接着问作者或上下句。</p></div><form id="form"><label for="question" class="label">你的问题</label><textarea id="question" placeholder="例如：柳宗元《江雪》有哪些意象？" required maxlength="3000"></textarea><div class="actions"><button id="send">发送</button><button type="button" class="secondary" id="reset">新对话</button><span id="busy" class="status" role="status"></span></div></form></section><aside>
 <h2>从这里开始</h2>
+<button class="sample">雨过天晴，湖边山杏开得像零星的红点，新绿的水草在湖面上却连成一片。谁写过这样的春景？</button>
 <button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
 <button class="sample">柳宗元《江雪》的原文</button><button class="sample">登鹳雀楼是谁写的？</button><button class="sample">野火烧不尽出自哪首诗？</button>
 <h2><label for="strategy">检索方式</label></h2>
 <select id="strategy">
-  <option value="hybrid">自适应混合 · 第三版</option>
+  <option value="rerank" disabled>原诗重排 · 第四版</option>
+  <option value="hybrid" selected>自适应混合 · 第三版</option>
   <option value="hybrid_v2">等权混合 · 第二版</option>
   <option value="vector">向量检索</option>
   <option value="bm25">BM25 检索</option>
@@ -24,6 +26,12 @@ const send = document.querySelector('#send');
 const reset = document.querySelector('#reset');
 const busy = document.querySelector('#busy');
 const strategy = document.querySelector('#strategy');
+fetch('/health').then(response => response.json()).then(health => {
+    if (health.reranker_available) {
+        strategy.querySelector('[value="rerank"]').disabled = false;
+        if (!sid && !send.disabled && strategy.value === 'hybrid') strategy.value = 'rerank';
+    }
+}).catch(() => {});
 
 function node(tag, text, className) {
     const element = document.createElement(tag);

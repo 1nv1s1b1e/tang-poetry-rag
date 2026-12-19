@@ -7,7 +7,10 @@ import re
 import urllib.request
 import numpy as np
 
+from .rerank import Reranker, candidate_indices
+
 ROOT = pathlib.Path(os.environ.get('TANGRAG_ROOT', pathlib.Path(__file__).resolve().parents[1]))
+STRATEGIES = ('hybrid', 'rerank', 'hybrid_v2', 'vector', 'bm25')
 COMMIT = 'b8594f81a89752241442f2ce267d6f66f96704ee'
 PINNED = f'https://github.com/chinese-poetry/chinese-poetry/blob/{COMMIT}/'
 try:
@@ -150,6 +153,8 @@ class Retriever:
             raise RuntimeError('Corpus/index mismatch; run bash build.sh before serving')
         self.normalized={d['id']:(norm(d['title']),norm(d['author']),[norm(p) for paragraph in d['paragraphs'] for p in re.split(r'[，。！？；,.!?;]',paragraph) if norm(p)]) for d in self.docs}
         self.encoder=None
+        self.reranker = None
+
     def _match_boosts(self, question):
         query = norm(question)
         boosts = np.zeros(len(self.docs), dtype=np.float64)
@@ -166,13 +171,24 @@ class Retriever:
                 anchored = True
         return boosts, anchored
 
+    def _rerank(self, query, order, dense, lexical):
+        if self.reranker is None:
+            self.reranker = Reranker(ROOT)
+        pool = candidate_indices(order, dense, lexical)
+        texts = [_convert(self.docs[index]['text']) for index in pool]
+        values = self.reranker.score(_convert(query), texts)
+        logits = dict(zip(pool, map(float, values)))
+        ranked = sorted(pool, key=logits.get, reverse=True)
+        ranked.extend(index for index in order if index not in logits)
+        return ranked, logits
+
     def search(self,q,k=5,strategy='hybrid'):
         from scipy import sparse
         terms=collections.Counter(grams(q));cols=[self.vocab[g] for g in terms if g in self.vocab]
         query=sparse.csc_matrix((np.ones(len(cols),dtype=np.float32),(cols,np.zeros(len(cols),dtype=int))),shape=(len(self.vocab),1))
         lexical=(self.matrix@query).toarray().ravel()
         if strategy=='bm25': scores=lexical
-        elif strategy in ('vector','hybrid','hybrid_v2'):
+        elif strategy in ('vector','hybrid','hybrid_v2','rerank'):
             if self.encoder is None:self.encoder=Encoder()
             dense=np.asarray(self.vectors@self.encoder.encode([_convert(q)],query=True)[0])
             if strategy=='vector':scores=dense
@@ -180,11 +196,23 @@ class Retriever:
                 boosts, anchored = self._match_boosts(q)
                 scores = hybrid_scores(
                     lexical, dense, boosts,
-                    allow_semantic=strategy == 'hybrid' and not anchored,
+                    allow_semantic=strategy != 'hybrid_v2' and not anchored,
                 )
-        else:raise ValueError('strategy must be vector, bm25, hybrid_v2, or hybrid')
-        ids=np.argsort(-scores)[:k]
-        return [dict(self.docs[i],score=round(float(scores[i]),6),lexical_score=round(float(lexical[i]),4),dense_similarity=round(float(dense[i]),4) if strategy!='bm25' else None) for i in ids]
+        else:
+            raise ValueError(f'Unknown retrieval strategy: {strategy}')
+        order = np.argsort(-scores)
+        logits = {}
+        if strategy == 'rerank' and not anchored:
+            order, logits = self._rerank(q, order, dense, lexical)
+        hits = []
+        for index in order[:k]:
+            hit = dict(self.docs[index], score=round(float(scores[index]), 6),
+                       lexical_score=round(float(lexical[index]), 4),
+                       dense_similarity=round(float(dense[index]), 4) if strategy != 'bm25' else None)
+            if index in logits:
+                hit['rerank_score'] = round(logits[index], 6)
+            hits.append(hit)
+        return hits
 
 def chat_completion(messages,max_tokens=700):
     base=os.environ.get('TANGRAG_API_BASE','http://127.0.0.1:8000/v1')

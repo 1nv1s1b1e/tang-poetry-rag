@@ -1,11 +1,11 @@
 import argparse,json
-from .core import ROOT,ingest,build_index,Assistant
+from .core import STRATEGIES, ingest, build_index, Assistant
 def main():
     p=argparse.ArgumentParser(description='唐诗原文 RAG course project')
     p.add_argument('command',choices=['ingest','index','ask','ask-long','evaluate','serve','long-context','prepare-sft'])
     p.add_argument('--limit',type=int,default=12000)
     p.add_argument('--question',default='请给出柳宗元《江雪》的原文')
-    p.add_argument('--strategy', choices=('hybrid', 'hybrid_v2', 'vector', 'bm25'), default='hybrid',
+    p.add_argument('--strategy', choices=STRATEGIES, default='hybrid',
                    help='Retrieval method for ask')
     p.add_argument('--port',type=int,default=7860)
     p.add_argument('--no-generation',action='store_true')

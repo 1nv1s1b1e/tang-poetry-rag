@@ -5,24 +5,32 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from statistics import median
 from tempfile import NamedTemporaryFile
+from time import perf_counter
 
 from tangrag.core import ROOT, Assistant, Retriever
 from tangrag.evaluation import benchmark_cases
+from tangrag.rerank import REVISION
 
 SCENE_SHA256 = '5320ed70b033407e11e2a2a22d19a6e549f4a892cc7b7ae06413020bd5142e44'
+HOLDOUT_SHA256 = '89c7d76c966ef13c4f5709d4b00a1fdde0252f2d461e4e6f4a1692f54fedb007'
 STRATEGIES = ('vector', 'bm25', 'hybrid_v2', 'hybrid')
 VALIDATION_FALLBACK = 'generation failed citation/quote validation; extractive answer returned'
 DEFAULT_OUTPUT = ROOT / 'runtime/compare-retrieval.json'
 
 
-def scene_cases(by_id, dev):
-    raw = (ROOT / 'evaluation/scene-queries.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != SCENE_SHA256:
-        raise ValueError('scene-queries.json checksum mismatch')
+def scene_cases(by_id, dev, *, holdout=False):
+    name, count, checksum = (
+        ('scene-holdout.json', 36, HOLDOUT_SHA256) if holdout
+        else ('scene-queries.json', 24, SCENE_SHA256)
+    )
+    raw = (ROOT / 'evaluation' / name).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != checksum:
+        raise ValueError(f'{name} checksum mismatch')
     cases = json.loads(raw)
-    if not isinstance(cases, list) or len(cases) != 24:
-        raise ValueError('Expected 24 scene queries')
+    if not isinstance(cases, list) or len(cases) != count:
+        raise ValueError(f'Expected {count} questions in {name}')
     used = {wid for case in dev for wid in case['gold_ids']}
     for i, case in enumerate(cases, 1):
         ids = case['gold_ids']
@@ -36,6 +44,17 @@ def scene_cases(by_id, dev):
             if not case['evidence'].strip() or case['evidence'] not in '\n'.join(doc['paragraphs']):
                 raise ValueError(f'Scene {i}: evidence absent from source')
     return cases
+
+
+def datasets_for(retriever, split, include_holdout):
+    dev = benchmark_cases(retriever.docs)
+    datasets = {'dev': dev}
+    if split != 'dev':
+        scene = scene_cases(retriever.by_id, dev)
+        datasets['scene'] = scene
+        if include_holdout:
+            datasets['holdout'] = scene_cases(retriever.by_id, dev + scene, holdout=True)
+    return datasets if split == 'all' else {split: datasets[split]}
 
 
 def score_answer(output, gold):
@@ -54,6 +73,8 @@ def summarize(records):
     ranks = [r['gold_rank'] for r in records if r['gold_rank'] and r['gold_rank'] <= 5]
     metrics = dict(top1_hits=ranks.count(1), recall_at_5_hits=len(ranks),
                    mrr_at_5=sum(1 / rank for rank in ranks) / len(records))
+    if 'retrieval_ms' in records[0]:
+        metrics['median_ms'] = round(median(row['retrieval_ms'] for row in records), 2)
     if 'response' in records[0]:
         answers = [r['response'] for r in records]
         metrics.update(answered_with_gold=sum(a['answered_with_gold'] for a in answers),
@@ -63,21 +84,28 @@ def summarize(records):
     return metrics
 
 
-def compare(cases, retriever, agent=None):
+def compare(cases, retriever, agent=None, *, strategies=STRATEGIES, timed=False):
     rows = []
     for case in cases:
         question, gold = case['question'], set(case['gold_ids'])
-        strategies = {}
-        for strategy in STRATEGIES:
-            ids = [doc['id'] for doc in retriever.search(question, 10, strategy)]
+        results = {}
+        for strategy in strategies:
+            start = perf_counter()
+            hits = retriever.search(question, 10, strategy)
+            elapsed_ms = (perf_counter() - start) * 1000
+            ids = [doc['id'] for doc in hits]
             rank = next((i for i, wid in enumerate(ids, 1) if wid in gold), None)
             record = dict(retrieved_ids=ids, gold_rank=rank)
-            if agent is not None and strategy in ('hybrid_v2', 'hybrid'):
+            if timed:
+                record['retrieval_ms'] = round(elapsed_ms, 2)
+            if strategy == 'rerank':
+                record['logits'] = [hit.get('rerank_score') for hit in hits]
+            if agent is not None and strategy in ('hybrid_v2', 'hybrid', 'rerank'):
                 output = agent.ask(question, generate=True, strategy=strategy)
                 record['response'] = score_answer(output, gold)
-            strategies[strategy] = record
-        rows.append(dict(question=question, gold_ids=case['gold_ids'], strategies=strategies))
-    summary = {s: summarize([row['strategies'][s] for row in rows]) for s in STRATEGIES}
+            results[strategy] = record
+        rows.append(dict(question=question, gold_ids=case['gold_ids'], strategies=results))
+    summary = {method: summarize([row['strategies'][method] for row in rows]) for method in strategies}
     return dict(n=len(rows), summary=summary, rows=rows)
 
 
@@ -94,28 +122,32 @@ def save(path, result):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--split', choices=('dev', 'scene', 'all'), default='all')
-    parser.add_argument('--answers', action='store_true', help='Run Agent for hybrid_v2 and hybrid')
+    parser.add_argument('--split', choices=('dev', 'scene', 'holdout', 'all'), default='all')
+    parser.add_argument('--rerank', action='store_true', help='Compare v0.3 hybrid with rerank and include holdout')
+    parser.add_argument('--answers', action='store_true', help='Also run each hybrid or reranked answer')
     parser.add_argument('--output', type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args()
     if args.output.exists() and args.output.resolve() != DEFAULT_OUTPUT.resolve():
         parser.error('Choose a new output path to preserve archived results')
     retriever = Retriever()
-    dev = benchmark_cases(retriever.docs)
-    datasets = {}
+    datasets = datasets_for(retriever, args.split, args.rerank or args.split == 'holdout')
     result = dict(embedding='BAAI/bge-small-zh-v1.5', splits={})
-    if args.split != 'scene':
-        datasets['dev'] = dev
-    if args.split != 'dev':
-        datasets['scene'] = scene_cases(retriever.by_id, dev)
+    if 'scene' in datasets:
         result['scene_sha256'] = SCENE_SHA256
+    if 'holdout' in datasets:
+        result['holdout_sha256'] = HOLDOUT_SHA256
+    strategies = STRATEGIES
+    if args.rerank:
+        strategies = ('vector', 'bm25', 'hybrid', 'rerank')
+        result['reranker'] = dict(repo='Xenova/bge-reranker-base', revision=REVISION)
+        retriever.search('描写远处湖面倒影的诗', 5, 'rerank')
     agent = Assistant(retriever) if args.answers else None
     if args.answers:
         model = os.getenv('TANGRAG_MODEL', 'qwen3:4b-instruct-2507-q4_K_M')
         result['model'] = model.replace('\\', '/').split('/')[-1]
         print('model', result['model'], flush=True)
     for name, cases in datasets.items():
-        split = compare(cases, retriever, agent)
+        split = compare(cases, retriever, agent, strategies=strategies, timed=args.rerank)
         result['splits'][name] = split
         print(name, len(cases), json.dumps(split['summary']), flush=True)
     save(args.output, result)

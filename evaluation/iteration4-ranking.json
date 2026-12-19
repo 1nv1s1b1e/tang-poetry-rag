@@ -1,0 +1,6152 @@
+{
+  "embedding": "BAAI/bge-small-zh-v1.5",
+  "splits": {
+    "dev": {
+      "n": 12,
+      "summary": {
+        "vector": {
+          "top1_hits": 8,
+          "recall_at_5_hits": 11,
+          "mrr_at_5": 0.7569444444444445,
+          "median_ms": 13.5
+        },
+        "bm25": {
+          "top1_hits": 9,
+          "recall_at_5_hits": 10,
+          "mrr_at_5": 0.7916666666666666,
+          "median_ms": 7.92
+        },
+        "hybrid": {
+          "top1_hits": 11,
+          "recall_at_5_hits": 12,
+          "mrr_at_5": 0.9583333333333334,
+          "median_ms": 27.87
+        },
+        "rerank": {
+          "top1_hits": 12,
+          "recall_at_5_hits": 12,
+          "mrr_at_5": 1.0,
+          "median_ms": 28.06
+        }
+      },
+      "rows": [
+        {
+          "question": "柳宗元《江雪》的作者和首句是什么？",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T33d0d8e460d6",
+                "T110850a1016f",
+                "T13c984e28000",
+                "T24e85d1e238f",
+                "T02292b0731f7",
+                "T2749eb6435ec",
+                "T2040d15b3bc3",
+                "T14b27cb79c0e",
+                "T2edae2764cad"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 21.77
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T2b92122b488d",
+                "T011582264291",
+                "T1b0cc722ce53",
+                "T10429ab9d32c",
+                "T20a2d9645322",
+                "T346191b26493",
+                "T2c5d11c36924",
+                "T02b9548a1043",
+                "T0122343f98c4"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.08
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T33d0d8e460d6",
+                "T19ed1391a65c",
+                "T1b0cc722ce53",
+                "T071fbaaf3462",
+                "T16ba3a72baee",
+                "T1408f930c13a",
+                "T2c260589edd1",
+                "T2123ce44b654",
+                "T280cd6818a99"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.58
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T33d0d8e460d6",
+                "T19ed1391a65c",
+                "T1b0cc722ce53",
+                "T071fbaaf3462",
+                "T16ba3a72baee",
+                "T1408f930c13a",
+                "T2c260589edd1",
+                "T2123ce44b654",
+                "T280cd6818a99"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.98,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "王之涣登鹳雀楼原文",
+          "gold_ids": [
+            "Tb23c598ea5df"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T9881038ed74e",
+                "T21c91ecdfe8b",
+                "T18fb7b8c386e",
+                "T038feff6d59d",
+                "T20867cac3ef9",
+                "T547ac5b7df84",
+                "T2dda609592cd",
+                "T1fd664ccac27",
+                "T202aea9078f4"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 12.87
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T038feff6d59d",
+                "T547ac5b7df84",
+                "T9881038ed74e",
+                "T1bb10568868a",
+                "T32140de6b721",
+                "T215882ffb836",
+                "T17003c782833",
+                "T2f43011fbccb",
+                "T0e9d159fed57"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.48
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T9881038ed74e",
+                "T038feff6d59d",
+                "T547ac5b7df84",
+                "T1bb10568868a",
+                "T32140de6b721",
+                "T2f43011fbccb",
+                "T1c719a41b25b",
+                "T1e3df1928516",
+                "T21c91ecdfe8b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.35
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T9881038ed74e",
+                "T038feff6d59d",
+                "T547ac5b7df84",
+                "T1bb10568868a",
+                "T32140de6b721",
+                "T2f43011fbccb",
+                "T1c719a41b25b",
+                "T1e3df1928516",
+                "T21c91ecdfe8b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.46,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "請給出杜甫《春望》的原文",
+          "gold_ids": [
+            "T1fcef83c2680"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0c53608d364e",
+                "T0905714905a0",
+                "T1c08a40a6308",
+                "T1fcef83c2680",
+                "T162c6e33abbe",
+                "T289858a108fc",
+                "T1765bdfa5734",
+                "T0334370cf24a",
+                "T0dc2b012eb24",
+                "T17dde56546a7"
+              ],
+              "gold_rank": 4,
+              "retrieval_ms": 12.88
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1fcef83c2680",
+                "T212b5459ba28",
+                "T20b255184500",
+                "T29f47576bb26",
+                "T2dcbc8cb1cfc",
+                "T1aa08ee0eab5",
+                "T14f5cb645860",
+                "Teec4f95754fd",
+                "T17e46b860c42",
+                "T288772289fc9"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.58
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1fcef83c2680",
+                "T29f47576bb26",
+                "Teec4f95754fd",
+                "T4e311d041abd",
+                "T212b5459ba28",
+                "T20b255184500",
+                "T0905714905a0",
+                "T2dcbc8cb1cfc",
+                "T0c53608d364e",
+                "T0dc2b012eb24"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.53
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T1fcef83c2680",
+                "T29f47576bb26",
+                "Teec4f95754fd",
+                "T4e311d041abd",
+                "T212b5459ba28",
+                "T20b255184500",
+                "T0905714905a0",
+                "T2dcbc8cb1cfc",
+                "T0c53608d364e",
+                "T0dc2b012eb24"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.9,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "野火烧不尽，春风吹又生是哪首诗？",
+          "gold_ids": [
+            "T7e23b02e88b5"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2f2d65085014",
+                "T212b5459ba28",
+                "T7e23b02e88b5",
+                "T02b25a8d9b86",
+                "T26d0f152767e",
+                "T0fad54158e65",
+                "T29c3efcb219e",
+                "T1e1889172f06",
+                "T0d6bbd64899d",
+                "T04be4b32c9b9"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 13.5
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T12e95f3b95ee",
+                "T1aca566bb85f",
+                "T17cd2fd05e8c",
+                "T24b2f285a893",
+                "T351030a3f46d",
+                "T12328816ae2a",
+                "T22b0947687cd",
+                "T02b25a8d9b86"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.26
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T02b25a8d9b86",
+                "T1aca566bb85f",
+                "T1d053dee5e08",
+                "T12328816ae2a",
+                "T28fa9662fea6",
+                "T26c903a3fa97",
+                "T1c8346db18f9",
+                "T09d5936c5064"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.81
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T02b25a8d9b86",
+                "T1aca566bb85f",
+                "T1d053dee5e08",
+                "T12328816ae2a",
+                "T28fa9662fea6",
+                "T26c903a3fa97",
+                "T1c8346db18f9",
+                "T09d5936c5064"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.38,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "千山鸟飞绝万径人踪灭 出自哪里",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T04b75f7bb902",
+                "T0bcdd98b4de7",
+                "T038feff6d59d",
+                "T1e07f8629b8e",
+                "T05bd84f56152",
+                "T1f91763b9a4c",
+                "T01cb2f8d1a45",
+                "T0185c1b992e7",
+                "T0985e6d9d386"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 13.51
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T19c9a501cf7f",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T147dbc67d133",
+                "T14cb917d0a59",
+                "T1be9ac60b96d",
+                "T19753db0e423",
+                "T0186337cce13",
+                "T251e58bd34a6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.96
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T19c9a501cf7f",
+                "T1e07f8629b8e",
+                "T0bcdd98b4de7",
+                "T0985e6d9d386",
+                "T04b75f7bb902",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T038feff6d59d",
+                "T147dbc67d133"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.73
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T19c9a501cf7f",
+                "T1e07f8629b8e",
+                "T0bcdd98b4de7",
+                "T0985e6d9d386",
+                "T04b75f7bb902",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T038feff6d59d",
+                "T147dbc67d133"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.99,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T037bcc1f258e",
+                "T23563eb93f13",
+                "T25c16eab3927",
+                "T0b0174a1a571",
+                "T32cb9345548a",
+                "T9881038ed74e",
+                "T1ba0cfd4a31e",
+                "T1f42a6f41e99",
+                "T268d1b438d77"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 13.62
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T1c04f5699a6b",
+                "T252b01cd20df",
+                "T0d872f238f0d",
+                "T03ba95dd5455",
+                "T1db632d5b37a",
+                "T264e03527d80",
+                "T23f33f64c7bf",
+                "T7126eb17820e",
+                "T30a6d0cea7a0"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.9
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T30a6d0cea7a0",
+                "T268d1b438d77",
+                "T24cbc33e74eb",
+                "T25c0d96523c5",
+                "T292a2df15218",
+                "T15805d1d77fe",
+                "T1f33c0f6571b",
+                "T00fb6e5e50db",
+                "T2af57b321529"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.03
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T30a6d0cea7a0",
+                "T268d1b438d77",
+                "T24cbc33e74eb",
+                "T25c0d96523c5",
+                "T292a2df15218",
+                "T15805d1d77fe",
+                "T1f33c0f6571b",
+                "T00fb6e5e50db",
+                "T2af57b321529"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.3,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "月落乌啼霜满天，江枫渔火对愁眠的原文来源",
+          "gold_ids": [
+            "Tca415f4501c9"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T09bae9888943",
+                "T0b2900f66f00",
+                "T06ea678cab99",
+                "T18721e5c6504",
+                "T12b9bd32a943",
+                "T028f325d68db",
+                "T1a65008859f8",
+                "T1307164ee1cc",
+                "T0bdebc46dbc6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 13.76
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T2f743173e2d6",
+                "T1871eeedc8c5",
+                "T2024544dbf52",
+                "T13fd2cdde097",
+                "T12b9bd32a943",
+                "T0bdebc46dbc6",
+                "T092a27086103",
+                "T125d8fb479f1",
+                "T146ec15f7e45"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.86
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T12b9bd32a943",
+                "T0bdebc46dbc6",
+                "T1a65008859f8",
+                "T09bae9888943",
+                "T351ef03210e2",
+                "T2904bbd42091",
+                "T146ec15f7e45",
+                "T0f85ac1ab0e7",
+                "T2b621e9f4adc"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.92
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T12b9bd32a943",
+                "T0bdebc46dbc6",
+                "T1a65008859f8",
+                "T09bae9888943",
+                "T351ef03210e2",
+                "T2904bbd42091",
+                "T146ec15f7e45",
+                "T0f85ac1ab0e7",
+                "T2b621e9f4adc"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.14,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T1d1835c90679",
+                "T1b47d50106d2",
+                "T20b73e142803",
+                "T0e33068c5a14",
+                "T2da8fd4d4fc8",
+                "T207383f09b43",
+                "T2d328813c7e4",
+                "T2b4b4f66fbc9",
+                "T3397b533f8f1"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 13.93
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2a738c1bdaed",
+                "T1ac9aaf279f2",
+                "T02b8b4c1685d",
+                "T2b6451f84e22",
+                "T2aa396a3ee61",
+                "T1d1835c90679",
+                "T1365e5480a93",
+                "T07fb64d5d27c",
+                "T0008dd8ce925",
+                "T3024ee7e7a56"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.11
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T1d1835c90679",
+                "T1b47d50106d2",
+                "T20b73e142803",
+                "T0e33068c5a14",
+                "T2da8fd4d4fc8",
+                "T207383f09b43",
+                "T2a738c1bdaed",
+                "T2d328813c7e4",
+                "T2b4b4f66fbc9"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.18
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T2346ace70061",
+                "T23f33f64c7bf",
+                "T1365e5480a93",
+                "T2aa396a3ee61",
+                "T1d1835c90679",
+                "T23563eb93f13",
+                "T3397b533f8f1",
+                "T07ae840f5904",
+                "T1b47d50106d2"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 307.68,
+              "logits": [
+                2.603094,
+                0.319182,
+                0.31026,
+                0.01173,
+                -0.218443,
+                -0.256597,
+                -0.543562,
+                -1.122169,
+                -1.203642,
+                -1.262609
+              ]
+            }
+          }
+        },
+        {
+          "question": "以小草被火烧后又重新生长表达生命力的诗",
+          "gold_ids": [
+            "T7e23b02e88b5"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0a2889b93394",
+                "T11cd65e64cfa",
+                "T16f3e8186b4a",
+                "T0f1598860f8a",
+                "T28477e893f68",
+                "T7e23b02e88b5",
+                "T0684531a22fd",
+                "T0d68b9ecc22f",
+                "T036e8bae22a3",
+                "T09b67f45cd0f"
+              ],
+              "gold_rank": 6,
+              "retrieval_ms": 14.16
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1d4fa32cf0a5",
+                "T252258444c01",
+                "T0cdb662c6c1c",
+                "T072f4ab3aa52",
+                "T2f2d65085014",
+                "T064bbfa9d670",
+                "T1aca566bb85f",
+                "T2eadd00535f5",
+                "T7e23b02e88b5",
+                "T09d5936c5064"
+              ],
+              "gold_rank": 9,
+              "retrieval_ms": 7.93
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T16f3e8186b4a",
+                "T0cdb662c6c1c",
+                "T2f2d65085014",
+                "T1aca566bb85f",
+                "T28fa9662fea6",
+                "T1cc306d9fcc0",
+                "T052dab5f430d",
+                "T312603a0c13d",
+                "T01e04fa9d37e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.92
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T28fa9662fea6",
+                "T03454105c26f",
+                "T015b28824086",
+                "T2eadd00535f5",
+                "T326736918713",
+                "T0f1598860f8a",
+                "T11cd65e64cfa",
+                "T07f5eec2044d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 462.76,
+              "logits": [
+                0.79676,
+                -0.036694,
+                -0.203211,
+                -0.438582,
+                -0.623853,
+                -0.665957,
+                -0.701273,
+                -0.857631,
+                -0.902079,
+                -0.902689
+              ]
+            }
+          }
+        },
+        {
+          "question": "站得更高就能看得更远的王之涣诗作",
+          "gold_ids": [
+            "Tb23c598ea5df"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T1dab6af694ad",
+                "T1ee9fcee1978",
+                "T248c67cf36bc",
+                "T0ef789117cf4",
+                "T30d66f40eb8d",
+                "T22d394d029ae",
+                "T21c91ecdfe8b",
+                "T30224d9aa154"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 13.28
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T215882ffb836",
+                "T0ef789117cf4",
+                "T1b6bb4461f03",
+                "T1e4c6915a04d",
+                "T27ae5bc9a21a",
+                "T349511946ae9",
+                "T05106c8363ca",
+                "T166f8a715a0c"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.12
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T1dab6af694ad",
+                "T1ee9fcee1978",
+                "T0ef789117cf4",
+                "T248c67cf36bc",
+                "T30d66f40eb8d",
+                "T22d394d029ae",
+                "T21c91ecdfe8b",
+                "T30224d9aa154"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 28.17
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T215882ffb836",
+                "T1bb10568868a",
+                "T166f8a715a0c",
+                "T34472892083e",
+                "T0ef789117cf4",
+                "Tfae26f0fe070",
+                "T27ae5bc9a21a",
+                "T0f2e9d0926c8",
+                "T21322ce06683"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 298.84,
+              "logits": [
+                2.018532,
+                1.012043,
+                0.523737,
+                0.212166,
+                -0.063221,
+                -0.564927,
+                -0.590377,
+                -1.069759,
+                -1.753904,
+                -2.07874
+              ]
+            }
+          }
+        },
+        {
+          "question": "红豆生南国的原文是什么？",
+          "gold_ids": [
+            "T597ac9a06eec"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T0699453f0e91",
+                "T2d3fa6d57b32",
+                "T08c3aa9e4030",
+                "T326fcc00d46e",
+                "T1203be166345",
+                "T2877a33d323f",
+                "T2e882fbc61d0",
+                "T1f8c0436c71e",
+                "T3028e6e72f33"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 13.15
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T320354be7116",
+                "T2fb27f49fafa",
+                "T1adae6601b15",
+                "T214d10155de0",
+                "T02795343d091",
+                "T009ca1bf4edd",
+                "T07fb64d5d27c",
+                "T09286ac6deb9",
+                "T0b255d8b1105"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.77
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T320354be7116",
+                "T079bc2b8514f",
+                "T09286ac6deb9",
+                "T2682b54e54ec",
+                "T159e2e03dc5d",
+                "T0699453f0e91",
+                "T2fb27f49fafa",
+                "T2d3fa6d57b32",
+                "T08c3aa9e4030"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.43
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T320354be7116",
+                "T079bc2b8514f",
+                "T09286ac6deb9",
+                "T2682b54e54ec",
+                "T159e2e03dc5d",
+                "T0699453f0e91",
+                "T2fb27f49fafa",
+                "T2d3fa6d57b32",
+                "T08c3aa9e4030"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.74,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        },
+        {
+          "question": "杜甫登高首句",
+          "gold_ids": [
+            "Tc05e06d4b19c"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T1c5f270a5e8b",
+                "T0ce68a6a7cae",
+                "T1236a3072d43",
+                "T2cdf8125045d",
+                "T13261bfe770e",
+                "T186aff8a29b6",
+                "T1146adf9ca23",
+                "T2b0c1fc3729f"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 12.59
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T2cdf8125045d",
+                "T2d324514c5da",
+                "T0bf0aecc3742",
+                "T0b2d8ce591e5",
+                "T267628677ff3",
+                "Tfae26f0fe070",
+                "T0c38dc17d6b6",
+                "T1f861e6462f9"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.53
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T2cdf8125045d",
+                "T2de34f971f7f",
+                "T0ce68a6a7cae",
+                "T1acebcb9c363",
+                "T1c5f270a5e8b",
+                "T1cc935e47786",
+                "T1e6a679ee3fc",
+                "T1146adf9ca23"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 26.46
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T2cdf8125045d",
+                "T2de34f971f7f",
+                "T0ce68a6a7cae",
+                "T1acebcb9c363",
+                "T1c5f270a5e8b",
+                "T1cc935e47786",
+                "T1e6a679ee3fc",
+                "T1146adf9ca23"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 26.67,
+              "logits": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "scene": {
+      "n": 24,
+      "summary": {
+        "vector": {
+          "top1_hits": 11,
+          "recall_at_5_hits": 16,
+          "mrr_at_5": 0.5375,
+          "median_ms": 15.59
+        },
+        "bm25": {
+          "top1_hits": 3,
+          "recall_at_5_hits": 11,
+          "mrr_at_5": 0.2604166666666667,
+          "median_ms": 8.57
+        },
+        "hybrid": {
+          "top1_hits": 15,
+          "recall_at_5_hits": 19,
+          "mrr_at_5": 0.6833333333333332,
+          "median_ms": 30.41
+        },
+        "rerank": {
+          "top1_hits": 19,
+          "recall_at_5_hits": 22,
+          "mrr_at_5": 0.8347222222222221,
+          "median_ms": 441.46
+        }
+      },
+      "rows": [
+        {
+          "question": "独自在竹林里弹琴，弹完又放声长啸，只有月亮来陪他。这首小诗叫什么？",
+          "gold_ids": [
+            "T01426a6f55ce"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T0d68b7ffd837",
+                "T17d57f5ba17b",
+                "T2d7c69e26ce5",
+                "T19e0cdb74aa4",
+                "T2058da8c0752",
+                "T143786206383",
+                "T136114fd9e21",
+                "T02dfb7139599",
+                "T02030f82433d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.76
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T11cb2a8c8f3c",
+                "T19b1e672df0b",
+                "T2890f9d207e5",
+                "Tdfdf87e4e2e9",
+                "T0008dd8ce925",
+                "T1365e5480a93",
+                "T1a8d8ef56236",
+                "T0aef09fc358a",
+                "T1e944e79230f"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.13
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T0d68b7ffd837",
+                "T17d57f5ba17b",
+                "T2d7c69e26ce5",
+                "T19e0cdb74aa4",
+                "T2058da8c0752",
+                "T143786206383",
+                "T136114fd9e21",
+                "T11cb2a8c8f3c",
+                "T02dfb7139599"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.47
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T19b1e672df0b",
+                "T2058da8c0752",
+                "T1365e5480a93",
+                "T2bdf0a3b0bbb",
+                "T17d57f5ba17b",
+                "T0008dd8ce925",
+                "T0f7721d1cd96",
+                "T0aef09fc358a",
+                "T0d68b7ffd837"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 435.86,
+              "logits": [
+                5.38132,
+                0.973153,
+                0.79487,
+                0.275066,
+                0.258771,
+                0.048321,
+                0.031482,
+                -0.414128,
+                -0.591894,
+                -0.714283
+              ]
+            }
+          }
+        },
+        {
+          "question": "想找一首写收复失地的诗，主人公听到捷报先哭湿了衣服，接着胡乱卷起书，一心想着回乡。",
+          "gold_ids": [
+            "T02d567d6ff25"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0d96e8d4d9c0",
+                "T08fef452369f",
+                "T0374f4b6139b",
+                "T2dda609592cd",
+                "T3526d3711519",
+                "T04b75f7bb902",
+                "T2a16a07514af",
+                "T0ce3137ab965",
+                "T2fbaca155e51",
+                "T151538aaa07f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 18.08
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T22b471dd1f95",
+                "T328f952d08cd",
+                "T28a00ea9b817",
+                "T256aa1f48f6a",
+                "T1c5f94727790",
+                "T2e40775c2318",
+                "T34d41065f025",
+                "T0ef90f2554b9",
+                "T0f01f4018fac",
+                "T0b49e145c874"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 11.12
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T013f6c66f334",
+                "T0d96e8d4d9c0",
+                "T22b471dd1f95",
+                "T08fef452369f",
+                "T0374f4b6139b",
+                "T28a00ea9b817",
+                "T256aa1f48f6a",
+                "T2dda609592cd",
+                "T3526d3711519"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 37.27
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T149992949e09",
+                "T08fef452369f",
+                "T02d567d6ff25",
+                "T328f952d08cd",
+                "T0d96e8d4d9c0",
+                "T34d41065f025",
+                "T0d8d9c7b1e8d",
+                "T28a00ea9b817",
+                "T2dda609592cd",
+                "T22b471dd1f95"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 441.98,
+              "logits": [
+                1.301294,
+                0.08879,
+                -0.114037,
+                -0.683774,
+                -0.934,
+                -1.369219,
+                -1.489867,
+                -1.57489,
+                -1.577327,
+                -1.707662
+              ]
+            }
+          }
+        },
+        {
+          "question": "雨过天晴，湖边山杏开得像零星的红点，新绿的水草在湖面上却连成一片。谁写过这样的春景？",
+          "gold_ids": [
+            "T0b37be59e72b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2f03b64f6980",
+                "T0b37be59e72b",
+                "T3349f106af96",
+                "T1c105b27128c",
+                "T2b6a09ca1fda",
+                "T06212f655bec",
+                "T08af0ad35e39",
+                "T0c71d8a5665b",
+                "T1a35440e8c9b",
+                "T2f7fa51c270b"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 13.62
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0b37be59e72b",
+                "T24fb26b4e54f",
+                "T34d049290255",
+                "T0e439c40849d",
+                "T0b9e3f83b465",
+                "T1d3dc91e0db9",
+                "T30bb4d737995",
+                "T0a68a948b1e7",
+                "T0d68200c7d7e",
+                "T2629682714e6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.37
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2f03b64f6980",
+                "T0b37be59e72b",
+                "T3349f106af96",
+                "T1c105b27128c",
+                "T2b6a09ca1fda",
+                "T06212f655bec",
+                "T08af0ad35e39",
+                "T0c71d8a5665b",
+                "T1a35440e8c9b",
+                "T2f7fa51c270b"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 25.08
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0b37be59e72b",
+                "T3349f106af96",
+                "T044a13b2a857",
+                "T0e439c40849d",
+                "T2629682714e6",
+                "T1c105b27128c",
+                "T06212f655bec",
+                "T0d68200c7d7e",
+                "T13c5e2022b1b",
+                "T059f50c4ebaf"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 383.78,
+              "logits": [
+                4.05727,
+                3.068689,
+                1.043512,
+                0.704218,
+                0.465462,
+                0.208634,
+                -0.295821,
+                -0.616881,
+                -0.676946,
+                -1.541481
+              ]
+            }
+          }
+        },
+        {
+          "question": "鸟都飞没了，连最后一片云也慢悠悠地走了，剩下一个人和山互相看着，怎么都看不够。求出处。",
+          "gold_ids": [
+            "T0cbd6c5d5375"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2d1febd0c7a3",
+                "T10310e7339bf",
+                "T2de946a5e089",
+                "T082c0b581478",
+                "T0cbd6c5d5375",
+                "T2bfd57ec93c8",
+                "T2c8e8bff8832",
+                "T01cb2f8d1a45",
+                "T10eb44496173",
+                "T25128b4b8d4a"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 15.49
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T062d52689b1f",
+                "T3319f5b6e749",
+                "T29ad73169c61",
+                "T1346a81f6c84",
+                "T0971d49f5cd2",
+                "T118ceb245329",
+                "T0c0bd8a27f83",
+                "T17fe46e0e10b",
+                "T18721e5c6504",
+                "T2cf3ffb9eb7f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.44
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0cbd6c5d5375",
+                "T2bfd57ec93c8",
+                "T0971d49f5cd2",
+                "T10eb44496173",
+                "T2d1febd0c7a3",
+                "T062d52689b1f",
+                "T10310e7339bf",
+                "T3319f5b6e749",
+                "T29ad73169c61",
+                "T2de946a5e089"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.93
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0cbd6c5d5375",
+                "T0971d49f5cd2",
+                "T2bfd57ec93c8",
+                "T0ea3190cedd8",
+                "Tb067d86b7c68",
+                "T2c8e8bff8832",
+                "T25128b4b8d4a",
+                "T3319f5b6e749",
+                "T0bfac93808f5",
+                "T082c0b581478"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 945.0,
+              "logits": [
+                0.176453,
+                -0.115678,
+                -0.371365,
+                -0.57575,
+                -1.262915,
+                -1.398381,
+                -1.50827,
+                -1.701928,
+                -1.720306,
+                -2.473433
+              ]
+            }
+          }
+        },
+        {
+          "question": "小时候背过一首思乡诗，把床边的一片月色错当成了霜，后来还有抬头和低头两个动作，能找到原文吗？",
+          "gold_ids": [
+            "T0ecc9b2f584f"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0ecc9b2f584f",
+                "T070fa31c12ad",
+                "T12b9bd32a943",
+                "T133e5ed3940d",
+                "T1635388e5627",
+                "T0db708fd6120",
+                "T0452936fc8b0",
+                "T124f8d1e05c4",
+                "T0e005cf159d3",
+                "T253dc6b9c730"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 21.98
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T24602f0a632f",
+                "T2e9bd5019f16",
+                "T1b7f86f28902",
+                "T12ef43a60867",
+                "T08d751e6f039",
+                "T1948aa9b60d3",
+                "T116a65f9cf36",
+                "T0ecc9b2f584f",
+                "T10fdd9c39963",
+                "T0ab58b8f2759"
+              ],
+              "gold_rank": 8,
+              "retrieval_ms": 11.32
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0ecc9b2f584f",
+                "T070fa31c12ad",
+                "T12b9bd32a943",
+                "T133e5ed3940d",
+                "T1635388e5627",
+                "T0db708fd6120",
+                "T0452936fc8b0",
+                "T24602f0a632f",
+                "T124f8d1e05c4",
+                "T0e005cf159d3"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 50.28
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0ecc9b2f584f",
+                "T24602f0a632f",
+                "T116a65f9cf36",
+                "T12b9bd32a943",
+                "T1307164ee1cc",
+                "T2c4c29729de7",
+                "T2e9bd5019f16",
+                "T0ab58b8f2759",
+                "T11aaed1f08cf",
+                "T133e5ed3940d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 559.68,
+              "logits": [
+                3.613994,
+                0.216332,
+                -1.039626,
+                -1.192304,
+                -1.424062,
+                -1.469947,
+                -2.529142,
+                -2.597144,
+                -2.745106,
+                -2.929564
+              ]
+            }
+          }
+        },
+        {
+          "question": "哪首诗里的主人说家离集市远，没什么好菜，还想隔着篱笆把邻家老翁也喊来喝酒？",
+          "gold_ids": [
+            "T13b4b6023158"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2eef1eb1bd6d",
+                "T15805d1d77fe",
+                "T0a8063e2c9ce",
+                "T24faa0f47adb",
+                "T2be41374fe7c",
+                "T2be461aa2432",
+                "T13b4b6023158",
+                "T0c8c70d4b68b",
+                "T03bc27755887",
+                "T14af67688262"
+              ],
+              "gold_rank": 7,
+              "retrieval_ms": 15.48
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T091e3164dac1",
+                "T0f6b0e7d2305",
+                "T13b4b6023158",
+                "T1d7c8bd1949c",
+                "T02473da82ba6",
+                "T328f952d08cd",
+                "T047137a73f9b",
+                "T28c5c1e0b5b2",
+                "T03c45a0c2e4c",
+                "T1fe10a053707"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 8.32
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2eef1eb1bd6d",
+                "T15805d1d77fe",
+                "T0a8063e2c9ce",
+                "T24faa0f47adb",
+                "T13b4b6023158",
+                "T2be41374fe7c",
+                "T2be461aa2432",
+                "T091e3164dac1",
+                "T0c8c70d4b68b",
+                "T03bc27755887"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 29.65
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T13b4b6023158",
+                "T2eef1eb1bd6d",
+                "T0c8c70d4b68b",
+                "T2be461aa2432",
+                "T15ccd0f97baa",
+                "T19db16c49231",
+                "T15805d1d77fe",
+                "T03c45a0c2e4c",
+                "T24faa0f47adb",
+                "T091e3164dac1"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 403.36,
+              "logits": [
+                5.052238,
+                1.379966,
+                1.145946,
+                1.023508,
+                -0.251282,
+                -0.367146,
+                -0.593345,
+                -0.660478,
+                -0.662311,
+                -0.87659
+              ]
+            }
+          }
+        },
+        {
+          "question": "有首诗是早上被四面八方的鸟叫声包围，想起昨晚刮风下雨，惦记着有多少花被打落了。题目忘了。",
+          "gold_ids": [
+            "T1582e3cf2da8"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1582e3cf2da8",
+                "T10faa6d21d66",
+                "T2de946a5e089",
+                "T2f43011fbccb",
+                "T210614f74d70",
+                "T028f325d68db",
+                "T073900da55a2",
+                "T041f7d6dd6ef",
+                "T1d94481c07e3",
+                "T0e9aa50c4e2a"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 16.27
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1f3288b91690",
+                "T10f5fa3d89aa",
+                "T0289d2581b1a",
+                "T2b34c4a59e7a",
+                "T0cee74afa2ad",
+                "T3040eeabe8b3",
+                "T006d56ff4ce8",
+                "T1582e3cf2da8",
+                "T28ac6d4bd9de",
+                "T18b5f56db46e"
+              ],
+              "gold_rank": 8,
+              "retrieval_ms": 8.56
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1582e3cf2da8",
+                "T10faa6d21d66",
+                "T2de946a5e089",
+                "T2f43011fbccb",
+                "T210614f74d70",
+                "T028f325d68db",
+                "T1f3288b91690",
+                "T073900da55a2",
+                "T041f7d6dd6ef",
+                "T1d94481c07e3"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.59
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T1582e3cf2da8",
+                "T10faa6d21d66",
+                "T0e9aa50c4e2a",
+                "T2b621e9f4adc",
+                "T1246296a7f03",
+                "T1f3288b91690",
+                "T10a1c0ee5041",
+                "T006d56ff4ce8",
+                "T2db7801665d3",
+                "T071738cfdfa8"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 347.74,
+              "logits": [
+                3.807394,
+                0.352717,
+                -0.685034,
+                -0.723739,
+                -0.883969,
+                -0.934414,
+                -1.394462,
+                -1.495912,
+                -1.620825,
+                -1.826553
+              ]
+            }
+          }
+        },
+        {
+          "question": "山里看不见人影，偏偏听得到说话声，斜阳照到了林子深处的苔藓上。这个画面出自哪里？",
+          "gold_ids": [
+            "T16fc9dcd0cb8"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T16fc9dcd0cb8",
+                "T1c47e9c9faf1",
+                "T075c9ca79f45",
+                "T0c6d5447b6d5",
+                "T042af45f0a9f",
+                "T0c09f5a5d234",
+                "T0b7308f1ec35",
+                "T2945586c8f39",
+                "T1c3c9184cafb",
+                "T28927dda609c"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 18.23
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T18721e5c6504",
+                "T184cd68a1410",
+                "T16fc9dcd0cb8",
+                "T254b8028944e",
+                "T301448b94a5f",
+                "T040f3e67851f",
+                "T02a10a24ffd6",
+                "T0bcfbfc086d6",
+                "T0d08d1287301",
+                "T276174172355"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 11.16
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T16fc9dcd0cb8",
+                "T1c47e9c9faf1",
+                "T075c9ca79f45",
+                "T0c6d5447b6d5",
+                "T18721e5c6504",
+                "T042af45f0a9f",
+                "T0c09f5a5d234",
+                "T0b7308f1ec35",
+                "T2945586c8f39",
+                "T1c3c9184cafb"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 38.76
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T16fc9dcd0cb8",
+                "T0095fdb0ddd4",
+                "T0c6d5447b6d5",
+                "T18721e5c6504",
+                "T28927dda609c",
+                "T28315130cc0a",
+                "T0bcfbfc086d6",
+                "T0c09f5a5d234",
+                "T2a36e2b170b1",
+                "T2eef1eb1bd6d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 328.4,
+              "logits": [
+                1.198618,
+                -1.017649,
+                -1.570038,
+                -2.392959,
+                -2.881049,
+                -2.999193,
+                -3.012427,
+                -3.470083,
+                -3.536471,
+                -3.566435
+              ]
+            }
+          }
+        },
+        {
+          "question": "记得一首怀古诗写战船从益州下来，拦江的铁链沉入水底，城里竖起了降旗。能帮我找找吗？",
+          "gold_ids": [
+            "T175f5c59fab1"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T175f5c59fab1",
+                "T06b1756bcd96",
+                "T1c9ee92b3220",
+                "T16d5fc3cc896",
+                "T3028e6e72f33",
+                "T10111c7a2522",
+                "T2d3c4f682cd6",
+                "T201f6c6932a5",
+                "T153403107bba",
+                "T156060d34b21"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.92
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T20a0b1521df7",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T175f5c59fab1",
+                "T080777948f1d",
+                "T2d1febd0c7a3",
+                "T057e1971203f",
+                "T25ea2bbcafd0",
+                "T0b609dfe6008",
+                "T0baeb6864fa9"
+              ],
+              "gold_rank": 4,
+              "retrieval_ms": 8.3
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T175f5c59fab1",
+                "T0d4465f0907b",
+                "T2f094052c035",
+                "T20a0b1521df7",
+                "T06b1756bcd96",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T1c9ee92b3220",
+                "T16d5fc3cc896",
+                "T080777948f1d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.44
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T175f5c59fab1",
+                "T2f094052c035",
+                "T201f6c6932a5",
+                "T0d4465f0907b",
+                "T1d4f6ecd9d52",
+                "T10111c7a2522",
+                "T20a0b1521df7",
+                "T2d1febd0c7a3",
+                "T1e944e79230f",
+                "T080777948f1d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 469.67,
+              "logits": [
+                2.609973,
+                0.247072,
+                -0.066116,
+                -0.132368,
+                -0.228423,
+                -0.355899,
+                -0.767801,
+                -1.093242,
+                -1.161207,
+                -1.539817
+              ]
+            }
+          }
+        },
+        {
+          "question": "边城下着晚雨，听见一阵阵铃声从沙漠那边过去，猜是运白绢去安西的。想知道诗名。",
+          "gold_ids": [
+            "T1e20485a8d96"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1e20485a8d96",
+                "T2b1b84a28262",
+                "T07e4de894187",
+                "T0ad5d4abe07b",
+                "T11a4ebfaad26",
+                "T2b3e252c6857",
+                "T078e3637e60a",
+                "T07623e40ed12",
+                "T2b8b2d0969b9",
+                "T1d0d005eb031"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 17.96
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T16aabf97d7bc",
+                "T1e20485a8d96",
+                "T0e988be833cd",
+                "T16b074323b38",
+                "T2fc742e01c13",
+                "T034fdcdcb1bc",
+                "T213b062d99c3",
+                "T1b72e137ef61",
+                "T1257624b43c3",
+                "T28a26c2ec2fe"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 7.18
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1e20485a8d96",
+                "T2b1b84a28262",
+                "T07e4de894187",
+                "T0ad5d4abe07b",
+                "T11a4ebfaad26",
+                "T2b3e252c6857",
+                "T078e3637e60a",
+                "T16aabf97d7bc",
+                "T07623e40ed12",
+                "T2b8b2d0969b9"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 26.51
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T1e20485a8d96",
+                "T0e988be833cd",
+                "T034fdcdcb1bc",
+                "T2b8b2d0969b9",
+                "T1c9cca15cb83",
+                "T16aabf97d7bc",
+                "T2778010c4e8e",
+                "T078e3637e60a",
+                "T1dfa741a4dc9",
+                "T2b1b84a28262"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 328.17,
+              "logits": [
+                3.434093,
+                0.090711,
+                -0.363424,
+                -0.69962,
+                -1.981208,
+                -2.504097,
+                -2.559796,
+                -2.781641,
+                -2.834813,
+                -2.897678
+              ]
+            }
+          }
+        },
+        {
+          "question": "写春雨的诗里，有一首夜里田间小路黑成一片，只看得见江面船上的一点灯火，天亮后又想到花被雨水压得沉甸甸的，是哪首？",
+          "gold_ids": [
+            "T212b5459ba28"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T212b5459ba28",
+                "T319452e1689a",
+                "T101f5a97cc79",
+                "T157af0a96d91",
+                "T1582e3cf2da8",
+                "T1307164ee1cc",
+                "T1d94481c07e3",
+                "T29f969fcb257",
+                "T2ed8f35d67e4",
+                "T0d8d9c7b1e8d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 18.92
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2076b43a25b1",
+                "T0125e509ca44",
+                "T07fb64d5d27c",
+                "T0627d412a367",
+                "T080ff52cb132",
+                "T3164ff6eeac6",
+                "T3421aa384303",
+                "T07e132476424",
+                "T2487e096b532",
+                "T1f12d604488b"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 11.44
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T212b5459ba28",
+                "T319452e1689a",
+                "T101f5a97cc79",
+                "T157af0a96d91",
+                "T2076b43a25b1",
+                "T1582e3cf2da8",
+                "T1307164ee1cc",
+                "T0125e509ca44",
+                "T1d94481c07e3",
+                "T29f969fcb257"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 39.52
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T212b5459ba28",
+                "T2076b43a25b1",
+                "T07fb64d5d27c",
+                "T2487e096b532",
+                "T1582e3cf2da8",
+                "T1085a1d57c37",
+                "T101f5a97cc79",
+                "T07e132476424",
+                "T0125e509ca44",
+                "T29f969fcb257"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 403.5,
+              "logits": [
+                3.356869,
+                1.679549,
+                0.276829,
+                -0.145162,
+                -0.296282,
+                -0.38193,
+                -0.456594,
+                -0.506127,
+                -0.525358,
+                -0.804078
+              ]
+            }
+          }
+        },
+        {
+          "question": "别人都觉得秋天凄凉，诗人却说比春天还好，还写了一只鹤冲破云层，把他的诗兴也带上了天。求原诗。",
+          "gold_ids": [
+            "T21ba5cfa010d"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T21ba5cfa010d",
+                "T2cd5cbd533ac",
+                "T30c0a2e4f6f8",
+                "T3525e4c2df44",
+                "T059f50c4ebaf",
+                "T188c51179fed",
+                "T2abeae126f39",
+                "T30acef33057d",
+                "T0c09de69e782",
+                "T0212a73828d7"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.68
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2de9deabacac",
+                "T1b0ab6802cc0",
+                "T0d92a6c544e7",
+                "T2af917f48a41",
+                "T29f302627e2c",
+                "T06d58184d0c2",
+                "T27df9cf9499d",
+                "T102f56133a71",
+                "T26c903a3fa97",
+                "T0f7ef1175227"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.69
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T29cc2b7c599a",
+                "T34d41065f025",
+                "T12a8f07a51a1",
+                "T2de9deabacac",
+                "T21ba5cfa010d",
+                "T1b0ab6802cc0",
+                "T2cd5cbd533ac",
+                "T30c0a2e4f6f8",
+                "T0d92a6c544e7",
+                "T2af917f48a41"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 30.4
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T1ff058ff02d3",
+                "T29cc2b7c599a",
+                "T29f302627e2c",
+                "T188c51179fed",
+                "T21ba5cfa010d",
+                "T34d41065f025",
+                "T0212a73828d7",
+                "T12a8f07a51a1",
+                "T059f50c4ebaf",
+                "T2cd5cbd533ac"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 408.66,
+              "logits": [
+                0.761354,
+                0.541032,
+                0.521105,
+                0.419696,
+                0.346274,
+                0.19764,
+                -0.326296,
+                -0.381269,
+                -0.581627,
+                -0.984931
+              ]
+            }
+          }
+        },
+        {
+          "question": "山下到了四月花都谢了，山上寺庙里的桃花才开，原来春天躲到这儿来了。这几句是谁写的？",
+          "gold_ids": [
+            "T26f88e284b71"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T26f88e284b71",
+                "T035b123568d3",
+                "T15ea47fef9d6",
+                "T0a6b3d0ba33c",
+                "T01b72528b5eb",
+                "T1c21ff151492",
+                "T171cb600108b",
+                "T1b8a5cb73c78",
+                "T0b6825a58e65",
+                "T131bfcfa515e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.86
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T252b01cd20df",
+                "T26f88e284b71",
+                "T349625f9c59d",
+                "T0a021b792794",
+                "T351c4e38e9c4",
+                "T2f5718e5e75b",
+                "T256365cd9ba3",
+                "T225f0023df80",
+                "T232f9e2721fd",
+                "T2362d173dc1e"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.36
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T26f88e284b71",
+                "T035b123568d3",
+                "T15ea47fef9d6",
+                "T0a6b3d0ba33c",
+                "T01b72528b5eb",
+                "T1c21ff151492",
+                "T171cb600108b",
+                "T252b01cd20df",
+                "T1b8a5cb73c78",
+                "T0b6825a58e65"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.65
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T26f88e284b71",
+                "T18ea75be1c56",
+                "T0d68200c7d7e",
+                "T2f5718e5e75b",
+                "T15ea47fef9d6",
+                "T131bfcfa515e",
+                "T349625f9c59d",
+                "T0a021b792794",
+                "T252b01cd20df",
+                "T035b123568d3"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 629.97,
+              "logits": [
+                4.319162,
+                1.924002,
+                0.42843,
+                0.390035,
+                -0.101173,
+                -0.262554,
+                -0.356104,
+                -0.569767,
+                -0.621184,
+                -0.668273
+              ]
+            }
+          }
+        },
+        {
+          "question": "我记得有座荒凉的旧都，潮水拍着空荡荡的城又退去，深夜月亮依旧越过城墙上的矮墙。是哪篇怀古诗？",
+          "gold_ids": [
+            "T26fa0947ba5d"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1177773fae17",
+                "T22077953f881",
+                "T25d58e9e1c86",
+                "T1146adf9ca23",
+                "T26fa0947ba5d",
+                "T218cd489b25f",
+                "T297514591877",
+                "T2c6481564ba0",
+                "T1cd546303d0b",
+                "T2010b77ceb83"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 13.93
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1319dfe8b090",
+                "T20a0b1521df7",
+                "T0e079ea8ee8b",
+                "T0bf384a18182",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T2d8d270814cb",
+                "T172f8210ab75",
+                "T175f5c59fab1",
+                "T02ecbd9c5f3e"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.8
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2dc3579ba4fe",
+                "T02ecbd9c5f3e",
+                "T0d4465f0907b",
+                "T076bb30c42eb",
+                "T1319dfe8b090",
+                "T1177773fae17",
+                "T22077953f881",
+                "T20a0b1521df7",
+                "T0e079ea8ee8b",
+                "T25d58e9e1c86"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 26.78
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T26fa0947ba5d",
+                "T076bb30c42eb",
+                "T1d4f6ecd9d52",
+                "T287ed788a63f",
+                "T1e944e79230f",
+                "T20a0b1521df7",
+                "T01e9ff70bbac",
+                "T175f5c59fab1",
+                "T0d4465f0907b",
+                "T2e9a6e72ebee"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 511.0,
+              "logits": [
+                2.135982,
+                1.524343,
+                1.025643,
+                1.002231,
+                0.089395,
+                0.004624,
+                -0.078069,
+                -0.150679,
+                -0.286549,
+                -0.440502
+              ]
+            }
+          }
+        },
+        {
+          "question": "船停在酒馆附近，隔着河还能听见歌女唱那支让人想起亡国的曲子，开头好像写了水上的烟雾和沙上的月色。想找全文。",
+          "gold_ids": [
+            "T29ec4855d314"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T3412fee43f36",
+                "T26283d804456",
+                "T1abebcd9e5ab",
+                "T01d565438959",
+                "T1cb05272031e",
+                "T29ec4855d314",
+                "T1c9c781cccbc",
+                "T334f13e7aee2",
+                "T10bc3fb7b659",
+                "T1ee9911fc2dc"
+              ],
+              "gold_rank": 6,
+              "retrieval_ms": 18.85
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T29ec4855d314",
+                "T0e7b5e6f1ba1",
+                "T054f89855a1b",
+                "T2af917f48a41",
+                "T256001616f12",
+                "T229e9a954db4",
+                "T07d16fd5649e",
+                "T28d5dde3fcf4",
+                "T09e12b789bff",
+                "T14fb0d68f5c7"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 11.39
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T29ec4855d314",
+                "T07d16fd5649e",
+                "T334f13e7aee2",
+                "T2120b27da3cc",
+                "T1f3eeca4477b",
+                "T03a9f6b48b5d",
+                "T3412fee43f36",
+                "T26283d804456",
+                "T0e7b5e6f1ba1",
+                "T054f89855a1b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 39.03
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T29ec4855d314",
+                "T229e9a954db4",
+                "T0ff9b46c2107",
+                "T2120b27da3cc",
+                "T1c9c781cccbc",
+                "T0a77804c910a",
+                "T07d16fd5649e",
+                "T0f6fd741f572",
+                "T01d565438959",
+                "T03a9f6b48b5d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 528.4,
+              "logits": [
+                2.680305,
+                0.683454,
+                0.29588,
+                0.108533,
+                -0.846272,
+                -1.044602,
+                -1.053782,
+                -1.422806,
+                -1.54781,
+                -1.57289
+              ]
+            }
+          }
+        },
+        {
+          "question": "哪首写离别的诗把蚕吐丝一直到死和蜡烛烧成灰才流完眼泪放在一起？",
+          "gold_ids": [
+            "T29facf70ad3b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T053012436d47",
+                "T337fcc127c6b",
+                "T13000eae2413",
+                "T067139361063",
+                "T00ad614efba8",
+                "Ta378e2945411",
+                "T29facf70ad3b",
+                "T1bb92ad308c1",
+                "T0bfc82a47969",
+                "T257ed80edda4"
+              ],
+              "gold_rank": 7,
+              "retrieval_ms": 12.76
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T26dcc1acee3c",
+                "T29facf70ad3b",
+                "T2c79469e2372",
+                "T0d8032bacd47",
+                "T00ad614efba8",
+                "T2366091dda9b",
+                "T201e7fb8e6e4",
+                "T2b6b113dca89",
+                "T28d5dde3fcf4",
+                "T2c4c29729de7"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 7.15
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T29facf70ad3b",
+                "T00ad614efba8",
+                "T0eab7f318cc9",
+                "T30a2742f4ebd",
+                "T2c4c29729de7",
+                "T344a17285c2b",
+                "T194786d17d39",
+                "T26dcc1acee3c",
+                "T053012436d47",
+                "T337fcc127c6b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 27.22
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T29facf70ad3b",
+                "T26dcc1acee3c",
+                "T0eab7f318cc9",
+                "T194786d17d39",
+                "T22354d1954a8",
+                "T344a17285c2b",
+                "T13a1cf7eb1a5",
+                "T067139361063",
+                "T053012436d47",
+                "T257ed80edda4"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 397.97,
+              "logits": [
+                3.184609,
+                1.323293,
+                -0.360187,
+                -0.822187,
+                -1.105053,
+                -1.3639,
+                -1.660975,
+                -1.668786,
+                -1.711635,
+                -1.718056
+              ]
+            }
+          }
+        },
+        {
+          "question": "黄云遮得天色昏暗，风雪里有大雁飞过，送行的人却劝朋友不用担心往后遇不到知己，说谁会不认识你呢。出处是哪儿？",
+          "gold_ids": [
+            "T3189bde8fcfe"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1d45079ce6fb",
+                "T3189bde8fcfe",
+                "T0c09de69e782",
+                "T9d7ccb7a0ef0",
+                "T016de4012f6a",
+                "T2b3e252c6857",
+                "T13f48121e303",
+                "T014baad78e04",
+                "T1896df6f398d",
+                "T4ed3205446f7"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 19.8
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T02f73cc12c57",
+                "T3189bde8fcfe",
+                "T12b10bd5fb30",
+                "T12023e3610ae",
+                "T333d181f547a",
+                "T0e0165b18615",
+                "T2f02388d5b2b",
+                "T1cc06f40c302",
+                "T1b5411bbd994",
+                "T078f30d8bdbc"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 7.74
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T3189bde8fcfe",
+                "T02f73cc12c57",
+                "T2f818b04d226",
+                "T1d45079ce6fb",
+                "T0c09de69e782",
+                "T12b10bd5fb30",
+                "T12023e3610ae",
+                "T9d7ccb7a0ef0",
+                "T016de4012f6a",
+                "T333d181f547a"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 40.23
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T3189bde8fcfe",
+                "T1d45079ce6fb",
+                "T2f818b04d226",
+                "T9d7ccb7a0ef0",
+                "T28c5c1e0b5b2",
+                "T2991fd467f13",
+                "T0e0165b18615",
+                "T12023e3610ae",
+                "T12b10bd5fb30",
+                "T2b3e252c6857"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 440.93,
+              "logits": [
+                3.025121,
+                1.153438,
+                0.669999,
+                0.588778,
+                -0.345264,
+                -0.997008,
+                -1.039609,
+                -1.124799,
+                -1.352437,
+                -1.529881
+              ]
+            }
+          }
+        },
+        {
+          "question": "人老了才回到家乡，口音没变，孩子们却把他当成外来的客人，笑着问他从哪儿来。能查到这首诗吗？",
+          "gold_ids": [
+            "T328f952d08cd"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T0a8063e2c9ce",
+                "T235fae0d2b03",
+                "T008f67ff2c92",
+                "T2c72b5ddb41f",
+                "T28829433fd61",
+                "T1bca509a129d",
+                "T2f7af5a1858e",
+                "T14b27cb79c0e",
+                "T328d661f1986"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.06
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T202043c757a1",
+                "T34bb6923a772",
+                "T1948aa9b60d3",
+                "T0f892c4fb772",
+                "T32e60a1fbe57",
+                "T256365cd9ba3",
+                "T232f9e2721fd",
+                "T08c0e152dbce",
+                "T11e611beb5a7",
+                "T0d68b9ecc22f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.23
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T0a8063e2c9ce",
+                "T235fae0d2b03",
+                "T008f67ff2c92",
+                "T2c72b5ddb41f",
+                "T28829433fd61",
+                "T1bca509a129d",
+                "T202043c757a1",
+                "T2f7af5a1858e",
+                "T14b27cb79c0e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.56
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T32e60a1fbe57",
+                "T202043c757a1",
+                "T2f3cce05912f",
+                "T34bb6923a772",
+                "T28829433fd61",
+                "T235fae0d2b03",
+                "T1cd61273fd85",
+                "T14b27cb79c0e",
+                "T08fef452369f"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 416.67,
+              "logits": [
+                4.248831,
+                0.815459,
+                -0.926561,
+                -1.341119,
+                -1.707387,
+                -2.109641,
+                -2.335932,
+                -2.474742,
+                -2.596657,
+                -3.277262
+              ]
+            }
+          }
+        },
+        {
+          "question": "我想找写长江的那首，两边的青山像是迎面走出来，一叶帆船仿佛从太阳旁边驶来。",
+          "gold_ids": [
+            "T340bad52ea62"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0add8efbf578",
+                "T340bad52ea62",
+                "T15994ac0230a",
+                "T2d17277c3223",
+                "T14dd928520e6",
+                "T0a021b792794",
+                "T2041d21338f9",
+                "T0f2e9d0926c8",
+                "T04d8570ab753",
+                "T17ed137870ca"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 14.57
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T01579b56d7c3",
+                "T261ac8431b32",
+                "T292fd1eb5249",
+                "T09db315c7137",
+                "T254b8028944e",
+                "T01e581970c5e",
+                "T06ea678cab99",
+                "T344e176992f6",
+                "T2ef66614b014",
+                "T03064557d648"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.38
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0add8efbf578",
+                "T340bad52ea62",
+                "T15994ac0230a",
+                "T2d17277c3223",
+                "T01579b56d7c3",
+                "T14dd928520e6",
+                "T0a021b792794",
+                "T2041d21338f9",
+                "T0f2e9d0926c8",
+                "T04d8570ab753"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 28.83
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T340bad52ea62",
+                "T0add8efbf578",
+                "T01579b56d7c3",
+                "T15994ac0230a",
+                "T2d17277c3223",
+                "T261ac8431b32",
+                "T5fed50bd176c",
+                "T1ba4315943a6",
+                "T304848cfdf38",
+                "T2041d21338f9"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 387.43,
+              "logits": [
+                2.785688,
+                0.234699,
+                -0.03706,
+                -0.127234,
+                -0.212439,
+                -0.806226,
+                -1.067029,
+                -1.205374,
+                -1.421448,
+                -1.445467
+              ]
+            }
+          }
+        },
+        {
+          "question": "黄昏把船停在雾气笼罩的小洲旁，放眼望去天比树还低，水里的月亮却离人特别近。这是哪首五言诗？",
+          "gold_ids": [
+            "T3417da6970d5"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T058438bda76d",
+                "T1a5a7de8c6f8",
+                "T2149eea195ab",
+                "T1af6b9ad1a39",
+                "T547ac5b7df84",
+                "T0bdebc46dbc6",
+                "T282be090077b",
+                "T02e2ffc4fdf9",
+                "T2006ff161bfa",
+                "T1243b3567249"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 18.66
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T10faa6d21d66",
+                "T29aa157830e5",
+                "T1d71fbc17fc7",
+                "T14b2f22d84a5",
+                "T0ef0198164a1",
+                "T26b8da21aefd",
+                "T0bd75fabe0ec",
+                "T00e88b639799",
+                "T06954ac10ab4",
+                "T2bfe61945d78"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 11.52
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T058438bda76d",
+                "T1a5a7de8c6f8",
+                "T2149eea195ab",
+                "T1af6b9ad1a39",
+                "T547ac5b7df84",
+                "T10faa6d21d66",
+                "T0bdebc46dbc6",
+                "T282be090077b",
+                "T02e2ffc4fdf9",
+                "T2006ff161bfa"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 38.71
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T06954ac10ab4",
+                "T10faa6d21d66",
+                "T282be090077b",
+                "T26b8da21aefd",
+                "T2bfe61945d78",
+                "T1d71fbc17fc7",
+                "T29aa157830e5",
+                "T334f13e7aee2",
+                "T0bdebc46dbc6",
+                "T14b2f22d84a5"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 527.09,
+              "logits": [
+                0.953005,
+                0.503911,
+                -0.346922,
+                -0.582707,
+                -0.684651,
+                -0.827944,
+                -0.897026,
+                -0.903752,
+                -1.002172,
+                -1.008474
+              ]
+            }
+          }
+        },
+        {
+          "question": "形容顺流坐船特别快的诗，两边山里的猿还没叫完，小船已经穿过了数不清的山，千里路一天就到了。原句怎么写？",
+          "gold_ids": [
+            "T38bbdf71d443"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T293982eded79",
+                "T0985e6d9d386",
+                "T0590a822ae95",
+                "T323eb1a45d23",
+                "T1e7c8b6eb710",
+                "T1af6b9ad1a39",
+                "T0f2e9d0926c8",
+                "T5fed50bd176c",
+                "T324ed87abc8d",
+                "T18c8c1822600"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 14.16
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2711c8142b4b",
+                "T0d2a103c4490",
+                "T0916b1dcfe7c",
+                "T19197f9254b9",
+                "T0cb9004fc7cc",
+                "T293982eded79",
+                "T04b4792a583b",
+                "T23c0002fa5c8",
+                "T20b7963e0054",
+                "T01da5d7dee9f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.58
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T293982eded79",
+                "T02b5a9465847",
+                "T2711c8142b4b",
+                "T0985e6d9d386",
+                "T0d2a103c4490",
+                "T0916b1dcfe7c",
+                "T0590a822ae95",
+                "T38bbdf71d443",
+                "T19197f9254b9",
+                "T323eb1a45d23"
+              ],
+              "gold_rank": 8,
+              "retrieval_ms": 30.43
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0cb9004fc7cc",
+                "T38bbdf71d443",
+                "T2711c8142b4b",
+                "T02b5a9465847",
+                "T19197f9254b9",
+                "T5fed50bd176c",
+                "T13ec8f95c7e2",
+                "T293982eded79",
+                "T0d2a103c4490",
+                "T18c8c1822600"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 484.94,
+              "logits": [
+                2.36693,
+                2.353042,
+                1.405141,
+                1.387983,
+                0.89521,
+                0.383024,
+                0.303659,
+                0.030018,
+                -0.062094,
+                -0.084686
+              ]
+            }
+          }
+        },
+        {
+          "question": "有人问什么时候回去，他自己也说不准。眼下秋雨把池水涨高了，他却想象将来能坐在西边窗下一起剪烛芯，聊起这一夜。求诗名。",
+          "gold_ids": [
+            "T4eb80f9eb0bb"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T4eb80f9eb0bb",
+                "T29177a549515",
+                "T10bd2d2d52f3",
+                "T2ce81b088948",
+                "T1ded79355c51",
+                "T1dfa741a4dc9",
+                "T04504cfd8f83",
+                "T18aa094160dd",
+                "T0a474fb9fbcf",
+                "T05d285ab640e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.14
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T29ad73169c61",
+                "T2391a54e32cc",
+                "T0597eef13a08",
+                "T07fee891bf81",
+                "T33e9863ac4f1",
+                "T06c1373c78b8",
+                "T15bfa7835de4",
+                "T23dc8ccbc66a",
+                "T067ac1dfc1ef",
+                "T1ea04750d796"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 9.15
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T4eb80f9eb0bb",
+                "T29177a549515",
+                "T10bd2d2d52f3",
+                "T2ce81b088948",
+                "T1ded79355c51",
+                "T1dfa741a4dc9",
+                "T04504cfd8f83",
+                "T29ad73169c61",
+                "T18aa094160dd",
+                "T0a474fb9fbcf"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 31.37
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T4eb80f9eb0bb",
+                "T10bd2d2d52f3",
+                "T0a474fb9fbcf",
+                "T33e9863ac4f1",
+                "T18aa094160dd",
+                "T067ac1dfc1ef",
+                "T2ce81b088948",
+                "T1ea04750d796",
+                "T34d41065f025",
+                "T06c1373c78b8"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 572.43,
+              "logits": [
+                5.988397,
+                0.596973,
+                0.447694,
+                -0.067168,
+                -1.771883,
+                -2.003036,
+                -2.089853,
+                -2.24755,
+                -2.275999,
+                -2.568312
+              ]
+            }
+          }
+        },
+        {
+          "question": "竹林里忽然热闹起来，原来是洗衣的女子回来了，荷叶晃动才知道有渔船顺流而下。哪首诗这样写山间的傍晚？",
+          "gold_ids": [
+            "T5fe40b59c1a2"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T21438d882177",
+                "T15932410bd68",
+                "T1c9ee92b3220",
+                "T23ff7baf5ae3",
+                "T2a038df57cb7",
+                "T19e72b98fd52",
+                "T2bb81e1c6ae9",
+                "T1fbe00b4ef3d",
+                "T2a036f064073",
+                "T264e7aeae935"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 17.8
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T123090fabeab",
+                "T23749b8d6010",
+                "T26a8dea74d29",
+                "T1cdd49bad4d5",
+                "Ta378e2945411",
+                "T15932410bd68",
+                "T3047d1940eb0",
+                "T2d0fd24567fe",
+                "T10a71b7420e3",
+                "T1a8d8ef56236"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 9.67
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T15932410bd68",
+                "T2bb81e1c6ae9",
+                "T3047d1940eb0",
+                "T158f7b5254de",
+                "T1e9355713cc1",
+                "T270c0a8901de",
+                "T21438d882177",
+                "T123090fabeab",
+                "T23749b8d6010",
+                "T1c9ee92b3220"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 30.72
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T3047d1940eb0",
+                "T2bb81e1c6ae9",
+                "T1e9355713cc1",
+                "T15932410bd68",
+                "T23749b8d6010",
+                "T5fe40b59c1a2",
+                "T17515dd8a7ac",
+                "T3457ca1c2c14",
+                "T1fbe00b4ef3d",
+                "T270c0a8901de"
+              ],
+              "gold_rank": 6,
+              "retrieval_ms": 524.72,
+              "logits": [
+                0.656332,
+                -0.852666,
+                -0.922267,
+                -1.425003,
+                -1.667843,
+                -1.668371,
+                -2.318005,
+                -2.350234,
+                -2.469371,
+                -2.586128
+              ]
+            }
+          }
+        },
+        {
+          "question": "帮我找一首很短的咏物诗，写水鸟弯着脖子朝天叫，白羽毛浮在碧绿的水上，红色的脚掌划开水波。",
+          "gold_ids": [
+            "T821bff469878"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T07ae840f5904",
+                "T2f43011fbccb",
+                "T0cdf537fc1ac",
+                "T1c2723cd8074",
+                "T0fefe391fe86",
+                "T152582a39f42",
+                "T210614f74d70",
+                "T05b4e4534fa3",
+                "T04c4ead23e7f",
+                "T01cb2f8d1a45"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 16.32
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T13c78ef8961e",
+                "T2191d1002de7",
+                "T821bff469878",
+                "T23e03d70b8b3",
+                "T068416e91cfb",
+                "T07453ba533f3",
+                "T0ddde8d5133b",
+                "T3311d562253d",
+                "T2eb5306b88e8",
+                "T14799db09302"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 8.87
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T821bff469878",
+                "T1611802bc9a0",
+                "T04c4ead23e7f",
+                "T2a9dec2729c4",
+                "T123aeb371f01",
+                "T1ba2feac3d5a",
+                "T21438d882177",
+                "T1088c065d386",
+                "T07ae840f5904",
+                "T13c78ef8961e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 31.33
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T821bff469878",
+                "T2a9dec2729c4",
+                "T1611802bc9a0",
+                "T0ddde8d5133b",
+                "T123aeb371f01",
+                "T1ba2feac3d5a",
+                "T07453ba533f3",
+                "T068416e91cfb",
+                "T3128c645ac77",
+                "T1088c065d386"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 469.6,
+              "logits": [
+                4.251062,
+                0.5404,
+                0.330107,
+                -0.170834,
+                -0.357095,
+                -0.683712,
+                -1.386545,
+                -1.425723,
+                -1.526189,
+                -1.528718
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "holdout": {
+      "n": 36,
+      "summary": {
+        "vector": {
+          "top1_hits": 23,
+          "recall_at_5_hits": 27,
+          "mrr_at_5": 0.6782407407407407,
+          "median_ms": 15.18
+        },
+        "bm25": {
+          "top1_hits": 15,
+          "recall_at_5_hits": 28,
+          "mrr_at_5": 0.5611111111111111,
+          "median_ms": 8.45
+        },
+        "hybrid": {
+          "top1_hits": 25,
+          "recall_at_5_hits": 30,
+          "mrr_at_5": 0.7430555555555556,
+          "median_ms": 30.04
+        },
+        "rerank": {
+          "top1_hits": 30,
+          "recall_at_5_hits": 31,
+          "mrr_at_5": 0.8388888888888889,
+          "median_ms": 389.5
+        }
+      },
+      "rows": [
+        {
+          "question": "临走前在水边坐了好久，又绕着花走，最舍不得岸上自己栽的柳树还没长成。想找写这次告别的诗。",
+          "gold_ids": [
+            "T0094df0736e6"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "T1b0cf84db274",
+                "T12152fc0e245",
+                "T08fef452369f",
+                "T2bd82fdaa67e",
+                "T2d4b8e2a4876",
+                "T1ea55bb1aab8",
+                "T1ef2f306ce8f",
+                "T1a244f0a97c2",
+                "T3419ec05d4c6"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 16.13
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0fd5f3ea264e",
+                "T293982eded79",
+                "T07fee891bf81",
+                "T0c71d8a5665b",
+                "T0b5cd5727b0b",
+                "T243edb0c0c78",
+                "T0c6d5447b6d5",
+                "T1d31ddff0875",
+                "T0b30c2de1b68",
+                "T00a136a4aa53"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.28
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "T1b0cf84db274",
+                "T12152fc0e245",
+                "T08fef452369f",
+                "T2bd82fdaa67e",
+                "T2d4b8e2a4876",
+                "T1ea55bb1aab8",
+                "T0fd5f3ea264e",
+                "T1ef2f306ce8f",
+                "T1a244f0a97c2"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 28.11
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0c71d8a5665b",
+                "T0b5cd5727b0b",
+                "T0fd5f3ea264e",
+                "T264e7aeae935",
+                "T2eb4a479bbcc",
+                "T1b0cf84db274",
+                "T1a244f0a97c2",
+                "T19e311bbc010",
+                "T1bb10568868a",
+                "T1ef2f306ce8f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 414.74,
+              "logits": [
+                1.3736,
+                0.50029,
+                0.474651,
+                0.213264,
+                -0.057191,
+                -0.1017,
+                -0.158404,
+                -0.622244,
+                -0.627505,
+                -0.636329
+              ]
+            }
+          }
+        },
+        {
+          "question": "哪首诗说柳絮和流水原本彼此无意，风一吹才碰巧相伴着往东去？",
+          "gold_ids": [
+            "T01257d791a5e"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T01257d791a5e",
+                "T278a314ceaa0",
+                "T19e4a20ff136",
+                "T190269d6423a",
+                "T12152fc0e245",
+                "T1a509abaa8d8",
+                "T1d8150d769c8",
+                "T19f39d228520",
+                "T26c5a0675f5f",
+                "T0b9a701645b8"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.19
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T341caa9c06a4",
+                "T2eb4a479bbcc",
+                "T035ea58f74b3",
+                "T2ce6c4f63044",
+                "T05153ebf39b9",
+                "T2e55890a7b41",
+                "T01257d791a5e",
+                "T19253a324942",
+                "T17ab254ca6f7",
+                "T0bad3f5fafe6"
+              ],
+              "gold_rank": 7,
+              "retrieval_ms": 8.67
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T01257d791a5e",
+                "T278a314ceaa0",
+                "T19e4a20ff136",
+                "T190269d6423a",
+                "T12152fc0e245",
+                "T1a509abaa8d8",
+                "T1d8150d769c8",
+                "T341caa9c06a4",
+                "T19f39d228520",
+                "T26c5a0675f5f"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.88
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T01257d791a5e",
+                "T12152fc0e245",
+                "T1d8150d769c8",
+                "T17ab254ca6f7",
+                "T14a0ac96ed22",
+                "T2ce6c4f63044",
+                "T341caa9c06a4",
+                "T19253a324942",
+                "T035ea58f74b3",
+                "T0f8a9810513c"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 323.93,
+              "logits": [
+                4.568977,
+                2.857267,
+                1.3156,
+                0.077487,
+                -0.571373,
+                -0.663372,
+                -0.757481,
+                -0.843324,
+                -1.364915,
+                -1.433213
+              ]
+            }
+          }
+        },
+        {
+          "question": "有个人在曲江边自言自语，掉转马头慢慢登高，忽然觉得凉风和自己的两鬓约好了一起入秋。这几句出自哪里？",
+          "gold_ids": [
+            "T02259338830b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T29177a549515",
+                "T203f75eda27f",
+                "T02259338830b",
+                "T0289d2581b1a",
+                "T2b8b2d0969b9",
+                "T31287653def6",
+                "T0db141e8e696",
+                "T12773d9fe712",
+                "T33ad8ae808f6",
+                "T1f67f28b311a"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 15.21
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T092c4790f752",
+                "T0f0a64807054",
+                "T29d6b9a0255e",
+                "T237cff681cf3",
+                "T02259338830b",
+                "T2b37897c5c37",
+                "T07fee891bf81",
+                "T1c84b06bd3cd",
+                "T34ff11c13646",
+                "T15639fca44d6"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 7.96
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T02259338830b",
+                "T12773d9fe712",
+                "T31287653def6",
+                "T02c05dc8cf2c",
+                "T0f0a64807054",
+                "T2ce2720a68f9",
+                "T33ad8ae808f6",
+                "T1d0f63e4ec43",
+                "T04a328e9d9ff",
+                "T040568c348d8"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 39.84
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T02259338830b",
+                "T2ce2720a68f9",
+                "T04a328e9d9ff",
+                "T0f0a64807054",
+                "T237cff681cf3",
+                "T1c84b06bd3cd",
+                "T092c4790f752",
+                "T1d0f63e4ec43",
+                "T31287653def6",
+                "T025f57df5b77"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 479.3,
+              "logits": [
+                4.003351,
+                2.096129,
+                1.758223,
+                1.680807,
+                1.63013,
+                1.487363,
+                1.385934,
+                1.178034,
+                0.918321,
+                0.751345
+              ]
+            }
+          }
+        },
+        {
+          "question": "柳树把沙洲上的草阁遮暗了，城边池里的荷花快红了，水鸟还带着小鸟成群飞。有人记得诗名吗？",
+          "gold_ids": [
+            "T01b6841d3522"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T11c1b70e2899",
+                "T242c3621ebb0",
+                "T2815705e461f",
+                "T00c33de8aa96",
+                "T27e700d0eac0",
+                "T0c9d7cc557b9",
+                "T2453cc149f52",
+                "T17faef16f6bb",
+                "T2530c200170d",
+                "T2c35e3101db5"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 14.93
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2ec59e5998cc",
+                "T2a53474c77c4",
+                "T01b6841d3522",
+                "T054f89855a1b",
+                "T34c20d48d319",
+                "T100682d04f31",
+                "T0b5cd5727b0b",
+                "T047c7c706a0a",
+                "T073e098ba87d",
+                "T17523d475d28"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 8.83
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T11c1b70e2899",
+                "T315ed4d23acf",
+                "T2d8d270814cb",
+                "T282be090077b",
+                "T2ec59e5998cc",
+                "T2a53474c77c4",
+                "T242c3621ebb0",
+                "T2815705e461f",
+                "T01b6841d3522",
+                "T054f89855a1b"
+              ],
+              "gold_rank": 9,
+              "retrieval_ms": 31.39
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T01b6841d3522",
+                "T11c1b70e2899",
+                "T073e098ba87d",
+                "T0b5cd5727b0b",
+                "T315ed4d23acf",
+                "T0c9d7cc557b9",
+                "T2530c200170d",
+                "T242c3621ebb0",
+                "T2815705e461f",
+                "T282be090077b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 411.14,
+              "logits": [
+                2.316854,
+                0.410754,
+                0.03446,
+                -0.282901,
+                -0.53776,
+                -1.090679,
+                -1.283398,
+                -1.546258,
+                -1.547094,
+                -1.559989
+              ]
+            }
+          }
+        },
+        {
+          "question": "诗人一开头就问远方朋友近来怎样，又惦记鸿雁什么时候来，还说秋天江湖水多。想知道是哪篇。",
+          "gold_ids": [
+            "T024237079547"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1015cb4e33fc",
+                "T024237079547",
+                "T2deb7f3bc3ce",
+                "T1adae6601b15",
+                "T2b8b2d0969b9",
+                "T121fd4a10207",
+                "T10a1c0ee5041",
+                "T04b539a5a6c1",
+                "T04f31aface9d",
+                "T1efbb64bde5f"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 13.82
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T024237079547",
+                "T264fd54204be",
+                "T0f4f1d2d6ff5",
+                "T33505a62ac48",
+                "T096ff8b6f470",
+                "T2e4e0c75c011",
+                "T256001616f12",
+                "T2ea5121d0150",
+                "T25b92f33e30c",
+                "T1257624b43c3"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 7.3
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1015cb4e33fc",
+                "T024237079547",
+                "T2deb7f3bc3ce",
+                "T1adae6601b15",
+                "T2b8b2d0969b9",
+                "T121fd4a10207",
+                "T10a1c0ee5041",
+                "T0f4f1d2d6ff5",
+                "T04b539a5a6c1",
+                "T04f31aface9d"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 27.91
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T024237079547",
+                "T0f4f1d2d6ff5",
+                "T096ff8b6f470",
+                "T121fd4a10207",
+                "T203f75eda27f",
+                "T1015cb4e33fc",
+                "T2deb7f3bc3ce",
+                "T2e4e0c75c011",
+                "T0cbe6b893ce2",
+                "T33505a62ac48"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 395.39,
+              "logits": [
+                5.638695,
+                1.746888,
+                1.05665,
+                0.977854,
+                0.52406,
+                -0.172074,
+                -0.73437,
+                -0.923276,
+                -1.110492,
+                -1.185345
+              ]
+            }
+          }
+        },
+        {
+          "question": "有首诗写老人喝一杯就够了，还嫌点起的蜡烛像在故意照他发白的鬓角，原诗怎么找？",
+          "gold_ids": [
+            "T026b2e14c526"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1740f190c68f",
+                "T136a0dad0078",
+                "T10fedb317a66",
+                "T0bd48d70ce17",
+                "T244ab92b8ccb",
+                "T1cdbe3fc9c27",
+                "T0dd6a3dbab1d",
+                "T13e1eb0390a8",
+                "T09b9c041c34c",
+                "T063eba231b8b"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 14.47
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T30a457d2dc50",
+                "T2c79469e2372",
+                "T0ea23c2d1db9",
+                "T21452612f71e",
+                "T00ad614efba8",
+                "T201e7fb8e6e4",
+                "T0f37ffbb6abd",
+                "T092a4080b1ac",
+                "T140073bc93a9",
+                "T2bbaae3c3a17"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.14
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1740f190c68f",
+                "T136a0dad0078",
+                "T10fedb317a66",
+                "T0bd48d70ce17",
+                "T30a457d2dc50",
+                "T244ab92b8ccb",
+                "T1cdbe3fc9c27",
+                "T0dd6a3dbab1d",
+                "T13e1eb0390a8",
+                "T09b9c041c34c"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 29.71
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T30a457d2dc50",
+                "T104ea4e8841e",
+                "T00ad614efba8",
+                "T0dd6a3dbab1d",
+                "T1cdbe3fc9c27",
+                "T092a4080b1ac",
+                "T0f37ffbb6abd",
+                "T2c79469e2372",
+                "T0940ad55a839",
+                "T136a0dad0078"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 402.67,
+              "logits": [
+                0.479024,
+                0.267198,
+                -0.803584,
+                -1.445579,
+                -1.514591,
+                -1.586771,
+                -1.750945,
+                -1.943534,
+                -2.07368,
+                -2.162348
+              ]
+            }
+          }
+        },
+        {
+          "question": "水声里夹着狗叫，雨里的桃花颜色特别深，林子里偶尔能看见鹿，到了中午却没听见钟声。是哪首唐诗？",
+          "gold_ids": [
+            "T00cce4d8d99c"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T00cce4d8d99c",
+                "T31a63be78df2",
+                "T0d45179178bb",
+                "T1582e3cf2da8",
+                "T34371a49b859",
+                "T0834a2733835",
+                "T2fce1f6e142f",
+                "T0548adac3e94",
+                "T08c232171628",
+                "T08b1cced1ba5"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.85
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1cc6e06f1bdc",
+                "T00cce4d8d99c",
+                "T297f823cbe61",
+                "T33fabdbf85c2",
+                "T062a203f6951",
+                "T1f97500c615d",
+                "T1e86fa3e19a7",
+                "T29d63985ad67",
+                "T2d8923dfe453",
+                "T19ffde56d8b6"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.33
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T00cce4d8d99c",
+                "T31a63be78df2",
+                "T0d45179178bb",
+                "T1582e3cf2da8",
+                "T34371a49b859",
+                "T0834a2733835",
+                "T1cc6e06f1bdc",
+                "T2fce1f6e142f",
+                "T0548adac3e94",
+                "T08c232171628"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.8
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T00cce4d8d99c",
+                "T077a8b19161d",
+                "T31a63be78df2",
+                "T08c232171628",
+                "T33fabdbf85c2",
+                "T0d45179178bb",
+                "T2d8923dfe453",
+                "T1582e3cf2da8",
+                "T08b1cced1ba5",
+                "T0b6825a58e65"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 567.56,
+              "logits": [
+                4.586102,
+                -1.060371,
+                -1.577567,
+                -1.688237,
+                -2.083037,
+                -2.249618,
+                -2.497055,
+                -3.038805,
+                -3.070281,
+                -3.078573
+              ]
+            }
+          }
+        },
+        {
+          "question": "朋友抱着白鹤告别，才走时像一小片云，转眼就隐进青色的山崖间了。求这首送行诗的名字。",
+          "gold_ids": [
+            "T014baad78e04"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T014baad78e04",
+                "T2abeae126f39",
+                "T0c09de69e782",
+                "T1896df6f398d",
+                "Tad434f4e8683",
+                "T31aba7a2ae29",
+                "T30c0a2e4f6f8",
+                "T1aec4179672a",
+                "T31d41cb6b151",
+                "T30acef33057d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 13.34
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T014baad78e04",
+                "T2af5fc5210b2",
+                "T088bb96e9a86",
+                "T33a62781de91",
+                "T0f1598860f8a",
+                "T10b988cc0146",
+                "T20a16193145e",
+                "T0d80feb871b1",
+                "T0186337cce13",
+                "T18e81c263b2e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.28
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T014baad78e04",
+                "T2abeae126f39",
+                "T0c09de69e782",
+                "T1896df6f398d",
+                "Tad434f4e8683",
+                "T31aba7a2ae29",
+                "T30c0a2e4f6f8",
+                "T1aec4179672a",
+                "T31d41cb6b151",
+                "T30acef33057d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.42
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T014baad78e04",
+                "T30c0a2e4f6f8",
+                "T0f1598860f8a",
+                "T2607e78a5f68",
+                "T0663f805d652",
+                "T30ea3db5797e",
+                "Tad434f4e8683",
+                "T18e81c263b2e",
+                "T0186337cce13",
+                "T1aec4179672a"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 410.77,
+              "logits": [
+                5.277673,
+                2.197208,
+                2.037597,
+                0.605354,
+                0.483652,
+                0.011947,
+                -0.155379,
+                -0.381006,
+                -0.39135,
+                -0.459565
+              ]
+            }
+          }
+        },
+        {
+          "question": "阴云散开，一开门看到半轮月亮，远处一道江水像横铺的白绸。这个比喻出自哪首诗？",
+          "gold_ids": [
+            "T02f1f1765818"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T02f1f1765818",
+                "T1af6b9ad1a39",
+                "T340bad52ea62",
+                "T1a5a7de8c6f8",
+                "T07fe96ab026a",
+                "T06708e90b2ec",
+                "T3487964478bf",
+                "T0ae2e8a4a7b9",
+                "T348a7942f8ed",
+                "T157af0a96d91"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 17.1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T006beecd6bf3",
+                "T02f1f1765818",
+                "T3245c44b5c3a",
+                "T339cf8ae887a",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T09e22ba759e1",
+                "T26f47383b6fd",
+                "T252b6f395191",
+                "T3150ae6307ff"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.87
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T02f1f1765818",
+                "T1af6b9ad1a39",
+                "T340bad52ea62",
+                "T1a5a7de8c6f8",
+                "T07fe96ab026a",
+                "T06708e90b2ec",
+                "T006beecd6bf3",
+                "T3487964478bf",
+                "T0ae2e8a4a7b9",
+                "T348a7942f8ed"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.29
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T006beecd6bf3",
+                "T3245c44b5c3a",
+                "T26f47383b6fd",
+                "T252b6f395191",
+                "T02f1f1765818",
+                "T3150ae6307ff",
+                "T09a70b8d7205",
+                "T3487964478bf",
+                "T200d71f8280e",
+                "T340bad52ea62"
+              ],
+              "gold_rank": 5,
+              "retrieval_ms": 378.93,
+              "logits": [
+                0.306527,
+                -0.401863,
+                -0.489233,
+                -0.563819,
+                -0.676616,
+                -1.712594,
+                -1.899599,
+                -1.976452,
+                -2.045208,
+                -2.099915
+              ]
+            }
+          }
+        },
+        {
+          "question": "我记得诗里有匹马，南下后连草料都吃不惯，病着听见北风还要抬头。谁知道出处？",
+          "gold_ids": [
+            "T0359bfeaed50"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T18b7538271f3",
+                "T3533dc638b33",
+                "T22c4992c6a9e",
+                "T26709260cfeb",
+                "T263c60994d5e",
+                "T292a08c37a09",
+                "T085be92a7584",
+                "T264617e1a78f",
+                "T346aa59519ad",
+                "T0501e75c562f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 15.94
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1eff70d43241",
+                "T226fe3536598",
+                "T3255f1a69d7b",
+                "T116a65f9cf36",
+                "T0a8cd3c76862",
+                "T2b0ce2d1e15c",
+                "T0b609dfe6008",
+                "T1cc9f0be5e25",
+                "T15d1fbf35f52",
+                "T1db7ccfc4fea"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.24
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T18b7538271f3",
+                "T3533dc638b33",
+                "T22c4992c6a9e",
+                "T26709260cfeb",
+                "T263c60994d5e",
+                "T292a08c37a09",
+                "T1eff70d43241",
+                "T085be92a7584",
+                "T264617e1a78f",
+                "T346aa59519ad"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 29.51
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T26709260cfeb",
+                "T116a65f9cf36",
+                "T15d1fbf35f52",
+                "T3533dc638b33",
+                "T18b7538271f3",
+                "T264617e1a78f",
+                "T3255f1a69d7b",
+                "T1eff70d43241",
+                "T22c4992c6a9e",
+                "T0501e75c562f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 435.75,
+              "logits": [
+                0.446873,
+                -0.092481,
+                -0.540119,
+                -0.540853,
+                -0.628288,
+                -0.666648,
+                -0.801473,
+                -1.216475,
+                -1.483678,
+                -1.964703
+              ]
+            }
+          }
+        },
+        {
+          "question": "花大价钱买园子的是忙着当官的人，整天享受美景的倒是闲人。哪首诗里有这个玩笑？",
+          "gold_ids": [
+            "T03655da09601"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T196ba2406c2b",
+                "T1145dea91fbb",
+                "T2be461aa2432",
+                "T273d7eb58a51",
+                "T0c71d8a5665b",
+                "T2f7d575cd8f8",
+                "T0452d914c09f",
+                "T1be8973ac5c3",
+                "T2c66f5fb6f50",
+                "T31692ab76a4f"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 18.24
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2de946a5e089",
+                "T2376c8191282",
+                "T01d9d63c0c91",
+                "T0408ab26c68c",
+                "T019cff8b867d",
+                "T1a3f69ea2335",
+                "T3175c85572b0",
+                "T02fda92809d6",
+                "T051781b2ed1b",
+                "T0cdb662c6c1c"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 10.29
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T196ba2406c2b",
+                "T1145dea91fbb",
+                "T2be461aa2432",
+                "T273d7eb58a51",
+                "T0c71d8a5665b",
+                "T2f7d575cd8f8",
+                "T2de946a5e089",
+                "T0452d914c09f",
+                "T1be8973ac5c3",
+                "T2c66f5fb6f50"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 24.96
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T2de946a5e089",
+                "T2376c8191282",
+                "T02fda92809d6",
+                "T22929f3ed195",
+                "T019cff8b867d",
+                "T0408ab26c68c",
+                "T1a3f69ea2335",
+                "T01d9d63c0c91",
+                "T10f078ff8d91",
+                "T1be8973ac5c3"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 368.47,
+              "logits": [
+                0.937583,
+                0.866262,
+                0.509468,
+                0.357607,
+                -0.055897,
+                -0.138227,
+                -0.225721,
+                -0.96211,
+                -1.209125,
+                -1.232113
+              ]
+            }
+          }
+        },
+        {
+          "question": "刚起床衣服还是凉的，人歪戴着帽子吟诗，南屋顶上结了霜，鸡在后园树枝上叫。想查这首写早晨的诗。",
+          "gold_ids": [
+            "T05081b0ebf74"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2f6029661564",
+                "T028f325d68db",
+                "T178d10b7591f",
+                "T0289d2581b1a",
+                "T1611802bc9a0",
+                "T34371a49b859",
+                "T0ff0e7cfc54c",
+                "T0d17e91ca5ac",
+                "T19f47a0634b2",
+                "T26d0f152767e"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 15.84
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T05081b0ebf74",
+                "T1afb584ede3d",
+                "T219cf3dc6eff",
+                "T0755136e8161",
+                "T0b66d36c87a1",
+                "T0604af368ab0",
+                "T1a9af1676e46",
+                "T6e07ddffffb1",
+                "T105b17ef2411",
+                "T11e611beb5a7"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.07
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2f6029661564",
+                "T028f325d68db",
+                "T178d10b7591f",
+                "T05081b0ebf74",
+                "T0289d2581b1a",
+                "T1611802bc9a0",
+                "T34371a49b859",
+                "T0ff0e7cfc54c",
+                "T0d17e91ca5ac",
+                "T19f47a0634b2"
+              ],
+              "gold_rank": 4,
+              "retrieval_ms": 29.92
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T05081b0ebf74",
+                "T1afb584ede3d",
+                "T219cf3dc6eff",
+                "T105b17ef2411",
+                "T116d49c17ea7",
+                "T028f325d68db",
+                "T28f8fbadd871",
+                "T19f47a0634b2",
+                "T178d10b7591f",
+                "T2f6029661564"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 359.62,
+              "logits": [
+                6.356912,
+                0.473916,
+                0.280958,
+                -0.38421,
+                -1.572596,
+                -1.575375,
+                -1.641978,
+                -2.196642,
+                -2.305989,
+                -2.329207
+              ]
+            }
+          }
+        },
+        {
+          "question": "楼上的珠帘放下一半，骑马的人怕皇帝就在楼上，都远远绕过去。写这个细节的诗叫什么？",
+          "gold_ids": [
+            "T037f45556ac7"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T037f45556ac7",
+                "T12ffba401303",
+                "T0609f90df640",
+                "T048df4a5aef3",
+                "T10a75a52e80c",
+                "T0a3d95e52502",
+                "T2681d91b8f3c",
+                "T2552f82c80e5",
+                "T2d1817f1e1b2",
+                "T14ced277faee"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.69
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T037f45556ac7",
+                "T1484304590f4",
+                "T31134d3bf97d",
+                "T35132b0d158b",
+                "T1ed530caacb6",
+                "T245ebcac81ca",
+                "T0583483da611",
+                "T2e0fb1deae26",
+                "T213b062d99c3",
+                "T33d07845ed5d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.07
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T037f45556ac7",
+                "T12ffba401303",
+                "T0609f90df640",
+                "T048df4a5aef3",
+                "T10a75a52e80c",
+                "T0a3d95e52502",
+                "T2681d91b8f3c",
+                "T2552f82c80e5",
+                "T2d1817f1e1b2",
+                "T14ced277faee"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.99
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T037f45556ac7",
+                "T3436abb1f8fb",
+                "T0583483da611",
+                "T01869a5c36b2",
+                "T1484304590f4",
+                "T10a75a52e80c",
+                "T0609f90df640",
+                "T33d07845ed5d",
+                "T0dc2b012eb24",
+                "T2e0fb1deae26"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 383.25,
+              "logits": [
+                3.945363,
+                0.821886,
+                0.455533,
+                0.33718,
+                0.213069,
+                -0.320988,
+                -0.342721,
+                -0.593547,
+                -0.624263,
+                -1.208449
+              ]
+            }
+          }
+        },
+        {
+          "question": "半夜要去当值，雨把台阶淋得很滑，两个人帮着提起带暗花的裙子。这个宫里的场景在哪首诗里？",
+          "gold_ids": [
+            "T048df4a5aef3"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T048df4a5aef3",
+                "T2d38c960b5fa",
+                "T319452e1689a",
+                "T1dfa741a4dc9",
+                "T264b9c5db861",
+                "T1378c97dc3fd",
+                "T2d47b38cbed8",
+                "T0a6b3d0ba33c",
+                "T03477e8739dc",
+                "T1b2117c14f37"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.86
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T048df4a5aef3",
+                "T10fdd9c39963",
+                "T062d52689b1f",
+                "T1847f1bbc735",
+                "T2166ee0fb636",
+                "T24ec294c4c28",
+                "T0e6fce9828b9",
+                "T1cc5cfad7d2f",
+                "T13d42b15791b",
+                "T2eafa39cc267"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.27
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T048df4a5aef3",
+                "T2d38c960b5fa",
+                "T32aea8782988",
+                "T31ff4770c983",
+                "T0ae2e8a4a7b9",
+                "T2bb81e1c6ae9",
+                "T10fdd9c39963",
+                "T319452e1689a",
+                "T062d52689b1f",
+                "T1847f1bbc735"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.74
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T048df4a5aef3",
+                "T2d38c960b5fa",
+                "T1847f1bbc735",
+                "T24ec294c4c28",
+                "T2eafa39cc267",
+                "T31ff4770c983",
+                "T03477e8739dc",
+                "T2bb81e1c6ae9",
+                "T32aea8782988",
+                "T2d47b38cbed8"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 359.76,
+              "logits": [
+                4.218235,
+                0.000703,
+                -0.113932,
+                -0.564598,
+                -0.58468,
+                -1.473007,
+                -1.854503,
+                -2.183729,
+                -2.418499,
+                -2.43064
+              ]
+            }
+          }
+        },
+        {
+          "question": "月光把院子照白了，树上歇着乌鸦，露水悄悄打湿桂花，最后还问秋天的思念落在谁家。求诗名。",
+          "gold_ids": [
+            "T082cce13924f"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T082cce13924f",
+                "T0d17e91ca5ac",
+                "T09bae9888943",
+                "T0ecc9b2f584f",
+                "T1757eea39c2a",
+                "T028f325d68db",
+                "T334f13e7aee2",
+                "T114d71a6dfc6",
+                "T18aa094160dd",
+                "T26d0f152767e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.64
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T082cce13924f",
+                "T181bb47e87d4",
+                "T0695ded108e9",
+                "T23e79dbb600f",
+                "T2453cc149f52",
+                "T105abc84ad26",
+                "T1ea04750d796",
+                "T276b5869f5e2",
+                "T1741d9ec05e9",
+                "T0452936fc8b0"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.32
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T082cce13924f",
+                "T0d17e91ca5ac",
+                "T09bae9888943",
+                "T0ecc9b2f584f",
+                "T1757eea39c2a",
+                "T028f325d68db",
+                "T334f13e7aee2",
+                "T114d71a6dfc6",
+                "T18aa094160dd",
+                "T26d0f152767e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.5
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T082cce13924f",
+                "T0302a286639a",
+                "T2453cc149f52",
+                "T0ecc9b2f584f",
+                "T181bb47e87d4",
+                "T0695ded108e9",
+                "T26d0f152767e",
+                "T23e79dbb600f",
+                "T229447ef246f",
+                "T114d71a6dfc6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 376.83,
+              "logits": [
+                5.014059,
+                1.945116,
+                1.129796,
+                1.034793,
+                0.428294,
+                -0.000173,
+                -0.049161,
+                -0.492561,
+                -1.016011,
+                -1.14571
+              ]
+            }
+          }
+        },
+        {
+          "question": "送人要特意经过一道堰，看花常登水中的亭子，清早江雾把城染白，雨过后满城又映着青山。原诗是哪篇？",
+          "gold_ids": [
+            "T00c226f29f4c"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T00c226f29f4c",
+                "T4ed3205446f7",
+                "T136b8d015d1e",
+                "T0fa145097a1a",
+                "T16e6485fd1bb",
+                "T1308467e9307",
+                "T1bd66c9ec534",
+                "Tfa82e9742fde",
+                "T2041d21338f9",
+                "T21ae42afcdc5"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 18.48
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T00c226f29f4c",
+                "T07fb64d5d27c",
+                "T0b255d8b1105",
+                "T18845db3d785",
+                "T0ac48451cba1",
+                "T1970f1b51a22",
+                "T0985e6d9d386",
+                "T2ec8aca080ff",
+                "T0089a9ed4cb1",
+                "T3097fac6c02b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 11.16
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T00c226f29f4c",
+                "T4ed3205446f7",
+                "T136b8d015d1e",
+                "T0fa145097a1a",
+                "T16e6485fd1bb",
+                "T1308467e9307",
+                "T1bd66c9ec534",
+                "Tfa82e9742fde",
+                "T2041d21338f9",
+                "T21ae42afcdc5"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 38.69
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T00c226f29f4c",
+                "T1f8df00703ca",
+                "T1970f1b51a22",
+                "T4ed3205446f7",
+                "T2ec8aca080ff",
+                "T0fa145097a1a",
+                "T07fb64d5d27c",
+                "T1bc93884d9cf",
+                "T1308467e9307",
+                "T0b255d8b1105"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 436.54,
+              "logits": [
+                5.619136,
+                1.395359,
+                1.241105,
+                1.189262,
+                1.01312,
+                0.518679,
+                0.453895,
+                0.289073,
+                -0.171037,
+                -0.262848
+              ]
+            }
+          }
+        },
+        {
+          "question": "江水绿得能当染料，刚冒头的荷叶只有铜钱大，还问为什么不把船系在亲手种的橘树旁。能帮我找找出处吗？",
+          "gold_ids": [
+            "T04a3dc74c444"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T04a3dc74c444",
+                "T326fcc00d46e",
+                "T16d5fc3cc896",
+                "T28c552960476",
+                "T18aaa41b6734",
+                "T0ea21845d6e7",
+                "T2bea12949b72",
+                "T05466761b5a2",
+                "T118a134266dd",
+                "T04d8a1837601"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.84
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2eed0da7ec8c",
+                "T04a3dc74c444",
+                "T2a9911117278",
+                "T2c5d11c36924",
+                "T030dd6733368",
+                "T2d29f6dbb1ec",
+                "T3306a67d0d10",
+                "T16b3b8eef07d",
+                "T3314c63e5444",
+                "T23f613692899"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.33
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T04a3dc74c444",
+                "T326fcc00d46e",
+                "T16d5fc3cc896",
+                "T28c552960476",
+                "T18aaa41b6734",
+                "T0ea21845d6e7",
+                "T2bea12949b72",
+                "T2eed0da7ec8c",
+                "T05466761b5a2",
+                "T118a134266dd"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.09
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T04a3dc74c444",
+                "T2bea12949b72",
+                "T0ea21845d6e7",
+                "T118a134266dd",
+                "T2a9911117278",
+                "T326fcc00d46e",
+                "T030dd6733368",
+                "T35316ade0e99",
+                "T2eed0da7ec8c",
+                "T04d8a1837601"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 402.91,
+              "logits": [
+                5.890337,
+                -0.613939,
+                -1.168207,
+                -1.530677,
+                -1.535307,
+                -2.446859,
+                -2.625994,
+                -2.631448,
+                -2.784419,
+                -2.970014
+              ]
+            }
+          }
+        },
+        {
+          "question": "从很深的井泥里找回一支旧首饰，上面的凤凰样子很古雅，戴在头上却已经过时了。哪首诗讲了这件事？",
+          "gold_ids": [
+            "T08c03cbcc802"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T08c03cbcc802",
+                "T276966d5241a",
+                "T2cc4a5068d80",
+                "T022f86b0a75f",
+                "T1b03ca75e75e",
+                "T059bea8685de",
+                "T206a763ea972",
+                "T12ae9efdb4b4",
+                "T2e8c7a54fcff",
+                "T16315ca6ae62"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.22
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1d3dc91e0db9",
+                "T08c03cbcc802",
+                "T03476e1127d4",
+                "T04d6361a0539",
+                "T2acbed8c7872",
+                "T0ef90f2554b9",
+                "T06e50f92b96b",
+                "T19e05565d33a",
+                "T0984fd42c597",
+                "T2701ff5e227c"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.27
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T08c03cbcc802",
+                "T276966d5241a",
+                "T2cc4a5068d80",
+                "T022f86b0a75f",
+                "T1b03ca75e75e",
+                "T059bea8685de",
+                "T1d3dc91e0db9",
+                "T206a763ea972",
+                "T12ae9efdb4b4",
+                "T2e8c7a54fcff"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.66
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T08c03cbcc802",
+                "T06e50f92b96b",
+                "T19e05565d33a",
+                "T2701ff5e227c",
+                "T2e510679e2f0",
+                "T04d6361a0539",
+                "T2f151b08d8c9",
+                "T059bea8685de",
+                "T0ef90f2554b9",
+                "T2cc4a5068d80"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 485.21,
+              "logits": [
+                4.186883,
+                -0.341341,
+                -1.418108,
+                -2.081661,
+                -2.109093,
+                -2.307661,
+                -2.583693,
+                -2.659205,
+                -2.745922,
+                -2.841612
+              ]
+            }
+          }
+        },
+        {
+          "question": "关口月亮很亮，有赶路的人夜里吹笛，一位老将勒马听着听着就流泪了。记不清这首边塞诗的题目了。",
+          "gold_ids": [
+            "T0181732dace2"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1a3afaa878d9",
+                "T320a8ec1d724",
+                "T12a3e3dfa562",
+                "T0181732dace2",
+                "T114edc988658",
+                "T0d96e8d4d9c0",
+                "T11c18fa0f376",
+                "T2f6fd813079b",
+                "T33bba244f16b",
+                "T14b4c86d4865"
+              ],
+              "gold_rank": 4,
+              "retrieval_ms": 14.3
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T226ef8e3d5f9",
+                "T0181732dace2",
+                "T1ce2c0724f06",
+                "T00946eb98484",
+                "T0254dac9baea",
+                "T2a322ef6e67f",
+                "T0302a286639a",
+                "T183e54fed191",
+                "T11c18fa0f376",
+                "T0d129023d55b"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.49
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1a3afaa878d9",
+                "T320a8ec1d724",
+                "T0181732dace2",
+                "T12a3e3dfa562",
+                "T114edc988658",
+                "T11c18fa0f376",
+                "T0d96e8d4d9c0",
+                "T226ef8e3d5f9",
+                "T0254dac9baea",
+                "T2f6fd813079b"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 31.04
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0181732dace2",
+                "T320a8ec1d724",
+                "T28e901a5dd8a",
+                "T1a3afaa878d9",
+                "T1c2375d7ad7c",
+                "T0254dac9baea",
+                "T33bba244f16b",
+                "T11c18fa0f376",
+                "T14b4c86d4865",
+                "T2a322ef6e67f"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 340.46,
+              "logits": [
+                4.192509,
+                1.527668,
+                1.278878,
+                1.143978,
+                1.076891,
+                0.67511,
+                0.357662,
+                0.294555,
+                0.076629,
+                0.030891
+              ]
+            }
+          }
+        },
+        {
+          "question": "有个出家人独自往池阳去，把白云留在故山，秋日里缝补衣裳，还在老松树间洗钵。写他的是哪篇？",
+          "gold_ids": [
+            "T08a1a37ab70d"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T08a1a37ab70d",
+                "T155e90c46f9c",
+                "T0a1eee05ac01",
+                "T2648e1148ca6",
+                "T2a31755aae8f",
+                "T08f0e26f179d",
+                "T08e7946518d5",
+                "T21e5ab7710da",
+                "T53ff22b1d1cc",
+                "T1cd0aec90792"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.95
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T08a1a37ab70d",
+                "T0ea23c2d1db9",
+                "T2a738c1bdaed",
+                "T1ac9aaf279f2",
+                "T308e57c80af4",
+                "T28315130cc0a",
+                "T217401fdbb87",
+                "T0462cf804c56",
+                "T177a23168663",
+                "T3157a16d7ba2"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.49
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T08a1a37ab70d",
+                "T155e90c46f9c",
+                "T0a1eee05ac01",
+                "T2648e1148ca6",
+                "T2a31755aae8f",
+                "T08f0e26f179d",
+                "T08e7946518d5",
+                "T21e5ab7710da",
+                "T53ff22b1d1cc",
+                "T1cd0aec90792"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.93
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T08a1a37ab70d",
+                "T308e57c80af4",
+                "T08e7946518d5",
+                "T2648e1148ca6",
+                "T0462cf804c56",
+                "T0ea23c2d1db9",
+                "T3157a16d7ba2",
+                "T155e90c46f9c",
+                "T177a23168663",
+                "T16def8f3f8ee"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 463.76,
+              "logits": [
+                7.264995,
+                0.72278,
+                0.350644,
+                0.011226,
+                -0.216124,
+                -0.23415,
+                -1.037287,
+                -1.513839,
+                -1.594196,
+                -1.604465
+              ]
+            }
+          }
+        },
+        {
+          "question": "诗里那位武将腰上的剑有七星图案，手臂上挎着雕花弓，后来又听说他在云中擒敌。有人知道诗题吗？",
+          "gold_ids": [
+            "T0ab56c612389"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0ab56c612389",
+                "T1fd664ccac27",
+                "T345b2e832a20",
+                "T1f5b57804082",
+                "T2ed9e31e4de1",
+                "T057f8687b915",
+                "T22705adb9894",
+                "T1cb0f2962c28",
+                "T340c471d9ba8",
+                "T0fbe7c29f636"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.04
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0ab56c612389",
+                "T0fb0c384a56d",
+                "T1727303ea210",
+                "T0c90e50ce3e1",
+                "T1f546a5f843f",
+                "T071d34066aab",
+                "T129b99b4e9a6",
+                "T1b72e137ef61",
+                "T327e11299009",
+                "T1ae85a3f3e7d"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.37
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0ab56c612389",
+                "T1fd664ccac27",
+                "T345b2e832a20",
+                "T1f5b57804082",
+                "T2ed9e31e4de1",
+                "T057f8687b915",
+                "T22705adb9894",
+                "T1cb0f2962c28",
+                "T340c471d9ba8",
+                "T0fbe7c29f636"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.59
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0ab56c612389",
+                "T338ea72a0b74",
+                "T22705adb9894",
+                "T16eab0890045",
+                "T0fbe7c29f636",
+                "T1cb0f2962c28",
+                "T26438cdaf5f7",
+                "T1f5b57804082",
+                "T057f8687b915",
+                "T340c471d9ba8"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 663.27,
+              "logits": [
+                6.70841,
+                1.88362,
+                1.663753,
+                -0.676487,
+                -1.233291,
+                -1.37068,
+                -1.406632,
+                -1.666847,
+                -2.047245,
+                -2.131283
+              ]
+            }
+          }
+        },
+        {
+          "question": "哪首诗把山中客店的云写成迎客的，还写到江边村子的狗冲船叫，喝醉了要等着月光入睡？",
+          "gold_ids": [
+            "T006a8b10df17"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T07607004fa75",
+                "T2da8fd4d4fc8",
+                "T006a8b10df17",
+                "T1b1679512271",
+                "T0bf13e3c310a",
+                "T2a60a614e6e7",
+                "T0f99448567a4",
+                "T2bd603258682",
+                "T157af0a96d91",
+                "T178885188a2e"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 15.53
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T243df59b59a2",
+                "T006a8b10df17",
+                "T2e486485dcef",
+                "T182012b2d610",
+                "T2e2cf244aa83",
+                "T2c4c29729de7",
+                "T20304f113c1a",
+                "T08fdadd1c203",
+                "T297f32d91131",
+                "T3245f7fe7f21"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 8.08
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T07607004fa75",
+                "T2da8fd4d4fc8",
+                "T006a8b10df17",
+                "T1b1679512271",
+                "T0bf13e3c310a",
+                "T2a60a614e6e7",
+                "T243df59b59a2",
+                "T0f99448567a4",
+                "T2bd603258682",
+                "T157af0a96d91"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 30.25
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T006a8b10df17",
+                "T09a70b8d7205",
+                "T3245f7fe7f21",
+                "T297f32d91131",
+                "T2e486485dcef",
+                "T0bf13e3c310a",
+                "T2aaf2b996ebb",
+                "T0f99448567a4",
+                "T2eadd00535f5",
+                "T1b1679512271"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 772.75,
+              "logits": [
+                6.116006,
+                0.706335,
+                -0.130387,
+                -0.271939,
+                -0.806899,
+                -0.859164,
+                -1.091047,
+                -1.109128,
+                -1.861471,
+                -1.912134
+              ]
+            }
+          }
+        },
+        {
+          "question": "两个村子远远能认出大树，相隔五里还能听见鸡叫。喝酒时溪边的雨停了，下棋下到月亮都低了。想找这首诗。",
+          "gold_ids": [
+            "T0417c2580f79"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T07f6dd35d9ba",
+                "T2d5dcd5f4674",
+                "T133e5ed3940d",
+                "T31e8e4c0e80a",
+                "T1c5ffef69df1",
+                "T2ecba9136809",
+                "T2ce81b088948",
+                "T316e77a02fd9",
+                "T0fde1a9dd70d",
+                "T090ead2bd082"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 14.11
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T05c14fbd882f",
+                "T10fdd9c39963",
+                "T0417c2580f79",
+                "T0e7b5e6f1ba1",
+                "T0055774ad58e",
+                "T0cfd5774d087",
+                "T35316ade0e99",
+                "T28bdbba1a825",
+                "T2a6ebee95d7b",
+                "T2c472d196ba3"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 7.37
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0417c2580f79",
+                "T2eef5010da0e",
+                "T0fde1a9dd70d",
+                "T2e9a6e72ebee",
+                "T05c14fbd882f",
+                "T07f6dd35d9ba",
+                "T2d5dcd5f4674",
+                "T10fdd9c39963",
+                "T133e5ed3940d",
+                "T0e7b5e6f1ba1"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 31.03
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0417c2580f79",
+                "T2e9a6e72ebee",
+                "T31e8e4c0e80a",
+                "T0fde1a9dd70d",
+                "T1c5ffef69df1",
+                "T2d5dcd5f4674",
+                "T316e77a02fd9",
+                "T07f6dd35d9ba",
+                "T28bdbba1a825",
+                "T16ff8bb4d7d5"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 360.15,
+              "logits": [
+                5.339171,
+                0.889763,
+                0.59697,
+                -0.268788,
+                -0.504431,
+                -0.627973,
+                -0.681419,
+                -0.866839,
+                -0.882926,
+                -0.986323
+              ]
+            }
+          }
+        },
+        {
+          "question": "九月在交河以北送朋友，他一个人骑马扬鞭，像要跟飞鸟比快，送行的人在雪里写诗哭湿了衣服。出自哪儿？",
+          "gold_ids": [
+            "T04bc4ba1b2bb"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T04bc4ba1b2bb",
+                "T18b7538271f3",
+                "T25491514ad1c",
+                "T2778010c4e8e",
+                "T264617e1a78f",
+                "T0879c71ed985",
+                "T1c267791723e",
+                "T0bf1124bf159",
+                "T0b858a9be20e",
+                "T085be92a7584"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.97
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T04bc4ba1b2bb",
+                "T062d52689b1f",
+                "T15c2a7463778",
+                "T036019aab414",
+                "T089a50c74ee4",
+                "T27c829322c85",
+                "T1fd19f7e4238",
+                "T1440204eae2f",
+                "T2808f1a4787a",
+                "T0f2e718a5403"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.44
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T04bc4ba1b2bb",
+                "T18b7538271f3",
+                "T25491514ad1c",
+                "T2778010c4e8e",
+                "T264617e1a78f",
+                "T0879c71ed985",
+                "T1c267791723e",
+                "T0bf1124bf159",
+                "T0b858a9be20e",
+                "T085be92a7584"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.44
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T04bc4ba1b2bb",
+                "T0f2e718a5403",
+                "T2808f1a4787a",
+                "T4ed3205446f7",
+                "T036019aab414",
+                "T2778010c4e8e",
+                "T18c56aff7219",
+                "T1fd19f7e4238",
+                "T15c2a7463778",
+                "T2c4341812235"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 381.47,
+              "logits": [
+                4.897004,
+                0.661135,
+                0.042295,
+                -0.647427,
+                -0.83848,
+                -1.197271,
+                -1.212394,
+                -1.421613,
+                -1.596708,
+                -1.788763
+              ]
+            }
+          }
+        },
+        {
+          "question": "两个人同一年都没考上，落花时认识，才喝两三杯酒就吟了十几篇诗。写这段交情的诗叫什么？",
+          "gold_ids": [
+            "T0045e1f1f8dc"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0045e1f1f8dc",
+                "T0be593116aa7",
+                "T18b5f56db46e",
+                "T063eba231b8b",
+                "T07f43afa074f",
+                "T077890455f1a",
+                "T297aed46fb97",
+                "T13559e8be501",
+                "T0a8e8e8334b3",
+                "T2f388b626f6b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 17.45
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0e8c0e890ed2",
+                "T25e930e49746",
+                "T32b43a663fb9",
+                "T12acea11ffe1",
+                "T08fef452369f",
+                "T19d7814f613f",
+                "T0045e1f1f8dc",
+                "T0cdc885da737",
+                "T06212f655bec",
+                "T35364c30a2bf"
+              ],
+              "gold_rank": 7,
+              "retrieval_ms": 11.09
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0045e1f1f8dc",
+                "T0ddd20d24bd3",
+                "T0be593116aa7",
+                "T3431701adc97",
+                "T297aed46fb97",
+                "T23879bea5cfa",
+                "T08fef452369f",
+                "T1db06b500962",
+                "T10f2ccf23732",
+                "T0e8c0e890ed2"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 37.56
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0045e1f1f8dc",
+                "T0e8c0e890ed2",
+                "T12acea11ffe1",
+                "T297aed46fb97",
+                "T08fef452369f",
+                "T0be593116aa7",
+                "T19d7814f613f",
+                "T3431701adc97",
+                "T06212f655bec",
+                "T0036eb05635a"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 525.37,
+              "logits": [
+                5.329194,
+                2.772569,
+                2.381334,
+                2.213541,
+                1.97992,
+                1.935249,
+                1.26413,
+                0.90477,
+                0.884146,
+                0.493736
+              ]
+            }
+          }
+        },
+        {
+          "question": "有人接屋檐滴下来的水煮茶，雨停后遇到白鹭，夜深了又听见远处的蛙声。这是在哪首诗里读到的？",
+          "gold_ids": [
+            "T03bc27755887"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T03bc27755887",
+                "T1611802bc9a0",
+                "T18940b385a0b",
+                "T31e0ac4a83d1",
+                "T07b456a88f33",
+                "T0f7721d1cd96",
+                "T24faa0f47adb",
+                "T1dfa741a4dc9",
+                "T3457ca1c2c14",
+                "T2be41374fe7c"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.71
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0b514e467639",
+                "T00b83f7d923f",
+                "T1ed6c956c4d4",
+                "T03bc27755887",
+                "T071d34066aab",
+                "T12fab89b2cb7",
+                "T07b456a88f33",
+                "T1b0f1ce9cddb",
+                "T1c85ecb32276",
+                "T15639fca44d6"
+              ],
+              "gold_rank": 4,
+              "retrieval_ms": 9.9
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T03bc27755887",
+                "T1611802bc9a0",
+                "T18940b385a0b",
+                "T31e0ac4a83d1",
+                "T07b456a88f33",
+                "T0f7721d1cd96",
+                "T0b514e467639",
+                "T24faa0f47adb",
+                "T1dfa741a4dc9",
+                "T2be41374fe7c"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 28.29
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T03bc27755887",
+                "T07b456a88f33",
+                "T2be41374fe7c",
+                "T1c85ecb32276",
+                "T1611802bc9a0",
+                "T2f27aed776bd",
+                "T18940b385a0b",
+                "T1378c97dc3fd",
+                "T1dfa741a4dc9",
+                "T2ec2d2ffbb16"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 340.22,
+              "logits": [
+                5.195436,
+                3.03555,
+                2.79711,
+                2.702024,
+                0.318643,
+                0.293928,
+                -0.292354,
+                -0.85175,
+                -1.432604,
+                -2.109986
+              ]
+            }
+          }
+        },
+        {
+          "question": "有首诗写一个看起来跟常人一样也有妻儿的人，居然能几个月不吃东西，还多年没生病。想知道诗名。",
+          "gold_ids": [
+            "T0567aa0b7abc"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0c21b5ef2670",
+                "T1d6903a49e4c",
+                "T03ccaddf5253",
+                "T32b3645d7f4f",
+                "T187691ea7973",
+                "T0f1ccbc84c79",
+                "T0567aa0b7abc",
+                "T15157ce404ef",
+                "T0c47a8843abc",
+                "T31e4e032cbbc"
+              ],
+              "gold_rank": 7,
+              "retrieval_ms": 15.17
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0567aa0b7abc",
+                "T005caa58f210",
+                "T34b04dd8f1c4",
+                "T32eefa14543a",
+                "T02ad39541a39",
+                "T03c06f30fcef",
+                "T1b72e137ef61",
+                "T04ebbcf429cf",
+                "T1411f4fb1e34",
+                "T047137a73f9b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.71
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0c21b5ef2670",
+                "T1d6903a49e4c",
+                "T0567aa0b7abc",
+                "T03ccaddf5253",
+                "T32b3645d7f4f",
+                "T187691ea7973",
+                "T0f1ccbc84c79",
+                "T15157ce404ef",
+                "T0c47a8843abc",
+                "T31e4e032cbbc"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 29.91
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0567aa0b7abc",
+                "T26d364d420a5",
+                "T27ad507db6fc",
+                "T05a65a111bdc",
+                "T32b3645d7f4f",
+                "T1d6903a49e4c",
+                "T008b2582a122",
+                "T187691ea7973",
+                "T34b04dd8f1c4",
+                "T0c21b5ef2670"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 377.36,
+              "logits": [
+                4.563236,
+                -0.829914,
+                -0.877485,
+                -1.032161,
+                -1.206328,
+                -1.226211,
+                -1.258737,
+                -1.282273,
+                -1.332337,
+                -1.436318
+              ]
+            }
+          }
+        },
+        {
+          "question": "竹亭里月色很暗，有小虫发着光从席子上掠过，让人想起老家的夜晚，感叹又过了一秋。谁写的哪首诗？",
+          "gold_ids": [
+            "T001ab608fdb7"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T001ab608fdb7",
+                "T1ff8636d6384",
+                "T17d57f5ba17b",
+                "T27805fa3d643",
+                "T136114fd9e21",
+                "T0db708fd6120",
+                "T0b2900f66f00",
+                "T02a64a8a9772",
+                "T1757eea39c2a",
+                "T1090e1cd23b4"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 18.0
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T001ab608fdb7",
+                "T2542bccf82b6",
+                "T0e01c663bda3",
+                "T20b7963e0054",
+                "T0789a79ea176",
+                "T0c53625e7d24",
+                "T1b6427e667fc",
+                "T2e9671f363ac",
+                "T26c903a3fa97",
+                "T0f7ef1175227"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 11.28
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T001ab608fdb7",
+                "T18aa094160dd",
+                "T1f5caba1b5fe",
+                "T2542bccf82b6",
+                "T1ff8636d6384",
+                "T17d57f5ba17b",
+                "T0e01c663bda3",
+                "T27805fa3d643",
+                "T20b7963e0054",
+                "T0789a79ea176"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 38.87
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T001ab608fdb7",
+                "T17d57f5ba17b",
+                "T1363170561d9",
+                "T02a64a8a9772",
+                "T1b6427e667fc",
+                "T1ff8636d6384",
+                "T2203c4edfb49",
+                "T0789a79ea176",
+                "T1aed0464faaa",
+                "T27805fa3d643"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 374.9,
+              "logits": [
+                3.927192,
+                3.89181,
+                2.558463,
+                1.995632,
+                1.292967,
+                0.911799,
+                0.498661,
+                0.349342,
+                0.201375,
+                0.175371
+              ]
+            }
+          }
+        },
+        {
+          "question": "记得写的是换上轻薄夏衣去僧人住的地方散步，果园刚下过雨，佛前的香台才照到太阳。能找到原诗吗？",
+          "gold_ids": [
+            "T03d8d44accb9"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T03d8d44accb9",
+                "T28144c76bbc4",
+                "T31b632105602",
+                "T0462cf804c56",
+                "T1f739ecb1247",
+                "T211c19b92a06",
+                "T1440e59b3440",
+                "T0bea173d232b",
+                "T16ff8bb4d7d5",
+                "T0aab93390692"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 17.51
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T03d8d44accb9",
+                "T2db98f01bb79",
+                "T10f5fa3d89aa",
+                "T06daa41d6646",
+                "T1c0d0c695bc7",
+                "T09db315c7137",
+                "T35027b8b4b93",
+                "T1bdd7446fc03",
+                "T2caac506ecaf",
+                "T1ed7dde75cd4"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 11.08
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T03d8d44accb9",
+                "T28144c76bbc4",
+                "T31b632105602",
+                "T0462cf804c56",
+                "T1f739ecb1247",
+                "T211c19b92a06",
+                "T1440e59b3440",
+                "T0bea173d232b",
+                "T16ff8bb4d7d5",
+                "T0aab93390692"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 37.05
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T03d8d44accb9",
+                "T2db98f01bb79",
+                "T2caac506ecaf",
+                "T0bea173d232b",
+                "T115f22c3ef09",
+                "T10f5fa3d89aa",
+                "T06a93d7ae520",
+                "T27675aab46bf",
+                "T31b632105602",
+                "T09db315c7137"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 392.36,
+              "logits": [
+                5.275407,
+                1.398861,
+                -0.004698,
+                -0.322942,
+                -0.569249,
+                -0.637477,
+                -0.767469,
+                -0.937171,
+                -0.960974,
+                -1.126878
+              ]
+            }
+          }
+        },
+        {
+          "question": "念着郊外园子夏雨过后院里的一片绿阴，心里满是离愁，傍晚一凉又听到一片杂乱的蝉声。这几句是哪首诗里的？",
+          "gold_ids": [
+            "T0404d7df63bd"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0404d7df63bd",
+                "T0055774ad58e",
+                "T178d10b7591f",
+                "T07e4de894187",
+                "T2de946a5e089",
+                "T34371a49b859",
+                "T273d7eb58a51",
+                "T229447ef246f",
+                "T34538314e8bd",
+                "T0374f4b6139b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.8
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0f995d1b2bbb",
+                "T027d974a2c44",
+                "T0404d7df63bd",
+                "T252b01cd20df",
+                "T0d821dcfca4b",
+                "T071d34066aab",
+                "T2d66305b3f52",
+                "T316542f1bdf0",
+                "T34371a49b859",
+                "T051781b2ed1b"
+              ],
+              "gold_rank": 3,
+              "retrieval_ms": 8.32
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0404d7df63bd",
+                "T0055774ad58e",
+                "T178d10b7591f",
+                "T07e4de894187",
+                "T2de946a5e089",
+                "T0f995d1b2bbb",
+                "T34371a49b859",
+                "T273d7eb58a51",
+                "T229447ef246f",
+                "T0374f4b6139b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.54
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0404d7df63bd",
+                "T0055774ad58e",
+                "T0f995d1b2bbb",
+                "T24fb26b4e54f",
+                "T34371a49b859",
+                "T2de946a5e089",
+                "T0d821dcfca4b",
+                "T1f5d28de3394",
+                "T178d10b7591f",
+                "T193dcf42f4c3"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 360.96,
+              "logits": [
+                5.663924,
+                1.844732,
+                1.571021,
+                1.375771,
+                1.173236,
+                1.123142,
+                1.10788,
+                0.803255,
+                0.592883,
+                0.330891
+              ]
+            }
+          }
+        },
+        {
+          "question": "从高处看秋江像刚磨过的镜子，城头的晚鼓打得像雷，鼓声过后桥上都是游人的说笑声。求出处。",
+          "gold_ids": [
+            "T01da733fa70a"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T01da733fa70a",
+                "T06ea678cab99",
+                "T05cdc65133dd",
+                "T0cbe6b893ce2",
+                "T1ded79355c51",
+                "T1298955c39df",
+                "T22cb6409628c",
+                "T24b7fe301941",
+                "T2c711dc68083",
+                "T1dbbd5e3d759"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 16.94
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T01da733fa70a",
+                "T2ce2720a68f9",
+                "T30a5df5cf223",
+                "T1757c0ff8fe6",
+                "T10474cdf5624",
+                "T056eb3c2e555",
+                "T1e3d1c141375",
+                "T34a868711bd9",
+                "T1f8df00703ca",
+                "T134221de1d3e"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 11.07
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T01da733fa70a",
+                "T06ea678cab99",
+                "T05cdc65133dd",
+                "T0cbe6b893ce2",
+                "T1ded79355c51",
+                "T1298955c39df",
+                "T22cb6409628c",
+                "T24b7fe301941",
+                "T2ce2720a68f9",
+                "T2c711dc68083"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 38.27
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T01da733fa70a",
+                "T05cdc65133dd",
+                "T1757c0ff8fe6",
+                "T2ce2720a68f9",
+                "T134221de1d3e",
+                "T102224f1ab1d",
+                "T30a5df5cf223",
+                "T2c711dc68083",
+                "T10474cdf5624",
+                "T06ea678cab99"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 489.03,
+              "logits": [
+                5.530713,
+                -0.382435,
+                -0.479374,
+                -1.231299,
+                -1.247035,
+                -1.285678,
+                -1.36254,
+                -1.368584,
+                -1.474763,
+                -1.545961
+              ]
+            }
+          }
+        },
+        {
+          "question": "再回到从前听歌奏乐的地方，老朋友坟上的树迎着秋风，月光下隔江传来笛声。想找这首悼念朋友的诗。",
+          "gold_ids": [
+            "T0237ef0c1b80"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0237ef0c1b80",
+                "T0fb964910cd9",
+                "T11c18fa0f376",
+                "T121fd4a10207",
+                "T1d0f63e4ec43",
+                "T2203c4edfb49",
+                "T34072023fbde",
+                "T028ccac123be",
+                "T13312270dcf9",
+                "T0a77804c910a"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 17.61
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2a12f57a36ad",
+                "T0237ef0c1b80",
+                "T089a50c74ee4",
+                "T07f5e1fbe176",
+                "T21084e3400e0",
+                "T189846a4adeb",
+                "T31b27aab2691",
+                "T1c2375d7ad7c",
+                "T32caa8055f2d",
+                "T20c22469026f"
+              ],
+              "gold_rank": 2,
+              "retrieval_ms": 11.17
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0237ef0c1b80",
+                "T0fb964910cd9",
+                "T11c18fa0f376",
+                "T121fd4a10207",
+                "T1d0f63e4ec43",
+                "T2203c4edfb49",
+                "T2a12f57a36ad",
+                "T34072023fbde",
+                "T028ccac123be",
+                "T13312270dcf9"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 38.92
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0237ef0c1b80",
+                "T089a50c74ee4",
+                "T11c18fa0f376",
+                "T1c2375d7ad7c",
+                "T07f5e1fbe176",
+                "T0a77804c910a",
+                "T2203c4edfb49",
+                "T2a12f57a36ad",
+                "T32caa8055f2d",
+                "T31b27aab2691"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 371.83,
+              "logits": [
+                5.820916,
+                1.974869,
+                0.973061,
+                0.82158,
+                0.351293,
+                0.059268,
+                -0.167588,
+                -0.199736,
+                -0.367928,
+                -0.551272
+              ]
+            }
+          }
+        },
+        {
+          "question": "有个胡人孩子登上高台吹笛，把寒雁惊得一去不回，连吹了一天的春风也没能吹散那份愁。是哪首写边地的诗？",
+          "gold_ids": [
+            "T02b25a8d9b86"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T02b25a8d9b86",
+                "T11c18fa0f376",
+                "T268d1b438d77",
+                "T0f0f7898b43b",
+                "T1d23b5f504be",
+                "T073e098ba87d",
+                "T14cc0db9b753",
+                "T2fe55fa13dd1",
+                "T044311e6ebcc",
+                "T04a687273df6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.11
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T02b25a8d9b86",
+                "T1c944f6deceb",
+                "T05e1ff46c7b7",
+                "T30236218b6a7",
+                "T187f846f0c64",
+                "T274ffb9d096a",
+                "T2f060599de58",
+                "T0e380bdf3daa",
+                "T13d42b15791b",
+                "T12c6975b9bec"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 8.59
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T02b25a8d9b86",
+                "T11c18fa0f376",
+                "T268d1b438d77",
+                "T0f0f7898b43b",
+                "T1d23b5f504be",
+                "T073e098ba87d",
+                "T14cc0db9b753",
+                "T2fe55fa13dd1",
+                "T044311e6ebcc",
+                "T04a687273df6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.27
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T02b25a8d9b86",
+                "T2b8b2d0969b9",
+                "T11c18fa0f376",
+                "T14cc0db9b753",
+                "T073e098ba87d",
+                "T1c944f6deceb",
+                "T187f846f0c64",
+                "T274ffb9d096a",
+                "T2f060599de58",
+                "T0e380bdf3daa"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 375.01,
+              "logits": [
+                7.544111,
+                1.671061,
+                1.376236,
+                1.157136,
+                1.120285,
+                1.106298,
+                1.065538,
+                0.323559,
+                -0.014856,
+                -0.195092
+              ]
+            }
+          }
+        },
+        {
+          "question": "船桅从江上的树后露出来，水波一直连到海上的山，想到明天朋友就要乘风远去，再也追不上。求这首送别诗。",
+          "gold_ids": [
+            "T0050e974fb7e"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0f6fd741f572",
+                "T293982eded79",
+                "T1da2a0297b37",
+                "T20748decd858",
+                "T1abf5ea6cb6d",
+                "T101f5a97cc79",
+                "T07ae840f5904",
+                "T1f67f28b311a",
+                "T2d1ddb8950df",
+                "T11ae5402208a"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 15.16
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T13139e5ed5df",
+                "T1310b01b81f6",
+                "T18c56aff7219",
+                "T08bf7e51959f",
+                "T2ece89885155",
+                "T1af6b9ad1a39",
+                "T2425e4bb71db",
+                "T32cb9345548a",
+                "T1e550218d92e",
+                "T1bd66c9ec534"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 8.55
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2ece89885155",
+                "T1af6b9ad1a39",
+                "T53ff22b1d1cc",
+                "T0b9a701645b8",
+                "Tfa82e9742fde",
+                "T043d794b9f4d",
+                "T0f6fd741f572",
+                "T13139e5ed5df",
+                "T293982eded79",
+                "T1310b01b81f6"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 32.58
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T05a6c8c4a0f1",
+                "T2425e4bb71db",
+                "T1f67f28b311a",
+                "T043d794b9f4d",
+                "T1abf5ea6cb6d",
+                "T07ae840f5904",
+                "T2ece89885155",
+                "T052a34e461ad",
+                "T1310b01b81f6",
+                "T35316ade0e99"
+              ],
+              "gold_rank": null,
+              "retrieval_ms": 421.69,
+              "logits": [
+                1.53061,
+                0.759105,
+                0.497099,
+                0.450313,
+                0.289285,
+                -0.276204,
+                -0.396469,
+                -0.623453,
+                -0.632534,
+                -0.735506
+              ]
+            }
+          }
+        },
+        {
+          "question": "过乞巧节时住在外地客栈里，看不到穿针的女子，只能想着家乡的楼。这首写节日思乡的诗叫什么？",
+          "gold_ids": [
+            "T04cee723e3d7"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T04cee723e3d7",
+                "T0bf58cd8dae6",
+                "T2812dfb29f20",
+                "T0452936fc8b0",
+                "T34072023fbde",
+                "T1bd2ac3b5539",
+                "T2e7f7fa76548",
+                "T09b49ea43ac4",
+                "T3255f1a69d7b",
+                "T02e4c831f92c"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 14.81
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0d92a6c544e7",
+                "T2cc245865e38",
+                "T2cb126c24d6e",
+                "T04cee723e3d7",
+                "T26fc0c988c5d",
+                "T2ef66e5d4794",
+                "T1767491d6269",
+                "T1bd2ac3b5539",
+                "T1a5feeb13b51",
+                "T0c89b6165b5e"
+              ],
+              "gold_rank": 4,
+              "retrieval_ms": 8.45
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T04cee723e3d7",
+                "T0bf58cd8dae6",
+                "T2812dfb29f20",
+                "T0452936fc8b0",
+                "T1bd2ac3b5539",
+                "T34072023fbde",
+                "T0d92a6c544e7",
+                "T2e7f7fa76548",
+                "T09b49ea43ac4",
+                "T3255f1a69d7b"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 29.58
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T04cee723e3d7",
+                "T0d92a6c544e7",
+                "T166e4290e454",
+                "T1bd2ac3b5539",
+                "T1a5feeb13b51",
+                "T2cb126c24d6e",
+                "T16def8f3f8ee",
+                "T26fc0c988c5d",
+                "T0c89b6165b5e",
+                "T2812dfb29f20"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 331.65,
+              "logits": [
+                4.39748,
+                2.526753,
+                0.970887,
+                0.27103,
+                0.055126,
+                -0.312409,
+                -0.385766,
+                -0.408687,
+                -0.541892,
+                -0.640077
+              ]
+            }
+          }
+        },
+        {
+          "question": "诗里的人不打算栽成千棵橘树，只想种五色的瓜，还说要割掉蓬草和麻开条小路迎人。想知道写田园生活的这首诗名。",
+          "gold_ids": [
+            "T0ea21845d6e7"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0ea21845d6e7",
+                "T07108e8ca83c",
+                "T1a2810ef1c13",
+                "T1f8a9848c897",
+                "T0e61583d9965",
+                "T1be19d00c805",
+                "T10f5fa3d89aa",
+                "T093950a0a327",
+                "T067ac1dfc1ef",
+                "T11600de4cea6"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 15.55
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T21a756b414dd",
+                "T10e4184f7f58",
+                "T2eb4a479bbcc",
+                "T04a3dc74c444",
+                "T16a74168f3b6",
+                "T258c83597303",
+                "T290b1ca82212",
+                "T0ea21845d6e7",
+                "T25b92f33e30c",
+                "T1257624b43c3"
+              ],
+              "gold_rank": 8,
+              "retrieval_ms": 8.57
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0ea21845d6e7",
+                "T07108e8ca83c",
+                "T1a2810ef1c13",
+                "T1f8a9848c897",
+                "T0e61583d9965",
+                "T1be19d00c805",
+                "T10f5fa3d89aa",
+                "T21a756b414dd",
+                "T093950a0a327",
+                "T067ac1dfc1ef"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 30.77
+            },
+            "rerank": {
+              "retrieved_ids": [
+                "T0ea21845d6e7",
+                "T04a3dc74c444",
+                "T290b1ca82212",
+                "T07108e8ca83c",
+                "T117c8889c22a",
+                "T09125df774fc",
+                "T0e61583d9965",
+                "T2eb4a479bbcc",
+                "T1be19d00c805",
+                "T1a2810ef1c13"
+              ],
+              "gold_rank": 1,
+              "retrieval_ms": 386.64,
+              "logits": [
+                6.117337,
+                1.842447,
+                1.679126,
+                1.1908,
+                0.649714,
+                0.638942,
+                0.287504,
+                0.227843,
+                0.020248,
+                -0.148519
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "scene_sha256": "5320ed70b033407e11e2a2a22d19a6e549f4a892cc7b7ae06413020bd5142e44",
+  "holdout_sha256": "89c7d76c966ef13c4f5709d4b00a1fdde0252f2d461e4e6f4a1692f54fedb007",
+  "reranker": {
+    "repo": "Xenova/bge-reranker-base",
+    "revision": "280bcc27a84e0b898c251e06fddb25171bd9b101"
+  }
+}

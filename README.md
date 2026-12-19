@@ -2,6 +2,31 @@
 
 本地独立课程项目。普通问答支持原文检索、同名消歧、多轮作品选择、来源引用和生成失败时抽取回退。仅收录代码、小型测量与文档，语料与模型按需下载。
 
+## 第四次迭代 v0.4.0
+
+遇到只记得画面的问题，先取第三版混合检索和向量检索各 20 首、BM25 前 10 首，去重后最多 50 首。再用 [BGE reranker](https://huggingface.co/BAAI/bge-reranker-base) 把问题和每首候选诗放在一起打分。问句里已有明确题名或完整的五字以上诗句时，直接用第三版的排名。重排只改变候选顺序。回答仍用原索引里的诗文和来源。
+
+安装下方的依赖、模型和索引后，再按需下载约 296 MB 的重排模型文件。下载器从 [固定版本的量化导出](https://huggingface.co/Xenova/bge-reranker-base/tree/280bcc27a84e0b898c251e06fddb25171bd9b101) 获取文件并核对 SHA256。网页检测到文件后默认选择“原诗重排”，没有安装时用第三版混合检索。命令行可显式选择 `--strategy rerank`。
+
+```sh
+python -m scripts.download_reranker
+python -m tangrag ask --strategy rerank --question "雨过天晴，湖边山杏开得像零星的红点，新绿的水草在湖面上却连成一片。谁写过这样的春景？"
+python -m scripts.compare_retrieval --rerank --output runtime/ranking.json
+python -m scripts.compare_retrieval --rerank --answers --output runtime/answers.json
+```
+
+| 问题 | 首位命中，第三版 → 第四版 | 前五命中，第三版 → 第四版 |
+|---|---:|---:|
+| 12 道原开发题 | 11 → 12 | 12 → 12 |
+| 24 道原画面题 | 15 → 19 | 19 → 22 |
+| 36 道新画面题 | 25 → 30 | 30 → 31 |
+
+![两种检索方式的命中数与耗时](reports/iteration4-ranking.png)
+
+新题里有六道升到第一，一道跌出第一。第三版和第四版单题检索中位耗时分别为 30.04 ms 和 389.50 ms。另一次接入同一模型的问答实验中，明确作答且引用了目标作品的题从 11 道增至 16 道。第四版仍有 19 道只返回候选，找到了诗也可能卡在引用校验这一步。
+
+[36 道新题](evaluation/scene-holdout.json) · [检索排名与计时](evaluation/iteration4-ranking.json) · [回答和出处](evaluation/iteration4-answers.json) · [实验设置](VALIDATION.md)
+
 ## 第三次迭代 v0.3.0
 
 在网页上试试“一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？”。第二版混合检索把《江雪》排在第 10 位，第三版排在第 1 位。模型生成的引文未通过核对时，网页列出五首候选作品。点选《江雪》后，可以直接问“最后一句是什么？”，再展开出处核对原文。
