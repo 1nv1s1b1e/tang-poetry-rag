@@ -30,6 +30,23 @@ def title_intent(question,title,author):
     if title in marked or author in q or q==title:return True
     return bool(re.search(re.escape(title)+r'(的)?(原文|作者|首句|末句|是谁|谁写|诗意|赏析|意思|意象|有哪些|表达|写于)',q))
 
+
+def hybrid_scores(lexical, dense, boosts, *, allow_semantic):
+    """Use a steeper, vector-led rank fusion only for well-separated description matches."""
+    dense_order = np.argsort(-dense)[:100]
+    lexical_order = np.argsort(-lexical)[:100]
+    use_semantic = (
+        allow_semantic
+        and len(dense_order) >= 5
+        and dense[dense_order[0]] - dense[dense_order[4]] >= 0.02
+    )
+    smoothing, lexical_weight = (1, 0.25) if use_semantic else (60, 1.0)
+    reciprocal_ranks = 1.0 / (smoothing + np.arange(1, len(dense_order) + 1))
+    scores = np.zeros(len(dense), dtype=np.float64)
+    scores[lexical_order] += lexical_weight * reciprocal_ranks
+    scores[dense_order] += reciprocal_ranks
+    return scores + boosts
+
 def write_json(path, value):
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(value,ensure_ascii=False,indent=2),encoding='utf8')
@@ -133,27 +150,39 @@ class Retriever:
             raise RuntimeError('Corpus/index mismatch; run bash build.sh before serving')
         self.normalized={d['id']:(norm(d['title']),norm(d['author']),[norm(p) for paragraph in d['paragraphs'] for p in re.split(r'[，。！？；,.!?;]',paragraph) if norm(p)]) for d in self.docs}
         self.encoder=None
+    def _match_boosts(self, question):
+        query = norm(question)
+        boosts = np.zeros(len(self.docs), dtype=np.float64)
+        anchored = False
+        for index, doc in enumerate(self.docs):
+            title, author, lines = self.normalized[doc['id']]
+            if len(title) >= 2 and title in query and title_intent(question, title, author):
+                boosts[index] += 0.025
+                anchored = True
+            if author in query:
+                boosts[index] += 0.012
+            if any(len(line) >= 5 and line in query for line in lines):
+                boosts[index] += 0.04
+                anchored = True
+        return boosts, anchored
+
     def search(self,q,k=5,strategy='hybrid'):
         from scipy import sparse
         terms=collections.Counter(grams(q));cols=[self.vocab[g] for g in terms if g in self.vocab]
         query=sparse.csc_matrix((np.ones(len(cols),dtype=np.float32),(cols,np.zeros(len(cols),dtype=int))),shape=(len(self.vocab),1))
         lexical=(self.matrix@query).toarray().ravel()
         if strategy=='bm25': scores=lexical
-        elif strategy in ('vector','hybrid'):
+        elif strategy in ('vector','hybrid','hybrid_v2'):
             if self.encoder is None:self.encoder=Encoder()
             dense=np.asarray(self.vectors@self.encoder.encode([_convert(q)],query=True)[0])
             if strategy=='vector':scores=dense
             else:
-                scores=np.zeros(len(self.docs),dtype=np.float64)
-                for rank in (np.argsort(-lexical)[:100],np.argsort(-dense)[:100]):
-                    scores[rank]+=1/(60+np.arange(1,len(rank)+1))
-                nq=norm(q)
-                for i,d in enumerate(self.docs):
-                    title,author,paragraphs=self.normalized[d['id']]
-                    if len(title)>=2 and title in nq and title_intent(q,title,author):scores[i]+=.025
-                    if author in nq:scores[i]+=.012
-                    if any(len(p)>=5 and p in nq for p in paragraphs): scores[i]+=.04
-        else:raise ValueError('strategy must be vector, bm25, or hybrid')
+                boosts, anchored = self._match_boosts(q)
+                scores = hybrid_scores(
+                    lexical, dense, boosts,
+                    allow_semantic=strategy == 'hybrid' and not anchored,
+                )
+        else:raise ValueError('strategy must be vector, bm25, hybrid_v2, or hybrid')
         ids=np.argsort(-scores)[:k]
         return [dict(self.docs[i],score=round(float(scores[i]),6),lexical_score=round(float(lexical[i]),4),dense_similarity=round(float(dense[i]),4) if strategy!='bm25' else None) for i in ids]
 
@@ -220,6 +249,7 @@ class Assistant:
             shared=max((len(set(grams(question)) & set(grams(d['text']))) for d in evidence),default=0)
             if shared<2 or max((d.get('lexical_score',0) for d in evidence),default=0)<2:
                 return {'answer':'没有找到足够相关的唐诗原文，无法可靠回答。请补充诗题、作者或诗句。','status':'refused','references':[]}
+        candidates = evidence
         evidence=evidence[:3];best=evidence[0]
         factual_mode,factual_answer=self.factual(question,best,history)
         if factual_mode=='clarify':return {'answer':factual_answer,'status':'clarify','references':[],'selected_id':best['id']}
@@ -250,6 +280,15 @@ class Assistant:
         status='answered' if mode=='generated' or confident else 'uncertain'
         if status=='uncertain':answer='未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n'+answer
         selected=next(iter(cited)) if len(cited)==1 and status=='answered' else None
-        return {'answer':answer,'status':status,'mode':mode,'selected_id':selected,'references':[r for r in refs if r['id'] in cited],'usage':usage,'generation_error':error}
+        result = {'answer': answer, 'status': status, 'mode': mode, 'selected_id': selected,
+                  'references': [ref for ref in refs if ref['id'] in cited],
+                  'usage': usage, 'generation_error': error}
+        if status == 'uncertain':
+            result['candidates'] = [
+                {'id': doc['id'], 'author': doc['author'], 'title': doc['title'],
+                 'preview': doc['paragraphs'][0]}
+                for doc in candidates
+            ]
+        return result
     @staticmethod
     def reference(d):return {k:d[k] for k in ['id','author','title','paragraphs','url','source_file','record_index','source_line']}

@@ -22,10 +22,15 @@ def report():
     path=ROOT/'reports/report.html'
     if not path.exists():raise HTTPException(404,'Run evaluation first')
     return FileResponse(path)
+
+@app.get('/comparison')
+def comparison():
+    return FileResponse(ROOT / 'reports/iteration3-retrieval.png', media_type='image/png')
+
 @app.post('/api/chat')
 def chat(body:Question):
     global _agent
-    if body.strategy not in ('vector','bm25','hybrid'):raise HTTPException(400,'Unknown strategy')
+    if body.strategy not in ('vector','bm25','hybrid_v2','hybrid'):raise HTTPException(400,'Unknown strategy')
     # One shared CPU encoder; serialize to keep memory and CPU usage bounded.
     with _lock:
         if _agent is None:_agent=Assistant()
@@ -37,7 +42,7 @@ def chat(body:Question):
         out=_agent.ask(body.question,selected_id=selected,history=session['history'],strategy=body.strategy)
         session['history']=(session['history']+[{'role':'user','content':body.question}])[-8:]
         if out['status']=='answered':session['selected_id']=out.get('selected_id')
-        elif out['status']=='clarify':session['selected_id']=None
+        elif out['status'] in ('clarify', 'uncertain'):session['selected_id']=None
         out['session_id']=sid
         return out
 @app.get('/',response_class=HTMLResponse)

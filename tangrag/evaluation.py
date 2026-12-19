@@ -61,7 +61,7 @@ def evaluate(generate=True):
     for turn,out in enumerate((second,third),2):
         passed=bool(out.get('selected_id')==first.get('selected_id') and out.get('selected_id'))
         behaviors.append({'question':f'江雪 follow-up turn {turn}','expected':'same selected work','actual':out,'passed':passed})
-    result={'created_at':time.strftime('%Y-%m-%d %H:%M:%S %z'),'dataset':json.loads((ROOT/'data/manifest.json').read_text(encoding='utf8')),'settings':{'model':os.getenv('TANGRAG_MODEL','qwen3:4b-instruct-2507-q4_K_M'),'temperature':0,'max_output_tokens':700,'ordinary_evidence_works':3,'embedding':'BAAI/bge-small-zh-v1.5','strategies':'vector cosine; BM25 character 1/2/3grams; hybrid RRF top100 + explicit source phrase/title/author boosts','selection_notice':'12 public development queries; named benchmark titles retained during deterministic corpus selection; no held-out generalization claim'},'metrics':metrics,'behaviors':behaviors,'rows':rows,'limitations':['Small hand-built development benchmark; not an established domain benchmark.','Answer accuracy is automatic attribution proxy; citation F1 checks document identity.','Invalid citation rate is a provenance check, not a semantic hallucination rate.','Free-form unsupported factual claims require manual evaluation; no fabricated hallucination percentage.','Original corpus variants may differ from familiar modern schoolbook versions.','Full poems retained; dense embedding truncates input at 512 tokens.']}
+    result={'created_at':time.strftime('%Y-%m-%d %H:%M:%S %z'),'dataset':json.loads((ROOT/'data/manifest.json').read_text(encoding='utf8')),'settings':{'model':os.getenv('TANGRAG_MODEL','qwen3:4b-instruct-2507-q4_K_M'),'temperature':0,'max_output_tokens':700,'ordinary_evidence_works':3,'embedding':'BAAI/bge-small-zh-v1.5','strategies':'vector cosine; BM25 character 1/2/3grams; adaptive top100 RRF (default 60, equal weights; 1, BM25 x0.25 for unanchored dense gap >=0.02) + phrase/title/author boosts','selection_notice':'12 public development queries; named benchmark titles retained during deterministic corpus selection; no held-out generalization claim'},'metrics':metrics,'behaviors':behaviors,'rows':rows,'limitations':['Small hand-built development benchmark; not an established domain benchmark.','Answer accuracy is automatic attribution proxy; citation F1 checks document identity.','Invalid citation rate is a provenance check, not a semantic hallucination rate.','Free-form unsupported factual claims require manual evaluation; no fabricated hallucination percentage.','Original corpus variants may differ from familiar modern schoolbook versions.','Full poems retained; dense embedding truncates input at 512 tokens.']}
     write_json(ROOT/'evaluation/results.json',result)
     render_report(result)
     return {'metrics':metrics,'behavior_passed':sum(b['passed'] for b in behaviors),'behavior_total':len(behaviors),'report':str(ROOT/'reports/report.html')}
@@ -91,7 +91,7 @@ def render_report(result):
         svg+=f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="3"/><text x="{80+i*160}" y="16" fill="{color}">{strategy}</text>'
     svg+='</svg>';body+=svg
     plot=ROOT/'reports/recall_curve.svg';plot.parent.mkdir(parents=True,exist_ok=True);plot.write_text(svg,encoding='utf8')
-    body+='<h2>方法</h2><p>BGE-small-zh-v1.5 的固定 Xenova int8 ONNX 导出做 CLS/L2 向量；中文字符1/2/3gram BM25；混合策略做 top100 RRF，加明确诗题/作者与逐句匹配。普通证据3首；同名先消歧，原文/作者/上下句由程序核验，解读由 '+esc(result['settings']['model'])+' 生成，温度0。代码检查语料哈希、引用ID与逐字引文，不能据此保证所有自由陈述语义正确。</p>'
+    body+='<h2>方法</h2><p>BGE-small-zh-v1.5 的固定 Xenova int8 ONNX 导出做 CLS/L2 向量；中文字符1/2/3gram BM25；混合检索取两路各前 100 名。缺少明确诗题和完整诗句时，若向量第一与第五名的相似度相差至少 0.02，就降低字词排名的权重。普通证据3首；同名先消歧，原文/作者/上下句由程序核验，解读由 '+esc(result['settings']['model'])+' 生成，温度0。代码检查语料哈希、引用ID与逐字引文，不能据此保证所有自由陈述语义正确。</p>'
     body+='<h2>行为验收</h2><ul>'+''.join('<li>'+esc(b['question'])+'：'+('通过' if b['passed'] else '失败')+'</li>' for b in result['behaviors'])+'</ul>'
     body+='<h2>逐例证据</h2>'
     for row in result['rows']:
@@ -100,7 +100,7 @@ def render_report(result):
     long_path=ROOT/'evaluation/long_context.json'
     body+='<h2>长上下文验收</h2>'
     if long_path.exists():body+='<pre>'+esc(long_path.read_text(encoding='utf8'))+'</pre>'
-    else:body+='<p>尚未执行本脚本三位置验收；不能以普通 RAG 的短提示冒充 >32k 验收。</p>'
+    else:body+='<p>本次没有三位置长文本测试记录。</p>'
     pilot=ROOT/'runtime/independent-long-context.json'
     if pilot.exists():body+='<h3>独立生产后端定位实测</h3><pre>'+esc(pilot.read_text(encoding='utf8'))+'</pre>'
     long_answer=ROOT/'evaluation/last_long_answer.json'
@@ -112,7 +112,7 @@ def render_report(result):
     md='# 唐诗原文助教：中文领域 RAG 实验报告\n\n'
     md+='## 项目概述\n\n面向唐诗阅读的中文领域问答系统，支持原文、作者、诗句来源、诗意解读、多轮追问、同名消歧、引用与不确定回答。普通 Web 使用短 RAG；CLI 提供可交互长证据问答与定位验收。\n\n'
     md+='## 数据来源与处理\n\n固定 chinese-poetry/chinese-poetry commit `'+result['dataset']['source_commit']+'`，58个全唐诗JSON，去重后57,432首；本实验索引12,000首完整原诗。作者、诗题、段落保持原文，简繁归一用于检索。先保留指定常见诗题全部版本，再以稳定SHA256 ID补足；不是独立随机盲测。每个作品附源文件、记录序号、行号、URL和稳定ID。\n\n'
-    md+='## 模型与方法\n\nBGE-small-zh-v1.5，固定 Xenova int8 ONNX 导出，CLS/L2，查询指令，CPU；词法对照为字符1/2/3gram BM25。优化策略为RRF融合加明确题目、作者、逐句匹配。生成器 `'+result['settings']['model']+'`，温度0、普通输出700 tokens、3首证据。三个策略使用同一消歧和生成策略。事实型原文/作者/首末上下句直接核验；解释生成后验证引用与引文。\n\n'
+    md+='## 模型与方法\n\nBGE-small-zh-v1.5，固定 Xenova int8 ONNX 导出，CLS/L2，查询指令，CPU；词法对照为字符1/2/3gram BM25。先合并两路各前 100 名，再按诗题、作者和原句加分。没有明确题名和完整诗句且向量第一与第五名相差至少 0.02 时，降低字词排名的权重。生成器 `'+result['settings']['model']+'`，温度0、普通输出700 tokens、3首证据。三个策略使用同一消歧和生成策略。事实型原文/作者/首末上下句直接核验；解释生成后验证引用与引文。\n\n'
     md+='## 真实实验结果\n\n12条公开开发问题，包含简繁、引用片段、误引和语义描述；gold依据固定原诗。\n\n|策略|Top1|Recall@5|回答归属准确率代理|引用F1|检索均值/s|\n|---|---:|---:|---:|---:|---:|\n'
     for strategy,m in result['metrics'].items():md+='|'+strategy+'|'+ '|'.join(f'{m[k]:.3f}' for k in ['top1_accuracy','recall_at_5','answer_attribution_accuracy_proxy','citation_f1_macro','retrieval_latency_mean_seconds'])+'|\n'
     md+='\n![Recall@k曲线](recall_curve.svg)\n\n归属准确率代理要求非不确定状态、正确引用gold且包含作者。引用F1按文档身份计算；gold替代版本任一命中即recall=1。这些不是人工语义准确率。无效引用率为0只表示程序最终输出的ID有效；语义幻觉率未完成独立人工评审，不能声称为0。\n\n'

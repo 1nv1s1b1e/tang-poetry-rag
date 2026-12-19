@@ -27,6 +27,40 @@ class ProjectTests(unittest.TestCase):
         vector=self.r.search('柳宗元江雪',5,'vector');hybrid=self.r.search('柳宗元江雪',5,'hybrid')
         self.assertTrue(all(-1<=x['score']<=1 for x in vector))
         self.assertNotEqual([x['score'] for x in vector],[x['score'] for x in hybrid])
+
+    def test_scene_retrieval_recovers_dense_candidate_outside_bm25_pool(self):
+        question = '一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？'
+        correct = next(doc['id'] for doc in self.r.docs
+                       if norm(doc['title']) == '江雪' and norm(doc['author']) == '柳宗元')
+        previous = self.r.search(question, 5, 'hybrid_v2')
+        self.assertNotIn(correct, [doc['id'] for doc in previous])
+        self.assertEqual(self.r.search(question, 1)[0]['id'], correct)
+        answer = self.agent.ask(question, generate=False)
+        self.assertEqual(answer['references'][0]['id'], correct)
+        self.assertEqual(answer['status'], 'uncertain')
+        self.assertIsNone(answer['selected_id'])
+        self.assertEqual([item['id'] for item in answer['candidates']],
+                         [item['id'] for item in self.r.search(question, 5)])
+        self.assertEqual(len(answer['references']), 1)
+        choice = answer['candidates'][1]
+        selected = self.agent.ask('查看这首诗的原文', selected_id=choice['id'], generate=False)
+        self.assertEqual(selected['selected_id'], choice['id'])
+        self.assertIn(choice['preview'], selected['answer'])
+        follow = self.agent.ask('这首诗的作者是谁？', selected_id=selected['selected_id'], generate=False)
+        self.assertEqual(follow['references'][0]['id'], choice['id'])
+        self.assertIn(choice['author'], follow['answer'])
+
+    def test_named_title_and_quoted_line_keep_previous_ranking(self):
+        for question in ('王之涣《登鹳雀楼》原文', '孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？'):
+            with self.subTest(question=question):
+                self.assertEqual(self.r.search(question), self.r.search(question, strategy='hybrid_v2'))
+
+    def test_close_vector_scores_keep_both_retrievers(self):
+        question = '以小草被火烧后又重新生长表达生命力的诗'
+        hits = self.r.search(question)
+        self.assertEqual(hits, self.r.search(question, strategy='hybrid_v2'))
+        self.assertEqual(norm(hits[0]['title']), '赋得古原草送别')
+
     def test_title_ambiguity_requires_choice(self):
         out=self.agent.ask('登鹳雀楼作者是谁',generate=False)
         self.assertEqual(out['status'],'clarify');self.assertGreater(len(out['options']),1)

@@ -5,13 +5,16 @@ def main():
     p.add_argument('command',choices=['ingest','index','ask','ask-long','evaluate','serve','long-context','prepare-sft'])
     p.add_argument('--limit',type=int,default=12000)
     p.add_argument('--question',default='请给出柳宗元《江雪》的原文')
+    p.add_argument('--strategy', choices=('hybrid', 'hybrid_v2', 'vector', 'bm25'), default='hybrid',
+                   help='Retrieval method for ask')
     p.add_argument('--port',type=int,default=7860)
     p.add_argument('--no-generation',action='store_true')
     args=p.parse_args()
     if args.command=='ingest':
         result=ingest(args.limit);result={k:v for k,v in result.items() if k!='source_files'}
     elif args.command=='index':result=build_index()
-    elif args.command=='ask':result=Assistant().ask(args.question,generate=not args.no_generation)
+    elif args.command=='ask':
+        result = Assistant().ask(args.question, generate=not args.no_generation, strategy=args.strategy)
     elif args.command=='ask-long':
         from .evaluation import ask_long
         result=ask_long(args.question)

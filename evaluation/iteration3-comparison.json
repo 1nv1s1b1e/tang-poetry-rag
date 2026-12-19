@@ -1,0 +1,3605 @@
+{
+  "embedding": "BAAI/bge-small-zh-v1.5",
+  "splits": {
+    "dev": {
+      "n": 12,
+      "summary": {
+        "vector": {
+          "top1_hits": 8,
+          "recall_at_5_hits": 11,
+          "mrr_at_5": 0.7569444444444445
+        },
+        "bm25": {
+          "top1_hits": 9,
+          "recall_at_5_hits": 10,
+          "mrr_at_5": 0.7916666666666666
+        },
+        "hybrid_v2": {
+          "top1_hits": 10,
+          "recall_at_5_hits": 11,
+          "mrr_at_5": 0.875,
+          "answered_with_gold": 10,
+          "citation_f1_macro": 0.9166666666666666,
+          "mode_counts": {
+            "verified-extraction": 9,
+            "extractive": 2,
+            "generated": 1
+          },
+          "status_counts": {
+            "answered": 10,
+            "uncertain": 2
+          }
+        },
+        "hybrid": {
+          "top1_hits": 11,
+          "recall_at_5_hits": 12,
+          "mrr_at_5": 0.9583333333333334,
+          "answered_with_gold": 10,
+          "citation_f1_macro": 1.0,
+          "mode_counts": {
+            "verified-extraction": 9,
+            "extractive": 2,
+            "generated": 1
+          },
+          "status_counts": {
+            "answered": 10,
+            "uncertain": 2
+          }
+        }
+      },
+      "rows": [
+        {
+          "question": "柳宗元《江雪》的作者和首句是什么？",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T33d0d8e460d6",
+                "T110850a1016f",
+                "T13c984e28000",
+                "T24e85d1e238f",
+                "T02292b0731f7",
+                "T2749eb6435ec",
+                "T2040d15b3bc3",
+                "T14b27cb79c0e",
+                "T2edae2764cad"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T2b92122b488d",
+                "T011582264291",
+                "T1b0cc722ce53",
+                "T10429ab9d32c",
+                "T20a2d9645322",
+                "T346191b26493",
+                "T2c5d11c36924",
+                "T02b9548a1043",
+                "T0122343f98c4"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T33d0d8e460d6",
+                "T19ed1391a65c",
+                "T1b0cc722ce53",
+                "T071fbaaf3462",
+                "T16ba3a72baee",
+                "T1408f930c13a",
+                "T2c260589edd1",
+                "T2123ce44b654",
+                "T280cd6818a99"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "千山鳥飛絕，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T33d0d8e460d6",
+                "T19ed1391a65c",
+                "T1b0cc722ce53",
+                "T071fbaaf3462",
+                "T16ba3a72baee",
+                "T1408f930c13a",
+                "T2c260589edd1",
+                "T2123ce44b654",
+                "T280cd6818a99"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "千山鳥飛絕，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "王之涣登鹳雀楼原文",
+          "gold_ids": [
+            "Tb23c598ea5df"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T9881038ed74e",
+                "T21c91ecdfe8b",
+                "T18fb7b8c386e",
+                "T038feff6d59d",
+                "T20867cac3ef9",
+                "T547ac5b7df84",
+                "T2dda609592cd",
+                "T1fd664ccac27",
+                "T202aea9078f4"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T038feff6d59d",
+                "T547ac5b7df84",
+                "T9881038ed74e",
+                "T1bb10568868a",
+                "T32140de6b721",
+                "T215882ffb836",
+                "T17003c782833",
+                "T2f43011fbccb",
+                "T0e9d159fed57"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T9881038ed74e",
+                "T038feff6d59d",
+                "T547ac5b7df84",
+                "T1bb10568868a",
+                "T32140de6b721",
+                "T2f43011fbccb",
+                "T1c719a41b25b",
+                "T1e3df1928516",
+                "T21c91ecdfe8b"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《登鸛雀樓》——王之渙 [Tb23c598ea5df]\n白日依山盡，黃河入海流。\n欲窮千里目，更上一層樓。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Tb23c598ea5df"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Tb23c598ea5df",
+                "T9881038ed74e",
+                "T038feff6d59d",
+                "T547ac5b7df84",
+                "T1bb10568868a",
+                "T32140de6b721",
+                "T2f43011fbccb",
+                "T1c719a41b25b",
+                "T1e3df1928516",
+                "T21c91ecdfe8b"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《登鸛雀樓》——王之渙 [Tb23c598ea5df]\n白日依山盡，黃河入海流。\n欲窮千里目，更上一層樓。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Tb23c598ea5df"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "請給出杜甫《春望》的原文",
+          "gold_ids": [
+            "T1fcef83c2680"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0c53608d364e",
+                "T0905714905a0",
+                "T1c08a40a6308",
+                "T1fcef83c2680",
+                "T162c6e33abbe",
+                "T289858a108fc",
+                "T1765bdfa5734",
+                "T0334370cf24a",
+                "T0dc2b012eb24",
+                "T17dde56546a7"
+              ],
+              "gold_rank": 4
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1fcef83c2680",
+                "T212b5459ba28",
+                "T20b255184500",
+                "T29f47576bb26",
+                "T2dcbc8cb1cfc",
+                "T1aa08ee0eab5",
+                "T14f5cb645860",
+                "Teec4f95754fd",
+                "T17e46b860c42",
+                "T288772289fc9"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T1fcef83c2680",
+                "T29f47576bb26",
+                "Teec4f95754fd",
+                "T4e311d041abd",
+                "T212b5459ba28",
+                "T20b255184500",
+                "T0905714905a0",
+                "T2dcbc8cb1cfc",
+                "T0c53608d364e",
+                "T0dc2b012eb24"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《春望》——杜甫 [T1fcef83c2680]\n國破山河在，城春草木深。\n感時花濺淚，恨別鳥驚心。\n烽火連三月，家書抵萬金。\n白頭搔更短，渾欲不勝簪。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T1fcef83c2680"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1fcef83c2680",
+                "T29f47576bb26",
+                "Teec4f95754fd",
+                "T4e311d041abd",
+                "T212b5459ba28",
+                "T20b255184500",
+                "T0905714905a0",
+                "T2dcbc8cb1cfc",
+                "T0c53608d364e",
+                "T0dc2b012eb24"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《春望》——杜甫 [T1fcef83c2680]\n國破山河在，城春草木深。\n感時花濺淚，恨別鳥驚心。\n烽火連三月，家書抵萬金。\n白頭搔更短，渾欲不勝簪。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T1fcef83c2680"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "野火烧不尽，春风吹又生是哪首诗？",
+          "gold_ids": [
+            "T7e23b02e88b5"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2f2d65085014",
+                "T212b5459ba28",
+                "T7e23b02e88b5",
+                "T02b25a8d9b86",
+                "T26d0f152767e",
+                "T0fad54158e65",
+                "T29c3efcb219e",
+                "T1e1889172f06",
+                "T0d6bbd64899d",
+                "T04be4b32c9b9"
+              ],
+              "gold_rank": 3
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T12e95f3b95ee",
+                "T1aca566bb85f",
+                "T17cd2fd05e8c",
+                "T24b2f285a893",
+                "T351030a3f46d",
+                "T12328816ae2a",
+                "T22b0947687cd",
+                "T02b25a8d9b86"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T02b25a8d9b86",
+                "T1aca566bb85f",
+                "T1d053dee5e08",
+                "T12328816ae2a",
+                "T28fa9662fea6",
+                "T26c903a3fa97",
+                "T1c8346db18f9",
+                "T09d5936c5064"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《賦得古原草送別》——白居易 [T7e23b02e88b5]\n離離原上草，一歲一枯榮。\n野火燒不盡，春風吹又生。\n遠芳侵古道，晴翠接荒城。\n又送王孫去，萋萋滿別情。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T7e23b02e88b5"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T2f2d65085014",
+                "T02b25a8d9b86",
+                "T1aca566bb85f",
+                "T1d053dee5e08",
+                "T12328816ae2a",
+                "T28fa9662fea6",
+                "T26c903a3fa97",
+                "T1c8346db18f9",
+                "T09d5936c5064"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《賦得古原草送別》——白居易 [T7e23b02e88b5]\n離離原上草，一歲一枯榮。\n野火燒不盡，春風吹又生。\n遠芳侵古道，晴翠接荒城。\n又送王孫去，萋萋滿別情。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T7e23b02e88b5"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "千山鸟飞绝万径人踪灭 出自哪里",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T04b75f7bb902",
+                "T0bcdd98b4de7",
+                "T038feff6d59d",
+                "T1e07f8629b8e",
+                "T05bd84f56152",
+                "T1f91763b9a4c",
+                "T01cb2f8d1a45",
+                "T0185c1b992e7",
+                "T0985e6d9d386"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T19c9a501cf7f",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T147dbc67d133",
+                "T14cb917d0a59",
+                "T1be9ac60b96d",
+                "T19753db0e423",
+                "T0186337cce13",
+                "T251e58bd34a6"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T19c9a501cf7f",
+                "T1e07f8629b8e",
+                "T0bcdd98b4de7",
+                "T0985e6d9d386",
+                "T04b75f7bb902",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T038feff6d59d",
+                "T147dbc67d133"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T19c9a501cf7f",
+                "T1e07f8629b8e",
+                "T0bcdd98b4de7",
+                "T0985e6d9d386",
+                "T04b75f7bb902",
+                "T0b78ac8272ec",
+                "T28350833d34f",
+                "T038feff6d59d",
+                "T147dbc67d133"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "孤舟蓑笠翁，独钓寒山雪，这句是哪个作品？",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T037bcc1f258e",
+                "T23563eb93f13",
+                "T25c16eab3927",
+                "T0b0174a1a571",
+                "T32cb9345548a",
+                "T9881038ed74e",
+                "T1ba0cfd4a31e",
+                "T1f42a6f41e99",
+                "T268d1b438d77"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T1c04f5699a6b",
+                "T252b01cd20df",
+                "T0d872f238f0d",
+                "T03ba95dd5455",
+                "T1db632d5b37a",
+                "T264e03527d80",
+                "T23f33f64c7bf",
+                "T7126eb17820e",
+                "T30a6d0cea7a0"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T30a6d0cea7a0",
+                "T268d1b438d77",
+                "T24cbc33e74eb",
+                "T25c0d96523c5",
+                "T292a2df15218",
+                "T15805d1d77fe",
+                "T1f33c0f6571b",
+                "T00fb6e5e50db",
+                "T2af57b321529"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T30a6d0cea7a0",
+                "T268d1b438d77",
+                "T24cbc33e74eb",
+                "T25c0d96523c5",
+                "T292a2df15218",
+                "T15805d1d77fe",
+                "T1f33c0f6571b",
+                "T00fb6e5e50db",
+                "T2af57b321529"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "月落乌啼霜满天，江枫渔火对愁眠的原文来源",
+          "gold_ids": [
+            "Tca415f4501c9"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T09bae9888943",
+                "T0b2900f66f00",
+                "T06ea678cab99",
+                "T18721e5c6504",
+                "T12b9bd32a943",
+                "T028f325d68db",
+                "T1a65008859f8",
+                "T1307164ee1cc",
+                "T0bdebc46dbc6"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T2f743173e2d6",
+                "T1871eeedc8c5",
+                "T2024544dbf52",
+                "T13fd2cdde097",
+                "T12b9bd32a943",
+                "T0bdebc46dbc6",
+                "T092a27086103",
+                "T125d8fb479f1",
+                "T146ec15f7e45"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T12b9bd32a943",
+                "T0bdebc46dbc6",
+                "T1a65008859f8",
+                "T09bae9888943",
+                "T351ef03210e2",
+                "T2904bbd42091",
+                "T146ec15f7e45",
+                "T0f85ac1ab0e7",
+                "T2b621e9f4adc"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《楓橋夜泊》——張繼 [Tca415f4501c9]\n月落烏啼霜滿天，江楓漁父對愁眠。\n姑蘇城外寒山寺，夜半鐘聲到客船。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Tca415f4501c9"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Tca415f4501c9",
+                "T12b9bd32a943",
+                "T0bdebc46dbc6",
+                "T1a65008859f8",
+                "T09bae9888943",
+                "T351ef03210e2",
+                "T2904bbd42091",
+                "T146ec15f7e45",
+                "T0f85ac1ab0e7",
+                "T2b621e9f4adc"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《楓橋夜泊》——張繼 [Tca415f4501c9]\n月落烏啼霜滿天，江楓漁父對愁眠。\n姑蘇城外寒山寺，夜半鐘聲到客船。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Tca415f4501c9"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？",
+          "gold_ids": [
+            "Te0bd3a728b2b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T1d1835c90679",
+                "T1b47d50106d2",
+                "T20b73e142803",
+                "T0e33068c5a14",
+                "T2da8fd4d4fc8",
+                "T207383f09b43",
+                "T2d328813c7e4",
+                "T2b4b4f66fbc9",
+                "T3397b533f8f1"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2a738c1bdaed",
+                "T1ac9aaf279f2",
+                "T02b8b4c1685d",
+                "T2b6451f84e22",
+                "T2aa396a3ee61",
+                "T1d1835c90679",
+                "T1365e5480a93",
+                "T07fb64d5d27c",
+                "T0008dd8ce925",
+                "T3024ee7e7a56"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T1d1835c90679",
+                "T2aa396a3ee61",
+                "T1ce0fb45199d",
+                "T181c9cac8a74",
+                "T1b9fe4b1afbd",
+                "T2fdf5b58ff5a",
+                "T3387a732c724",
+                "T31aba7a2ae29",
+                "T2a738c1bdaed",
+                "Te0bd3a728b2b"
+              ],
+              "gold_rank": 10,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《晚過水北》——張旭 [T1d1835c90679]\n寒川消積雪，凍浦漸通流。\n日暮人歸盡，沙禽上釣舟。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 377,
+                  "completion_tokens": 161,
+                  "total_tokens": 538
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T1d1835c90679"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Te0bd3a728b2b",
+                "T1d1835c90679",
+                "T1b47d50106d2",
+                "T20b73e142803",
+                "T0e33068c5a14",
+                "T2da8fd4d4fc8",
+                "T207383f09b43",
+                "T2a738c1bdaed",
+                "T2d328813c7e4",
+                "T2b4b4f66fbc9"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n孤舟蓑笠翁，獨釣寒江雪。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 316,
+                  "completion_tokens": 119,
+                  "total_tokens": 435
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "Te0bd3a728b2b"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "以小草被火烧后又重新生长表达生命力的诗",
+          "gold_ids": [
+            "T7e23b02e88b5"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0a2889b93394",
+                "T11cd65e64cfa",
+                "T16f3e8186b4a",
+                "T0f1598860f8a",
+                "T28477e893f68",
+                "T7e23b02e88b5",
+                "T0684531a22fd",
+                "T0d68b9ecc22f",
+                "T036e8bae22a3",
+                "T09b67f45cd0f"
+              ],
+              "gold_rank": 6
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1d4fa32cf0a5",
+                "T252258444c01",
+                "T0cdb662c6c1c",
+                "T072f4ab3aa52",
+                "T2f2d65085014",
+                "T064bbfa9d670",
+                "T1aca566bb85f",
+                "T2eadd00535f5",
+                "T7e23b02e88b5",
+                "T09d5936c5064"
+              ],
+              "gold_rank": 9
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T16f3e8186b4a",
+                "T0cdb662c6c1c",
+                "T2f2d65085014",
+                "T1aca566bb85f",
+                "T28fa9662fea6",
+                "T1cc306d9fcc0",
+                "T052dab5f430d",
+                "T312603a0c13d",
+                "T01e04fa9d37e"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《賦得古原草送別》——白居易 [T7e23b02e88b5]\n離離原上草，一歲一枯榮。\n野火燒不盡，春風吹又生。\n遠芳侵古道，晴翠接荒城。\n又送王孫去，萋萋滿別情。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 360,
+                  "completion_tokens": 40,
+                  "total_tokens": 400
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T7e23b02e88b5"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T7e23b02e88b5",
+                "T16f3e8186b4a",
+                "T0cdb662c6c1c",
+                "T2f2d65085014",
+                "T1aca566bb85f",
+                "T28fa9662fea6",
+                "T1cc306d9fcc0",
+                "T052dab5f430d",
+                "T312603a0c13d",
+                "T01e04fa9d37e"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《賦得古原草送別》——白居易 [T7e23b02e88b5]\n離離原上草，一歲一枯榮。\n野火燒不盡，春風吹又生。\n遠芳侵古道，晴翠接荒城。\n又送王孫去，萋萋滿別情。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 360,
+                  "completion_tokens": 40,
+                  "total_tokens": 400
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T7e23b02e88b5"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "站得更高就能看得更远的王之涣诗作",
+          "gold_ids": [
+            "Tb23c598ea5df"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T1dab6af694ad",
+                "T1ee9fcee1978",
+                "T248c67cf36bc",
+                "T0ef789117cf4",
+                "T30d66f40eb8d",
+                "T22d394d029ae",
+                "T21c91ecdfe8b",
+                "T30224d9aa154"
+              ],
+              "gold_rank": 2
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T215882ffb836",
+                "T0ef789117cf4",
+                "T1b6bb4461f03",
+                "T1e4c6915a04d",
+                "T27ae5bc9a21a",
+                "T349511946ae9",
+                "T05106c8363ca",
+                "T166f8a715a0c"
+              ],
+              "gold_rank": 2
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T0ef789117cf4",
+                "T34472892083e",
+                "T215882ffb836",
+                "T27ae5bc9a21a",
+                "Tfae26f0fe070",
+                "T1e2a9cd3e562",
+                "T2f488bf3a211",
+                "T1cd6f382c149"
+              ],
+              "gold_rank": 2,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[Tb23c598ea5df] 王之渙 登鸛雀樓  \n白日依山盡，黃河入海流。  \n欲窮千里目，更上一層樓。",
+                "usage": {
+                  "prompt_tokens": 279,
+                  "completion_tokens": 49,
+                  "total_tokens": 328
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "Tb23c598ea5df"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1bb10568868a",
+                "Tb23c598ea5df",
+                "T1dab6af694ad",
+                "T1ee9fcee1978",
+                "T0ef789117cf4",
+                "T248c67cf36bc",
+                "T30d66f40eb8d",
+                "T22d394d029ae",
+                "T21c91ecdfe8b",
+                "T30224d9aa154"
+              ],
+              "gold_rank": 2,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[Tb23c598ea5df] 王之渙 登鸛雀樓  \n白日依山盡，黃河入海流。  \n欲窮千里目，更上一層樓。",
+                "usage": {
+                  "prompt_tokens": 301,
+                  "completion_tokens": 49,
+                  "total_tokens": 350
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "Tb23c598ea5df"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "红豆生南国的原文是什么？",
+          "gold_ids": [
+            "T597ac9a06eec"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T0699453f0e91",
+                "T2d3fa6d57b32",
+                "T08c3aa9e4030",
+                "T326fcc00d46e",
+                "T1203be166345",
+                "T2877a33d323f",
+                "T2e882fbc61d0",
+                "T1f8c0436c71e",
+                "T3028e6e72f33"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T320354be7116",
+                "T2fb27f49fafa",
+                "T1adae6601b15",
+                "T214d10155de0",
+                "T02795343d091",
+                "T009ca1bf4edd",
+                "T07fb64d5d27c",
+                "T09286ac6deb9",
+                "T0b255d8b1105"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T320354be7116",
+                "T079bc2b8514f",
+                "T09286ac6deb9",
+                "T2682b54e54ec",
+                "T159e2e03dc5d",
+                "T0699453f0e91",
+                "T2fb27f49fafa",
+                "T2d3fa6d57b32",
+                "T08c3aa9e4030"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《相思》——王維 [T597ac9a06eec]\n紅豆生南國，秋來發故枝。\n願君多采擷，此物最相思。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T597ac9a06eec"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T597ac9a06eec",
+                "T320354be7116",
+                "T079bc2b8514f",
+                "T09286ac6deb9",
+                "T2682b54e54ec",
+                "T159e2e03dc5d",
+                "T0699453f0e91",
+                "T2fb27f49fafa",
+                "T2d3fa6d57b32",
+                "T08c3aa9e4030"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《相思》——王維 [T597ac9a06eec]\n紅豆生南國，秋來發故枝。\n願君多采擷，此物最相思。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T597ac9a06eec"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "杜甫登高首句",
+          "gold_ids": [
+            "Tc05e06d4b19c"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T1c5f270a5e8b",
+                "T0ce68a6a7cae",
+                "T1236a3072d43",
+                "T2cdf8125045d",
+                "T13261bfe770e",
+                "T186aff8a29b6",
+                "T1146adf9ca23",
+                "T2b0c1fc3729f"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T2cdf8125045d",
+                "T2d324514c5da",
+                "T0bf0aecc3742",
+                "T0b2d8ce591e5",
+                "T267628677ff3",
+                "Tfae26f0fe070",
+                "T0c38dc17d6b6",
+                "T1f861e6462f9"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T2cdf8125045d",
+                "T2de34f971f7f",
+                "T0ce68a6a7cae",
+                "T1acebcb9c363",
+                "T1c5f270a5e8b",
+                "T1cc935e47786",
+                "T1e6a679ee3fc",
+                "T1146adf9ca23"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "風急天高猨嘯哀，\n《登高》——杜甫 [Tc05e06d4b19c]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Tc05e06d4b19c"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "Tc05e06d4b19c",
+                "T2d55dbddbae5",
+                "T2cdf8125045d",
+                "T2de34f971f7f",
+                "T0ce68a6a7cae",
+                "T1acebcb9c363",
+                "T1c5f270a5e8b",
+                "T1cc935e47786",
+                "T1e6a679ee3fc",
+                "T1146adf9ca23"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "風急天高猨嘯哀，\n《登高》——杜甫 [Tc05e06d4b19c]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "Tc05e06d4b19c"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "scene": {
+      "n": 24,
+      "summary": {
+        "vector": {
+          "top1_hits": 11,
+          "recall_at_5_hits": 16,
+          "mrr_at_5": 0.5375
+        },
+        "bm25": {
+          "top1_hits": 3,
+          "recall_at_5_hits": 11,
+          "mrr_at_5": 0.2604166666666667
+        },
+        "hybrid_v2": {
+          "top1_hits": 14,
+          "recall_at_5_hits": 17,
+          "mrr_at_5": 0.6208333333333332,
+          "answered_with_gold": 10,
+          "citation_f1_macro": 0.5833333333333334,
+          "mode_counts": {
+            "generated": 7,
+            "extractive": 14,
+            "verified-extraction": 3
+          },
+          "status_counts": {
+            "answered": 10,
+            "uncertain": 14
+          }
+        },
+        "hybrid": {
+          "top1_hits": 15,
+          "recall_at_5_hits": 19,
+          "mrr_at_5": 0.6833333333333332,
+          "answered_with_gold": 12,
+          "citation_f1_macro": 0.6666666666666666,
+          "mode_counts": {
+            "generated": 10,
+            "extractive": 10,
+            "verified-extraction": 3,
+            "none": 1
+          },
+          "status_counts": {
+            "answered": 13,
+            "uncertain": 10,
+            "refused": 1
+          }
+        }
+      },
+      "rows": [
+        {
+          "question": "独自在竹林里弹琴，弹完又放声长啸，只有月亮来陪他。这首小诗叫什么？",
+          "gold_ids": [
+            "T01426a6f55ce"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T0d68b7ffd837",
+                "T17d57f5ba17b",
+                "T2d7c69e26ce5",
+                "T19e0cdb74aa4",
+                "T2058da8c0752",
+                "T143786206383",
+                "T136114fd9e21",
+                "T02dfb7139599",
+                "T02030f82433d"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T11cb2a8c8f3c",
+                "T19b1e672df0b",
+                "T2890f9d207e5",
+                "Tdfdf87e4e2e9",
+                "T0008dd8ce925",
+                "T1365e5480a93",
+                "T1a8d8ef56236",
+                "T0aef09fc358a",
+                "T1e944e79230f"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T17d57f5ba17b",
+                "T11cb2a8c8f3c",
+                "T2058da8c0752",
+                "Tdfdf87e4e2e9",
+                "T181c9cac8a74",
+                "T0aef09fc358a",
+                "T052a34e461ad",
+                "T2ece882e91a0",
+                "T13d4045e17b5"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "这首小诗叫《竹里馆》[T01426a6f55ce]。",
+                "usage": {
+                  "prompt_tokens": 340,
+                  "completion_tokens": 25,
+                  "total_tokens": 365
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T01426a6f55ce"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T01426a6f55ce",
+                "T0d68b7ffd837",
+                "T17d57f5ba17b",
+                "T2d7c69e26ce5",
+                "T19e0cdb74aa4",
+                "T2058da8c0752",
+                "T143786206383",
+                "T136114fd9e21",
+                "T11cb2a8c8f3c",
+                "T02dfb7139599"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "这首小诗是《竹里馆》。[T01426a6f55ce]",
+                "usage": {
+                  "prompt_tokens": 368,
+                  "completion_tokens": 25,
+                  "total_tokens": 393
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T01426a6f55ce"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "想找一首写收复失地的诗，主人公听到捷报先哭湿了衣服，接着胡乱卷起书，一心想着回乡。",
+          "gold_ids": [
+            "T02d567d6ff25"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0d96e8d4d9c0",
+                "T08fef452369f",
+                "T0374f4b6139b",
+                "T2dda609592cd",
+                "T3526d3711519",
+                "T04b75f7bb902",
+                "T2a16a07514af",
+                "T0ce3137ab965",
+                "T2fbaca155e51",
+                "T151538aaa07f"
+              ],
+              "gold_rank": null
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T22b471dd1f95",
+                "T328f952d08cd",
+                "T28a00ea9b817",
+                "T256aa1f48f6a",
+                "T1c5f94727790",
+                "T2e40775c2318",
+                "T34d41065f025",
+                "T0ef90f2554b9",
+                "T0f01f4018fac",
+                "T0b49e145c874"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T013f6c66f334",
+                "T0d96e8d4d9c0",
+                "T22b471dd1f95",
+                "T08fef452369f",
+                "T0374f4b6139b",
+                "T28a00ea9b817",
+                "T256aa1f48f6a",
+                "T2dda609592cd",
+                "T3526d3711519"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《回鄉偶書二首 一》——賀知章 [T328f952d08cd]\n少小離家老大回，鄉音難改鬢毛衰。\n兒童相見不相識，笑問客從何處來。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 352,
+                  "completion_tokens": 5,
+                  "total_tokens": 357
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T328f952d08cd"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T013f6c66f334",
+                "T0d96e8d4d9c0",
+                "T22b471dd1f95",
+                "T08fef452369f",
+                "T0374f4b6139b",
+                "T28a00ea9b817",
+                "T256aa1f48f6a",
+                "T2dda609592cd",
+                "T3526d3711519"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《回鄉偶書二首 一》——賀知章 [T328f952d08cd]\n少小離家老大回，鄉音難改鬢毛衰。\n兒童相見不相識，笑問客從何處來。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 352,
+                  "completion_tokens": 5,
+                  "total_tokens": 357
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T328f952d08cd"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "雨过天晴，湖边山杏开得像零星的红点，新绿的水草在湖面上却连成一片。谁写过这样的春景？",
+          "gold_ids": [
+            "T0b37be59e72b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2f03b64f6980",
+                "T0b37be59e72b",
+                "T3349f106af96",
+                "T1c105b27128c",
+                "T2b6a09ca1fda",
+                "T06212f655bec",
+                "T08af0ad35e39",
+                "T0c71d8a5665b",
+                "T1a35440e8c9b",
+                "T2f7fa51c270b"
+              ],
+              "gold_rank": 2
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T0b37be59e72b",
+                "T24fb26b4e54f",
+                "T34d049290255",
+                "T0e439c40849d",
+                "T0b9e3f83b465",
+                "T1d3dc91e0db9",
+                "T30bb4d737995",
+                "T0a68a948b1e7",
+                "T0d68200c7d7e",
+                "T2629682714e6"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T0b37be59e72b",
+                "T06212f655bec",
+                "T059f50c4ebaf",
+                "T33072ae58be0",
+                "T00d7419c7a68",
+                "T0b86b86a8bd6",
+                "T17388b07d6f6",
+                "T2f03b64f6980",
+                "T24fb26b4e54f",
+                "T3349f106af96"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《南湖早春》——白居易 [T0b37be59e72b]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T0b37be59e72b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2f03b64f6980",
+                "T0b37be59e72b",
+                "T3349f106af96",
+                "T1c105b27128c",
+                "T2b6a09ca1fda",
+                "T06212f655bec",
+                "T08af0ad35e39",
+                "T0c71d8a5665b",
+                "T1a35440e8c9b",
+                "T2f7fa51c270b"
+              ],
+              "gold_rank": 2,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《春題湖上》——白居易 [T2f03b64f6980]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T2f03b64f6980"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "鸟都飞没了，连最后一片云也慢悠悠地走了，剩下一个人和山互相看着，怎么都看不够。求出处。",
+          "gold_ids": [
+            "T0cbd6c5d5375"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2d1febd0c7a3",
+                "T10310e7339bf",
+                "T2de946a5e089",
+                "T082c0b581478",
+                "T0cbd6c5d5375",
+                "T2bfd57ec93c8",
+                "T2c8e8bff8832",
+                "T01cb2f8d1a45",
+                "T10eb44496173",
+                "T25128b4b8d4a"
+              ],
+              "gold_rank": 5
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T062d52689b1f",
+                "T3319f5b6e749",
+                "T29ad73169c61",
+                "T1346a81f6c84",
+                "T0971d49f5cd2",
+                "T118ceb245329",
+                "T0c0bd8a27f83",
+                "T17fe46e0e10b",
+                "T18721e5c6504",
+                "T2cf3ffb9eb7f"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T0cbd6c5d5375",
+                "T2bfd57ec93c8",
+                "T0971d49f5cd2",
+                "T10eb44496173",
+                "T2d1febd0c7a3",
+                "T062d52689b1f",
+                "T10310e7339bf",
+                "T3319f5b6e749",
+                "T29ad73169c61",
+                "T2de946a5e089"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《獨坐敬亭山》——李白 [T0cbd6c5d5375]\n衆鳥高飛盡，孤雲獨去閑。\n相看兩不厭，只有敬亭山。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 358,
+                  "completion_tokens": 165,
+                  "total_tokens": 523
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T0cbd6c5d5375"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0cbd6c5d5375",
+                "T2bfd57ec93c8",
+                "T0971d49f5cd2",
+                "T10eb44496173",
+                "T2d1febd0c7a3",
+                "T062d52689b1f",
+                "T10310e7339bf",
+                "T3319f5b6e749",
+                "T29ad73169c61",
+                "T2de946a5e089"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《獨坐敬亭山》——李白 [T0cbd6c5d5375]\n衆鳥高飛盡，孤雲獨去閑。\n相看兩不厭，只有敬亭山。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 358,
+                  "completion_tokens": 165,
+                  "total_tokens": 523
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T0cbd6c5d5375"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "小时候背过一首思乡诗，把床边的一片月色错当成了霜，后来还有抬头和低头两个动作，能找到原文吗？",
+          "gold_ids": [
+            "T0ecc9b2f584f"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0ecc9b2f584f",
+                "T070fa31c12ad",
+                "T12b9bd32a943",
+                "T133e5ed3940d",
+                "T1635388e5627",
+                "T0db708fd6120",
+                "T0452936fc8b0",
+                "T124f8d1e05c4",
+                "T0e005cf159d3",
+                "T253dc6b9c730"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T24602f0a632f",
+                "T2e9bd5019f16",
+                "T1b7f86f28902",
+                "T12ef43a60867",
+                "T08d751e6f039",
+                "T1948aa9b60d3",
+                "T116a65f9cf36",
+                "T0ecc9b2f584f",
+                "T10fdd9c39963",
+                "T0ab58b8f2759"
+              ],
+              "gold_rank": 8
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T0ecc9b2f584f",
+                "T2c4c29729de7",
+                "T1635388e5627",
+                "T12b9bd32a943",
+                "T0ab58b8f2759",
+                "T114d71a6dfc6",
+                "T24602f0a632f",
+                "T2e9bd5019f16",
+                "T070fa31c12ad",
+                "T1b7f86f28902"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《靜夜思》——李白 [T0ecc9b2f584f]\n牀前看月光，疑是地上霜。\n舉頭望山月，低頭思故鄉。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T0ecc9b2f584f"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0ecc9b2f584f",
+                "T070fa31c12ad",
+                "T12b9bd32a943",
+                "T133e5ed3940d",
+                "T1635388e5627",
+                "T0db708fd6120",
+                "T0452936fc8b0",
+                "T24602f0a632f",
+                "T124f8d1e05c4",
+                "T0e005cf159d3"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《靜夜思》——李白 [T0ecc9b2f584f]\n牀前看月光，疑是地上霜。\n舉頭望山月，低頭思故鄉。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T0ecc9b2f584f"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "哪首诗里的主人说家离集市远，没什么好菜，还想隔着篱笆把邻家老翁也喊来喝酒？",
+          "gold_ids": [
+            "T13b4b6023158"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T2eef1eb1bd6d",
+                "T15805d1d77fe",
+                "T0a8063e2c9ce",
+                "T24faa0f47adb",
+                "T2be41374fe7c",
+                "T2be461aa2432",
+                "T13b4b6023158",
+                "T0c8c70d4b68b",
+                "T03bc27755887",
+                "T14af67688262"
+              ],
+              "gold_rank": 7
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T091e3164dac1",
+                "T0f6b0e7d2305",
+                "T13b4b6023158",
+                "T1d7c8bd1949c",
+                "T02473da82ba6",
+                "T328f952d08cd",
+                "T047137a73f9b",
+                "T28c5c1e0b5b2",
+                "T03c45a0c2e4c",
+                "T1fe10a053707"
+              ],
+              "gold_rank": 3
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T13b4b6023158",
+                "T2eef1eb1bd6d",
+                "T03c45a0c2e4c",
+                "T091e3164dac1",
+                "T2be461aa2432",
+                "T0a8063e2c9ce",
+                "T21a9070e8414",
+                "T10342135d670",
+                "T18b5f56db46e",
+                "T336f079927e0"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《客至》——杜甫 [T13b4b6023158]\n舍南舍北皆春水，但見羣鷗日日來。\n花徑不曾緣客掃，蓬門今始爲君開。\n盤餐市遠無兼味，樽酒家貧只舊醅。\n肯與鄰翁相對飲，隔籬呼取盡餘桮。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 367,
+                  "completion_tokens": 123,
+                  "total_tokens": 490
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T13b4b6023158"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2eef1eb1bd6d",
+                "T15805d1d77fe",
+                "T0a8063e2c9ce",
+                "T24faa0f47adb",
+                "T13b4b6023158",
+                "T2be41374fe7c",
+                "T2be461aa2432",
+                "T091e3164dac1",
+                "T0c8c70d4b68b",
+                "T03bc27755887"
+              ],
+              "gold_rank": 5,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《尋山家》——羊士諤 [T2eef1eb1bd6d]\n獨訪山家歇還涉，茅屋斜連隔松葉。\n主人聞語未開門，繞籬野菜飛黃蝶。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 348,
+                  "completion_tokens": 84,
+                  "total_tokens": 432
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T2eef1eb1bd6d"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "有首诗是早上被四面八方的鸟叫声包围，想起昨晚刮风下雨，惦记着有多少花被打落了。题目忘了。",
+          "gold_ids": [
+            "T1582e3cf2da8"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1582e3cf2da8",
+                "T10faa6d21d66",
+                "T2de946a5e089",
+                "T2f43011fbccb",
+                "T210614f74d70",
+                "T028f325d68db",
+                "T073900da55a2",
+                "T041f7d6dd6ef",
+                "T1d94481c07e3",
+                "T0e9aa50c4e2a"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1f3288b91690",
+                "T10f5fa3d89aa",
+                "T0289d2581b1a",
+                "T2b34c4a59e7a",
+                "T0cee74afa2ad",
+                "T3040eeabe8b3",
+                "T006d56ff4ce8",
+                "T1582e3cf2da8",
+                "T28ac6d4bd9de",
+                "T18b5f56db46e"
+              ],
+              "gold_rank": 8
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T1582e3cf2da8",
+                "T071738cfdfa8",
+                "T3128c645ac77",
+                "T1f3288b91690",
+                "T10faa6d21d66",
+                "T10f5fa3d89aa",
+                "T0289d2581b1a",
+                "T2de946a5e089",
+                "T2b34c4a59e7a",
+                "T2f43011fbccb"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《春曉》——孟浩然 [T1582e3cf2da8]\n春眠不覺曉，處處聞啼鳥。\n夜來風雨聲，花落知多少。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 348,
+                  "completion_tokens": 111,
+                  "total_tokens": 459
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T1582e3cf2da8"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1582e3cf2da8",
+                "T10faa6d21d66",
+                "T2de946a5e089",
+                "T2f43011fbccb",
+                "T210614f74d70",
+                "T028f325d68db",
+                "T1f3288b91690",
+                "T073900da55a2",
+                "T041f7d6dd6ef",
+                "T1d94481c07e3"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T1582e3cf2da8] 春曉  \n春眠不覺曉，處處聞啼鳥。  \n夜來風雨聲，花落知多少。",
+                "usage": {
+                  "prompt_tokens": 316,
+                  "completion_tokens": 41,
+                  "total_tokens": 357
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T1582e3cf2da8"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "山里看不见人影，偏偏听得到说话声，斜阳照到了林子深处的苔藓上。这个画面出自哪里？",
+          "gold_ids": [
+            "T16fc9dcd0cb8"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T16fc9dcd0cb8",
+                "T1c47e9c9faf1",
+                "T075c9ca79f45",
+                "T0c6d5447b6d5",
+                "T042af45f0a9f",
+                "T0c09f5a5d234",
+                "T0b7308f1ec35",
+                "T2945586c8f39",
+                "T1c3c9184cafb",
+                "T28927dda609c"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T18721e5c6504",
+                "T184cd68a1410",
+                "T16fc9dcd0cb8",
+                "T254b8028944e",
+                "T301448b94a5f",
+                "T040f3e67851f",
+                "T02a10a24ffd6",
+                "T0bcfbfc086d6",
+                "T0d08d1287301",
+                "T276174172355"
+              ],
+              "gold_rank": 3
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T16fc9dcd0cb8",
+                "T18721e5c6504",
+                "T0d08d1287301",
+                "T0839c559fdb6",
+                "T101aa563d85a",
+                "T184cd68a1410",
+                "T1c47e9c9faf1",
+                "T075c9ca79f45",
+                "T30e11b67c37d",
+                "T254b8028944e"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "这个画面出自王维《鹿柴》一诗，原文为：\n\n空山不見人，但聞人語響。  \n返景入深林，復照青苔上。  \n\n[T16fc9dcd0cb8]",
+                "usage": {
+                  "prompt_tokens": 367,
+                  "completion_tokens": 53,
+                  "total_tokens": 420
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T16fc9dcd0cb8"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T16fc9dcd0cb8",
+                "T1c47e9c9faf1",
+                "T075c9ca79f45",
+                "T0c6d5447b6d5",
+                "T18721e5c6504",
+                "T042af45f0a9f",
+                "T0c09f5a5d234",
+                "T0b7308f1ec35",
+                "T2945586c8f39",
+                "T1c3c9184cafb"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "出自[T16fc9dcd0cb8] 王維 輞川集 鹿柴。  \n解读：原诗“空山不見人，但聞人語響。返景入深林，復照青苔上。”描绘了空山中不见人影，却能听见人语声，夕阳的余晖照进深林，映在青苔上的画面，与用户描述相符。",
+                "usage": {
+                  "prompt_tokens": 331,
+                  "completion_tokens": 94,
+                  "total_tokens": 425
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T16fc9dcd0cb8"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "记得一首怀古诗写战船从益州下来，拦江的铁链沉入水底，城里竖起了降旗。能帮我找找吗？",
+          "gold_ids": [
+            "T175f5c59fab1"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T175f5c59fab1",
+                "T06b1756bcd96",
+                "T1c9ee92b3220",
+                "T16d5fc3cc896",
+                "T3028e6e72f33",
+                "T10111c7a2522",
+                "T2d3c4f682cd6",
+                "T201f6c6932a5",
+                "T153403107bba",
+                "T156060d34b21"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T20a0b1521df7",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T175f5c59fab1",
+                "T080777948f1d",
+                "T2d1febd0c7a3",
+                "T057e1971203f",
+                "T25ea2bbcafd0",
+                "T0b609dfe6008",
+                "T0baeb6864fa9"
+              ],
+              "gold_rank": 4
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T175f5c59fab1",
+                "T0d4465f0907b",
+                "T2f094052c035",
+                "T20a0b1521df7",
+                "T06b1756bcd96",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T1c9ee92b3220",
+                "T16d5fc3cc896",
+                "T080777948f1d"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]\n西晉樓船下益州，金陵王氣黯然收。\n千尋鐵鎖沈江底，一片降旛出石頭。\n人世幾回傷往事，山形依舊枕江流。\n今逢四海爲家日，故壘蕭蕭蘆荻秋。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 375,
+                  "completion_tokens": 170,
+                  "total_tokens": 545
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T175f5c59fab1"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T175f5c59fab1",
+                "T0d4465f0907b",
+                "T2f094052c035",
+                "T20a0b1521df7",
+                "T06b1756bcd96",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T1c9ee92b3220",
+                "T16d5fc3cc896",
+                "T080777948f1d"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]\n西晉樓船下益州，金陵王氣黯然收。\n千尋鐵鎖沈江底，一片降旛出石頭。\n人世幾回傷往事，山形依舊枕江流。\n今逢四海爲家日，故壘蕭蕭蘆荻秋。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 375,
+                  "completion_tokens": 170,
+                  "total_tokens": 545
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T175f5c59fab1"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "边城下着晚雨，听见一阵阵铃声从沙漠那边过去，猜是运白绢去安西的。想知道诗名。",
+          "gold_ids": [
+            "T1e20485a8d96"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1e20485a8d96",
+                "T2b1b84a28262",
+                "T07e4de894187",
+                "T0ad5d4abe07b",
+                "T11a4ebfaad26",
+                "T2b3e252c6857",
+                "T078e3637e60a",
+                "T07623e40ed12",
+                "T2b8b2d0969b9",
+                "T1d0d005eb031"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T16aabf97d7bc",
+                "T1e20485a8d96",
+                "T0e988be833cd",
+                "T16b074323b38",
+                "T2fc742e01c13",
+                "T034fdcdcb1bc",
+                "T213b062d99c3",
+                "T1b72e137ef61",
+                "T1257624b43c3",
+                "T28a26c2ec2fe"
+              ],
+              "gold_rank": 2
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T1e20485a8d96",
+                "T2b3e252c6857",
+                "T2b8b2d0969b9",
+                "T2b1b84a28262",
+                "T2c6481564ba0",
+                "T134afe9a9122",
+                "T045ce8376c3c",
+                "T25d58e9e1c86",
+                "T16aabf97d7bc",
+                "T0e988be833cd"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "诗名：《涼州詞三首 一》[T1e20485a8d96]",
+                "usage": {
+                  "prompt_tokens": 363,
+                  "completion_tokens": 28,
+                  "total_tokens": 391
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T1e20485a8d96"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T1e20485a8d96",
+                "T2b1b84a28262",
+                "T07e4de894187",
+                "T0ad5d4abe07b",
+                "T11a4ebfaad26",
+                "T2b3e252c6857",
+                "T078e3637e60a",
+                "T16aabf97d7bc",
+                "T07623e40ed12",
+                "T2b8b2d0969b9"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "诗名是《涼州詞三首 一》[T1e20485a8d96]。",
+                "usage": {
+                  "prompt_tokens": 358,
+                  "completion_tokens": 29,
+                  "total_tokens": 387
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T1e20485a8d96"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "写春雨的诗里，有一首夜里田间小路黑成一片，只看得见江面船上的一点灯火，天亮后又想到花被雨水压得沉甸甸的，是哪首？",
+          "gold_ids": [
+            "T212b5459ba28"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T212b5459ba28",
+                "T319452e1689a",
+                "T101f5a97cc79",
+                "T157af0a96d91",
+                "T1582e3cf2da8",
+                "T1307164ee1cc",
+                "T1d94481c07e3",
+                "T29f969fcb257",
+                "T2ed8f35d67e4",
+                "T0d8d9c7b1e8d"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2076b43a25b1",
+                "T0125e509ca44",
+                "T07fb64d5d27c",
+                "T0627d412a367",
+                "T080ff52cb132",
+                "T3164ff6eeac6",
+                "T3421aa384303",
+                "T07e132476424",
+                "T2487e096b532",
+                "T1f12d604488b"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T0125e509ca44",
+                "T2076b43a25b1",
+                "T07e132476424",
+                "T1307164ee1cc",
+                "T3421aa384303",
+                "T06212f655bec",
+                "T2ed8f35d67e4",
+                "T2d38c960b5fa",
+                "T212b5459ba28",
+                "T319452e1689a"
+              ],
+              "gold_rank": 9,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《更漏子》——毛文錫 [T0125e509ca44]\n春夜闌，春恨切，花外子規啼月。\n人不見，夢難憑，紅紗一點燈。\n偏怨別，是芳節，庭下丁香千結。\n宵霧散，曉霞暉，梁間雙燕飛。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 403,
+                  "completion_tokens": 3,
+                  "total_tokens": 406
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T0125e509ca44"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T212b5459ba28",
+                "T319452e1689a",
+                "T101f5a97cc79",
+                "T157af0a96d91",
+                "T2076b43a25b1",
+                "T1582e3cf2da8",
+                "T1307164ee1cc",
+                "T0125e509ca44",
+                "T1d94481c07e3",
+                "T29f969fcb257"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《春夜喜雨》——杜甫 [T212b5459ba28]\n好雨知時節，當春乃發生。\n隨風潛入夜，潤物細無聲。\n野徑雲俱黑，江船火獨明。\n曉看紅濕處，花重錦官城。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 380,
+                  "completion_tokens": 178,
+                  "total_tokens": 558
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T212b5459ba28"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "别人都觉得秋天凄凉，诗人却说比春天还好，还写了一只鹤冲破云层，把他的诗兴也带上了天。求原诗。",
+          "gold_ids": [
+            "T21ba5cfa010d"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T21ba5cfa010d",
+                "T2cd5cbd533ac",
+                "T30c0a2e4f6f8",
+                "T3525e4c2df44",
+                "T059f50c4ebaf",
+                "T188c51179fed",
+                "T2abeae126f39",
+                "T30acef33057d",
+                "T0c09de69e782",
+                "T0212a73828d7"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2de9deabacac",
+                "T1b0ab6802cc0",
+                "T0d92a6c544e7",
+                "T2af917f48a41",
+                "T29f302627e2c",
+                "T06d58184d0c2",
+                "T27df9cf9499d",
+                "T102f56133a71",
+                "T26c903a3fa97",
+                "T0f7ef1175227"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T29cc2b7c599a",
+                "T34d41065f025",
+                "T12a8f07a51a1",
+                "T2de9deabacac",
+                "T21ba5cfa010d",
+                "T1b0ab6802cc0",
+                "T2cd5cbd533ac",
+                "T30c0a2e4f6f8",
+                "T0d92a6c544e7",
+                "T2af917f48a41"
+              ],
+              "gold_rank": 5,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《舟中夜坐》——白居易 [T29cc2b7c599a]\n潭邊霽後多清景，橋下涼來足好風。\n秋鶴一雙船一隻，夜深相伴月明中。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 371,
+                  "completion_tokens": 5,
+                  "total_tokens": 376
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T29cc2b7c599a"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T29cc2b7c599a",
+                "T34d41065f025",
+                "T12a8f07a51a1",
+                "T2de9deabacac",
+                "T21ba5cfa010d",
+                "T1b0ab6802cc0",
+                "T2cd5cbd533ac",
+                "T30c0a2e4f6f8",
+                "T0d92a6c544e7",
+                "T2af917f48a41"
+              ],
+              "gold_rank": 5,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《舟中夜坐》——白居易 [T29cc2b7c599a]\n潭邊霽後多清景，橋下涼來足好風。\n秋鶴一雙船一隻，夜深相伴月明中。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 371,
+                  "completion_tokens": 5,
+                  "total_tokens": 376
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T29cc2b7c599a"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "山下到了四月花都谢了，山上寺庙里的桃花才开，原来春天躲到这儿来了。这几句是谁写的？",
+          "gold_ids": [
+            "T26f88e284b71"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T26f88e284b71",
+                "T035b123568d3",
+                "T15ea47fef9d6",
+                "T0a6b3d0ba33c",
+                "T01b72528b5eb",
+                "T1c21ff151492",
+                "T171cb600108b",
+                "T1b8a5cb73c78",
+                "T0b6825a58e65",
+                "T131bfcfa515e"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T252b01cd20df",
+                "T26f88e284b71",
+                "T349625f9c59d",
+                "T0a021b792794",
+                "T351c4e38e9c4",
+                "T2f5718e5e75b",
+                "T256365cd9ba3",
+                "T225f0023df80",
+                "T232f9e2721fd",
+                "T2362d173dc1e"
+              ],
+              "gold_rank": 2
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T26f88e284b71",
+                "T131bfcfa515e",
+                "T2c103d4d901f",
+                "T0ea9d1b36ced",
+                "T18ea75be1c56",
+                "T1ce23370ebad",
+                "T3047d1940eb0",
+                "T0869b63a02bb",
+                "T252b01cd20df",
+                "T035b123568d3"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《大林寺桃花》——白居易 [T26f88e284b71]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T26f88e284b71"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T26f88e284b71",
+                "T035b123568d3",
+                "T15ea47fef9d6",
+                "T0a6b3d0ba33c",
+                "T01b72528b5eb",
+                "T1c21ff151492",
+                "T171cb600108b",
+                "T252b01cd20df",
+                "T1b8a5cb73c78",
+                "T0b6825a58e65"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "verified-extraction",
+                "answer": "《大林寺桃花》——白居易 [T26f88e284b71]",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [
+                  "T26f88e284b71"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "我记得有座荒凉的旧都，潮水拍着空荡荡的城又退去，深夜月亮依旧越过城墙上的矮墙。是哪篇怀古诗？",
+          "gold_ids": [
+            "T26fa0947ba5d"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1177773fae17",
+                "T22077953f881",
+                "T25d58e9e1c86",
+                "T1146adf9ca23",
+                "T26fa0947ba5d",
+                "T218cd489b25f",
+                "T297514591877",
+                "T2c6481564ba0",
+                "T1cd546303d0b",
+                "T2010b77ceb83"
+              ],
+              "gold_rank": 5
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T1319dfe8b090",
+                "T20a0b1521df7",
+                "T0e079ea8ee8b",
+                "T0bf384a18182",
+                "T1d4f6ecd9d52",
+                "T1e944e79230f",
+                "T2d8d270814cb",
+                "T172f8210ab75",
+                "T175f5c59fab1",
+                "T02ecbd9c5f3e"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T2dc3579ba4fe",
+                "T02ecbd9c5f3e",
+                "T0d4465f0907b",
+                "T076bb30c42eb",
+                "T1319dfe8b090",
+                "T1177773fae17",
+                "T22077953f881",
+                "T20a0b1521df7",
+                "T0e079ea8ee8b",
+                "T25d58e9e1c86"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《雪後宿同軌店上法護寺鐘樓望月》——元稹 [T2dc3579ba4fe]\n滿山殘雪滿山風，野寺無門院院空。\n煙火漸稀孤店靜，月明深夜古樓中。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 324,
+                  "completion_tokens": 151,
+                  "total_tokens": 475
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T2dc3579ba4fe"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T2dc3579ba4fe",
+                "T02ecbd9c5f3e",
+                "T0d4465f0907b",
+                "T076bb30c42eb",
+                "T1319dfe8b090",
+                "T1177773fae17",
+                "T22077953f881",
+                "T20a0b1521df7",
+                "T0e079ea8ee8b",
+                "T25d58e9e1c86"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《雪後宿同軌店上法護寺鐘樓望月》——元稹 [T2dc3579ba4fe]\n滿山殘雪滿山風，野寺無門院院空。\n煙火漸稀孤店靜，月明深夜古樓中。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 324,
+                  "completion_tokens": 151,
+                  "total_tokens": 475
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T2dc3579ba4fe"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "船停在酒馆附近，隔着河还能听见歌女唱那支让人想起亡国的曲子，开头好像写了水上的烟雾和沙上的月色。想找全文。",
+          "gold_ids": [
+            "T29ec4855d314"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T3412fee43f36",
+                "T26283d804456",
+                "T1abebcd9e5ab",
+                "T01d565438959",
+                "T1cb05272031e",
+                "T29ec4855d314",
+                "T1c9c781cccbc",
+                "T334f13e7aee2",
+                "T10bc3fb7b659",
+                "T1ee9911fc2dc"
+              ],
+              "gold_rank": 6
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T29ec4855d314",
+                "T0e7b5e6f1ba1",
+                "T054f89855a1b",
+                "T2af917f48a41",
+                "T256001616f12",
+                "T229e9a954db4",
+                "T07d16fd5649e",
+                "T28d5dde3fcf4",
+                "T09e12b789bff",
+                "T14fb0d68f5c7"
+              ],
+              "gold_rank": 1
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T29ec4855d314",
+                "T07d16fd5649e",
+                "T334f13e7aee2",
+                "T2120b27da3cc",
+                "T1f3eeca4477b",
+                "T03a9f6b48b5d",
+                "T3412fee43f36",
+                "T26283d804456",
+                "T0e7b5e6f1ba1",
+                "T054f89855a1b"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T29ec4855d314] 杜牧 泊秦淮  \n煙籠寒水月籠沙，夜泊秦淮近酒家。  \n商女不知亡國恨，隔江猶唱後庭花。",
+                "usage": {
+                  "prompt_tokens": 332,
+                  "completion_tokens": 56,
+                  "total_tokens": 388
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T29ec4855d314"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T29ec4855d314",
+                "T07d16fd5649e",
+                "T334f13e7aee2",
+                "T2120b27da3cc",
+                "T1f3eeca4477b",
+                "T03a9f6b48b5d",
+                "T3412fee43f36",
+                "T26283d804456",
+                "T0e7b5e6f1ba1",
+                "T054f89855a1b"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T29ec4855d314] 杜牧 泊秦淮  \n煙籠寒水月籠沙，夜泊秦淮近酒家。  \n商女不知亡國恨，隔江猶唱後庭花。",
+                "usage": {
+                  "prompt_tokens": 332,
+                  "completion_tokens": 56,
+                  "total_tokens": 388
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T29ec4855d314"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "哪首写离别的诗把蚕吐丝一直到死和蜡烛烧成灰才流完眼泪放在一起？",
+          "gold_ids": [
+            "T29facf70ad3b"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T053012436d47",
+                "T337fcc127c6b",
+                "T13000eae2413",
+                "T067139361063",
+                "T00ad614efba8",
+                "Ta378e2945411",
+                "T29facf70ad3b",
+                "T1bb92ad308c1",
+                "T0bfc82a47969",
+                "T257ed80edda4"
+              ],
+              "gold_rank": 7
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T26dcc1acee3c",
+                "T29facf70ad3b",
+                "T2c79469e2372",
+                "T0d8032bacd47",
+                "T00ad614efba8",
+                "T2366091dda9b",
+                "T201e7fb8e6e4",
+                "T2b6b113dca89",
+                "T28d5dde3fcf4",
+                "T2c4c29729de7"
+              ],
+              "gold_rank": 2
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T29facf70ad3b",
+                "T00ad614efba8",
+                "T0eab7f318cc9",
+                "T30a2742f4ebd",
+                "T2c4c29729de7",
+                "T344a17285c2b",
+                "T194786d17d39",
+                "T26dcc1acee3c",
+                "T053012436d47",
+                "T337fcc127c6b"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T29facf70ad3b] 李商隱 無題  \n相見時難別亦難，東風無力百花殘。  \n春蠶到死絲方盡，蠟炬成灰淚始乾。  \n曉鏡但愁雲鬢改，夜吟應覺月光寒。  \n蓬山此去無多路，青鳥殷勤爲探看。",
+                "usage": {
+                  "prompt_tokens": 377,
+                  "completion_tokens": 90,
+                  "total_tokens": 467
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T29facf70ad3b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T29facf70ad3b",
+                "T00ad614efba8",
+                "T0eab7f318cc9",
+                "T30a2742f4ebd",
+                "T2c4c29729de7",
+                "T344a17285c2b",
+                "T194786d17d39",
+                "T26dcc1acee3c",
+                "T053012436d47",
+                "T337fcc127c6b"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T29facf70ad3b] 李商隱 無題  \n相見時難別亦難，東風無力百花殘。  \n春蠶到死絲方盡，蠟炬成灰淚始乾。  \n曉鏡但愁雲鬢改，夜吟應覺月光寒。  \n蓬山此去無多路，青鳥殷勤爲探看。",
+                "usage": {
+                  "prompt_tokens": 377,
+                  "completion_tokens": 90,
+                  "total_tokens": 467
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T29facf70ad3b"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "黄云遮得天色昏暗，风雪里有大雁飞过，送行的人却劝朋友不用担心往后遇不到知己，说谁会不认识你呢。出处是哪儿？",
+          "gold_ids": [
+            "T3189bde8fcfe"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T1d45079ce6fb",
+                "T3189bde8fcfe",
+                "T0c09de69e782",
+                "T9d7ccb7a0ef0",
+                "T016de4012f6a",
+                "T2b3e252c6857",
+                "T13f48121e303",
+                "T014baad78e04",
+                "T1896df6f398d",
+                "T4ed3205446f7"
+              ],
+              "gold_rank": 2
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T02f73cc12c57",
+                "T3189bde8fcfe",
+                "T12b10bd5fb30",
+                "T12023e3610ae",
+                "T333d181f547a",
+                "T0e0165b18615",
+                "T2f02388d5b2b",
+                "T1cc06f40c302",
+                "T1b5411bbd994",
+                "T078f30d8bdbc"
+              ],
+              "gold_rank": 2
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T3189bde8fcfe",
+                "T02f73cc12c57",
+                "T2f818b04d226",
+                "T1d45079ce6fb",
+                "T0c09de69e782",
+                "T12b10bd5fb30",
+                "T12023e3610ae",
+                "T9d7ccb7a0ef0",
+                "T016de4012f6a",
+                "T333d181f547a"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "出处是：[T3189bde8fcfe] 高適 別董大二首 一\n\n解读：原诗“十里黃雲白日曛，北風吹雁雪紛紛。莫愁前路無知己，天下誰人不識君。”描绘了黄云遮天、风雪中大雁飞过的情景，后句劝友人不必担忧前路无知己，因为天下谁人不识君，表达了对友人的宽慰与肯定。此解读基于诗句意象与语义的合理理解，非原文证明历史事实。",
+                "usage": {
+                  "prompt_tokens": 355,
+                  "completion_tokens": 129,
+                  "total_tokens": 484
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T3189bde8fcfe"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T3189bde8fcfe",
+                "T02f73cc12c57",
+                "T2f818b04d226",
+                "T1d45079ce6fb",
+                "T0c09de69e782",
+                "T12b10bd5fb30",
+                "T12023e3610ae",
+                "T9d7ccb7a0ef0",
+                "T016de4012f6a",
+                "T333d181f547a"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "出处是：[T3189bde8fcfe] 高適 別董大二首 一\n\n解读：原诗“十里黃雲白日曛，北風吹雁雪紛紛。莫愁前路無知己，天下誰人不識君。”描绘了黄云遮天、风雪中大雁飞过的情景，后句劝友人不必担忧前路无知己，因为天下谁人不识君，表达了对友人的宽慰与肯定。此解读基于诗句意象与语义的合理理解，非原文证明历史事实。",
+                "usage": {
+                  "prompt_tokens": 355,
+                  "completion_tokens": 129,
+                  "total_tokens": 484
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T3189bde8fcfe"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "人老了才回到家乡，口音没变，孩子们却把他当成外来的客人，笑着问他从哪儿来。能查到这首诗吗？",
+          "gold_ids": [
+            "T328f952d08cd"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T0a8063e2c9ce",
+                "T235fae0d2b03",
+                "T008f67ff2c92",
+                "T2c72b5ddb41f",
+                "T28829433fd61",
+                "T1bca509a129d",
+                "T2f7af5a1858e",
+                "T14b27cb79c0e",
+                "T328d661f1986"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T202043c757a1",
+                "T34bb6923a772",
+                "T1948aa9b60d3",
+                "T0f892c4fb772",
+                "T32e60a1fbe57",
+                "T256365cd9ba3",
+                "T232f9e2721fd",
+                "T08c0e152dbce",
+                "T11e611beb5a7",
+                "T0d68b9ecc22f"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T2ae608bf04e9",
+                "T328f952d08cd",
+                "T08fef452369f",
+                "T2f3cce05912f",
+                "T99aba33d3aba",
+                "T2d74c9137731",
+                "T05a65a111bdc",
+                "T202043c757a1",
+                "T34bb6923a772",
+                "T0a8063e2c9ce"
+              ],
+              "gold_rank": 2,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《送友人歸閩》——王轂 [T2ae608bf04e9]\n東南歸思切，把酒且留連。\n再會知何處，相看共黯然。\n猨啼棃嶺路，月白建溪船。\n莫戀家鄉住，酬身在少年。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 392,
+                  "completion_tokens": 110,
+                  "total_tokens": 502
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T2ae608bf04e9"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T328f952d08cd",
+                "T0a8063e2c9ce",
+                "T235fae0d2b03",
+                "T008f67ff2c92",
+                "T2c72b5ddb41f",
+                "T28829433fd61",
+                "T1bca509a129d",
+                "T202043c757a1",
+                "T2f7af5a1858e",
+                "T14b27cb79c0e"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "能查到这首诗。  \n证据：[T328f952d08cd] 賀知章 回鄉偶書二首 一  \n原文：少小離家老大回，鄉音難改鬢毛衰。  \n兒童相見不相識，笑問客從何處來。  \n\n解读：这首诗描述了人年老后返回家乡，虽然口音未变，但因外貌衰老，孩子们已不相识，反而笑着问他从哪里来，表现出一种时光流逝、人事变迁的感慨。此解读为诗意的一种理解，非原文证明历史事实。",
+                "usage": {
+                  "prompt_tokens": 343,
+                  "completion_tokens": 134,
+                  "total_tokens": 477
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T328f952d08cd"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "我想找写长江的那首，两边的青山像是迎面走出来，一叶帆船仿佛从太阳旁边驶来。",
+          "gold_ids": [
+            "T340bad52ea62"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T0add8efbf578",
+                "T340bad52ea62",
+                "T15994ac0230a",
+                "T2d17277c3223",
+                "T14dd928520e6",
+                "T0a021b792794",
+                "T2041d21338f9",
+                "T0f2e9d0926c8",
+                "T04d8570ab753",
+                "T17ed137870ca"
+              ],
+              "gold_rank": 2
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T01579b56d7c3",
+                "T261ac8431b32",
+                "T292fd1eb5249",
+                "T09db315c7137",
+                "T254b8028944e",
+                "T01e581970c5e",
+                "T06ea678cab99",
+                "T344e176992f6",
+                "T2ef66614b014",
+                "T03064557d648"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T01579b56d7c3",
+                "T0add8efbf578",
+                "T2d17277c3223",
+                "T0a021b792794",
+                "T340bad52ea62",
+                "T2376c8191282",
+                "T2e13f817b84e",
+                "T4bfa92a3e891",
+                "T1ba4315943a6",
+                "T035cef087600"
+              ],
+              "gold_rank": 5,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《題松江驛》——方干 [T01579b56d7c3]\n便向中流出太陽，兼疑大岸逼浮桑。\n門前白道通丹闕，浪裏青山占幾鄉。\n帆勢落斜依浦溆，鐘聲斷續在滄茫。\n古今悉不知天意，偏把雲霞媚一方。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 350,
+                  "completion_tokens": 220,
+                  "total_tokens": 570
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T01579b56d7c3"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T0add8efbf578",
+                "T340bad52ea62",
+                "T15994ac0230a",
+                "T2d17277c3223",
+                "T01579b56d7c3",
+                "T14dd928520e6",
+                "T0a021b792794",
+                "T2041d21338f9",
+                "T0f2e9d0926c8",
+                "T04d8570ab753"
+              ],
+              "gold_rank": 2,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T340bad52ea62] 天門中斷楚江開，碧水東流至北迴。兩岸青山相對出，孤帆一片日邊來。",
+                "usage": {
+                  "prompt_tokens": 317,
+                  "completion_tokens": 43,
+                  "total_tokens": 360
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T340bad52ea62"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "黄昏把船停在雾气笼罩的小洲旁，放眼望去天比树还低，水里的月亮却离人特别近。这是哪首五言诗？",
+          "gold_ids": [
+            "T3417da6970d5"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T058438bda76d",
+                "T1a5a7de8c6f8",
+                "T2149eea195ab",
+                "T1af6b9ad1a39",
+                "T547ac5b7df84",
+                "T0bdebc46dbc6",
+                "T282be090077b",
+                "T02e2ffc4fdf9",
+                "T2006ff161bfa",
+                "T1243b3567249"
+              ],
+              "gold_rank": null
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T10faa6d21d66",
+                "T29aa157830e5",
+                "T1d71fbc17fc7",
+                "T14b2f22d84a5",
+                "T0ef0198164a1",
+                "T26b8da21aefd",
+                "T0bd75fabe0ec",
+                "T00e88b639799",
+                "T06954ac10ab4",
+                "T2bfe61945d78"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T10faa6d21d66",
+                "T1f67f28b311a",
+                "T334f13e7aee2",
+                "T3310394e2b74",
+                "T28ac6604c14f",
+                "T078a5967d67d",
+                "T058438bda76d",
+                "T121fd4a10207",
+                "T1a5a7de8c6f8",
+                "T29aa157830e5"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《五言詩 四》——無名氏 [T10faa6d21d66]\n祇愁啼鳥別，恨送古人多。\n去後看明月，風光處處過。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 329,
+                  "completion_tokens": 95,
+                  "total_tokens": 424
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T10faa6d21d66"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T058438bda76d",
+                "T1a5a7de8c6f8",
+                "T2149eea195ab",
+                "T1af6b9ad1a39",
+                "T547ac5b7df84",
+                "T10faa6d21d66",
+                "T0bdebc46dbc6",
+                "T282be090077b",
+                "T02e2ffc4fdf9",
+                "T2006ff161bfa"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "refused",
+                "mode": null,
+                "answer": "没有找到足够相关的唐诗原文，无法可靠回答。请补充诗题、作者或诗句。",
+                "usage": null,
+                "generation_error": null,
+                "cited_ids": [],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "形容顺流坐船特别快的诗，两边山里的猿还没叫完，小船已经穿过了数不清的山，千里路一天就到了。原句怎么写？",
+          "gold_ids": [
+            "T38bbdf71d443"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T293982eded79",
+                "T0985e6d9d386",
+                "T0590a822ae95",
+                "T323eb1a45d23",
+                "T1e7c8b6eb710",
+                "T1af6b9ad1a39",
+                "T0f2e9d0926c8",
+                "T5fed50bd176c",
+                "T324ed87abc8d",
+                "T18c8c1822600"
+              ],
+              "gold_rank": null
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T2711c8142b4b",
+                "T0d2a103c4490",
+                "T0916b1dcfe7c",
+                "T19197f9254b9",
+                "T0cb9004fc7cc",
+                "T293982eded79",
+                "T04b4792a583b",
+                "T23c0002fa5c8",
+                "T20b7963e0054",
+                "T01da5d7dee9f"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T293982eded79",
+                "T02b5a9465847",
+                "T2711c8142b4b",
+                "T0985e6d9d386",
+                "T0d2a103c4490",
+                "T0916b1dcfe7c",
+                "T0590a822ae95",
+                "T38bbdf71d443",
+                "T19197f9254b9",
+                "T323eb1a45d23"
+              ],
+              "gold_rank": 8,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《過海聯句》——賈島 [T293982eded79]\n沙鳥浮還沒，山雲斷復連。\n櫂穿波底月，船壓水中天。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 348,
+                  "completion_tokens": 5,
+                  "total_tokens": 353
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T293982eded79"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T293982eded79",
+                "T02b5a9465847",
+                "T2711c8142b4b",
+                "T0985e6d9d386",
+                "T0d2a103c4490",
+                "T0916b1dcfe7c",
+                "T0590a822ae95",
+                "T38bbdf71d443",
+                "T19197f9254b9",
+                "T323eb1a45d23"
+              ],
+              "gold_rank": 8,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《過海聯句》——賈島 [T293982eded79]\n沙鳥浮還沒，山雲斷復連。\n櫂穿波底月，船壓水中天。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 348,
+                  "completion_tokens": 5,
+                  "total_tokens": 353
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T293982eded79"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "有人问什么时候回去，他自己也说不准。眼下秋雨把池水涨高了，他却想象将来能坐在西边窗下一起剪烛芯，聊起这一夜。求诗名。",
+          "gold_ids": [
+            "T4eb80f9eb0bb"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T4eb80f9eb0bb",
+                "T29177a549515",
+                "T10bd2d2d52f3",
+                "T2ce81b088948",
+                "T1ded79355c51",
+                "T1dfa741a4dc9",
+                "T04504cfd8f83",
+                "T18aa094160dd",
+                "T0a474fb9fbcf",
+                "T05d285ab640e"
+              ],
+              "gold_rank": 1
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T29ad73169c61",
+                "T2391a54e32cc",
+                "T0597eef13a08",
+                "T07fee891bf81",
+                "T33e9863ac4f1",
+                "T06c1373c78b8",
+                "T15bfa7835de4",
+                "T23dc8ccbc66a",
+                "T067ac1dfc1ef",
+                "T1ea04750d796"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T2e3dc103f175",
+                "T10bd2d2d52f3",
+                "T270705980a9e",
+                "T128150477d13",
+                "T0a6b3d0ba33c",
+                "T29ad73169c61",
+                "T4eb80f9eb0bb",
+                "T29177a549515",
+                "T2391a54e32cc",
+                "T0597eef13a08"
+              ],
+              "gold_rank": 7,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《河傳》——閻選 [T2e3dc103f175]\n秋雨，秋雨。\n無晝無夜，滴滴霏霏。\n暗燈涼簟怨分離，妖姬不勝悲。\n西風稍急喧窗竹，停又續，膩臉懸雙玉。\n幾回邀約雁來時，違期，雁歸，人不歸。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 409,
+                  "completion_tokens": 5,
+                  "total_tokens": 414
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T2e3dc103f175"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T4eb80f9eb0bb",
+                "T29177a549515",
+                "T10bd2d2d52f3",
+                "T2ce81b088948",
+                "T1ded79355c51",
+                "T1dfa741a4dc9",
+                "T04504cfd8f83",
+                "T29ad73169c61",
+                "T18aa094160dd",
+                "T0a474fb9fbcf"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《夜雨寄北》——李商隱 [T4eb80f9eb0bb]\n君問歸期未有期，巴山夜雨漲秋池。\n何當共剪西窗燭，却話巴山夜雨時。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 505,
+                  "completion_tokens": 17,
+                  "total_tokens": 522
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T4eb80f9eb0bb"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        },
+        {
+          "question": "竹林里忽然热闹起来，原来是洗衣的女子回来了，荷叶晃动才知道有渔船顺流而下。哪首诗这样写山间的傍晚？",
+          "gold_ids": [
+            "T5fe40b59c1a2"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T21438d882177",
+                "T15932410bd68",
+                "T1c9ee92b3220",
+                "T23ff7baf5ae3",
+                "T2a038df57cb7",
+                "T19e72b98fd52",
+                "T2bb81e1c6ae9",
+                "T1fbe00b4ef3d",
+                "T2a036f064073",
+                "T264e7aeae935"
+              ],
+              "gold_rank": null
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T123090fabeab",
+                "T23749b8d6010",
+                "T26a8dea74d29",
+                "T1cdd49bad4d5",
+                "Ta378e2945411",
+                "T15932410bd68",
+                "T3047d1940eb0",
+                "T2d0fd24567fe",
+                "T10a71b7420e3",
+                "T1a8d8ef56236"
+              ],
+              "gold_rank": null
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T15932410bd68",
+                "T2bb81e1c6ae9",
+                "T3047d1940eb0",
+                "T158f7b5254de",
+                "T1e9355713cc1",
+                "T270c0a8901de",
+                "T21438d882177",
+                "T123090fabeab",
+                "T23749b8d6010",
+                "T1c9ee92b3220"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《青溪村居二首 一》——熊孺登 [T15932410bd68]\n家占溪南千箇竹，地臨湖上一羣山。\n漁船多在馬長放，出處自由閑不閑。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 382,
+                  "completion_tokens": 91,
+                  "total_tokens": 473
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T15932410bd68"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T15932410bd68",
+                "T2bb81e1c6ae9",
+                "T3047d1940eb0",
+                "T158f7b5254de",
+                "T1e9355713cc1",
+                "T270c0a8901de",
+                "T21438d882177",
+                "T123090fabeab",
+                "T23749b8d6010",
+                "T1c9ee92b3220"
+              ],
+              "gold_rank": null,
+              "response": {
+                "status": "uncertain",
+                "mode": "extractive",
+                "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《青溪村居二首 一》——熊孺登 [T15932410bd68]\n家占溪南千箇竹，地臨湖上一羣山。\n漁船多在馬長放，出處自由閑不閑。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+                "usage": {
+                  "prompt_tokens": 382,
+                  "completion_tokens": 91,
+                  "total_tokens": 473
+                },
+                "generation_error": "generation failed citation/quote validation; extractive answer returned",
+                "cited_ids": [
+                  "T15932410bd68"
+                ],
+                "answered_with_gold": false,
+                "citation_f1": 0
+              }
+            }
+          }
+        },
+        {
+          "question": "帮我找一首很短的咏物诗，写水鸟弯着脖子朝天叫，白羽毛浮在碧绿的水上，红色的脚掌划开水波。",
+          "gold_ids": [
+            "T821bff469878"
+          ],
+          "strategies": {
+            "vector": {
+              "retrieved_ids": [
+                "T07ae840f5904",
+                "T2f43011fbccb",
+                "T0cdf537fc1ac",
+                "T1c2723cd8074",
+                "T0fefe391fe86",
+                "T152582a39f42",
+                "T210614f74d70",
+                "T05b4e4534fa3",
+                "T04c4ead23e7f",
+                "T01cb2f8d1a45"
+              ],
+              "gold_rank": null
+            },
+            "bm25": {
+              "retrieved_ids": [
+                "T13c78ef8961e",
+                "T2191d1002de7",
+                "T821bff469878",
+                "T23e03d70b8b3",
+                "T068416e91cfb",
+                "T07453ba533f3",
+                "T0ddde8d5133b",
+                "T3311d562253d",
+                "T2eb5306b88e8",
+                "T14799db09302"
+              ],
+              "gold_rank": 3
+            },
+            "hybrid_v2": {
+              "retrieved_ids": [
+                "T821bff469878",
+                "T1611802bc9a0",
+                "T04c4ead23e7f",
+                "T2a9dec2729c4",
+                "T123aeb371f01",
+                "T1ba2feac3d5a",
+                "T21438d882177",
+                "T1088c065d386",
+                "T07ae840f5904",
+                "T13c78ef8961e"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T821bff469878] 駱賓王 詠鵝  \n鵝，鵝，鵝，曲項向天歌。  \n白毛浮綠水，紅掌撥清波。",
+                "usage": {
+                  "prompt_tokens": 358,
+                  "completion_tokens": 56,
+                  "total_tokens": 414
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T821bff469878"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            },
+            "hybrid": {
+              "retrieved_ids": [
+                "T821bff469878",
+                "T1611802bc9a0",
+                "T04c4ead23e7f",
+                "T2a9dec2729c4",
+                "T123aeb371f01",
+                "T1ba2feac3d5a",
+                "T21438d882177",
+                "T1088c065d386",
+                "T07ae840f5904",
+                "T13c78ef8961e"
+              ],
+              "gold_rank": 1,
+              "response": {
+                "status": "answered",
+                "mode": "generated",
+                "answer": "[T821bff469878] 駱賓王 詠鵝  \n鵝，鵝，鵝，曲項向天歌。  \n白毛浮綠水，紅掌撥清波。",
+                "usage": {
+                  "prompt_tokens": 358,
+                  "completion_tokens": 56,
+                  "total_tokens": 414
+                },
+                "generation_error": null,
+                "cited_ids": [
+                  "T821bff469878"
+                ],
+                "answered_with_gold": true,
+                "citation_f1": 1.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "scene_sha256": "5320ed70b033407e11e2a2a22d19a6e549f4a892cc7b7ae06413020bd5142e44",
+  "model": "qwen3:4b-instruct-2507-q4_K_M"
+}
