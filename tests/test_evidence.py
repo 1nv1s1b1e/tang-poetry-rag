@@ -108,6 +108,8 @@ class EvidenceTests(unittest.TestCase):
         self.assertFalse(fallback['generation_validation_passed'])
         self.assertEqual(fallback['answer'], '原文')
         self.assertEqual(save.call_count, 2)
+        ask_long('请引用江雪中的原句', save=False)
+        self.assertEqual(save.call_count, 2)
 
     def test_comparison_handles_nested_titles_and_ambiguous_works(self):
         works = self.works + [
@@ -118,6 +120,8 @@ class EvidenceTests(unittest.TestCase):
                          [works[1], works[0]])
         self.assertEqual(comparison_targets('比较《江雪》和《山居秋暝》', works), [])
         self.assertEqual(comparison_targets('比较《江雪》和《不存在的诗》', self.works), [])
+        self.assertEqual(comparison_targets('比较王维《江雪》和柳宗元《山居秋暝》', self.works), [])
+        self.assertEqual(comparison_targets('比较柳宗元的《江雪》和王维的《山居秋暝》', works), works[:2])
 
     @patch.dict('os.environ', TANGRAG_TOKENIZER='unused')
     @patch('tangrag.evaluation.write_json')

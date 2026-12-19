@@ -1,6 +1,7 @@
 import hashlib,html,json,os,re,time,urllib.request
 from .core import ROOT,Assistant,Retriever,load_docs,norm,write_json,chat_completion
 from .evidence import checked_citations
+from .dialogue import stated_author
 
 # A small transparent development benchmark, not an unseen academic test set.
 # Gold work identities are resolved against the pinned original and written to cases.json.
@@ -178,10 +179,15 @@ def comparison_targets(question, docs, normalized=None):
     if marked and set(marked) != groups.keys():
         return []
     names = marked or sorted(groups, key=query.index)
+    authors = {entry[1] for entry in normalized.values()} if normalized is not None else {norm(doc['author']) for doc in docs}
     resolved = []
     for title in names:
         choices = groups[title]
-        named = [doc for doc in choices if norm(doc['author']) + title in query]
+        author = stated_author(question, title, authors) if marked else None
+        named = [doc for doc in choices if norm(doc['author']) == author] if author else [
+            doc for doc in choices if norm(doc['author']) + title in query]
+        if author and not named:
+            return []
         if not marked and not named:
             continue
         if len(named or choices) != 1:
@@ -204,6 +210,7 @@ def compare_passages(question, evidence, targets):
     system = '从证据中为每首指定的诗挑最贴合问题的一段，按括号中的段号填写，无法确定填 0。仅返回段号。'
     usage = {}
     reading_usage = {}
+    unavailable = False
     try:
         response = chat_completion([{'role': 'system', 'content': system},
                                     {'role': 'user', 'content': prompt}], 100, schema=schema)
@@ -226,7 +233,10 @@ def compare_passages(question, evidence, targets):
             reading = analysis['choices'][0]['message']['content'].strip()
             valid = (0 < len(reading) <= 200 and
                      not re.search(r"""[\[\]“”‘’「」『』"']|https?://""", reading, re.I))
-    except (KeyError, TypeError, AttributeError, OSError, ValueError, IndexError):
+    except OSError:
+        valid = False
+        unavailable = True
+    except (KeyError, TypeError, AttributeError, ValueError, IndexError):
         valid = False
     parts, references = [], []
     for position, work in enumerate(targets):
@@ -239,18 +249,25 @@ def compare_passages(question, evidence, targets):
             text = '\n'.join(work['paragraphs'])
         parts.append(f"《{work['title']}》——{work['author']} [{work['id']}]\n{text}")
         references.append(reference)
-    parts.append('一种读法：' + reading if valid else '这次未能核对全部选段，先列出各首原文。')
+    if unavailable:
+        parts.append('生成服务暂时无法完成比较，先列出各首原文。')
+    else:
+        parts.append('一种读法：' + reading if valid else '这次未能核对全部选段，先列出各首原文。')
     return prompt, '\n\n'.join(parts), references, usage, reading_usage, valid
 
 
-def ask_long(question):
+def ask_long(question, *, agent=None, save=True, require_comparison=False):
     """User-callable long evidence QA; measured context, fixed source references."""
     from tokenizers import Tokenizer
     from pathlib import Path
-    r=Retriever();agent=Assistant(r)
-    comparing = re.search('比较|对比|异同|相同点|不同点', norm(question))
+    if agent is None:
+        r = Retriever()
+        agent = Assistant(r)
+    else:
+        r = agent.retriever
+    comparing = require_comparison or re.search('比较|对比|异同|相同点|不同点', norm(question))
     targets = comparison_targets(question, r.docs, r.normalized) if comparing else []
-    if comparing and not targets and len(re.findall('《([^》]+)》', question)) >= 2:
+    if comparing and not targets and (require_comparison or len(re.findall('《([^》]+)》', question)) >= 2):
         return {'status': 'clarify', 'answer': '有诗名未收录或对应多首作品，请核对题名，补充作者并指定两到四首诗。',
                 'references': []}
     policy = agent.ask(question, generate=False)
@@ -300,7 +317,8 @@ def ask_long(question):
               'limitation': 'Citation and quote validation do not establish semantic correctness of free-form claims.'}
     if targets:
         output['reading_usage'] = reading_usage
-    write_json(ROOT/'evaluation/last_long_answer.json',output)
+    if save:
+        write_json(ROOT/'evaluation/last_long_answer.json',output)
     return output
 
 def prepare_sft():

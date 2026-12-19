@@ -1,26 +1,192 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>唐诗原文助教</title><style>
-:root{color-scheme:light;--ink:#233e39;--muted:#61796d;--paper:#f7f4e9;--line:#d6dcca}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 system-ui,"Microsoft Yahei",sans-serif}.wrap{max-width:1080px;margin:auto;padding:48px 30px}.brand{letter-spacing:.22em;font-size:13px;color:var(--muted)}header{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:26px}h1{font:48px/1.2 Georgia,"Noto Serif CJK SC",serif;margin:14px 0}a{color:#286c64}p{margin:.8em 0}.intro{max-width:700px;color:var(--muted)}main{display:grid;grid-template-columns:1fr 250px;gap:35px;margin-top:32px}.messages{min-height:260px}article{padding:22px 0;border-bottom:1px solid var(--line)}article.user{font-weight:650}article.assistant{white-space:pre-wrap}.label{display:block;color:var(--muted);font:12px/2 system-ui;letter-spacing:.1em}.refs{font-size:14px;white-space:normal}.refs details{padding:8px 0}.refs summary{cursor:pointer}.refs pre{white-space:pre-wrap;font:16px/1.8 Georgia,serif;background:#eaf0e4;padding:15px}.status{font:12px/1.5 system-ui;color:var(--muted);margin:12px 0}textarea{width:100%;min-height:92px;resize:vertical;background:#fffdf5;border:1px solid #a6b8a3;border-radius:5px;padding:15px;color:var(--ink);font:inherit}button{cursor:pointer;background:#2c6355;color:white;border:0;padding:12px 24px;border-radius:4px;font:inherit}button:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:10px;align-items:center;margin-top:10px}.secondary{background:transparent;border:1px solid var(--line);color:var(--ink)}aside{padding-top:20px;font-size:14px;color:var(--muted)}aside h2{font-size:14px;color:var(--ink)}.sample{display:block;padding:10px 0;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);text-align:left;font-size:14px;width:100%}select{padding:7px;background:#fffdf5;border:1px solid var(--line);color:var(--ink)}.option{display:block;background:#e8eee0;color:var(--ink);margin:8px 0;text-align:left;padding:12px;width:100%}footer{font-size:12px;color:var(--muted);margin-top:50px;border-top:1px solid var(--line);padding-top:15px}@media(max-width:720px){.wrap{padding:25px 18px}h1{font-size:36px}main{grid-template-columns:1fr}aside{order:-1}header{display:block}.sample{display:inline-block;width:auto;margin-right:15px}aside .note{display:none}}
-.option{width:100%;line-height:1.55;overflow-wrap:anywhere}
-.option:hover,.option:focus-visible{background:#dde9da;outline:1px solid var(--muted)}
-.excerpt{display:block;font-size:14px;color:#496056}
-header a{white-space:nowrap}
-.assistant{overflow-wrap:anywhere}
-.refs mark{background:#f4dc97;color:inherit}
-</style></head><body><div class="wrap"><header><div><div class="brand">诗有出处 · 言有所据</div><h1>唐诗原文助教</h1><p class="intro">输入诗句或描述记得的画面，查找原诗和出处。</p></div><a href="/comparison" target="_blank" rel="noopener">第三、四版检索对比 ↗</a></header><main><section><div id="messages" class="messages"><p class="intro">查到诗后可以接着问作者或上下句。</p></div><form id="form"><label for="question" class="label">你的问题</label><textarea id="question" placeholder="例如：柳宗元《江雪》有哪些意象？" required maxlength="3000"></textarea><div class="actions"><button id="send">发送</button><button type="button" class="secondary" id="reset">新对话</button><span id="busy" class="status" role="status"></span></div></form></section><aside>
-<h2>从这里开始</h2>
-<button class="sample">找一首原文里同时有“松间”和“石上”的诗</button>
-<button class="sample">雨过天晴，湖边山杏开得像零星的红点，新绿的水草在湖面上却连成一片。谁写过这样的春景？</button>
-<button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
-<button class="sample">柳宗元《江雪》的原文</button><button class="sample">登鹳雀楼是谁写的？</button><button class="sample">野火烧不尽出自哪首诗？</button>
-<h2><label for="strategy">检索方式</label></h2>
-<select id="strategy">
-  <option value="rerank" disabled>原诗重排 · 第四版</option>
-  <option value="hybrid" selected>自适应混合 · 第三版</option>
-  <option value="hybrid_v2">等权混合 · 第二版</option>
-  <option value="vector">向量检索</option>
-  <option value="bm25">BM25 检索</option>
-</select>
-<p class="note">比较检索方式时，先点“新对话”，再用同一个问题提问。</p></aside></main><footer>本地课程项目 · 原文来源 chinese-poetry / chinese-poetry · 每首完整作品为一个文档</footer></div><script>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>唐诗原文助教</title>
+<style>
+:root {
+    color-scheme: light;
+    --ink:#183f39; --muted:#506c62; --pine:#275f51; --paper:#f6f6ed;
+    --page:#fffef7; --gold:#f6df98; --rule:#cbd6c9; --mist:#e7efe4;
+    --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+.wrap {max-width:1160px; margin:auto; padding:0 42px}
+h1,h2,p {margin:0}
+a {color:var(--pine); text-decoration-thickness:1px; text-underline-offset:4px}
+button,select,textarea {font:inherit; color:inherit}
+button,select,summary {cursor:pointer}
+button {border:none; background:none; padding:0; text-align:left}
+button:disabled {opacity:.48; cursor:default}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible {
+    outline:2px solid var(--pine); outline-offset:4px
+}
+header {display:flex; align-items:center; justify-content:space-between; gap:24px; padding:30px 0 25px; border-bottom:1px solid var(--rule)}
+.brand {font:600 13px/1.6 system-ui; color:var(--muted); letter-spacing:.13em}
+h1 {font:700 clamp(32px,4vw,44px)/1.3 var(--serif); letter-spacing:.055em; margin-top:4px}
+header a {font-size:13px; text-decoration:none; white-space:nowrap}
+header a:hover {text-decoration:underline}
+main {display:grid; grid-template-columns:minmax(0,1fr) minmax(280px,33%); gap:50px; align-items:start; padding:30px 0}
+section,aside {min-width:0}
+article {padding:20px 0; border-bottom:1px solid var(--rule); overflow-wrap:anywhere}
+article:first-child {padding-top:0}
+article.assistant {white-space:pre-wrap; line-height:1.85}
+article.user {font-weight:550}
+.label,.status {display:block; font:13px/1.7 system-ui; color:var(--muted)}
+.label {margin-bottom:5px; letter-spacing:.08em}
+.status {margin-top:8px}
+.intro {background:var(--mist); padding:30px 32px; position:relative; overflow:hidden; isolation:isolate}
+.intro svg {position:absolute; right:0; bottom:0; width:100%; max-height:150px; z-index:-1}
+.intro .verse {display:block; font:600 clamp(24px,2.25vw,31px)/1.8 var(--serif); margin:18px 0 8px; letter-spacing:.03em}
+.start {color:var(--pine); margin-top:22px; font-size:15px; font-weight:600; text-decoration:underline; text-underline-offset:6px}
+.start:hover {text-decoration-thickness:2px}
+form {margin:25px 0 4px}
+.form-head,.actions,.aside-title,.control-row {display:flex; align-items:center; justify-content:space-between; gap:12px}
+.form-head {margin-bottom:9px}
+.form-head label {margin:0}
+.form-head .switch {font:14px/1.5 system-ui; display:flex; align-items:center; gap:6px; cursor:pointer}
+.switch input {accent-color:var(--pine); width:16px; height:16px; margin:0}
+textarea {width:100%; min-height:106px; background:var(--page); border:1px solid #a4b7a9; border-radius:6px; padding:13px 16px; resize:vertical; display:block}
+textarea::placeholder {color:#647b6f}
+.actions {margin-top:13px; justify-content:flex-start; flex-wrap:wrap}
+.actions button {font-weight:500; border:1px solid var(--rule); border-radius:5px; text-align:center; padding:8px 21px}
+#send {background:var(--pine); color:var(--page); min-width:106px; border-color:var(--pine)}
+#send:not(:disabled):hover {background:var(--ink)}
+#reset:hover,.navbtn:not(:disabled):hover {background:var(--mist)}
+#busy {margin:0; flex:1}
+#tip {margin-top:10px}
+aside {padding-left:30px; border-left:1px solid var(--rule); position:sticky; top:20px}
+aside h2 {font:600 19px/1.6 var(--serif); letter-spacing:.04em}
+.aside-title {margin-bottom:6px}
+.sample {display:block; padding:13px 0; border-bottom:1px solid var(--rule); font-size:15px; width:100%; line-height:1.65}
+.sample:before {content:"›"; margin-right:7px; color:var(--muted)}
+.sample:hover {color:var(--pine); text-decoration:underline; text-underline-offset:4px}
+.settings {margin-top:23px}
+.settings label {font-size:14px; margin-right:9px}
+select {max-width:100%; font-size:14px; padding:7px; background:var(--page); border:1px solid var(--rule); border-radius:4px}
+.refs {font-size:14px; white-space:normal}
+.refs details {padding:6px 0 0}
+.refs summary {color:var(--pine); overflow-wrap:anywhere}
+.refs pre {white-space:pre-wrap; font:18px/1.85 var(--serif); background:var(--mist); padding:16px 20px; margin:10px 0; overflow-wrap:anywhere}
+mark {background:var(--gold); color:inherit}
+.option {display:block; width:100%; margin-top:10px; padding:12px 15px; background:var(--mist); border-radius:4px; overflow-wrap:anywhere}
+.option:hover,.option:focus-visible {outline:1px solid var(--pine)}
+.excerpt {display:block; font:16px/1.7 var(--serif); color:var(--muted)}
+footer {padding:17px 0 28px; border-top:1px solid var(--rule); font:13px/1.7 system-ui; color:var(--muted)}
+.reading {background:var(--page); padding:22px; margin-bottom:25px; border-top:3px solid var(--pine)}
+.reading .aside-title {flex-wrap:wrap; gap:4px; margin:8px 0 12px}
+.reading h2 {font-size:22px; overflow-wrap:anywhere}
+.reading .lines {max-height:min(43vh,450px); overflow:auto; padding:4px 2px; margin:12px 0}
+.line {display:block; width:100%; padding:4px 7px; text-align:left; font:19px/1.65 var(--serif); overflow-wrap:anywhere}
+.line span {display:inline-block; width:27px; font:12px/1.5 ui-monospace,monospace; color:var(--muted); vertical-align:middle}
+.line[aria-current="true"] {background:var(--gold); font-weight:bold}
+.line:not([aria-current]):hover {background:var(--mist)}
+.navbtn {font-size:14px; padding:6px 13px; border:1px solid var(--rule); border-radius:4px}
+.navbtn:disabled {cursor:not-allowed}
+.reading a {font-size:13px}
+#reading:not([hidden]) ~ #examples {display:none}
+#reading:not([hidden]) ~ .settings {padding-top:0}
+.stanza {font:600 24px/1.6 var(--serif); letter-spacing:.035em}
+.attribution {color:var(--muted); font:14px/1.7 system-ui; margin-top:5px}
+.compact {white-space:normal; color:var(--muted); font-size:13px}
+[hidden] {display:none!important}
+@media(max-width:960px) {
+    .wrap {padding:0 26px}
+    main {gap:26px; grid-template-columns:minmax(0,1fr) 285px}
+    aside {padding-left:20px}
+    .intro {padding:24px}
+    .reading {padding:16px}
+}
+@media(max-width:740px) {
+    .wrap {padding:0 18px}
+    header {padding:19px 0 15px; flex-wrap:wrap; gap:4px 10px}
+    header a {font-size:12px}
+    .brand {font-size:12px}
+    h1 {font-size:30px}
+    main {display:flex; flex-direction:column; gap:22px; padding:20px 0 28px}
+    section,aside {width:100%}
+    aside {border:none; padding-left:0; position:static}
+    .intro {padding:20px 17px}
+    .intro .verse {font-size:clamp(19px,5.6vw,25px)}
+    .intro svg {width:90%}
+    .start {margin-top:16px}
+    form {margin-top:17px}
+    .reading {margin:0; padding:16px 20px}
+    .settings {margin-top:18px}
+    .sample {padding:10px 0}
+    .actions {gap:8px}
+    .actions button {padding:8px 17px}
+    .stanza {font-size:22px}
+    .refs pre {font-size:17px}
+    .line {min-height:42px}
+    #busy:not(:empty) {flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+    <div><div class="brand">全唐诗选 · 12,000 首</div><h1>唐诗原文助教</h1></div>
+    <a href="/comparison" target="_blank" rel="noopener">查看检索实验 ↗</a>
+</header>
+<main>
+<section aria-label="问答">
+<div id="messages" aria-live="polite">
+    <div class="intro">
+        <span class="label">王維《山居秋暝》</span>
+        <p class="verse">明月松間照，清泉石上流。</p>
+        <button type="button" class="start" id="start">接着往下读一句 →</button>
+        <svg viewBox="0 0 620 156" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+            <circle cx="514" cy="54" r="24" fill="#fffef7"/>
+            <path d="M134 156Q216 142 238 133L279 122L301 125L342 108L365 115L387 98L400 100L437 73L467 89L483 87L520 105L558 92L589 69L620 85V156Z" fill="#275f51" opacity=".085"/>
+            <path d="M207 156L289 143L325 130L353 132L397 114L431 121L467 105L512 119L569 99L601 105L620 99V156Z" fill="#275f51" opacity=".13"/>
+            <path d="M327 156L403 146L455 132L506 140L546 133L583 117L620 123V156Z" fill="#275f51" opacity=".2"/>
+            <path d="M245 148H369M344 141H405M273 155H321M486 151H532" stroke="#fffef7" stroke-width="2" fill="none"/>
+        </svg>
+    </div>
+</div>
+<form id="form">
+    <div class="form-head">
+        <label class="label" for="question">你的问题</label>
+        <label class="switch" id="long-switch" hidden><input type="checkbox" id="long">长上下文比较</label>
+    </div>
+    <textarea id="question" placeholder="输入诗名、原句，或者说说你记得的画面…" required maxlength="3000"></textarea>
+    <div class="actions">
+        <button id="send">发送</button>
+        <button type="button" id="reset">新对话</button>
+        <span id="busy" class="status" role="status"></span>
+    </div>
+    <p class="status" id="tip">按 Ctrl + Enter 发送。查到诗后，可以再问作者或上下句。</p>
+</form>
+</section>
+<aside>
+    <div class="reading" id="reading" hidden></div>
+    <div id="examples">
+        <h2>试着这样问</h2>
+        <button class="sample">找一首原文里同时有“松间”和“石上”的诗</button>
+        <button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
+        <button class="sample">柳宗元《江雪》的首句是什么？</button>
+        <button class="sample">登鹳雀楼是谁写的？</button>
+        <button class="sample" id="compare-example" hidden>比较柳宗元《江雪》和王维《山居秋暝》中的山水意象，并引用原文。</button>
+    </div>
+    <div class="settings">
+        <label for="strategy">检索方式</label>
+        <select id="strategy">
+            <option value="rerank" disabled>原诗重排</option>
+            <option value="hybrid" selected>自适应混合</option>
+            <option value="hybrid_v2">等权混合</option>
+            <option value="vector">向量检索</option>
+            <option value="bm25">BM25 检索</option>
+        </select>
+        <p class="status">比较检索效果时，点“新对话”再问同一个问题。</p>
+    </div>
+</aside>
+</main>
+<footer>课程实验 · 诗文取自 chinese-poetry，每条出处可展开核对原文。</footer>
+</div>
+<script>
 let sid = null;
 const box = document.querySelector('#messages');
 const question = document.querySelector('#question');
@@ -28,18 +194,41 @@ const send = document.querySelector('#send');
 const reset = document.querySelector('#reset');
 const busy = document.querySelector('#busy');
 const strategy = document.querySelector('#strategy');
+const reading = document.querySelector('#reading');
+const longContext = document.querySelector('#long');
+const compareExample = document.querySelector('#compare-example');
+const tip = document.querySelector('#tip');
+const initialTip = tip.textContent;
+const initialPlaceholder = question.placeholder;
+const welcome = box.firstElementChild;
+const start = document.querySelector('#start');
+
 fetch('/health').then(response => response.json()).then(health => {
     if (health.reranker_available) {
         strategy.querySelector('[value="rerank"]').disabled = false;
         if (!sid && !send.disabled && strategy.value === 'hybrid') strategy.value = 'rerank';
     }
-}).catch(() => {});
+    if (health.long_context_available) {
+        document.querySelector('#long-switch').hidden = false;
+        compareExample.hidden = false;
+    }
+}).catch(() => {
+    busy.textContent = '连接失败，请检查服务后刷新。';
+});
 
 function node(tag, text, className) {
     const element = document.createElement(tag);
     if (text) element.textContent = text;
     if (className) element.className = className;
     return element;
+}
+
+function updateMode() {
+    strategy.disabled = send.disabled || longContext.checked;
+    question.placeholder = longContext.checked ? compareExample.textContent : initialPlaceholder;
+    tip.textContent = longContext.checked
+        ? '用《》标出两到四首诗，题名前可写作者。这次会先从长上下文选段，再比较诗意。'
+        : initialTip;
 }
 
 function article(role, text) {
@@ -49,26 +238,75 @@ function article(role, text) {
     return entry;
 }
 
-function addSources(entry, references) {
+function sourceLink(work) {
+    const source = node('a', '查看原始记录 ↗');
+    source.href = work.url;
+    source.target = '_blank';
+    source.rel = 'noopener';
+    return source;
+}
+
+function addSources(entry, references, position) {
     const sources = node('div', null, 'refs');
     for (const work of references) {
         const details = node('details');
-        const summary = node('summary', work.author + '《' + work.title + '》 · ' + work.id);
-        const source = node('a', '查看原始记录 ↗');
-        source.href = work.url;
-        source.target = '_blank';
-        source.rel = 'noopener';
+        const summary = node('summary', position ? '展开全诗与出处' : work.author + '《' + work.title + '》 · ' + work.id);
         const original = node('pre');
         const highlighted = new Set(work.evidence_indices || []);
         work.paragraphs.forEach((line, index) => {
             if (index) original.append('\n');
-            original.append(highlighted.has(index + 1) ? node('mark', line) : line);
+            if (position?.work_id === work.id && position.paragraph === index + 1) {
+                const chars = Array.from(line);
+                original.append(chars.slice(0, position.start).join(''),
+                    node('mark', chars.slice(position.start, position.end).join('')),
+                    chars.slice(position.end).join(''));
+            } else {
+                original.append(highlighted.has(index + 1) ? node('mark', line) : line);
+            }
         });
-        details.append(summary, original, source,
-            node('p', work.source_file + ' · 记录 ' + work.record_index + '（从 0 开始） · 行 ' + work.source_line));
+        details.append(summary, original, sourceLink(work),
+            node('p', work.source_file + ' · 记录 ' + work.record_index + '（从 0 开始） · 行 ' + work.source_line, 'compact'));
         sources.append(details);
     }
     entry.append(sources);
+}
+
+function readLine(text) {
+    if (!send.disabled) ask(text, null, null, false, true);
+}
+
+function showReading(data) {
+    reading.replaceChildren();
+    const position = data.position;
+    const work = data.references?.find(item => item.id === position?.work_id);
+    reading.hidden = !position || !work || !data.reading_lines?.length;
+    if (reading.hidden) return;
+    const title = node('div', null, 'aside-title');
+    title.append(node('h2', work.title), node('span', work.author, 'compact'));
+    const status = node('p', '读到第 ' + position.index + ' 句 · 共 ' + position.total + ' 句', 'label');
+    const list = node('div', null, 'lines');
+    list.setAttribute('aria-label', '点选诗句重新定位');
+    data.reading_lines.forEach((text, index) => {
+        const line = node('button', null, 'line');
+        line.type = 'button';
+        const number = index + 1;
+        line.append(node('span', String(number).padStart(2, '0')), text);
+        line.setAttribute('aria-label', '第' + number + '句 ' + text);
+        line.onclick = () => readLine('第' + number + '句');
+        if (number === position.index) line.setAttribute('aria-current', 'true');
+        list.append(line);
+    });
+    const controls = node('div', null, 'control-row');
+    for (const [label, disabled] of [['上一句', position.index === 1], ['下一句', position.index === position.total]]) {
+        const button = node('button', label, 'navbtn');
+        button.type = 'button';
+        button.disabled = disabled;
+        button.onclick = () => readLine(label);
+        controls.append(button);
+    }
+    reading.append(status, title, list, controls, node('p', '点选原句，可以从那里接着读。', 'status'), sourceLink(work));
+    const active = list.querySelector('[aria-current]');
+    if (active) list.scrollTop = active.offsetTop - list.offsetTop - list.clientHeight / 2 + active.offsetHeight / 2;
 }
 
 function addChoices(entry, works, disambiguate, originalQuestion) {
@@ -82,53 +320,84 @@ function addChoices(entry, works, disambiguate, originalQuestion) {
         button.onclick = () => ask(
             disambiguate ? originalQuestion : '查看这首诗的原文',
             work.id,
-            '查看' + name + (disambiguate ? '' : '的原文')
+            '查看' + name + (disambiguate ? '' : '的原文'),
+            false
         );
         entry.append(button);
     }
 }
 
-async function ask(text, selected, displayText) {
+function present(data, text) {
+    const uncertain = data.status === 'uncertain' && data.candidates?.length;
+    const entry = article('assistant', uncertain && data.mode === 'extractive'
+        ? '我还拿不准是哪首，看看这几首里有没有你记得的？' : data.answer);
+    if (uncertain) {
+        addChoices(entry, data.candidates, false, text);
+    } else {
+        const position = data.position;
+        if (position && data.answer.split('\n')[0] === data.reading_lines?.[position.index - 1]) {
+            entry.lastElementChild.replaceChildren(
+                node('p', data.reading_lines[position.index - 1], 'stanza'),
+                node('p', data.answer.split('\n')[1] + ' · 第 ' + position.index + ' 句', 'attribution')
+            );
+        }
+        if (data.references?.length && !position) {
+            const notes = {
+                generated: '根据原文生成 · 可展开来源',
+                'source-choice': '已按原文摘录 · 展开查看所引诗句',
+                'literal-search': '正文逐词核对 · 展开查看命中位置',
+                'verified-extraction-fallback': '展开核对原诗及出处'
+            };
+            if (data.mode === 'long-context-generated') {
+                const tokens = data.usage?.prompt_tokens;
+                const length = tokens ? ' · 选段输入 ' + tokens.toLocaleString('zh-CN') + ' token' : '';
+                const readingLength = data.reading_usage?.prompt_tokens;
+                notes[data.mode] = '上下文共 ' + data.evidence_works + ' 首' + length
+                    + (readingLength ? ' · 解读输入 ' + readingLength + ' token' : '');
+            }
+            entry.append(node('p', notes[data.mode] || '原文摘录 · 可展开来源', 'status'));
+        }
+        addSources(entry, data.references || [], position);
+        addChoices(entry, data.options || [], true, text);
+        addChoices(entry, data.candidates || [], false, text);
+    }
+    showReading(data);
+    return entry;
+}
+
+async function ask(text, selected, displayText, compare = longContext.checked, navigating = false) {
     if (send.disabled) return;
+    welcome.remove();
     article('user', displayText || text);
-    if (!selected) question.value = '';
-    send.disabled = reset.disabled = strategy.disabled = true;
-    busy.textContent = '正在检索与核对原文…';
+    if (!selected && !navigating) question.value = '';
+    send.disabled = reset.disabled = strategy.disabled = longContext.disabled = true;
+    busy.textContent = compare ? '正在选段并比较，首次加载模型可能需要一分钟…' : '正在核对原文…';
     try {
         const response = await fetch('/api/chat', {
             method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify({question: text, session_id: sid, selected_id: selected || null,
-                                  strategy: strategy.value})
+                                  strategy: strategy.value, long_context: compare})
         });
         const data = await response.json();
-        if (!response.ok) throw Error(typeof data.detail === 'string' ? data.detail : '服务暂时无法回答，请稍后再试。');
+        if (!response.ok) throw Error(typeof data.detail === 'string' ? data.detail : '暂时没能回答，请稍后重试。');
         sid = data.session_id;
-        const uncertain = data.status === 'uncertain' && data.candidates?.length;
-        const entry = article('assistant', uncertain && data.mode === 'extractive'
-            ? '我还拿不准是哪首，看看这几首里有没有你记得的？' : data.answer);
-        if (uncertain) {
-            addChoices(entry, data.candidates, false, text);
+        const entry = present(data, text);
+        if (compare && data.status !== 'clarify') longContext.checked = false;
+        const mobile = window.matchMedia('(max-width:740px)').matches;
+        if (navigating && mobile && !reading.hidden) {
+            reading.scrollIntoView({block:'nearest'});
         } else {
-            if (data.references?.length) {
-                const note = {
-                    generated: '根据原文生成 · 可展开来源',
-                    'source-choice': '已按原文摘录 · 展开查看所引诗句',
-                    'literal-search': '正文逐词核对 · 展开查看命中位置'
-                };
-                entry.append(node('p', note[data.mode] || '原文摘录 · 可展开来源', 'status'));
-            }
-            addSources(entry, data.references || []);
-            addChoices(entry, data.options || [], true, text);
-            addChoices(entry, data.candidates || [], false, text);
+            entry.scrollIntoView({block:'nearest'});
         }
-        entry.scrollIntoView({behavior:'smooth', block:'nearest'});
     } catch (error) {
-        article('assistant', error.message);
+        article('assistant', error instanceof TypeError ? '无法连接问答服务，请检查连接后重试。' : error.message);
+        if (!question.value && !selected && !navigating) question.value = text;
     } finally {
-        send.disabled = reset.disabled = strategy.disabled = false;
+        send.disabled = reset.disabled = longContext.disabled = false;
+        updateMode();
         busy.textContent = '';
-        question.focus({preventScroll: true});
+        if (!navigating && !window.matchMedia('(max-width:740px)').matches) question.focus({preventScroll:true});
     }
 }
 
@@ -138,13 +407,21 @@ document.querySelector('#form').onsubmit = event => {
 };
 document.querySelectorAll('.sample').forEach(button => {
     button.onclick = () => {
+        if (send.disabled) return;
+        longContext.checked = button === compareExample;
+        updateMode();
         question.value = button.textContent;
         question.focus();
     };
 });
+start.onclick = () => ask('王维《山居秋暝》里，“清泉石上流”的下一句是什么？', null, null, false);
+longContext.onchange = updateMode;
 reset.onclick = () => {
     sid = null;
-    box.replaceChildren(node('p', '已开始新对话。', 'intro'));
+    box.replaceChildren(welcome);
+    showReading({});
+    longContext.checked = false;
+    updateMode();
     question.value = '';
     question.focus();
 };
@@ -154,4 +431,6 @@ question.onkeydown = event => {
         document.querySelector('#form').requestSubmit();
     }
 };
-</script></body></html>
+</script>
+</body>
+</html>

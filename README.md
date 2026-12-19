@@ -2,6 +2,33 @@
 
 本地独立课程项目。普通问答支持原文检索、同名消歧、多轮作品选择、来源引用和生成失败时抽取回退。仅收录代码、小型测量与文档，语料与模型按需下载。
 
+## 第六次迭代 v0.6.0
+
+打开网页，点《山居秋暝》下的“接着往下读一句”。读到“竹喧歸浣女”后，可以再问“下一句呢”，或在原文中点选另一句接着读。问作者时保留阅读位置，换诗、选同名作品和新建对话会分别处理。引用区标出的是当前这一句，点“查看原始记录”可以回到原始文件。
+
+![从第五句读到第六句](reports/iteration6-read.png)
+
+| 对话组 | 第五版答对轮数 | 第六版答对轮数 | 第六版全程答对的会话 |
+|---|---:|---:|---:|
+| 开发题 | 20/47 | 47/47 | 12/12 |
+| 补充口语问法，已用于改规则 | 7/33 | 33/33 | 7/7 |
+| 最后固定的 8 首新诗 | 8/34 | 34/34 | 8/8 |
+
+这些问题考查接句、出处、作者、同名选择、首末句边界和缺少起点时的澄清。单句按原文核对，诗意解读另行检查。[接句曲线](reports/iteration6-dialogue.png) · [独立对话题](evaluation/dialogue-audit.json) · [逐轮结果](evaluation/iteration6-audit-v6.json) · [手机页面](reports/iteration6-mobile.png) · [实验说明](VALIDATION.md)
+
+启动方法见[安装与运行](#安装与运行)。网页里的“长上下文比较”还要为服务进程设置 `TANGRAG_TOKENIZER`，值为存有 `tokenizer.json` 的目录。生成后端需支持 JSON Schema，建议上下文至少 40,960 个 token。点示例“比较柳宗元《江雪》和王维《山居秋暝》中的山水意象，并引用原文”，发送后可以展开两首原诗。页面分别显示选段和解读的输入长度。[网页比较截图](reports/iteration6-compare.png) · [后端用量和出处](evaluation/iteration6-web-comparison.json)
+
+有本地索引后可运行以下检查。前两条无须生成模型。后两条连接本机 7860 端口的网页服务，重复运行请更换输出文件名。加 `--strategy rerank` 可复测网页安装重排模型后的默认设置。
+
+```sh
+python -m unittest discover -s tests
+python -m scripts.verify_dialogue
+python -m scripts.evaluate_dialogue --suite cases --output runtime/dialogue-dev.json
+python -m scripts.evaluate_dialogue --suite audit --output runtime/dialogue-audit.json
+```
+
+直接调用 `POST /api/chat` 时，第一轮发送 `{"question":"柳宗元《江雪》的第一句"}`，之后把返回的 `session_id` 随问题发回。点选同名作品时传候选的 `selected_id`。发起比较时设 `long_context` 为 `true` 并在同一条问题中给出两到四个诗名。服务只保留最近创建的 200 个会话，重启或新开网页后从新会话开始。
+
 ## 第五次迭代 v0.5.0
 
 只记得“雨点打在枯荷上”时，选网页的“原诗重排”，模型从前五首候选里选作品和原文段号。网页按这两个编号显示原诗，点开出处就能看见所选的一联。这个功能需要支持 JSON Schema 结构化输出的生成后端，连不上时仍可点选候选。
