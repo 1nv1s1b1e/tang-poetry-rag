@@ -1,0 +1,4993 @@
+{
+  "summary": {
+    "rerank": {
+      "n": 36,
+      "hits_at_k": [
+        33,
+        35,
+        35,
+        35,
+        35
+      ],
+      "mrr_at_5": 0.944444,
+      "median_search_ms": 412.74,
+      "median_total_ms": 1154.64,
+      "answered": 33,
+      "correct": 32,
+      "wrong": 1,
+      "deferred": 3,
+      "statuses": {
+        "answered": 33,
+        "uncertain": 3
+      },
+      "citation_f1": 0.916667,
+      "full_support": 0,
+      "support_recall": 0.372685
+    },
+    "passage": {
+      "n": 36,
+      "hits_at_k": [
+        35,
+        36,
+        36,
+        36,
+        36
+      ],
+      "mrr_at_5": 0.986111,
+      "median_search_ms": 852.36,
+      "median_total_ms": 1552.48,
+      "answered": 34,
+      "correct": 34,
+      "wrong": 0,
+      "deferred": 2,
+      "statuses": {
+        "answered": 34,
+        "uncertain": 2
+      },
+      "citation_f1": 0.944444,
+      "full_support": 32,
+      "support_recall": 0.907407
+    }
+  },
+  "rows": [
+    {
+      "question": "离家已经五个秋天，又往江南走了上千里，画面最后只剩层层山里的一条小船。请问这是哪首绝句？",
+      "gold_ids": [
+        "T12ae7e4b0264"
+      ],
+      "clues": [
+        "离家已经五个秋天",
+        "又往江南走了上千里",
+        "画面最后只剩层层山里的一条小船",
+        "请问这是哪首绝句"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T12ae7e4b0264",
+          "T334ddfbf487e",
+          "T35316ade0e99",
+          "T0add8efbf578",
+          "T3366dd8d68e7",
+          "T1746f778cf33",
+          "T2e504d25cb11",
+          "T2d17277c3223",
+          "T148b3f3d1453",
+          "T04281caa62d1"
+        ],
+        "reranker": [
+          2.226019,
+          1.305224,
+          0.935396,
+          0.907586,
+          0.850958,
+          0.707352,
+          0.588864,
+          0.269151,
+          -0.430756,
+          -0.907821
+        ],
+        "search_ms": 354.02,
+        "total_ms": 1123.38,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《新定途中》——杜牧 [T12ae7e4b0264]\n重過江南更千里，萬山深處一孤舟。",
+          "usage": {
+            "prompt_tokens": 388,
+            "completion_tokens": 14,
+            "total_tokens": 402
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T12ae7e4b0264"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T12ae7e4b0264",
+          "T1746f778cf33",
+          "T1077d7425394",
+          "T334ddfbf487e",
+          "T32ab6c24641c",
+          "T0add8efbf578",
+          "T29c85a0c75cd",
+          "T35316ade0e99",
+          "T0df93da33b4a",
+          "T148b3f3d1453"
+        ],
+        "reranker": [
+          2.750595,
+          0.562027,
+          0.46658,
+          1.435853,
+          -0.240012,
+          0.987569,
+          -0.264666,
+          0.828137,
+          -1.502449,
+          -0.530275
+        ],
+        "search_ms": 868.29,
+        "total_ms": 1673.12,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.12238,
+          2.53315,
+          2.32113,
+          0.9727,
+          3.09029,
+          0.85219,
+          2.31409,
+          0.75597,
+          2.70816,
+          1.39713
+        ],
+        "pool_size": 58,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《新定途中》——杜牧 [T12ae7e4b0264]\n無端偶效張文紀，下杜鄉園別五秋。\n重過江南更千里，萬山深處一孤舟。",
+          "usage": {
+            "prompt_tokens": 657,
+            "completion_tokens": 14,
+            "total_tokens": 671
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T12ae7e4b0264"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "清明那天村子里家家生火都晚，高树上搭了红绳，还有人戴的铜钗太重老往下坠。哪首诗里写过？",
+      "gold_ids": [
+        "T192de57a24b7"
+      ],
+      "clues": [
+        "清明那天村子里家家生火都晚",
+        "高树上搭了红绳",
+        "还有人戴的铜钗太重老往下坠"
+      ],
+      "expected_support": [
+        1,
+        2,
+        3
+      ],
+      "passage": {
+        "ids": [
+          "T192de57a24b7",
+          "T0f4d45e74999",
+          "Tc791799b52b7",
+          "T336cb62006e6",
+          "T0b0ddedbe441",
+          "T2a9d9a208b53",
+          "T1c4f8301907a",
+          "T27798762f633",
+          "T3434eb68cc18",
+          "T1bfde020c52b"
+        ],
+        "reranker": [
+          4.618773,
+          -1.471176,
+          -1.148069,
+          -1.589456,
+          -0.882692,
+          -1.719105,
+          -0.599565,
+          -1.911364,
+          -1.498062,
+          -1.580859
+        ],
+        "search_ms": 784.02,
+        "total_ms": 1558.6,
+        "answer_used_search": true,
+        "clue_scores": [
+          7.13138,
+          3.08869,
+          2.5523,
+          2.80825,
+          1.7188,
+          2.65196,
+          1.09808,
+          2.83532,
+          2.1508,
+          2.21941
+        ],
+        "pool_size": 53,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《寒食後》——張籍 [T192de57a24b7]\n田舍清明日，家家出火遲。\n白衫眠古巷，紅索搭高枝。\n紗帶生難結，銅釵重易垂。",
+          "usage": {
+            "prompt_tokens": 756,
+            "completion_tokens": 11,
+            "total_tokens": 767
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T192de57a24b7"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T192de57a24b7",
+          "T1c4f8301907a",
+          "T1a21de046791",
+          "T076d170202a0",
+          "T094bca9378a9",
+          "T03a98a4e4cbb",
+          "T1bfde020c52b",
+          "T0f823a5323f8",
+          "T2dbbca96eb28",
+          "T0bbdfe0c8fe0"
+        ],
+        "reranker": [
+          4.640749,
+          -0.80766,
+          -1.000621,
+          -1.144365,
+          -1.271002,
+          -1.314364,
+          -1.45045,
+          -1.513071,
+          -1.528174,
+          -1.586452
+        ],
+        "search_ms": 442.45,
+        "total_ms": 1158.14,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《寒食後》——張籍 [T192de57a24b7]\n白衫眠古巷，紅索搭高枝。",
+          "usage": {
+            "prompt_tokens": 504,
+            "completion_tokens": 14,
+            "total_tokens": 518
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T192de57a24b7"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "想找首写日常烦恼的诗，早上钟声把人吵醒，集市上柴火贵，看过的书转眼就忘，想赊点酒还经常空手回来。",
+      "gold_ids": [
+        "T311e3df2ee93"
+      ],
+      "clues": [
+        "想找首写日常烦恼的诗",
+        "早上钟声把人吵醒",
+        "集市上柴火贵",
+        "看过的书转眼就忘",
+        "想赊点酒还经常空手回来"
+      ],
+      "expected_support": [
+        1,
+        2,
+        3
+      ],
+      "rerank": {
+        "ids": [
+          "T311e3df2ee93",
+          "T31f913cd280b",
+          "T052dab5f430d",
+          "T1ae0e64edc15",
+          "T23d192895bfa",
+          "T31aba7a2ae29",
+          "T147bb50e3795",
+          "T33b6b7e12c45",
+          "T05e1e210ed08",
+          "T13d4c051af06"
+        ],
+        "reranker": [
+          4.201201,
+          0.420233,
+          0.10996,
+          -0.105919,
+          -0.505342,
+          -0.663457,
+          -0.696682,
+          -0.870961,
+          -0.976839,
+          -1.16336
+        ],
+        "search_ms": 549.2,
+        "total_ms": 1188.5,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《武功縣中作三十首 五》——姚合 [T311e3df2ee93]\n讀書多旋忘，賒酒數空還。",
+          "usage": {
+            "prompt_tokens": 610,
+            "completion_tokens": 11,
+            "total_tokens": 621
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T311e3df2ee93"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T311e3df2ee93",
+          "T04500a8c30af",
+          "T31f913cd280b",
+          "T05e1e210ed08",
+          "T147bb50e3795",
+          "T32b4ed6e79c6",
+          "T1ae0e64edc15",
+          "T1a08e6b4cb58",
+          "T336cb62006e6",
+          "T17998f3e3ff6"
+        ],
+        "reranker": [
+          4.173684,
+          0.787587,
+          1.185261,
+          0.058682,
+          0.014916,
+          -1.333612,
+          0.101049,
+          -0.740968,
+          -1.091153,
+          -0.744618
+        ],
+        "search_ms": 930.0,
+        "total_ms": 1593.72,
+        "answer_used_search": true,
+        "clue_scores": [
+          4.81254,
+          2.44535,
+          1.29595,
+          1.97982,
+          1.43938,
+          3.12699,
+          1.21103,
+          2.26252,
+          2.64672,
+          2.17254
+        ],
+        "pool_size": 59,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《武功縣中作三十首 五》——姚合 [T311e3df2ee93]\n曉鐘驚睡覺，事事便相關。\n小市柴薪貴，貧家砧杵閑。\n讀書多旋忘，賒酒數空還。",
+          "usage": {
+            "prompt_tokens": 608,
+            "completion_tokens": 11,
+            "total_tokens": 619
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T311e3df2ee93"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "有人坐在山里的客舍等天亮，风斜着吹动枯叶，烛光照着发愁的他，末尾说出门也不光是为自己打算。出自哪首？",
+      "gold_ids": [
+        "T2550d04c4c70"
+      ],
+      "clues": [
+        "有人坐在山里的客舍等天亮",
+        "风斜着吹动枯叶",
+        "烛光照着发愁的他",
+        "末尾说出门也不光是为自己打算",
+        "出自哪首"
+      ],
+      "expected_support": [
+        1,
+        2,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T2550d04c4c70",
+          "T146a8c3de6a2",
+          "T016e3e665b87",
+          "T0f99448567a4",
+          "T146dd30ad760",
+          "T18ea75be1c56",
+          "T13dc2cf833e5",
+          "T16d787b96fa6",
+          "T264617e1a78f",
+          "T119df9436c0e"
+        ],
+        "reranker": [
+          4.078993,
+          0.164212,
+          0.169956,
+          -0.188482,
+          -1.714578,
+          -0.35061,
+          -0.606184,
+          -2.510767,
+          -0.145434,
+          -0.490756
+        ],
+        "search_ms": 915.51,
+        "total_ms": 1569.83,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.68224,
+          0.70486,
+          0.41196,
+          0.60202,
+          2.03367,
+          0.19631,
+          0.4195,
+          2.94189,
+          -0.2358,
+          0.17118
+        ],
+        "pool_size": 58,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《秋宿山館》——杜荀鶴 [T2550d04c4c70]\n山館坐待曉，夜長吟役神。\n斜風吹敗葉，寒燭照愁人。\n男兒出門志，不獨爲謀身。",
+          "usage": {
+            "prompt_tokens": 593,
+            "completion_tokens": 11,
+            "total_tokens": 604
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2550d04c4c70"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T2550d04c4c70",
+          "T016e3e665b87",
+          "T0f99448567a4",
+          "T0cbe6b893ce2",
+          "T264617e1a78f",
+          "T13dc2cf833e5",
+          "T119df9436c0e",
+          "T23313b427879",
+          "T2aefe9343e7f",
+          "T18ea75be1c56"
+        ],
+        "reranker": [
+          4.346552,
+          -0.134787,
+          -0.282188,
+          -0.403055,
+          -0.57613,
+          -0.606184,
+          -0.803554,
+          -1.060546,
+          -1.774569,
+          -1.844275
+        ],
+        "search_ms": 393.75,
+        "total_ms": 1127.12,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《秋宿山館》——杜荀鶴 [T2550d04c4c70]\n斜風吹敗葉，寒燭照愁人。",
+          "usage": {
+            "prompt_tokens": 543,
+            "completion_tokens": 14,
+            "total_tokens": 557
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2550d04c4c70"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "有人傍晚骑马回去，任马沿着矮墙走，宫里的水渠绕过坊巷，风里不时飘来牡丹的香气。是哪首写春天的诗？",
+      "gold_ids": [
+        "T0d756be9c886"
+      ],
+      "clues": [
+        "有人傍晚骑马回去",
+        "任马沿着矮墙走",
+        "宫里的水渠绕过坊巷",
+        "风里不时飘来牡丹的香气",
+        "是哪首写春天的诗"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T0d756be9c886",
+          "T0c71d8a5665b",
+          "T1c61ee02b2da",
+          "T192e2da5c0e1",
+          "T27f3b476d99c",
+          "T29065df5d2bb",
+          "T01ac130b0b13",
+          "T089a50c74ee4",
+          "T26112f8858b9",
+          "T24f63330df3d"
+        ],
+        "reranker": [
+          3.806814,
+          3.266539,
+          1.777745,
+          1.522823,
+          0.887878,
+          0.852774,
+          0.515954,
+          0.370576,
+          0.183207,
+          0.112121
+        ],
+        "search_ms": 407.09,
+        "total_ms": 1225.64,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《街西晚歸》——鄭谷 [T0d756be9c886]\n幽榭名園臨紫陌，晚風時帶牡丹香。",
+          "usage": {
+            "prompt_tokens": 569,
+            "completion_tokens": 18,
+            "total_tokens": 587
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0d756be9c886"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T0d756be9c886",
+          "T0c71d8a5665b",
+          "T192e2da5c0e1",
+          "T26b5cce36804",
+          "T1c61ee02b2da",
+          "T24f63330df3d",
+          "T089a50c74ee4",
+          "T27f3b476d99c",
+          "T02f14a383beb",
+          "T29065df5d2bb"
+        ],
+        "reranker": [
+          3.806814,
+          2.904049,
+          1.446809,
+          0.238908,
+          1.777745,
+          0.65996,
+          0.289129,
+          0.359255,
+          -0.822015,
+          0.487127
+        ],
+        "search_ms": 812.99,
+        "total_ms": 1465.92,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.20749,
+          2.3436,
+          1.77259,
+          2.09384,
+          -0.0063,
+          1.40973,
+          1.52403,
+          0.76213,
+          2.1288,
+          0.27845
+        ],
+        "pool_size": 52,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《街西晚歸》——鄭谷 [T0d756be9c886]\n御溝春水繞閑坊，信馬歸來傍短牆。\n幽榭名園臨紫陌，晚風時帶牡丹香。",
+          "usage": {
+            "prompt_tokens": 571,
+            "completion_tokens": 11,
+            "total_tokens": 582
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0d756be9c886"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "想查一首写猿叫的诗，声音在云外慢慢消失，又从树林里传出来。天快亮时残月正往下落，听到第三声人就哭了。",
+      "gold_ids": [
+        "T03ff7eb87023"
+      ],
+      "clues": [
+        "想查一首写猿叫的诗",
+        "声音在云外慢慢消失",
+        "又从树林里传出来",
+        "天快亮时残月正往下落",
+        "听到第三声人就哭了"
+      ],
+      "expected_support": [
+        2,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T03ff7eb87023",
+          "T26fa86f0187b",
+          "T0e7da54a7de1",
+          "T1b50cc76e5cb",
+          "T0e51c79b350f",
+          "T1ac55aa16cc1",
+          "T1e47ad7cd52a",
+          "T2c999dc288e2",
+          "T31839c7eda66",
+          "T30c748d8b4a0"
+        ],
+        "reranker": [
+          4.314395,
+          2.560003,
+          1.029658,
+          0.419324,
+          0.203481,
+          -0.009024,
+          0.194223,
+          0.479841,
+          -0.114282,
+          -0.314279
+        ],
+        "search_ms": 1022.63,
+        "total_ms": 1677.14,
+        "answer_used_search": true,
+        "clue_scores": [
+          4.91583,
+          1.6521,
+          1.71075,
+          1.79797,
+          1.87213,
+          1.91573,
+          1.55159,
+          1.13458,
+          1.8729,
+          2.10341
+        ],
+        "pool_size": 56,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《送客賦得巴江夜猿》——李端 [T03ff7eb87023]\n巴水天邊路，啼猿傷客情。\n遲遲雲外盡，杳杳樹中生。\n殘月暗將落，空霜寒欲明。\n楚人皆掩淚，聞到第三聲。",
+          "usage": {
+            "prompt_tokens": 752,
+            "completion_tokens": 11,
+            "total_tokens": 763
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T03ff7eb87023"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T03ff7eb87023",
+          "T26fa86f0187b",
+          "T1d0f63e4ec43",
+          "T2c999dc288e2",
+          "T147c64e530a0",
+          "T31839c7eda66",
+          "T0ccc85120712",
+          "T0f69b4567969",
+          "T12a8f07a51a1",
+          "T21ec3ebc55d5"
+        ],
+        "reranker": [
+          4.622167,
+          2.671149,
+          1.004549,
+          0.943072,
+          0.789081,
+          0.041386,
+          -0.975334,
+          -1.483245,
+          -1.529394,
+          -1.54144
+        ],
+        "search_ms": 410.87,
+        "total_ms": 1201.77,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《送客賦得巴江夜猿》——李端 [T03ff7eb87023]\n遲遲雲外盡，杳杳樹中生。",
+          "usage": {
+            "prompt_tokens": 563,
+            "completion_tokens": 18,
+            "total_tokens": 581
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T03ff7eb87023"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "路两边稀稀落落的槐树露出老根，宫殿的屋顶很高，宫前老人跑来问如今皇帝算开元那位的第几代子孙。哪首诗结尾有这么一问？",
+      "gold_ids": [
+        "T2b0f61f3d767"
+      ],
+      "clues": [
+        "路两边稀稀落落的槐树露出老根",
+        "宫殿的屋顶很高",
+        "宫前老人跑来问如今皇帝算开元那位的第几代子孙",
+        "哪首诗结尾有这么一问"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T2b0f61f3d767",
+          "T1c79fd604691",
+          "T1dfbb82754ad",
+          "T27c1da87df9e",
+          "T01ff697db54b",
+          "T161884142fd4",
+          "T21452612f71e",
+          "T271e99b0b404",
+          "T00fd22b3bebe",
+          "T23f16ac0d75c"
+        ],
+        "reranker": [
+          7.58983,
+          1.947351,
+          1.306146,
+          0.709107,
+          0.613119,
+          0.452336,
+          0.242983,
+          0.037558,
+          -0.449262,
+          -0.628904
+        ],
+        "search_ms": 393.88,
+        "total_ms": 1073.57,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《和李司勳過連昌宮》——韓愈 [T2b0f61f3d767]\n宮前遺老來相問，今是開元幾葉孫。",
+          "usage": {
+            "prompt_tokens": 443,
+            "completion_tokens": 14,
+            "total_tokens": 457
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2b0f61f3d767"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T2b0f61f3d767",
+          "T009ccad24821",
+          "T1dd26209f3a6",
+          "T0c58fd9feb38",
+          "T27c1da87df9e",
+          "T271e99b0b404",
+          "T1f5d6cfe32aa",
+          "T336cb62006e6",
+          "T1ec682a23562",
+          "T01ff697db54b"
+        ],
+        "reranker": [
+          7.127464,
+          1.542764,
+          0.278034,
+          1.264227,
+          2.012735,
+          0.922433,
+          0.756224,
+          -0.308138,
+          -0.285545,
+          0.400185
+        ],
+        "search_ms": 818.87,
+        "total_ms": 1546.37,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.80788,
+          2.46941,
+          2.95092,
+          1.45434,
+          0.24433,
+          1.32431,
+          1.53165,
+          2.91664,
+          2.52398,
+          1.36423
+        ],
+        "pool_size": 50,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《和李司勳過連昌宮》——韓愈 [T2b0f61f3d767]\n夾道疎槐出老根，高甍巨桷壓山原。\n宮前遺老來相問，今是開元幾葉孫。",
+          "usage": {
+            "prompt_tokens": 566,
+            "completion_tokens": 14,
+            "total_tokens": 580
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2b0f61f3d767"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "想找写边地春天的诗，客店里梨花飘落，做梦常回家却收不到几封信，都三月中旬了还穿着冬衣。",
+      "gold_ids": [
+        "T14ac46bfbeb1"
+      ],
+      "clues": [
+        "想找写边地春天的诗",
+        "客店里梨花飘落",
+        "做梦常回家却收不到几封信",
+        "都三月中旬了还穿着冬衣"
+      ],
+      "expected_support": [
+        2,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T14ac46bfbeb1",
+          "T1b0516196a92",
+          "T1609b826d7d9",
+          "T08b78f470c62",
+          "T0867e76adfb4",
+          "T1d053dee5e08",
+          "T146733a5ae9b",
+          "T0de1bce16da2",
+          "T16d787b96fa6",
+          "T210356d69131"
+        ],
+        "reranker": [
+          3.196811,
+          1.088753,
+          1.075522,
+          -0.163579,
+          -0.446146,
+          -0.161137,
+          -1.014316,
+          -0.830091,
+          -1.340814,
+          -0.61941
+        ],
+        "search_ms": 768.37,
+        "total_ms": 1410.78,
+        "answer_used_search": true,
+        "clue_scores": [
+          5.00885,
+          2.73654,
+          1.61076,
+          2.45631,
+          1.88913,
+          1.428,
+          2.47305,
+          1.78169,
+          2.31093,
+          0.7502
+        ],
+        "pool_size": 55,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《河西春暮憶秦中》——岑參 [T14ac46bfbeb1]\n邊城細草出，客館梨花飛。\n別後鄉夢數，昨來家信稀。\n涼州三月半，猶未脫寒衣。",
+          "usage": {
+            "prompt_tokens": 717,
+            "completion_tokens": 11,
+            "total_tokens": 728
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T14ac46bfbeb1"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T14ac46bfbeb1",
+          "T1609b826d7d9",
+          "T1d053dee5e08",
+          "T0867e76adfb4",
+          "T210356d69131",
+          "T0de1bce16da2",
+          "T05ef77261f1f",
+          "T0998f6c5d0e4",
+          "T0ac62d7d783c",
+          "T14b27cb79c0e"
+        ],
+        "reranker": [
+          2.744124,
+          0.592521,
+          0.096385,
+          0.044202,
+          -0.546035,
+          -1.151535,
+          -1.200334,
+          -1.20623,
+          -1.839388,
+          -1.868386
+        ],
+        "search_ms": 569.07,
+        "total_ms": 1189.51,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《河西春暮憶秦中》——岑參 [T14ac46bfbeb1]\n涼州三月半，猶未脫寒衣。",
+          "usage": {
+            "prompt_tokens": 637,
+            "completion_tokens": 11,
+            "total_tokens": 648
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T14ac46bfbeb1"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            4
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "有个从洛阳来的客人，下了马先掸掸衣裳。后面我只记得人往深巷里走，雪地上还有点落日的光。能找出原诗吗？",
+      "gold_ids": [
+        "T2c347631f3a6"
+      ],
+      "clues": [
+        "有个从洛阳来的客人",
+        "下了马先掸掸衣裳",
+        "后面我只记得人往深巷里走",
+        "雪地上还有点落日的光",
+        "能找出原诗吗"
+      ],
+      "expected_support": [
+        1,
+        3
+      ],
+      "rerank": {
+        "ids": [
+          "T2c347631f3a6",
+          "T1bc93884d9cf",
+          "T2812dfb29f20",
+          "T02d567d6ff25",
+          "T06ef03e99130",
+          "T28c5c1e0b5b2",
+          "T223af908227e",
+          "T1d45079ce6fb",
+          "T244c9a2811a0",
+          "T30e11b67c37d"
+        ],
+        "reranker": [
+          4.663112,
+          2.217879,
+          0.490298,
+          0.078286,
+          -0.143801,
+          -0.28975,
+          -0.575269,
+          -1.148372,
+          -1.340392,
+          -1.34331
+        ],
+        "search_ms": 443.12,
+        "total_ms": 1020.52,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《喜祖三至留宿》——王維 [T2c347631f3a6]\n行人返深巷，積雪帶餘暉。",
+          "usage": {
+            "prompt_tokens": 528,
+            "completion_tokens": 11,
+            "total_tokens": 539
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T2c347631f3a6"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T2c347631f3a6",
+          "T1bc93884d9cf",
+          "T02d567d6ff25",
+          "T21ec3ebc55d5",
+          "T2812dfb29f20",
+          "T119ca8a34ada",
+          "T223af908227e",
+          "T06ef03e99130",
+          "T15f8fb7d60d0",
+          "T28c5c1e0b5b2"
+        ],
+        "reranker": [
+          4.944506,
+          1.679729,
+          0.603457,
+          0.451265,
+          0.082391,
+          -0.630048,
+          -0.467593,
+          -0.87956,
+          -0.649606,
+          -0.426717
+        ],
+        "search_ms": 1023.57,
+        "total_ms": 1619.72,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.96005,
+          0.81924,
+          1.1605,
+          1.27326,
+          1.70703,
+          2.08705,
+          1.14587,
+          1.66671,
+          1.11821,
+          0.61022
+        ],
+        "pool_size": 58,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《喜祖三至留宿》——王維 [T2c347631f3a6]\n門前洛陽客，下馬拂征衣。\n不枉故人駕，平生多掩扉。\n行人返深巷，積雪帶餘暉。",
+          "usage": {
+            "prompt_tokens": 507,
+            "completion_tokens": 11,
+            "total_tokens": 518
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T2c347631f3a6"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "有首诗先写柳岸边杏花已经稀了，小燕子在梁间飞，接着画面一转，女子对着镜子笑，马从雁门回来嘶鸣。能找一下吗？",
+      "gold_ids": [
+        "T04d0b74f5ff0"
+      ],
+      "clues": [
+        "有首诗先写柳岸边杏花已经稀了",
+        "小燕子在梁间飞",
+        "接着画面一转",
+        "女子对着镜子笑",
+        "马从雁门回来嘶鸣",
+        "能找一下吗"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "passage": {
+        "ids": [
+          "T04d0b74f5ff0",
+          "T2edc5fdcc57d",
+          "T0d5454dfbabf",
+          "T0b86b86a8bd6",
+          "T26dc937d6828",
+          "T17faef16f6bb",
+          "T28ac0789b352",
+          "T18845db3d785",
+          "T1ec8acff6d0e",
+          "T0a7bd71d63c8"
+        ],
+        "reranker": [
+          6.982904,
+          1.977606,
+          0.492401,
+          0.890278,
+          0.223381,
+          0.263984,
+          -0.246085,
+          -0.155898,
+          -1.532995,
+          -0.828334
+        ],
+        "search_ms": 808.01,
+        "total_ms": 1545.6,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.17093,
+          1.10721,
+          1.2307,
+          0.38377,
+          1.27047,
+          0.51725,
+          0.90953,
+          0.69929,
+          2.49164,
+          1.4281
+        ],
+        "pool_size": 52,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《春日》——溫庭筠 [T04d0b74f5ff0]\n柳岸杏花稀，梅梁乳燕飛。\n美人鸞鏡笑，嘶馬雁門歸。",
+          "usage": {
+            "prompt_tokens": 516,
+            "completion_tokens": 14,
+            "total_tokens": 530
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T04d0b74f5ff0"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T04d0b74f5ff0",
+          "T2edc5fdcc57d",
+          "T17faef16f6bb",
+          "T28460ea750a5",
+          "T0d5454dfbabf",
+          "T26dc937d6828",
+          "T0344a4258e23",
+          "T1c21ff151492",
+          "T0413574d3506",
+          "T31dcbfcd7f13"
+        ],
+        "reranker": [
+          6.821845,
+          1.977606,
+          0.479671,
+          0.213172,
+          -0.001466,
+          -0.132622,
+          -0.378458,
+          -0.74562,
+          -0.810731,
+          -0.991845
+        ],
+        "search_ms": 384.82,
+        "total_ms": 959.56,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《春日》——溫庭筠 [T04d0b74f5ff0]\n美人鸞鏡笑，嘶馬雁門歸。",
+          "usage": {
+            "prompt_tokens": 483,
+            "completion_tokens": 14,
+            "total_tokens": 497
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T04d0b74f5ff0"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "我想找写一座寺院的诗。高处的寺院晒着夕阳，能望见春水上的远帆，蝴蝶飞向红芍药，绿藤里鸟叫得热闹。",
+      "gold_ids": [
+        "T2f5a4640d941"
+      ],
+      "clues": [
+        "我想找写一座寺院的诗",
+        "高处的寺院晒着夕阳",
+        "能望见春水上的远帆",
+        "蝴蝶飞向红芍药",
+        "绿藤里鸟叫得热闹"
+      ],
+      "expected_support": [
+        2,
+        3
+      ],
+      "rerank": {
+        "ids": [
+          "T2f5a4640d941",
+          "T14899621331c",
+          "T22c0e2fe82dc",
+          "T19a18d64718c",
+          "T0867a9652b30",
+          "T16e80ab1458f",
+          "T07ea05d570b5",
+          "T08e15d017d92",
+          "T218409054379",
+          "T1765bdfa5734"
+        ],
+        "reranker": [
+          4.521268,
+          1.872054,
+          0.314252,
+          0.158735,
+          0.014011,
+          -0.174172,
+          -0.194739,
+          -0.222345,
+          -0.228009,
+          -0.263731
+        ],
+        "search_ms": 514.97,
+        "total_ms": 1201.89,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《潼關蘭若》——許渾 [T2f5a4640d941]\n遠帆春水闊，高寺夕陽多。",
+          "usage": {
+            "prompt_tokens": 509,
+            "completion_tokens": 14,
+            "total_tokens": 523
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2f5a4640d941"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T2f5a4640d941",
+          "T134221de1d3e",
+          "T0c31722c753c",
+          "T3098c4dd4293",
+          "T07ea05d570b5",
+          "T0867a9652b30",
+          "T1308467e9307",
+          "T22e443a2b5b6",
+          "T336cb62006e6",
+          "T1ec682a23562"
+        ],
+        "reranker": [
+          4.329763,
+          0.308348,
+          0.585195,
+          0.061715,
+          0.869632,
+          0.704481,
+          0.558012,
+          0.099714,
+          -0.241824,
+          -0.575952
+        ],
+        "search_ms": 814.48,
+        "total_ms": 1433.3,
+        "answer_used_search": true,
+        "clue_scores": [
+          5.13749,
+          2.47518,
+          2.08582,
+          2.62563,
+          1.49785,
+          1.42813,
+          1.57291,
+          2.02195,
+          2.45559,
+          2.81159
+        ],
+        "pool_size": 57,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《潼關蘭若》——許渾 [T2f5a4640d941]\n遠帆春水闊，高寺夕陽多。\n蝶影下紅藥，鳥聲喧綠蘿。",
+          "usage": {
+            "prompt_tokens": 665,
+            "completion_tokens": 11,
+            "total_tokens": 676
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2f5a4640d941"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2,
+            3
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "有座院子的锁都不太好开了，门口映着浓密的竹子，前面的树林里还住着小鹿。想查一下写这个地方的诗。",
+      "gold_ids": [
+        "T2649de8c08b3"
+      ],
+      "clues": [
+        "有座院子的锁都不太好开了",
+        "门口映着浓密的竹子",
+        "前面的树林里还住着小鹿",
+        "想查一下写这个地方的诗"
+      ],
+      "expected_support": [
+        2,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T2649de8c08b3",
+          "T07fc0b69a198",
+          "T20a10ea58e83",
+          "T3098c4dd4293",
+          "T304a677f296a",
+          "T1477504d1504",
+          "T0fdc7b1ccfd6",
+          "T2871a7f2b9de",
+          "T143786206383",
+          "T32ec58028a3b"
+        ],
+        "reranker": [
+          3.524394,
+          0.188522,
+          0.543469,
+          0.018993,
+          -0.32199,
+          -1.322929,
+          -0.423789,
+          -0.970272,
+          -0.929043,
+          -2.131354
+        ],
+        "search_ms": 825.78,
+        "total_ms": 1524.54,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.75418,
+          2.5343,
+          1.78378,
+          2.46109,
+          2.35353,
+          2.67233,
+          1.30745,
+          1.7843,
+          1.40214,
+          2.57583
+        ],
+        "pool_size": 58,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題許僊師院》——韋莊 [T2649de8c08b3]\n地古多喬木，遊人到且吟。\n院開金鏁澀，門映綠篁深。\n往來誰與熟，乳鹿住前林。",
+          "usage": {
+            "prompt_tokens": 662,
+            "completion_tokens": 11,
+            "total_tokens": 673
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2649de8c08b3"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T2649de8c08b3",
+          "T2bc712919fa2",
+          "T1838c3df2ffb",
+          "T038af25f26c4",
+          "T311281c23894",
+          "T0a8012acc4cd",
+          "T1a8d8ef56236",
+          "T143786206383",
+          "T01f761aff787",
+          "T075100b0c96c"
+        ],
+        "reranker": [
+          3.753809,
+          -0.088625,
+          -0.512621,
+          -0.642652,
+          -1.1059,
+          -1.149147,
+          -1.244945,
+          -1.311453,
+          -1.699926,
+          -2.241477
+        ],
+        "search_ms": 372.01,
+        "total_ms": 866.63,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題許僊師院》——韋莊 [T2649de8c08b3]\n院開金鏁澀，門映綠篁深。",
+          "usage": {
+            "prompt_tokens": 525,
+            "completion_tokens": 11,
+            "total_tokens": 536
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T2649de8c08b3"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "想找一首写求雨应验的诗。开头一到那儿就汗毛直竖，两边峭壁夹着急流，后面附近种田养蚕的人都在庆贺有好收成。",
+      "gold_ids": [
+        "T3128c645ac77"
+      ],
+      "clues": [
+        "想找一首写求雨应验的诗",
+        "开头一到那儿就汗毛直竖",
+        "两边峭壁夹着急流",
+        "后面附近种田养蚕的人都在庆贺有好收成"
+      ],
+      "expected_support": [
+        1,
+        3,
+        4
+      ],
+      "rerank": {
+        "ids": [
+          "T3128c645ac77",
+          "T03477e8739dc",
+          "T3105e85fcd7f",
+          "T1527fcd2aca6",
+          "T06b2f6fd5657",
+          "T04b74e9176a3",
+          "T09b3bd6139c2",
+          "T2e5743663e02",
+          "T0bea173d232b",
+          "T22fc9ee932ae"
+        ],
+        "reranker": [
+          2.971363,
+          0.800559,
+          -0.071707,
+          -0.184978,
+          -0.298523,
+          -0.304485,
+          -0.325614,
+          -0.628756,
+          -0.687249,
+          -0.797842
+        ],
+        "search_ms": 416.12,
+        "total_ms": 1244.9,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《龍潭作》——齊己 [T3128c645ac77]\n蔽空雲出石，應禱雨翻湫。",
+          "usage": {
+            "prompt_tokens": 567,
+            "completion_tokens": 18,
+            "total_tokens": 585
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T3128c645ac77"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T3128c645ac77",
+          "T08b78f470c62",
+          "T03477e8739dc",
+          "T212b5459ba28",
+          "T2056d3dd2bd0",
+          "T18c63ffd4cce",
+          "T3105e85fcd7f",
+          "T1527fcd2aca6",
+          "Tc791799b52b7",
+          "T1c80bb13b024"
+        ],
+        "reranker": [
+          3.13112,
+          1.136167,
+          0.768072,
+          0.879458,
+          -0.532362,
+          -0.658189,
+          0.286442,
+          0.26162,
+          -1.018731,
+          -0.328051
+        ],
+        "search_ms": 986.34,
+        "total_ms": 1648.17,
+        "answer_used_search": true,
+        "clue_scores": [
+          5.19564,
+          2.51397,
+          1.56204,
+          0.94163,
+          2.37306,
+          2.48151,
+          1.18216,
+          1.18402,
+          2.36383,
+          1.26271
+        ],
+        "pool_size": 56,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《龍潭作》——齊己 [T3128c645ac77]\n乍臨毛髮豎，雙壁夾湍流。\n蔽空雲出石，應禱雨翻湫。\n四面耕桑者，先聞賀有秋。",
+          "usage": {
+            "prompt_tokens": 652,
+            "completion_tokens": 11,
+            "total_tokens": 663
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T3128c645ac77"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "在荷塘里乘着彩船，水暖了鱼老往上跳，席上有人跳舞像雪花打转，散场时月光洒满城。找的是哪一首？",
+      "gold_ids": [
+        "T102ea1ade212"
+      ],
+      "clues": [
+        "在荷塘里乘着彩船",
+        "水暖了鱼老往上跳",
+        "席上有人跳舞像雪花打转",
+        "散场时月光洒满城",
+        "找的是哪一首"
+      ],
+      "expected_support": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T102ea1ade212",
+          "T14802a30d560",
+          "T0747413bd7b9",
+          "T0638ac7f01f6",
+          "T19e0cdb74aa4",
+          "T0eb7ae0537a3",
+          "T1325740f74e8",
+          "T094e9aa6fac3",
+          "T02d81d8c1ab0",
+          "T05d9a9a9ba31"
+        ],
+        "reranker": [
+          4.984721,
+          -0.08857,
+          -0.25533,
+          -0.760041,
+          -1.845437,
+          -0.516576,
+          -0.939655,
+          -2.126272,
+          -1.739268,
+          -2.057859
+        ],
+        "search_ms": 809.3,
+        "total_ms": 1567.7,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.86349,
+          1.60864,
+          1.48746,
+          2.12538,
+          2.42475,
+          0.39959,
+          0.35756,
+          1.54166,
+          1.00344,
+          1.05806
+        ],
+        "pool_size": 55,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《陪王尚書泛舟蓮池》——許渾 [T102ea1ade212]\n蓮塘移畫舸，泛泛日華清。\n水暖魚頻躍，煙秋雁早鳴。\n舞疑回雪態，歌轉遏雲聲。\n客散山公醉，風高月滿城。",
+          "usage": {
+            "prompt_tokens": 553,
+            "completion_tokens": 14,
+            "total_tokens": 567
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T102ea1ade212"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T102ea1ade212",
+          "T0747413bd7b9",
+          "T1325740f74e8",
+          "T14802a30d560",
+          "T0638ac7f01f6",
+          "T02d81d8c1ab0",
+          "T2bb81e1c6ae9",
+          "T08fdadd1c203",
+          "T094e9aa6fac3",
+          "T007f148a8dc9"
+        ],
+        "reranker": [
+          5.129046,
+          -0.573088,
+          -0.939655,
+          -1.041862,
+          -1.699472,
+          -2.185027,
+          -2.398267,
+          -2.413317,
+          -2.513124,
+          -2.526689
+        ],
+        "search_ms": 320.11,
+        "total_ms": 1165.5,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《陪王尚書泛舟蓮池》——許渾 [T102ea1ade212]\n客散山公醉，風高月滿城。",
+          "usage": {
+            "prompt_tokens": 527,
+            "completion_tokens": 18,
+            "total_tokens": 545
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T102ea1ade212"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            4
+          ],
+          "support_recall": 0.25,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "山里砍柴的人都快走光了，鸟也刚歇下，偏偏还有个人守着琴在藤萝小路边等朋友来过夜。这首叫什么来着？",
+      "gold_ids": [
+        "T28d17f884544"
+      ],
+      "clues": [
+        "山里砍柴的人都快走光了",
+        "鸟也刚歇下",
+        "偏偏还有个人守着琴在藤萝小路边等朋友来过夜"
+      ],
+      "expected_support": [
+        3,
+        4
+      ],
+      "rerank": {
+        "ids": [
+          "T28d17f884544",
+          "T2aad062c8510",
+          "T28315130cc0a",
+          "T062d52689b1f",
+          "T076efbc702c5",
+          "T1cd546303d0b",
+          "T02f96abd5f2e",
+          "T31958c23c7ba",
+          "T244454341fdd",
+          "T23d192895bfa"
+        ],
+        "reranker": [
+          -0.186275,
+          -1.25255,
+          -1.376966,
+          -1.990819,
+          -2.088189,
+          -2.308409,
+          -2.506923,
+          -2.72636,
+          -2.979622,
+          -3.129479
+        ],
+        "search_ms": 335.07,
+        "total_ms": 1068.24,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "uncertain",
+          "mode": "source-choice",
+          "answer": "还不能确定是哪一首。可以从下面的候选中选择，或再补一句线索。",
+          "usage": {
+            "prompt_tokens": 450,
+            "completion_tokens": 14,
+            "total_tokens": 464
+          },
+          "generation_error": null,
+          "selection": "weak_match",
+          "cited_ids": [],
+          "answered_with_gold": false,
+          "citation_f1": 0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T28d17f884544",
+          "T20b55c48d52e",
+          "T2b4b4f66fbc9",
+          "T28315130cc0a",
+          "T2aad062c8510",
+          "T1f9ee582f512",
+          "T0ad6b0e8fa97",
+          "T23d192895bfa",
+          "T06271ba9a656",
+          "T076efbc702c5"
+        ],
+        "reranker": [
+          -0.502531,
+          -1.503804,
+          -1.054864,
+          -1.405629,
+          -1.166873,
+          -1.909093,
+          -2.475246,
+          -2.641664,
+          -3.044483,
+          -2.340055
+        ],
+        "search_ms": 622.97,
+        "total_ms": 1211.34,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.01446,
+          2.63043,
+          1.61683,
+          1.93867,
+          1.52507,
+          2.2842,
+          2.43632,
+          2.32473,
+          2.58034,
+          1.41272
+        ],
+        "pool_size": 56,
+        "rank": 1,
+        "response": {
+          "status": "uncertain",
+          "mode": "source-choice",
+          "answer": "还不能确定是哪一首。可以从下面的候选中选择，或再补一句线索。",
+          "usage": {
+            "prompt_tokens": 455,
+            "completion_tokens": 14,
+            "total_tokens": 469
+          },
+          "generation_error": null,
+          "selection": "weak_match",
+          "cited_ids": [],
+          "answered_with_gold": false,
+          "citation_f1": 0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "早早把一重重门都打开，坐立不安地听有没有车来，一直等到傍晚钟响，城里还飘过一阵小雨。写等人扑空的是哪首？",
+      "gold_ids": [
+        "T2502bc8909c2"
+      ],
+      "clues": [
+        "早早把一重重门都打开",
+        "坐立不安地听有没有车来",
+        "一直等到傍晚钟响",
+        "城里还飘过一阵小雨",
+        "写等人扑空的是哪首"
+      ],
+      "expected_support": [
+        1,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T2502bc8909c2",
+          "T1e20485a8d96",
+          "T0548adac3e94",
+          "T08cdb093f193",
+          "T25128b4b8d4a",
+          "T336cb62006e6",
+          "T1a658639697d",
+          "T0677d35259bd",
+          "T0bea173d232b",
+          "T01a47990445c"
+        ],
+        "reranker": [
+          2.75416,
+          0.038805,
+          -0.358962,
+          -0.833219,
+          -1.293246,
+          -2.524411,
+          -2.10994,
+          -2.456621,
+          -1.856515,
+          -0.792255
+        ],
+        "search_ms": 843.95,
+        "total_ms": 1496.47,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.90687,
+          1.10297,
+          1.59037,
+          1.63346,
+          2.18962,
+          2.70923,
+          1.78685,
+          2.14136,
+          1.30078,
+          -0.22658
+        ],
+        "pool_size": 57,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《待儲光羲不至》——王維 [T2502bc8909c2]\n重門朝已啓，起坐聽車聲。\n晚鐘鳴上苑，疎雨過春城。\n了自不相顧，臨堂空復情。",
+          "usage": {
+            "prompt_tokens": 677,
+            "completion_tokens": 11,
+            "total_tokens": 688
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T2502bc8909c2"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T2502bc8909c2",
+          "T0548adac3e94",
+          "T08cdb093f193",
+          "T01a47990445c",
+          "T1e20485a8d96",
+          "T0bea173d232b",
+          "T0408cbe3f11c",
+          "T0d8d9c7b1e8d",
+          "T00b38310a765",
+          "T0b22af004647"
+        ],
+        "reranker": [
+          2.044988,
+          -0.607316,
+          -1.02602,
+          -1.043173,
+          -1.188606,
+          -1.481267,
+          -1.847601,
+          -1.950348,
+          -2.017651,
+          -2.098658
+        ],
+        "search_ms": 386.64,
+        "total_ms": 1226.63,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《待儲光羲不至》——王維 [T2502bc8909c2]\n晚鐘鳴上苑，疎雨過春城。",
+          "usage": {
+            "prompt_tokens": 541,
+            "completion_tokens": 18,
+            "total_tokens": 559
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T2502bc8909c2"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "有个和尚坐船过了越地还没上岸，路上碰到打雷闪电，他自己说这次回去大概要在海边终老了。求写这趟行程的诗。",
+      "gold_ids": [
+        "T064b97a1a1a6"
+      ],
+      "clues": [
+        "有个和尚坐船过了越地还没上岸",
+        "路上碰到打雷闪电",
+        "他自己说这次回去大概要在海边终老了",
+        "求写这趟行程的诗"
+      ],
+      "expected_support": [
+        2,
+        3,
+        4
+      ],
+      "rerank": {
+        "ids": [
+          "T064b97a1a1a6",
+          "T211c19b92a06",
+          "T2701ff5e227c",
+          "T0449fe6b81f2",
+          "T199d3f758a5b",
+          "T302bd3a6e8ac",
+          "T24c831ca5157",
+          "T06b1756bcd96",
+          "T0d93df067e88",
+          "T05a6c8c4a0f1"
+        ],
+        "reranker": [
+          4.200778,
+          1.837501,
+          0.665082,
+          0.466078,
+          0.218297,
+          0.099211,
+          -0.156921,
+          -0.162573,
+          -0.245814,
+          -0.252936
+        ],
+        "search_ms": 388.68,
+        "total_ms": 1070.52,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《送丹師歸閩中》——賈島 [T064b97a1a1a6]\n自說從今去，身應老海邊。",
+          "usage": {
+            "prompt_tokens": 492,
+            "completion_tokens": 14,
+            "total_tokens": 506
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T064b97a1a1a6"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            4
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T064b97a1a1a6",
+          "T17cf971ae850",
+          "T2abeae126f39",
+          "T18651532ba7c",
+          "T302bd3a6e8ac",
+          "T0449fe6b81f2",
+          "T1bb5469b2678",
+          "T211c19b92a06",
+          "T0d93df067e88",
+          "T2701ff5e227c"
+        ],
+        "reranker": [
+          4.29865,
+          1.02213,
+          0.877372,
+          0.53189,
+          0.432913,
+          0.995352,
+          0.242769,
+          1.375997,
+          -0.096841,
+          0.665082
+        ],
+        "search_ms": 917.29,
+        "total_ms": 1434.23,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.66107,
+          3.34347,
+          2.59948,
+          2.41821,
+          1.91607,
+          0.7684,
+          1.72152,
+          0.15739,
+          2.10573,
+          0.94539
+        ],
+        "pool_size": 53,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《送丹師歸閩中》——賈島 [T064b97a1a1a6]\n行李經雷電，禪前漱島泉。\n歸林久別寺，過越未離船。\n自說從今去，身應老海邊。",
+          "usage": {
+            "prompt_tokens": 648,
+            "completion_tokens": 11,
+            "total_tokens": 659
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T064b97a1a1a6"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "广武城边春天快过完了，归乡的人眼泪打湿了手巾，山鸟在叫，柳树绿了，还有人在过河。想找同时写这些的诗。",
+      "gold_ids": [
+        "T21e37a1755c7"
+      ],
+      "clues": [
+        "广武城边春天快过完了",
+        "归乡的人眼泪打湿了手巾",
+        "山鸟在叫",
+        "柳树绿了",
+        "还有人在过河",
+        "想找同时写这些的诗"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "passage": {
+        "ids": [
+          "T21e37a1755c7",
+          "T0bfa0af8cf91",
+          "T2321ac59ad5f",
+          "T22ff078de6c0",
+          "T34072023fbde",
+          "T2b7ef080decb",
+          "T0df8f7eb1d9b",
+          "T14be7adc30d7",
+          "T0fd496135f81",
+          "T1fcef83c2680"
+        ],
+        "reranker": [
+          4.622119,
+          1.615879,
+          0.976461,
+          1.197563,
+          1.252673,
+          1.042897,
+          1.102047,
+          1.302011,
+          1.149009,
+          0.634755
+        ],
+        "search_ms": 948.49,
+        "total_ms": 1535.88,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.38464,
+          1.19491,
+          2.02914,
+          1.47609,
+          1.21728,
+          1.26705,
+          1.08972,
+          0.75423,
+          0.80052,
+          1.10388
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《寒食汜上作》——王維 [T21e37a1755c7]\n廣武城邊逢暮春，汶陽歸客淚沾巾。\n落花寂寂啼山鳥，楊柳青青渡水人。",
+          "usage": {
+            "prompt_tokens": 516,
+            "completion_tokens": 11,
+            "total_tokens": 527
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T21e37a1755c7"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T21e37a1755c7",
+          "T0df8f7eb1d9b",
+          "T0d93c67e9407",
+          "T34072023fbde",
+          "T0fd496135f81",
+          "T22ff078de6c0",
+          "T2b7ef080decb",
+          "T202a013637d6",
+          "T1cdaa2deb46f",
+          "T1fcef83c2680"
+        ],
+        "reranker": [
+          4.856994,
+          1.717035,
+          1.653286,
+          1.487651,
+          1.180971,
+          0.880947,
+          0.734565,
+          0.435477,
+          0.423839,
+          0.399562
+        ],
+        "search_ms": 726.37,
+        "total_ms": 1439.41,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《寒食汜上作》——王維 [T21e37a1755c7]\n落花寂寂啼山鳥，楊柳青青渡水人。",
+          "usage": {
+            "prompt_tokens": 476,
+            "completion_tokens": 14,
+            "total_tokens": 490
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T21e37a1755c7"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "想查一首寄给出家人的诗。两人三十年没见，写信时直掉泪，还想起对方穿着袈裟上船游湖的样子。",
+      "gold_ids": [
+        "T292fb8207881"
+      ],
+      "clues": [
+        "想查一首寄给出家人的诗",
+        "两人三十年没见",
+        "写信时直掉泪",
+        "还想起对方穿着袈裟上船游湖的样子"
+      ],
+      "expected_support": [
+        1,
+        3
+      ],
+      "rerank": {
+        "ids": [
+          "T292fb8207881",
+          "T2947123a1720",
+          "T2d0f51dde4d3",
+          "T2bdb0ebd5963",
+          "T05830c16120e",
+          "T2f3cce05912f",
+          "T170b45a2b1eb",
+          "T13d4045e17b5",
+          "T1bca509a129d",
+          "T2def6d72d999"
+        ],
+        "reranker": [
+          5.706807,
+          0.862789,
+          0.638742,
+          0.544729,
+          0.534862,
+          0.313218,
+          0.098181,
+          -0.034132,
+          -0.390457,
+          -0.393356
+        ],
+        "search_ms": 440.79,
+        "total_ms": 1111.31,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《因許八奉寄江寧旻上人》——杜甫 [T292fb8207881]\n棊局動隨尋澗竹，袈裟憶上泛湖船。",
+          "usage": {
+            "prompt_tokens": 531,
+            "completion_tokens": 18,
+            "total_tokens": 549
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T292fb8207881"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T292fb8207881",
+          "T2bdb0ebd5963",
+          "T2947123a1720",
+          "T13d4045e17b5",
+          "T27dea3b70f37",
+          "T2f3cce05912f",
+          "T148b3f3d1453",
+          "T0df93da33b4a",
+          "T118f52ed5787",
+          "T01f74c733e74"
+        ],
+        "reranker": [
+          6.160409,
+          0.950802,
+          0.791768,
+          0.016015,
+          -0.151667,
+          0.728395,
+          -0.335389,
+          -0.517404,
+          -0.193093,
+          -0.814636
+        ],
+        "search_ms": 782.7,
+        "total_ms": 1498.36,
+        "answer_used_search": true,
+        "clue_scores": [
+          4.19342,
+          2.66455,
+          0.90185,
+          1.89346,
+          2.10422,
+          0.6743,
+          2.06246,
+          2.25213,
+          1.78773,
+          2.43424
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《因許八奉寄江寧旻上人》——杜甫 [T292fb8207881]\n不見旻公三十年，對書寄與淚潺湲。\n棊局動隨尋澗竹，袈裟憶上泛湖船。",
+          "usage": {
+            "prompt_tokens": 558,
+            "completion_tokens": 14,
+            "total_tokens": 572
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T292fb8207881"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            3
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "想找送朋友去当县官的诗，记得是冒雨骑马出发的，出了关就难得碰见人，最后用一片飘下来的叶子写秋天刚到。",
+      "gold_ids": [
+        "T16f485639ee2"
+      ],
+      "clues": [
+        "想找送朋友去当县官的诗",
+        "记得是冒雨骑马出发的",
+        "出了关就难得碰见人",
+        "最后用一片飘下来的叶子写秋天刚到"
+      ],
+      "expected_support": [
+        1,
+        2,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T16f485639ee2",
+          "T19a17238da3d",
+          "T1822a70b4c5c",
+          "T0c09de69e782",
+          "T2542bccf82b6",
+          "T06271ba9a656",
+          "T33df07587875",
+          "T22e4d2d436b7",
+          "T3320f241e8c0",
+          "T2f9545d0e83c"
+        ],
+        "reranker": [
+          1.784787,
+          2.876856,
+          2.631521,
+          1.965573,
+          0.719778,
+          0.312277,
+          0.136259,
+          0.57618,
+          1.037278,
+          0.984215
+        ],
+        "search_ms": 895.05,
+        "total_ms": 1486.31,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.71454,
+          1.08185,
+          0.90256,
+          0.8909,
+          2.16074,
+          2.53014,
+          2.61204,
+          1.81645,
+          1.16823,
+          0.78335
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《送榆次林明府》——韋應物 [T16f485639ee2]\n策馬雨中去，逢人關外稀。\n別思方蕭索，新秋一葉飛。",
+          "usage": {
+            "prompt_tokens": 506,
+            "completion_tokens": 11,
+            "total_tokens": 517
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T16f485639ee2"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2,
+            4
+          ],
+          "support_recall": 0.6666666666666666,
+          "all_support": false
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T19a17238da3d",
+          "T0c09de69e782",
+          "T2542bccf82b6",
+          "T1822a70b4c5c",
+          "T3320f241e8c0",
+          "T1015cb4e33fc",
+          "T2f9545d0e83c",
+          "T2d195a6f0665",
+          "T059f50c4ebaf",
+          "T22e4d2d436b7"
+        ],
+        "reranker": [
+          2.462455,
+          2.37132,
+          2.27584,
+          1.831753,
+          0.869155,
+          0.816646,
+          0.342725,
+          -0.027769,
+          -0.128234,
+          -0.358253
+        ],
+        "search_ms": 516.32,
+        "total_ms": 1267.52,
+        "answer_used_search": true,
+        "rank": null,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《發邛州寄友人》——唐求 [T2542bccf82b6]\n寂寞前程去，閑吟欲共誰。",
+          "usage": {
+            "prompt_tokens": 525,
+            "completion_tokens": 18,
+            "total_tokens": 543
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T2542bccf82b6"
+          ],
+          "answered_with_gold": false,
+          "citation_f1": 0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "记得有两座塔，古台边还有野菊花，旧宫殿已经找不到进去的路，从西边来的溪水斜绕着城。是哪首登临诗？",
+      "gold_ids": [
+        "T181bb47e87d4"
+      ],
+      "clues": [
+        "记得有两座塔",
+        "古台边还有野菊花",
+        "旧宫殿已经找不到进去的路",
+        "从西边来的溪水斜绕着城",
+        "是哪首登临诗"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T181bb47e87d4",
+          "T1f861e6462f9",
+          "T294e38a415f6",
+          "T23777246891f",
+          "T076bb30c42eb",
+          "T2c812156ddd1",
+          "T02457632d152",
+          "T20b73e142803",
+          "T25cd3aa3f085",
+          "T23d33bd565bb"
+        ],
+        "reranker": [
+          6.136028,
+          1.837559,
+          1.025209,
+          0.051793,
+          -0.4813,
+          -0.702722,
+          -1.002362,
+          -1.099946,
+          -1.191236,
+          -1.246134
+        ],
+        "search_ms": 374.8,
+        "total_ms": 1042.86,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《九日登叢臺》——王建 [T181bb47e87d4]\n零落故宮無入路，西來澗水繞城斜。",
+          "usage": {
+            "prompt_tokens": 434,
+            "completion_tokens": 11,
+            "total_tokens": 445
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T181bb47e87d4"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T181bb47e87d4",
+          "T1f861e6462f9",
+          "T336cb62006e6",
+          "T287ed788a63f",
+          "T23777246891f",
+          "T294e38a415f6",
+          "T14c30a36080f",
+          "T23bd92469f3e",
+          "T02457632d152",
+          "T1b8c8c514b0f"
+        ],
+        "reranker": [
+          6.136028,
+          1.837559,
+          -0.342809,
+          0.764748,
+          0.231987,
+          1.025209,
+          -0.979932,
+          -1.101271,
+          -0.385762,
+          -1.316852
+        ],
+        "search_ms": 990.04,
+        "total_ms": 1646.89,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.18169,
+          1.05919,
+          3.44829,
+          1.89345,
+          1.42885,
+          0.03611,
+          2.25251,
+          2.03073,
+          0.90731,
+          2.07438
+        ],
+        "pool_size": 57,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《九日登叢臺》——王建 [T181bb47e87d4]\n平原池閣在誰家，雙塔叢臺野菊花。\n零落故宮無入路，西來澗水繞城斜。",
+          "usage": {
+            "prompt_tokens": 548,
+            "completion_tokens": 11,
+            "total_tokens": 559
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T181bb47e87d4"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "在寺里聊得正起劲，太阳快落山了才催着骑马回去。那里有泉水绕着台阶流，连讲经的座位都能闻到荷香。想找这一篇。",
+      "gold_ids": [
+        "T273af558a4f6"
+      ],
+      "clues": [
+        "在寺里聊得正起劲",
+        "太阳快落山了才催着骑马回去",
+        "那里有泉水绕着台阶流",
+        "连讲经的座位都能闻到荷香",
+        "想找这一篇"
+      ],
+      "expected_support": [
+        1,
+        2,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T273af558a4f6",
+          "T27675aab46bf",
+          "T29065df5d2bb",
+          "T19e6bec0053d",
+          "T1a35a8d34e04",
+          "T0b299c29ad91",
+          "T31b632105602",
+          "T2dcdae9cf8b5",
+          "T1b2ce8d5a863",
+          "T01ac130b0b13"
+        ],
+        "reranker": [
+          2.564059,
+          3.721418,
+          1.71909,
+          -0.073855,
+          1.145563,
+          0.328722,
+          0.106423,
+          -0.503883,
+          0.13625,
+          1.084034
+        ],
+        "search_ms": 824.61,
+        "total_ms": 1445.68,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.62881,
+          1.06697,
+          0.15463,
+          2.34946,
+          0.01227,
+          0.82465,
+          0.38466,
+          1.17249,
+          0.29722,
+          -1.36672
+        ],
+        "pool_size": 55,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題融公蘭若》——孟浩然 [T273af558a4f6]\n精舍買金開，流泉遶砌回。\n芰荷薰講席，松柏映香臺。\n談玄殊未已，歸騎夕陽催。",
+          "usage": {
+            "prompt_tokens": 585,
+            "completion_tokens": 11,
+            "total_tokens": 596
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T273af558a4f6"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T27675aab46bf",
+          "T273af558a4f6",
+          "T29065df5d2bb",
+          "T01ac130b0b13",
+          "T1a35a8d34e04",
+          "T1b2ce8d5a863",
+          "T31b632105602",
+          "T2e8c7a54fcff",
+          "T195a066e1e42",
+          "T19e6bec0053d"
+        ],
+        "reranker": [
+          3.416555,
+          3.066703,
+          2.121638,
+          1.072371,
+          1.068718,
+          0.706779,
+          -0.03483,
+          -0.606158,
+          -0.62946,
+          -0.789893
+        ],
+        "search_ms": 441.48,
+        "total_ms": 1151.15,
+        "answer_used_search": true,
+        "rank": 2,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題融公蘭若》——孟浩然 [T273af558a4f6]\n芰荷薰講席，松柏映香臺。",
+          "usage": {
+            "prompt_tokens": 577,
+            "completion_tokens": 14,
+            "total_tokens": 591
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T273af558a4f6"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "记不清原句了，帘子放下来，帐子只卷起一半，枕头凉了被子却还有香味，做梦又去了潇湘。能查到诗名吗？",
+      "gold_ids": [
+        "T0958ca016ac4"
+      ],
+      "clues": [
+        "记不清原句了",
+        "帘子放下来",
+        "帐子只卷起一半",
+        "枕头凉了被子却还有香味",
+        "做梦又去了潇湘",
+        "能查到诗名吗"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T0958ca016ac4",
+          "T18d3b3904001",
+          "T2851f047d250",
+          "T2c8424b237b4",
+          "T05a0ee10790c",
+          "T108f0885d445",
+          "T06708e90b2ec",
+          "T1c645a3aa594",
+          "T075100b0c96c",
+          "T33ba5dcc3aa6"
+        ],
+        "reranker": [
+          7.651258,
+          0.019473,
+          -0.641179,
+          -0.70009,
+          -1.077266,
+          -1.112915,
+          -1.14819,
+          -1.262973,
+          -1.352976,
+          -1.415035
+        ],
+        "search_ms": 414.61,
+        "total_ms": 1019.2,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《夜意》——李商隱 [T0958ca016ac4]\n如何爲相憶，魂夢過瀟湘。",
+          "usage": {
+            "prompt_tokens": 502,
+            "completion_tokens": 11,
+            "total_tokens": 513
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0958ca016ac4"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T0958ca016ac4",
+          "T025d738511f9",
+          "T2c200726adee",
+          "T14d88ca6c7c0",
+          "T2bededfaa024",
+          "T1a08e6b4cb58",
+          "T16ff8bb4d7d5",
+          "T349b8152a32c",
+          "T03f202cbeea5",
+          "T0c409ca7952e"
+        ],
+        "reranker": [
+          7.651258,
+          -0.149262,
+          0.228575,
+          0.231544,
+          -0.115842,
+          -0.831354,
+          -0.053053,
+          -0.959335,
+          -0.526983,
+          -0.171082
+        ],
+        "search_ms": 1041.52,
+        "total_ms": 1606.55,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.05615,
+          3.0778,
+          2.39583,
+          1.96982,
+          2.3147,
+          2.84345,
+          1.25635,
+          2.45244,
+          1.41972,
+          0.93193
+        ],
+        "pool_size": 53,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《夜意》——李商隱 [T0958ca016ac4]\n簾垂幕半卷，枕冷被仍香。\n如何爲相憶，魂夢過瀟湘。",
+          "usage": {
+            "prompt_tokens": 692,
+            "completion_tokens": 11,
+            "total_tokens": 703
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0958ca016ac4"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "被贬到南方以后反觉得庆幸，清早下地翻起带露水的草，晚上划船的声音在溪石间回响，来来去去遇不到人。这是哪一首？",
+      "gold_ids": [
+        "T306d26e48705"
+      ],
+      "clues": [
+        "被贬到南方以后反觉得庆幸",
+        "清早下地翻起带露水的草",
+        "晚上划船的声音在溪石间回响",
+        "来来去去遇不到人"
+      ],
+      "expected_support": [
+        1,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T306d26e48705",
+          "T28f95326ce96",
+          "T0d38c858c1ba",
+          "T232475302bda",
+          "T2db7801665d3",
+          "T336cb62006e6",
+          "T276b5869f5e2",
+          "T11f6760a76d6",
+          "T0d4d3774c1f6",
+          "T2d688303eeb2"
+        ],
+        "reranker": [
+          3.324798,
+          -0.181374,
+          -0.833652,
+          -1.904257,
+          0.292444,
+          -1.992225,
+          -1.143814,
+          -2.498709,
+          -2.440038,
+          -1.312008
+        ],
+        "search_ms": 848.42,
+        "total_ms": 1382.56,
+        "answer_used_search": true,
+        "clue_scores": [
+          5.15209,
+          2.29317,
+          2.60714,
+          2.36808,
+          -0.64208,
+          2.28866,
+          0.96044,
+          2.54232,
+          2.31346,
+          0.7491
+        ],
+        "pool_size": 53,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《溪居》——柳宗元 [T306d26e48705]\n久爲簪組累，幸此南夷謫。\n曉耕翻露草，夜榜響溪石。\n來往不逢人，長歌楚天碧。",
+          "usage": {
+            "prompt_tokens": 628,
+            "completion_tokens": 11,
+            "total_tokens": 639
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T306d26e48705"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T306d26e48705",
+          "T2db7801665d3",
+          "T1130efb7b59a",
+          "T276b5869f5e2",
+          "T2d688303eeb2",
+          "T0fab6524aae4",
+          "T0590a822ae95",
+          "T3457ca1c2c14",
+          "T21b7b49bbfda",
+          "T1c3c9184cafb"
+        ],
+        "reranker": [
+          3.324798,
+          0.292444,
+          -0.067188,
+          -0.478543,
+          -1.114954,
+          -2.078514,
+          -2.154614,
+          -2.226403,
+          -2.273187,
+          -2.437393
+        ],
+        "search_ms": 367.44,
+        "total_ms": 979.64,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《溪居》——柳宗元 [T306d26e48705]\n曉耕翻露草，夜榜響溪石。",
+          "usage": {
+            "prompt_tokens": 469,
+            "completion_tokens": 11,
+            "total_tokens": 480
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T306d26e48705"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "秋天一个人病倒了，夜里灯光很暗，香炉里剩的火也灭了，想知道谁能给自己盖件衣服。哪首小诗写了这个？",
+      "gold_ids": [
+        "T134d33d32f26"
+      ],
+      "clues": [
+        "秋天一个人病倒了",
+        "夜里灯光很暗",
+        "香炉里剩的火也灭了",
+        "想知道谁能给自己盖件衣服",
+        "哪首小诗写了这个"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T134d33d32f26",
+          "T114d71a6dfc6",
+          "T32cc04802a5b",
+          "T26220ea657ef",
+          "T193dcf42f4c3",
+          "T187691ea7973",
+          "T0a474fb9fbcf",
+          "T09b9c041c34c",
+          "T15157ce404ef",
+          "T0d17e91ca5ac"
+        ],
+        "reranker": [
+          2.719492,
+          0.235302,
+          0.108713,
+          -1.094405,
+          -1.302691,
+          -1.442372,
+          -1.623338,
+          -1.669903,
+          -1.698442,
+          -1.715715
+        ],
+        "search_ms": 387.11,
+        "total_ms": 1120.37,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《郡齋臥疾絕句》——韋應物 [T134d33d32f26]\n秋齋獨臥病，誰與覆寒衣。",
+          "usage": {
+            "prompt_tokens": 435,
+            "completion_tokens": 14,
+            "total_tokens": 449
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T134d33d32f26"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T134d33d32f26",
+          "T025d738511f9",
+          "T32cc04802a5b",
+          "T114d71a6dfc6",
+          "T34d192072889",
+          "T2d07603228e8",
+          "T3132fbec1002",
+          "T0a895af110a2",
+          "T069fa11678ea",
+          "T17cf971ae850"
+        ],
+        "reranker": [
+          2.719492,
+          -0.529443,
+          0.384654,
+          -0.167587,
+          -1.680172,
+          -1.53589,
+          -0.828752,
+          -1.524809,
+          -1.992002,
+          -2.561622
+        ],
+        "search_ms": 1017.6,
+        "total_ms": 1645.13,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.50367,
+          2.72509,
+          0.37849,
+          0.94335,
+          2.84388,
+          2.60405,
+          1.48142,
+          2.31883,
+          2.30744,
+          2.77294
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《郡齋臥疾絕句》——韋應物 [T134d33d32f26]\n香爐宿火滅，蘭燈宵影微。\n秋齋獨臥病，誰與覆寒衣。",
+          "usage": {
+            "prompt_tokens": 622,
+            "completion_tokens": 11,
+            "total_tokens": 633
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T134d33d32f26"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "去别人园子里做客，看到池塘里的鹅忙着梳毛，还有竹管从远处引水，自己却穿着破袍子登门。哪首诗写了这些？",
+      "gold_ids": [
+        "T32ebfeeb0c04"
+      ],
+      "clues": [
+        "去别人园子里做客",
+        "看到池塘里的鹅忙着梳毛",
+        "还有竹管从远处引水",
+        "自己却穿着破袍子登门",
+        "哪首诗写了这些"
+      ],
+      "expected_support": [
+        2,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T32ebfeeb0c04",
+          "T336cb62006e6",
+          "T184d8dbaecf5",
+          "T1185aecf236f",
+          "T06e85a326ce7",
+          "T3397f270d1c9",
+          "T1d38bf717609",
+          "T30aea82d6067",
+          "T3098c4dd4293",
+          "T2573ce0fb15e"
+        ],
+        "reranker": [
+          4.41364,
+          -1.345404,
+          -0.671658,
+          -0.817074,
+          -0.486491,
+          -0.250872,
+          -0.348133,
+          -0.487904,
+          -1.989582,
+          -2.064953
+        ],
+        "search_ms": 1014.07,
+        "total_ms": 1840.2,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.09741,
+          3.3921,
+          2.19483,
+          2.26287,
+          1.48943,
+          0.70434,
+          0.69451,
+          0.65144,
+          2.38898,
+          2.27426
+        ],
+        "pool_size": 58,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題鄭少府林園》——李端 [T32ebfeeb0c04]\n謝家今日晚，詞客願抽毫。\n櫪馬方迴影，池鵝正理毛。\n竹筒傳水遠，麈尾坐僧高。\n獨有宗雷賤，過君著敝袍。",
+          "usage": {
+            "prompt_tokens": 769,
+            "completion_tokens": 14,
+            "total_tokens": 783
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T32ebfeeb0c04"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T32ebfeeb0c04",
+          "T3397f270d1c9",
+          "T06e85a326ce7",
+          "T1d38bf717609",
+          "T14cb917d0a59",
+          "T038af25f26c4",
+          "T156367f00209",
+          "T051781b2ed1b",
+          "T212b42ba2727",
+          "T07ae840f5904"
+        ],
+        "reranker": [
+          4.304562,
+          -0.043316,
+          -0.430245,
+          -1.115696,
+          -1.993831,
+          -2.066359,
+          -2.191875,
+          -2.531773,
+          -2.68288,
+          -2.857575
+        ],
+        "search_ms": 493.89,
+        "total_ms": 1163.89,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題鄭少府林園》——李端 [T32ebfeeb0c04]\n櫪馬方迴影，池鵝正理毛。",
+          "usage": {
+            "prompt_tokens": 679,
+            "completion_tokens": 11,
+            "total_tokens": 690
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T32ebfeeb0c04"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "大家都出去玩了，偏偏有个老头独自在家，肺不好喝不了酒，连赏花都怕眼睛疼。哪首诗写得这么惨？",
+      "gold_ids": [
+        "T264e03527d80"
+      ],
+      "clues": [
+        "大家都出去玩了",
+        "偏偏有个老头独自在家",
+        "肺不好喝不了酒",
+        "连赏花都怕眼睛疼",
+        "哪首诗写得这么惨"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T264e03527d80",
+          "T0036eb05635a",
+          "T0008dd8ce925",
+          "T077890455f1a",
+          "T06e195390c81",
+          "T1130efb7b59a",
+          "T0b6825a58e65",
+          "T124f8d1e05c4",
+          "T2a1184a5f4d6",
+          "T19aac08264e4"
+        ],
+        "reranker": [
+          5.92075,
+          2.65858,
+          1.110224,
+          -0.754669,
+          -0.825197,
+          -0.838601,
+          -1.067474,
+          -1.42538,
+          -1.496467,
+          -1.568457
+        ],
+        "search_ms": 396.42,
+        "total_ms": 966.44,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《和劉郎中曲江春望見示》——白居易 [T264e03527d80]\n肺傷妨飲酒，眼痛忌看花。",
+          "usage": {
+            "prompt_tokens": 501,
+            "completion_tokens": 11,
+            "total_tokens": 512
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T264e03527d80"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T264e03527d80",
+          "T0036eb05635a",
+          "T1a08e6b4cb58",
+          "T15531511744d",
+          "T3098c4dd4293",
+          "T312dc0f0fd76",
+          "T06271ba9a656",
+          "T0008dd8ce925",
+          "T1ec682a23562",
+          "T0fc8bbabbf00"
+        ],
+        "reranker": [
+          5.363129,
+          2.677372,
+          1.062286,
+          -0.18036,
+          -0.983605,
+          -1.448469,
+          -1.003021,
+          1.110224,
+          -1.804829,
+          -1.3467
+        ],
+        "search_ms": 714.62,
+        "total_ms": 1267.16,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.18994,
+          2.43964,
+          2.93473,
+          2.61603,
+          2.7882,
+          3.05202,
+          2.32499,
+          -0.82267,
+          2.58393,
+          1.95557
+        ],
+        "pool_size": 53,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《和劉郎中曲江春望見示》——白居易 [T264e03527d80]\n芳景多遊客，衰翁獨在家。\n肺傷妨飲酒，眼痛忌看花。",
+          "usage": {
+            "prompt_tokens": 761,
+            "completion_tokens": 11,
+            "total_tokens": 772
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T264e03527d80"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "花枝带着香味擦过酒壶，到了傍晚好像也喝醉了，全靠春风扶着。想查查把花写得这么有意思的那首诗。",
+      "gold_ids": [
+        "T071d63c0ab41"
+      ],
+      "clues": [
+        "花枝带着香味擦过酒壶",
+        "到了傍晚好像也喝醉了",
+        "全靠春风扶着",
+        "想查查把花写得这么有意思的那首诗"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "passage": {
+        "ids": [
+          "T071d63c0ab41",
+          "T12a86be6ec19",
+          "T1be8973ac5c3",
+          "T0a8e8e8334b3",
+          "T1af38177f55f",
+          "T2091ed09204b",
+          "T1c944f6deceb",
+          "T30adcc805171",
+          "T162c6e33abbe",
+          "T297aed46fb97"
+        ],
+        "reranker": [
+          5.530646,
+          3.727564,
+          2.115218,
+          1.02432,
+          1.417634,
+          1.621706,
+          2.117017,
+          1.436938,
+          1.053453,
+          1.430158
+        ],
+        "search_ms": 718.87,
+        "total_ms": 2672.19,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.4946,
+          1.69321,
+          1.26853,
+          2.56556,
+          2.03713,
+          1.73709,
+          1.00615,
+          1.67646,
+          2.13028,
+          1.50948
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "generated",
+          "answer": "[T071d63c0ab41] 皮日休 櫻桃花  \n婀娜枝香拂酒壺，向陽疑是不融酥。  \n晚來嵬峨渾如醉，惟有春風獨自扶。",
+          "usage": {
+            "prompt_tokens": 342,
+            "completion_tokens": 58,
+            "total_tokens": 400
+          },
+          "generation_error": null,
+          "cited_ids": [
+            "T071d63c0ab41"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T071d63c0ab41",
+          "T12a86be6ec19",
+          "T1be8973ac5c3",
+          "T1c944f6deceb",
+          "T0a8e8e8334b3",
+          "T297aed46fb97",
+          "T162c6e33abbe",
+          "T10c89a4a317c",
+          "T0b6825a58e65",
+          "T2f0ea026c3a3"
+        ],
+        "reranker": [
+          5.457096,
+          3.85882,
+          2.453686,
+          1.883752,
+          1.368982,
+          1.254144,
+          1.235406,
+          1.187073,
+          1.080501,
+          0.58502
+        ],
+        "search_ms": 330.88,
+        "total_ms": 3982.88,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "uncertain",
+          "mode": "extractive",
+          "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《櫻桃花》——皮日休 [T071d63c0ab41]\n婀娜枝香拂酒壺，向陽疑是不融酥。\n晚來嵬峨渾如醉，惟有春風獨自扶。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+          "usage": {
+            "prompt_tokens": 342,
+            "completion_tokens": 127,
+            "total_tokens": 469
+          },
+          "generation_error": "generation failed citation/quote validation; extractive answer returned",
+          "cited_ids": [
+            "T071d63c0ab41"
+          ],
+          "answered_with_gold": false,
+          "citation_f1": 1.0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "想找一首哭朋友的诗，去吊唁时停灵的地方已经长了秋草，想解下佩剑却不知挂在哪根树枝上，一路哭到泪都流干了。",
+      "gold_ids": [
+        "T026e5f1bc935"
+      ],
+      "clues": [
+        "想找一首哭朋友的诗",
+        "去吊唁时停灵的地方已经长了秋草",
+        "想解下佩剑却不知挂在哪根树枝上",
+        "一路哭到泪都流干了"
+      ],
+      "expected_support": [
+        2,
+        3,
+        4
+      ],
+      "rerank": {
+        "ids": [
+          "T026e5f1bc935",
+          "T0f69b4567969",
+          "T1d950d6db704",
+          "T2a7a59a61750",
+          "T1face2b45ba0",
+          "T15b36b6142c8",
+          "T30bc8ff2a794",
+          "T21c39691f738",
+          "T0cef665c7925",
+          "T0924ba55c09c"
+        ],
+        "reranker": [
+          4.885429,
+          1.64049,
+          0.96266,
+          0.702878,
+          0.465214,
+          0.438051,
+          -0.1655,
+          -0.186361,
+          -0.697053,
+          -0.768619
+        ],
+        "search_ms": 533.21,
+        "total_ms": 1218.23,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《自溧水道哭王炎三首 二》——李白 [T026e5f1bc935]\n弔死不及哀，殯宮已秋草。",
+          "usage": {
+            "prompt_tokens": 513,
+            "completion_tokens": 14,
+            "total_tokens": 527
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T026e5f1bc935"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T026e5f1bc935",
+          "T0267e2ff29b5",
+          "T0f69b4567969",
+          "T2a51a7ebaa2d",
+          "T1d950d6db704",
+          "T15b36b6142c8",
+          "T2a7a59a61750",
+          "T17cd2fd05e8c",
+          "T28649c339755",
+          "T09758009c33d"
+        ],
+        "reranker": [
+          4.39744,
+          3.160219,
+          1.85114,
+          0.471207,
+          0.581584,
+          0.395912,
+          0.765316,
+          -0.185525,
+          -0.63712,
+          -0.926307
+        ],
+        "search_ms": 681.0,
+        "total_ms": 1295.85,
+        "answer_used_search": true,
+        "clue_scores": [
+          4.74034,
+          1.35399,
+          2.40653,
+          2.78534,
+          2.39258,
+          2.47144,
+          1.26137,
+          2.15256,
+          2.69156,
+          2.93267
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《自溧水道哭王炎三首 二》——李白 [T026e5f1bc935]\n弔死不及哀，殯宮已秋草。\n悲來欲脫劒，挂向何枝好。\n哭向茅山雖未摧，一生淚盡丹陽道。",
+          "usage": {
+            "prompt_tokens": 622,
+            "completion_tokens": 11,
+            "total_tokens": 633
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T026e5f1bc935"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "哪篇诗写一家人战乱以后隐居起来，松树间的小路通到幽静的屋子，山涧旁开着杏花，连水都带香味，日子也像变长了一倍？",
+      "gold_ids": [
+        "T0582bb570d84"
+      ],
+      "clues": [
+        "哪篇诗写一家人战乱以后隐居起来",
+        "松树间的小路通到幽静的屋子",
+        "山涧旁开着杏花",
+        "连水都带香味",
+        "日子也像变长了一倍"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "passage": {
+        "ids": [
+          "T0582bb570d84",
+          "T2d7503d9a164",
+          "T025d738511f9",
+          "T24819edd067e",
+          "T1515cd8505d7",
+          "T180c8298f959",
+          "T1b8c8c514b0f",
+          "T336cb62006e6",
+          "T0c6d5447b6d5",
+          "T1c784aa54dd3"
+        ],
+        "reranker": [
+          6.900737,
+          2.676357,
+          0.047203,
+          1.527817,
+          0.613531,
+          -0.584406,
+          0.082081,
+          -0.620328,
+          0.190917,
+          -0.262011
+        ],
+        "search_ms": 975.48,
+        "total_ms": 1717.43,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.99677,
+          2.88069,
+          2.80754,
+          0.68831,
+          1.5526,
+          2.85381,
+          1.30381,
+          2.23249,
+          1.07467,
+          1.63898
+        ],
+        "pool_size": 62,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《王先輩草堂》——陸龜蒙 [T0582bb570d84]\n松逕隈雲到靜堂，杏花臨澗水流香。\n身從亂後全家隱，日校人間一倍長。",
+          "usage": {
+            "prompt_tokens": 641,
+            "completion_tokens": 14,
+            "total_tokens": 655
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0582bb570d84"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T0582bb570d84",
+          "T24819edd067e",
+          "T0c6d5447b6d5",
+          "T0c8c70d4b68b",
+          "T06de9e344610",
+          "T23879bea5cfa",
+          "T00fd22b3bebe",
+          "T1c784aa54dd3",
+          "T34572c242468",
+          "T243f7fa7fdd7"
+        ],
+        "reranker": [
+          6.13941,
+          0.687532,
+          0.562989,
+          0.38754,
+          0.235211,
+          -0.274461,
+          -0.622127,
+          -0.690226,
+          -0.969363,
+          -0.981963
+        ],
+        "search_ms": 418.03,
+        "total_ms": 1058.15,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《王先輩草堂》——陸龜蒙 [T0582bb570d84]\n松逕隈雲到靜堂，杏花臨澗水流香。",
+          "usage": {
+            "prompt_tokens": 515,
+            "completion_tokens": 11,
+            "total_tokens": 526
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 1,
+          "cited_ids": [
+            "T0582bb570d84"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "送别诗里有一首挺有画面感的，下着小雨，天晚了城里传来钟声，迎面来的帆好像变重了，飞走的鸟也慢了。求出处。",
+      "gold_ids": [
+        "T3431348b3401"
+      ],
+      "clues": [
+        "送别诗里有一首挺有画面感的",
+        "下着小雨",
+        "天晚了城里传来钟声",
+        "迎面来的帆好像变重了",
+        "飞走的鸟也慢了"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "rerank": {
+        "ids": [
+          "T3431348b3401",
+          "T1de874053283",
+          "Tbb8817cdb722",
+          "T0d4d3774c1f6",
+          "T01579b56d7c3",
+          "Tca145e25a80b",
+          "T011e7d52a87a",
+          "T10b798cf557d",
+          "T2dde114d243f",
+          "Tfa82e9742fde"
+        ],
+        "reranker": [
+          2.849629,
+          1.64471,
+          1.358402,
+          0.921229,
+          0.650575,
+          0.269072,
+          0.18606,
+          -0.506345,
+          -0.584015,
+          -0.727522
+        ],
+        "search_ms": 448.62,
+        "total_ms": 1198.44,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《賦得暮雨送李胄》——韋應物 [T3431348b3401]\n漠漠帆來重，冥冥鳥去遲。",
+          "usage": {
+            "prompt_tokens": 551,
+            "completion_tokens": 14,
+            "total_tokens": 565
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T3431348b3401"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T3431348b3401",
+          "Tbb8817cdb722",
+          "T1de874053283",
+          "T162344f61c7c",
+          "T09e9fe39414f",
+          "Tca145e25a80b",
+          "T547ac5b7df84",
+          "T01579b56d7c3",
+          "T093a5a5f941b",
+          "T0d4d3774c1f6"
+        ],
+        "reranker": [
+          2.533581,
+          1.471933,
+          0.741782,
+          -0.161586,
+          0.080521,
+          0.371832,
+          -0.253178,
+          0.644476,
+          -0.540852,
+          0.143661
+        ],
+        "search_ms": 856.3,
+        "total_ms": 1443.49,
+        "answer_used_search": true,
+        "clue_scores": [
+          3.25104,
+          1.07374,
+          1.57775,
+          2.36726,
+          1.76404,
+          1.28185,
+          2.0536,
+          0.78167,
+          2.30362,
+          1.35615
+        ],
+        "pool_size": 58,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《賦得暮雨送李胄》——韋應物 [T3431348b3401]\n楚江微雨裏，建業暮鐘時。\n漠漠帆來重，冥冥鳥去遲。\n相送情無限，沾襟比散絲。",
+          "usage": {
+            "prompt_tokens": 604,
+            "completion_tokens": 11,
+            "total_tokens": 615
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T3431348b3401"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "有首诗夸一个九十三岁的老人还跟小伙子一样，常带着镶玉的剑，教侍女配药，还听说他偷偷学修仙。题目有人知道吗？",
+      "gold_ids": [
+        "T05d1dddb64e0"
+      ],
+      "clues": [
+        "有首诗夸一个九十三岁的老人还跟小伙子一样",
+        "常带着镶玉的剑",
+        "教侍女配药",
+        "还听说他偷偷学修仙",
+        "题目有人知道吗"
+      ],
+      "expected_support": [
+        1,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T05d1dddb64e0",
+          "T0c78deb53982",
+          "T062d52689b1f",
+          "T11f6760a76d6",
+          "T31e9a66266d5",
+          "T0f2969658eff",
+          "T28e701368016",
+          "T2f8cea9362d8",
+          "Tc791799b52b7",
+          "T00fb6e5e50db"
+        ],
+        "reranker": [
+          5.069221,
+          1.93469,
+          0.945859,
+          -0.242887,
+          0.559154,
+          0.031556,
+          -0.625105,
+          -0.966989,
+          -0.96023,
+          -0.844154
+        ],
+        "search_ms": 977.84,
+        "total_ms": 1673.98,
+        "answer_used_search": true,
+        "clue_scores": [
+          4.87861,
+          1.48141,
+          1.25659,
+          2.73277,
+          1.65174,
+          1.60674,
+          2.42895,
+          2.63475,
+          2.47506,
+          2.28009
+        ],
+        "pool_size": 56,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《贈閻少保》——王建 [T05d1dddb64e0]\n髭鬚雖白體輕健，九十三來却少年。\n問事愛知天寶裏，識人皆是武皇前。\n玉裝劒珮身長帶，絹寫方書子不傳。\n侍女常時教合藥，亦聞私地學求仙。",
+          "usage": {
+            "prompt_tokens": 608,
+            "completion_tokens": 14,
+            "total_tokens": 622
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T05d1dddb64e0"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T05d1dddb64e0",
+          "T0c78deb53982",
+          "T12fd90ed3f3d",
+          "T0fc23d16d65e",
+          "T08aa6e70911a",
+          "T062d52689b1f",
+          "T33776654004a",
+          "T22dba599a70a",
+          "T0a1ed737403a",
+          "T33825e66be3e"
+        ],
+        "reranker": [
+          4.803861,
+          2.139361,
+          0.826994,
+          0.154327,
+          0.14669,
+          0.039885,
+          0.033745,
+          -0.449245,
+          -0.458095,
+          -0.476356
+        ],
+        "search_ms": 720.03,
+        "total_ms": 1317.53,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《贈閻少保》——王建 [T05d1dddb64e0]\n侍女常時教合藥，亦聞私地學求仙。",
+          "usage": {
+            "prompt_tokens": 528,
+            "completion_tokens": 11,
+            "total_tokens": 539
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 4,
+          "cited_ids": [
+            "T05d1dddb64e0"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            4
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "找一首写闲日子的诗，早先读的时候觉得枕着书睡觉特别有意思。还记得他关上竹林里的门，在松树底下扫地，坐着看了一整天山。",
+      "gold_ids": [
+        "T0f7721d1cd96"
+      ],
+      "clues": [
+        "找一首写闲日子的诗",
+        "早先读的时候觉得枕着书睡觉特别有意思",
+        "还记得他关上竹林里的门",
+        "在松树底下扫地",
+        "坐着看了一整天山"
+      ],
+      "expected_support": [
+        1,
+        3
+      ],
+      "rerank": {
+        "ids": [
+          "T1c645a3aa594",
+          "T0f7721d1cd96",
+          "T24819edd067e",
+          "T147bb50e3795",
+          "T12f51a672dc2",
+          "T23ff7baf5ae3",
+          "T30c20c08da1c",
+          "T16ff8bb4d7d5",
+          "T1f5673c8b74b",
+          "T2ed7a760e978"
+        ],
+        "reranker": [
+          3.051114,
+          1.960725,
+          1.674288,
+          1.043367,
+          -0.454673,
+          -0.550147,
+          -0.574244,
+          -0.989461,
+          -1.018988,
+          -1.122313
+        ],
+        "search_ms": 471.33,
+        "total_ms": 5913.7,
+        "answer_used_search": true,
+        "rank": 2,
+        "response": {
+          "status": "uncertain",
+          "mode": "extractive",
+          "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《山中作》——處默 [T1c645a3aa594]\n席簾高捲枕高攲，門掩垂蘿蘸碧溪。\n閑把史書眠一覺，起來山日過松西。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+          "usage": {
+            "prompt_tokens": 381,
+            "completion_tokens": 164,
+            "total_tokens": 545
+          },
+          "generation_error": "generation failed citation/quote validation; extractive answer returned",
+          "cited_ids": [
+            "T1c645a3aa594"
+          ],
+          "answered_with_gold": false,
+          "citation_f1": 0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T1c645a3aa594",
+          "T0f7721d1cd96",
+          "T24819edd067e",
+          "T293c14be475c",
+          "T147bb50e3795",
+          "T1ec682a23562",
+          "T025d738511f9",
+          "T2ba065464029",
+          "T16ff8bb4d7d5",
+          "T3098c4dd4293"
+        ],
+        "reranker": [
+          3.500609,
+          1.339173,
+          1.612366,
+          0.054471,
+          0.438797,
+          -0.807037,
+          -0.85777,
+          -0.582887,
+          -0.254736,
+          -1.102465
+        ],
+        "search_ms": 846.61,
+        "total_ms": 5576.43,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.39452,
+          3.02287,
+          1.73186,
+          2.7803,
+          1.08948,
+          2.64434,
+          2.39016,
+          1.88873,
+          1.31018,
+          2.39892
+        ],
+        "pool_size": 52,
+        "rank": 2,
+        "response": {
+          "status": "uncertain",
+          "mode": "extractive",
+          "answer": "未能可靠确认问题的答案。以下仅为检索候选原文，不能视为已确认归属：\n\n《山中作》——處默 [T1c645a3aa594]\n席簾高捲枕高攲，門掩垂蘿蘸碧溪。\n閑把史書眠一覺，起來山日過松西。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+          "usage": {
+            "prompt_tokens": 381,
+            "completion_tokens": 145,
+            "total_tokens": 526
+          },
+          "generation_error": "generation failed citation/quote validation; extractive answer returned",
+          "cited_ids": [
+            "T1c645a3aa594"
+          ],
+          "answered_with_gold": false,
+          "citation_f1": 0,
+          "support": [],
+          "support_recall": 0.0,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "哪首写宫中春景的诗把黄莺写得像喝醉了？还写到梅花间的雪消尽了，屋檐下燕子边叫边飞。",
+      "gold_ids": [
+        "T24b2f285a893"
+      ],
+      "clues": [
+        "哪首写宫中春景的诗把黄莺写得像喝醉了",
+        "还写到梅花间的雪消尽了",
+        "屋檐下燕子边叫边飞"
+      ],
+      "expected_support": [
+        1,
+        2
+      ],
+      "passage": {
+        "ids": [
+          "T24b2f285a893",
+          "T01b72528b5eb",
+          "T08f2c2b998d5",
+          "T270d219a4e7d",
+          "T269d6a63af56",
+          "T34ef25f32ce9",
+          "T30d48cf17729",
+          "T182c95912c14",
+          "T273ec7da4395",
+          "T2e64b2989d89"
+        ],
+        "reranker": [
+          5.741923,
+          0.528837,
+          0.637424,
+          0.383658,
+          0.003779,
+          -1.36934,
+          -0.096747,
+          -0.221965,
+          -1.261118,
+          -0.900286
+        ],
+        "search_ms": 889.73,
+        "total_ms": 1763.21,
+        "answer_used_search": true,
+        "clue_scores": [
+          5.49207,
+          2.02672,
+          1.85741,
+          1.97002,
+          2.36715,
+          4.06035,
+          2.09556,
+          1.66608,
+          2.92238,
+          2.44101
+        ],
+        "pool_size": 56,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《宮中行樂詞八首 七》——李白 [T24b2f285a893]\n寒雪梅中盡，春風柳上歸。\n宮鶯嬌欲醉，簷燕語還飛。",
+          "usage": {
+            "prompt_tokens": 500,
+            "completion_tokens": 18,
+            "total_tokens": 518
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T24b2f285a893"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            2
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T24b2f285a893",
+          "T270d219a4e7d",
+          "T08f2c2b998d5",
+          "T30d48cf17729",
+          "T01b72528b5eb",
+          "T221d8f80a2c6",
+          "T269d6a63af56",
+          "T1688875a1f52",
+          "T304c5c66babb",
+          "T2671b96c6540"
+        ],
+        "reranker": [
+          6.05789,
+          1.053649,
+          0.559435,
+          0.50986,
+          0.352677,
+          -0.175258,
+          -0.242253,
+          -0.336523,
+          -0.621394,
+          -1.128027
+        ],
+        "search_ms": 408.36,
+        "total_ms": 1133.38,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《宮中行樂詞八首 七》——李白 [T24b2f285a893]\n宮鶯嬌欲醉，簷燕語還飛。",
+          "usage": {
+            "prompt_tokens": 540,
+            "completion_tokens": 18,
+            "total_tokens": 558
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T24b2f285a893"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      }
+    },
+    {
+      "question": "有首诗写别人家的宅子，台阶旁专门打井浇药草，临街盖楼方便看山，客人赏花一直看到晚上。能找下是哪篇吗？",
+      "gold_ids": [
+        "T0daf4c284874"
+      ],
+      "clues": [
+        "有首诗写别人家的宅子",
+        "台阶旁专门打井浇药草",
+        "临街盖楼方便看山",
+        "客人赏花一直看到晚上",
+        "能找下是哪篇吗"
+      ],
+      "expected_support": [
+        2,
+        3
+      ],
+      "rerank": {
+        "ids": [
+          "T0daf4c284874",
+          "T187691ea7973",
+          "T18ea75be1c56",
+          "T191459c53f13",
+          "T1c5b7d344df9",
+          "T02be766199c4",
+          "T02f96abd5f2e",
+          "T279d7b07f610",
+          "T0374f4b6139b",
+          "T1b8a5cb73c78"
+        ],
+        "reranker": [
+          4.128192,
+          0.208195,
+          -0.400445,
+          -0.857539,
+          -0.985383,
+          -0.99544,
+          -1.066116,
+          -1.076052,
+          -1.223984,
+          -1.624378
+        ],
+        "search_ms": 372.33,
+        "total_ms": 1096.72,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題田將軍宅》——姚合 [T0daf4c284874]\n近砌別穿澆藥井，臨街新起看山樓。",
+          "usage": {
+            "prompt_tokens": 590,
+            "completion_tokens": 14,
+            "total_tokens": 604
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0daf4c284874"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2
+          ],
+          "support_recall": 0.5,
+          "all_support": false
+        }
+      },
+      "passage": {
+        "ids": [
+          "T0daf4c284874",
+          "T0ad02481d9b1",
+          "T147bb50e3795",
+          "T336cb62006e6",
+          "T0bad3f5fafe6",
+          "T16d787b96fa6",
+          "T040a0153f6c4",
+          "T187691ea7973",
+          "T18ea75be1c56",
+          "T2f818a180c3c"
+        ],
+        "reranker": [
+          4.644236,
+          1.269586,
+          1.020863,
+          -0.393298,
+          0.61729,
+          -1.340077,
+          -0.901842,
+          0.419284,
+          0.572513,
+          -0.890442
+        ],
+        "search_ms": 1181.92,
+        "total_ms": 2048.26,
+        "answer_used_search": true,
+        "clue_scores": [
+          2.6069,
+          2.65227,
+          1.25359,
+          2.79056,
+          1.1981,
+          3.64461,
+          2.69455,
+          0.59603,
+          0.12416,
+          2.07316
+        ],
+        "pool_size": 54,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《題田將軍宅》——姚合 [T0daf4c284874]\n近砌別穿澆藥井，臨街新起看山樓。\n棲禽戀竹明猶在，閑客觀花夜未休。\n好是暗移城裏宅，清涼渾得似江頭。",
+          "usage": {
+            "prompt_tokens": 590,
+            "completion_tokens": 18,
+            "total_tokens": 608
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 2,
+          "cited_ids": [
+            "T0daf4c284874"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            2,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      }
+    },
+    {
+      "question": "找写一位老太太的诗。出嫁时那面镜子背后有一对金凤凰，她十年没打开用，总摸黑梳白头发，后来又拿出来照了。",
+      "gold_ids": [
+        "T16315ca6ae62"
+      ],
+      "clues": [
+        "找写一位老太太的诗",
+        "出嫁时那面镜子背后有一对金凤凰",
+        "她十年没打开用",
+        "总摸黑梳白头发",
+        "后来又拿出来照了"
+      ],
+      "expected_support": [
+        1,
+        3,
+        4
+      ],
+      "passage": {
+        "ids": [
+          "T16315ca6ae62",
+          "T330ca151d7dc",
+          "T1dde34ca7bf2",
+          "T0c983e7aeef9",
+          "T1126c074b42d",
+          "T10fedb317a66",
+          "T18bd04c8073f",
+          "T1b2434814754",
+          "T23855163f746",
+          "T0d277976a3ad"
+        ],
+        "reranker": [
+          5.966003,
+          1.983179,
+          0.492889,
+          0.414665,
+          0.662596,
+          0.012482,
+          -0.311331,
+          -0.660635,
+          -1.232557,
+          -0.505255
+        ],
+        "search_ms": 833.38,
+        "total_ms": 1476.84,
+        "answer_used_search": true,
+        "clue_scores": [
+          4.27615,
+          0.2765,
+          1.61493,
+          1.64427,
+          0.94301,
+          1.52299,
+          1.78624,
+          2.15865,
+          2.80204,
+          1.70609
+        ],
+        "pool_size": 52,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《老婦歎鏡》——王建 [T16315ca6ae62]\n嫁時明鏡老猶在，黃金鏤畫雙鳳背。\n十年不開一片鐵，長向暗中梳白髮。\n今日後牀重照看，生死終當此長別。",
+          "usage": {
+            "prompt_tokens": 610,
+            "completion_tokens": 14,
+            "total_tokens": 624
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T16315ca6ae62"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            1,
+            3,
+            4
+          ],
+          "support_recall": 1.0,
+          "all_support": true
+        }
+      },
+      "rerank": {
+        "ids": [
+          "T16315ca6ae62",
+          "T330ca151d7dc",
+          "T0c983e7aeef9",
+          "T18bd04c8073f",
+          "T1740f190c68f",
+          "T10fedb317a66",
+          "T243d14cb597a",
+          "T20b5313251b2",
+          "T1135a62c21d5",
+          "T1b2434814754"
+        ],
+        "reranker": [
+          6.194353,
+          1.40777,
+          1.396572,
+          -0.545025,
+          -0.826097,
+          -0.846168,
+          -1.102698,
+          -1.179718,
+          -1.246515,
+          -1.631742
+        ],
+        "search_ms": 540.28,
+        "total_ms": 1180.15,
+        "answer_used_search": true,
+        "rank": 1,
+        "response": {
+          "status": "answered",
+          "mode": "source-choice",
+          "answer": "《老婦歎鏡》——王建 [T16315ca6ae62]\n十年不開一片鐵，長向暗中梳白髮。",
+          "usage": {
+            "prompt_tokens": 582,
+            "completion_tokens": 11,
+            "total_tokens": 593
+          },
+          "generation_error": null,
+          "selection": "selected",
+          "evidence_index": 3,
+          "cited_ids": [
+            "T16315ca6ae62"
+          ],
+          "answered_with_gold": true,
+          "citation_f1": 1.0,
+          "support": [
+            3
+          ],
+          "support_recall": 0.3333333333333333,
+          "all_support": false
+        }
+      }
+    }
+  ],
+  "suite": "blind",
+  "corpus_sha256": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+  "question_sha256": "a305d05c4b772f8f7082854b901fac17f856dc654b97f882e8a5854c69589101",
+  "config": {
+    "generation": true,
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "temperature": 0,
+    "whole_k": 14,
+    "clue_k": 16,
+    "weight": 0.75,
+    "order": "alternate per question after warming both, one retrieval per answer"
+  }
+}

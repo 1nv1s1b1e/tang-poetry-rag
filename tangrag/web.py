@@ -7,6 +7,7 @@ from .core import ROOT, STRATEGIES, Assistant
 from .rerank import model_present
 from .evaluation import ask_long
 from .dialogue import lines
+from .passages import available as passages_present
 app=FastAPI(title='唐诗原文助教',docs_url='/docs')
 _agent=None;_sessions={};_lock=threading.Lock()
 class Question(BaseModel):
@@ -29,7 +30,8 @@ def health():
         ready=all((ROOT/'data/index'/f).exists() for f in ('vectors.npy','bm25.npz','vocabulary.json'))
         return {'status':'ready' if ready else 'index incomplete','corpus_documents':metadata['documents'],
                 'listen_policy':'127.0.0.1 only','assistant_loaded':_agent is not None,
-                'reranker_available': model_present(ROOT), 'long_context_available': can_compare()}
+                'reranker_available': model_present(ROOT), 'long_context_available': can_compare(),
+                'passages_available': passages_present(ROOT) and model_present(ROOT)}
     except (FileNotFoundError,KeyError):
         return {'status': 'index not ready', 'corpus_documents': None, 'listen_policy': '127.0.0.1 only',
                 'long_context_available': False}
@@ -49,8 +51,10 @@ def chat(body:Question):
     if body.strategy not in STRATEGIES:raise HTTPException(400,'Unknown strategy')
     if body.long_context and not can_compare():
         raise HTTPException(503, '请先为长上下文比较配置生成模型的分词器。')
-    if not body.long_context and body.strategy == 'rerank' and not model_present(ROOT):
+    if not body.long_context and body.strategy in ('rerank', 'passage') and not model_present(ROOT):
         raise HTTPException(503, '请先下载重排模型，或切换为自适应混合检索。')
+    if not body.long_context and body.strategy == 'passage' and not passages_present(ROOT):
+        raise HTTPException(503, '请先建立段落索引，或切换为原诗重排。')
     # One shared CPU encoder; serialize to keep memory and CPU usage bounded.
     with _lock:
         if _agent is None:_agent=Assistant()

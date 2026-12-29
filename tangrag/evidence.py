@@ -52,7 +52,9 @@ def select_passage(question, candidates, complete):
     """The model returns two local indices. The caller supplies the actual text and ID."""
     works = []
     for index, doc in enumerate(candidates, 1):
-        paragraphs = doc['paragraphs'][:MAX_PARAGRAPHS]
+        window = doc.get('passage_window')
+        paragraphs = ([doc['paragraphs'][number - 1] for number in window]
+                      if window else doc['paragraphs'][:MAX_PARAGRAPHS])
         lines = ' '.join(f'({pos}){line}' for pos, line in enumerate(paragraphs, 1))
         works.append(f"{index} 《{doc['title']}》{doc['author']} {lines}")
     system = (
@@ -78,9 +80,18 @@ def select_passage(question, candidates, complete):
     if not 1 <= number <= len(candidates):
         return None, usage, 'invalid_poem'
     doc = candidates[number - 1]
-    if not 1 <= line <= min(len(doc['paragraphs']), MAX_PARAGRAPHS):
+    window = doc.get('passage_window')
+    count = len(window) if window else len(doc['paragraphs'])
+    if not 1 <= line <= min(count, MAX_PARAGRAPHS):
         return None, usage, 'invalid_line'
-    if doc['rerank_score'] < MIN_PASSAGE_SCORE:
+    if window:
+        line = window[line - 1]
+        if type(line) is not int or not 1 <= line <= len(doc['paragraphs']):
+            return None, usage, 'invalid_line'
+    agrees = (number == 1 and len(candidates) >= 2 and bool(doc.get('passage_indices'))
+              and doc['rerank_score'] >= 0 and doc.get('clue_score', 0) >= 2.5
+              and doc.get('passage_score', 0) - candidates[1].get('passage_score', 0) >= .5)
+    if doc['rerank_score'] < MIN_PASSAGE_SCORE and not agrees:
         return None, usage, 'weak_match'
     return (doc, line), usage, 'selected'
 

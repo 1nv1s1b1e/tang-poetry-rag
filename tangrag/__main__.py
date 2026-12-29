@@ -2,7 +2,7 @@ import argparse,json
 from .core import STRATEGIES, ingest, build_index, Assistant
 def main():
     p=argparse.ArgumentParser(description='唐诗原文 RAG course project')
-    p.add_argument('command',choices=['ingest','index','ask','ask-long','evaluate','serve','long-context','prepare-sft'])
+    p.add_argument('command',choices=['ingest','index','passages','ask','ask-long','evaluate','serve','long-context','prepare-sft'])
     p.add_argument('--limit',type=int,default=12000)
     p.add_argument('--question',default='请给出柳宗元《江雪》的原文')
     p.add_argument('--strategy', choices=STRATEGIES, default='hybrid',
@@ -13,6 +13,10 @@ def main():
     if args.command=='ingest':
         result=ingest(args.limit);result={k:v for k,v in result.items() if k!='source_files'}
     elif args.command=='index':result=build_index()
+    elif args.command=='passages':
+        from .core import ROOT, Encoder, load_docs
+        from .passages import build_passages
+        result = build_passages(ROOT, load_docs(), Encoder())
     elif args.command=='ask':
         result = Assistant().ask(args.question, generate=not args.no_generation, strategy=args.strategy)
     elif args.command=='ask-long':

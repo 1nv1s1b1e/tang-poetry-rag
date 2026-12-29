@@ -11,9 +11,10 @@ from .evidence import QUOTE, checked_citations, matching_works, required_terms, 
 from .rerank import Reranker, candidate_indices
 from .text import _convert, norm
 from . import dialogue
+from .passages import PassageIndex, combined_score, extend_pool, locate_evidence
 
 ROOT = pathlib.Path(os.environ.get('TANGRAG_ROOT', pathlib.Path(__file__).resolve().parents[1]))
-STRATEGIES = ('hybrid', 'rerank', 'hybrid_v2', 'vector', 'bm25')
+STRATEGIES = ('hybrid', 'rerank', 'passage', 'hybrid_v2', 'vector', 'bm25')
 COMMIT = 'b8594f81a89752241442f2ce267d6f66f96704ee'
 PINNED = f'https://github.com/chinese-poetry/chinese-poetry/blob/{COMMIT}/'
 
@@ -149,6 +150,7 @@ class Retriever:
         self.normalized={d['id']:(norm(d['title']),norm(d['author']),[norm(p) for paragraph in d['paragraphs'] for p in re.split(r'[，。！？；,.!?;]',paragraph) if norm(p)]) for d in self.docs}
         self.encoder=None
         self.reranker = None
+        self.passages = None
 
     def _match_boosts(self, question):
         query = norm(question)
@@ -166,14 +168,27 @@ class Retriever:
                 anchored = True
         return boosts, anchored
 
-    def _rerank(self, query, order, dense, lexical):
+    def _rerank(self, query, order, dense, lexical, matches=None):
         if self.reranker is None:
             self.reranker = Reranker(ROOT)
         pool = candidate_indices(order, dense, lexical)
-        texts = [_convert(self.docs[index]['text']) for index in pool]
+        if matches is not None:
+            pool = extend_pool(pool, matches.whole, matches.coverage)
+        if matches is None:
+            texts = [_convert(self.docs[index]['text']) for index in pool]
+        else:
+            texts = []
+            for index in pool:
+                doc = self.docs[index]
+                selected = [doc['paragraphs'][position - 1] for position in matches.window(index)]
+                texts.append(_convert(doc['author'] + ' ' + doc['title'] + '\n' + '\n'.join(selected)))
         values = self.reranker.score(_convert(query), texts)
         logits = dict(zip(pool, map(float, values)))
-        ranked = sorted(pool, key=logits.get, reverse=True)
+        if matches is not None:
+            ranked = sorted(pool, key=lambda index: combined_score(logits[index], matches.coverage[index]),
+                            reverse=True)
+        else:
+            ranked = sorted(pool, key=logits.get, reverse=True)
         ranked.extend(index for index in order if index not in logits)
         return ranked, logits
 
@@ -183,9 +198,10 @@ class Retriever:
         query=sparse.csc_matrix((np.ones(len(cols),dtype=np.float32),(cols,np.zeros(len(cols),dtype=int))),shape=(len(self.vocab),1))
         lexical=(self.matrix@query).toarray().ravel()
         if strategy=='bm25': scores=lexical
-        elif strategy in ('vector','hybrid','hybrid_v2','rerank'):
+        elif strategy in ('vector','hybrid','hybrid_v2','rerank','passage'):
             if self.encoder is None:self.encoder=Encoder()
-            dense=np.asarray(self.vectors@self.encoder.encode([_convert(q)],query=True)[0])
+            question_vector = self.encoder.encode([_convert(q)], query=True)[0]
+            dense = np.asarray(self.vectors @ question_vector)
             if strategy=='vector':scores=dense
             else:
                 boosts, anchored = self._match_boosts(q)
@@ -197,8 +213,13 @@ class Retriever:
             raise ValueError(f'Unknown retrieval strategy: {strategy}')
         order = np.argsort(-scores)
         logits = {}
-        if strategy == 'rerank' and not anchored:
-            order, logits = self._rerank(q, order, dense, lexical)
+        matches = None
+        if strategy in ('rerank', 'passage') and not anchored:
+            if strategy == 'passage':
+                if self.passages is None:
+                    self.passages = PassageIndex(ROOT, self.docs)
+                matches = self.passages.match(q, self.encoder, question_vector)
+            order, logits = self._rerank(q, order, dense, lexical, matches)
         hits = []
         for index in order[:k]:
             hit = dict(self.docs[index], score=round(float(scores[index]), 6),
@@ -206,6 +227,12 @@ class Retriever:
                        dense_similarity=round(float(dense[index]), 4) if strategy != 'bm25' else None)
             if index in logits:
                 hit['rerank_score'] = round(logits[index], 6)
+                if matches is not None:
+                    hit['passage_indices'] = matches.support(index)
+                    hit['passage_window'] = matches.window(index)
+                    hit['clue_score'] = round(float(matches.coverage[index]), 5)
+                    hit['candidate_count'] = len(logits)
+                    hit['passage_score'] = round(combined_score(logits[index], matches.coverage[index]), 5)
             hits.append(hit)
         return hits
 
@@ -276,13 +303,14 @@ class Assistant:
                     'answer': '还不能确定是哪一首。可以从下面的候选中选择，或再补一句线索。',
                     'usage': usage, 'selection': reason}
         work, number = choice
+        indices = locate_evidence(number, work.get('passage_indices', []), len(work['paragraphs']))
         attribution = f"《{work['title']}》——{work['author']} [{work['id']}]"
         if re.search('全文|全诗|原文|整首', norm(question)):
             quote = '\n'.join(work['paragraphs'])
         else:
-            quote = work['paragraphs'][number - 1]
+            quote = '\n'.join(work['paragraphs'][index - 1] for index in indices)
         return {'status': 'answered', 'mode': 'source-choice', 'answer': attribution + '\n' + quote,
-                'selected_id': work['id'], 'references': [dict(self.reference(work), evidence_indices=[number])],
+                'selected_id': work['id'], 'references': [dict(self.reference(work), evidence_indices=indices)],
                 'usage': usage, 'selection': reason, 'evidence_index': number}
 
     @staticmethod

@@ -2,6 +2,26 @@
 
 本地独立课程项目。普通问答支持原文检索、同名消歧、多轮作品选择、来源引用和生成失败时抽取回退。仅收录代码、小型测量与文档，语料与模型按需下载。
 
+## 第七次迭代 v0.7.0
+
+如果记得“炉里的香烟像云，蝴蝶绕花飞，成双的鸳鸯在水里游”，可以用网页上的“分联检索与重排”查找温庭筠的《博山》。线索分散在两联，展开出处能同时看到对应的诗句。
+
+![用香烟、蝴蝶、鸳鸯定位到温庭筠《博山》](reports/iteration7-boshan.png)
+
+建好基础索引后，运行以下命令生成段落向量。沿用原来的 12,000 首诗和作品编号。新增的 56,236 个段落用于检索和定位，页面上仍能查看完整原诗。
+
+```sh
+python -m scripts.download_reranker
+python -m tangrag passages
+python -m tangrag ask --strategy passage --question "开头是炉子里的香烟浓得快成了云，后面一边写蝴蝶围着花飞，一边写成对的鸳鸯游出水纹。求这首诗的出处。"
+python -m scripts.evaluate_passages --suite blind --output runtime/multi-blind.json
+python -m scripts.verify_passages
+```
+
+在同一批 36 道多线索新题上，前五首里能找到目标的由 35 道增至 36 道，直接答对出处的由 32 道增至 34 道。标齐所有指定原文的有 32 道。前一版一次只标一联，无法标全这些跨联问题。检索中位耗时从 413 毫秒增加到 852 毫秒。没有配置段落索引时网页仍可用原来的方法。
+
+[题目与段号](evaluation/scene-multi-blind.json) · [逐题回复](evaluation/iteration7-blind.json) · [开发集与测试集说明](VALIDATION.md) · [曲线](reports/iteration7-evidence.png)
+
 ## 第六次迭代 v0.6.0
 
 打开网页，点《山居秋暝》下的“接着往下读一句”。读到“竹喧歸浣女”后，可以再问“下一句呢”，或在原文中点选另一句接着读。问作者时保留阅读位置，换诗、选同名作品和新建对话会分别处理。引用区标出的是当前这一句，点“查看原始记录”可以回到原始文件。
