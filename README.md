@@ -2,6 +2,24 @@
 
 本地独立课程项目。普通问答支持原文检索、同名消歧、多轮作品选择、来源引用和生成失败时抽取回退。仅收录代码、小型测量与文档，语料与模型按需下载。
 
+## 第八次迭代 v0.8.0
+
+“孤舟蓑笠翁”和“清泉石上流”都是原句。放在一起问，先检查它们能否出现在同一首诗里。若题名、作者或原句对不上，网页说明哪项不符，并把能查到的真实出处单列在下面，可以点进原作继续读。
+
+![核对两句诗的实际出处](reports/iteration8-corrections.png)
+
+在未参与调试的 36 道题中，两版都能找到 18 道正例的出处。对另外 18 道错配题，旧版明确指出 6 道不符，新版指出全部 18 道并列出实际来源。该测试只覆盖有引号的完整原句和给定的三种题型。系统按当前诗库的文本判断，异文或模糊描述需要另行核实。
+
+```sh
+python -m tangrag ask --question "“孤舟蓑笠翁”和“清泉石上流”出自同一首诗吗？"
+python -m scripts.verify_attribution
+python -m scripts.evaluate_attribution --suite final --output runtime/attribution-final.json
+```
+
+第三条命令连接正在运行的本地网页服务。另有 [LoRA 微调与测试说明](experiments/selector/README.md)，附训练代码、三次实验记录和一组可重放的增量权重。网页查原句使用全库逐字核对，生成与解释沿用 Qwen3-4B。微调针对独立的候选选择任务，两种评测分开记录。
+
+[36 道验收题](evaluation/attribution-final.json) · [网页逐题回答](evaluation/iteration8-final-v8.json) · [结果与限制](VALIDATION.md)
+
 ## 第七次迭代 v0.7.0
 
 如果记得“炉里的香烟像云，蝴蝶绕花飞，成双的鸳鸯在水里游”，可以用网页上的“分联检索与重排”查找温庭筠的《博山》。线索分散在两联，展开出处能同时看到对应的诗句。

@@ -1,0 +1,1590 @@
+{
+  "sha256": "36761af0862c95c9df19da3c7391f868d80860c0e185225d22560377a9b60884",
+  "corpus": "a7d4c61d1edc18610d97dc92300baf19208748f755b89596edae1e1d45f8728d",
+  "strategy": "passage",
+  "rows": [
+    {
+      "kind": "pair",
+      "question": "写“海客乘天风”的那首诗里也有“一去无踪迹”吗？",
+      "quotes": [
+        "海客乘天风",
+        "一去无踪迹"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T05a6c8c4a0f1"
+      ],
+      "quote_ids": [
+        "T05a6c8c4a0f1",
+        "T05a6c8c4a0f1"
+      ],
+      "response": {
+        "answer": "共找到 1 首。\n\n《估客行》——李白 [T05a6c8c4a0f1]\n海客乘天風，將船遠行役。\n譬如雲中鳥，一去無蹤跡。",
+        "status": "answered",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": "T05a6c8c4a0f1",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T05a6c8c4a0f1",
+            "indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 33.94
+    },
+    {
+      "kind": "title",
+      "question": "《宁哥来》这首诗中有“日映宫城雾半开”吗？",
+      "quotes": [
+        "日映宫城雾半开"
+      ],
+      "author": "",
+      "title": "宁哥来",
+      "gold_ids": [
+        "T01869a5c36b2"
+      ],
+      "quote_ids": [
+        "T01869a5c36b2"
+      ],
+      "response": {
+        "answer": "《寧哥來》——張祜 [T01869a5c36b2]\n日映宮城霧半開，太真簾下畏人猜。\n黃翻綽指向西樹，不信寧哥回馬來。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T01869a5c36b2",
+        "usage": {
+          "prompt_tokens": 346,
+          "completion_tokens": 34,
+          "total_tokens": 380
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T01869a5c36b2",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 1159.83
+    },
+    {
+      "kind": "author",
+      "question": "“时无魏公子”是李白的诗句吗？",
+      "quotes": [
+        "时无魏公子"
+      ],
+      "author": "李白",
+      "title": "",
+      "gold_ids": [
+        "T07514d9291b0"
+      ],
+      "quote_ids": [
+        "T07514d9291b0"
+      ],
+      "response": {
+        "answer": "《送侯十一》——李白 [T07514d9291b0]\n朱亥已擊晉，侯嬴尚隱身。\n時無魏公子，豈貴抱關人。\n余亦不火食，遊梁同在陳。\n空餘湛盧劍，贈爾託交親。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T07514d9291b0",
+        "usage": {
+          "prompt_tokens": 428,
+          "completion_tokens": 91,
+          "total_tokens": 519
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T07514d9291b0",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 2631.79
+    },
+    {
+      "kind": "pair",
+      "question": "这两句都写夜雨，“电照满床书”和“点滴侵寒梦”能在同一首诗里找到吗？",
+      "quotes": [
+        "电照满床书",
+        "点滴侵寒梦"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T019c1402d1fd",
+        "T041f7d6dd6ef"
+      ],
+      "response": {
+        "answer": "按这些条件，在当前诗库里没有找到同时写有电照满床书、点滴侵寒梦的作品。",
+        "status": "refused",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 18.2
+    },
+    {
+      "kind": "author",
+      "question": "读到“诗似冰壶见底清”，想问这句出自刘禹锡笔下吗？",
+      "quotes": [
+        "诗似冰壶见底清"
+      ],
+      "author": "刘禹锡",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T05ecdc0c22ec"
+      ],
+      "response": {
+        "answer": "《贈王侍御》——張籍 [T05ecdc0c22ec]\n心同野鶴與塵遠，詩似冰壺見底清。\n府縣同趨昨日事，升沈不改故人情。\n上陽春晚蕭蕭雨，洛水寒來夜夜聲。\n自歎獨爲折腰吏，可憐騘馬路傍行。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "reason": null,
+        "selected_id": "T05ecdc0c22ec",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T05ecdc0c22ec",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 16.98
+    },
+    {
+      "kind": "title",
+      "question": "《送人游南》中有一句是“行客思乡远”吗？",
+      "quotes": [
+        "行客思乡远"
+      ],
+      "author": "",
+      "title": "送人游南",
+      "gold_ids": [],
+      "quote_ids": [
+        "T086598b33106"
+      ],
+      "response": {
+        "answer": "《送人遊南》——齊己 [T0b255d8b1105]\n南國多山水，君遊興可知。\n船中江上景，晚泊早行時。\n子美遺魂地，藏真舊墨池。\n經過幾銷日，荒草裏尋碑。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T0b255d8b1105",
+        "usage": {
+          "prompt_tokens": 414,
+          "completion_tokens": 305,
+          "total_tokens": 719
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T0b255d8b1105",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": true,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 7994.98
+    },
+    {
+      "kind": "title",
+      "question": "我把“寒灯独夜人”抄在《宿诚禅师山房题赠》下面了，题目记对了吗？",
+      "quotes": [
+        "寒灯独夜人"
+      ],
+      "author": "",
+      "title": "宿诚禅师山房题赠",
+      "gold_ids": [],
+      "quote_ids": [
+        "T05916af0a210"
+      ],
+      "response": {
+        "answer": "《宿誠禪師山房題贈》——白居易 [T03a9f3253564]\n不出孤峰上，人間四十秋。\n視身如傳舍，閱世任東流。\n法爲因緣立，心從次第脩。\n中宵問真偈，有住是吾憂。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T03a9f3253564",
+        "usage": {
+          "prompt_tokens": 402,
+          "completion_tokens": 221,
+          "total_tokens": 623
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T03a9f3253564",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": true,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 7022.1
+    },
+    {
+      "kind": "title",
+      "question": "“唯爱门前双柳树”这句能在《忆远》里找到吗？",
+      "quotes": [
+        "唯爱门前双柳树"
+      ],
+      "author": "",
+      "title": "忆远",
+      "gold_ids": [
+        "T0b5cd5727b0b"
+      ],
+      "quote_ids": [
+        "T0b5cd5727b0b"
+      ],
+      "response": {
+        "answer": "《憶遠》——張籍 [T0b5cd5727b0b]\n行人猶未有歸期，萬里初程日暮時。\n唯愛門前雙柳樹，枝枝葉葉不相離。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T0b5cd5727b0b",
+        "usage": {
+          "prompt_tokens": 328,
+          "completion_tokens": 92,
+          "total_tokens": 420
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T0b5cd5727b0b",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 3022.07
+    },
+    {
+      "kind": "title",
+      "question": "《题杜秀才水亭》里写过“百里洲前客棹还”吗？",
+      "quotes": [
+        "百里洲前客棹还"
+      ],
+      "author": "",
+      "title": "题杜秀才水亭",
+      "gold_ids": [],
+      "quote_ids": [
+        "T0760f66d0fd9"
+      ],
+      "response": {
+        "answer": "《題杜秀才水亭》——陸龜蒙 [T04b543344da8]\n曉和風露立晴煙，秖恐腥魂涴洞天。\n雲肆有龍君若買，便敲初日鑄金錢。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T04b543344da8",
+        "usage": {
+          "prompt_tokens": 330,
+          "completion_tokens": 110,
+          "total_tokens": 440
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T04b543344da8",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": true,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 3623.92
+    },
+    {
+      "kind": "author",
+      "question": "能帮我确认一下“四味清新香助茶”是不是郑谷写的吗？",
+      "quotes": [
+        "四味清新香助茶"
+      ],
+      "author": "郑谷",
+      "title": "",
+      "gold_ids": [
+        "T00a1de40f2ba"
+      ],
+      "quote_ids": [
+        "T00a1de40f2ba"
+      ],
+      "response": {
+        "answer": "[T00a1de40f2ba] 鄭谷 宗人惠四藥  \n宗人忽惠西山藥，四味清新香助茶。  \n爽得心神便騎鶴，何須燒得白朱砂。  \n\n是的，“四味清新香助茶”出自郑谷的《宗人惠四藥》。[T00a1de40f2ba]",
+        "status": "answered",
+        "mode": "generated",
+        "reason": null,
+        "selected_id": "T00a1de40f2ba",
+        "usage": {
+          "prompt_tokens": 358,
+          "completion_tokens": 94,
+          "total_tokens": 452
+        },
+        "fallback": false,
+        "references": [
+          {
+            "id": "T00a1de40f2ba",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 2802.5
+    },
+    {
+      "kind": "pair",
+      "question": "想核实一下，“啼涩饥喉咽”和“独立池边风雪多”写在同一首诗里吗？",
+      "quotes": [
+        "啼涩饥喉咽",
+        "独立池边风雪多"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T028f325d68db",
+        "T05b4e4534fa3"
+      ],
+      "response": {
+        "answer": "按这些条件，在当前诗库里没有找到同时写有啼涩饥喉咽、独立池边风雪多的作品。",
+        "status": "refused",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 19.48
+    },
+    {
+      "kind": "pair",
+      "question": "写“门底桃源水”的诗和写“清泉流眼底”的诗是同一首吗？",
+      "quotes": [
+        "门底桃源水",
+        "清泉流眼底"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T09c6d67f731f",
+        "T08c0e152dbce"
+      ],
+      "response": {
+        "answer": "按这些条件，在当前诗库里没有找到同时写有门底桃源水、清泉流眼底的作品。",
+        "status": "refused",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 16.21
+    },
+    {
+      "kind": "author",
+      "question": "我记得“无端千树柳”是白居易的诗句，记得对吗？",
+      "quotes": [
+        "无端千树柳"
+      ],
+      "author": "白居易",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T09c4e0d38255"
+      ],
+      "response": {
+        "answer": "《不飲贈官妓》——杜牧 [T09c4e0d38255]\n芳草正得意，汀洲日欲西。\n無端千樹柳，更拂一條溪。\n幾朵梅堪折，何人手好攜。\n誰憐佳麗地，春恨却悽悽。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T09c4e0d38255",
+        "usage": {
+          "prompt_tokens": 337,
+          "completion_tokens": 67,
+          "total_tokens": 404
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T09c4e0d38255",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 2237.44
+    },
+    {
+      "kind": "author",
+      "question": "李白写过“知音世所稀”这句吗？",
+      "quotes": [
+        "知音世所稀"
+      ],
+      "author": "李白",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T0848389dc990"
+      ],
+      "response": {
+        "answer": "《留別王侍御維》——孟浩然 [T0848389dc990]\n寂寂竟何待，朝朝空自歸。\n欲尋芳草去，惜與故人違。\n當路誰相假，知音世所稀。\n秪應守索寞，還掩故園扉。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T0848389dc990",
+        "usage": {
+          "prompt_tokens": 314,
+          "completion_tokens": 125,
+          "total_tokens": 439
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T0848389dc990",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 3141.23
+    },
+    {
+      "kind": "author",
+      "question": "“十岁佩觿娇稚子”是元稹的原句吗？",
+      "quotes": [
+        "十岁佩觿娇稚子"
+      ],
+      "author": "元稹",
+      "title": "",
+      "gold_ids": [
+        "T059bea8685de"
+      ],
+      "quote_ids": [
+        "T059bea8685de"
+      ],
+      "response": {
+        "answer": "《贈嚴童子》——元稹 [T059bea8685de]\n衛瓘諸孫衛玠珍，可憐雛鳳好青春。\n解拈玉葉排新句，認得金環識舊身。\n十歲佩觿嬌稚子，八行飛札老成人。\n楊公莫訝清無業，家有驪珠不復貧。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T059bea8685de",
+        "usage": {
+          "prompt_tokens": 365,
+          "completion_tokens": 33,
+          "total_tokens": 398
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T059bea8685de",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 1074.29
+    },
+    {
+      "kind": "title",
+      "question": "我给“落尽高天日”标的出处是《河亭晴望》，对不对？",
+      "quotes": [
+        "落尽高天日"
+      ],
+      "author": "",
+      "title": "河亭晴望",
+      "gold_ids": [],
+      "quote_ids": [
+        "T0905714905a0"
+      ],
+      "response": {
+        "answer": "《河亭晴望》——白居易 [T0387e41e2f30]\n風轉雲頭歛，煙銷水面開。\n晴虹橋影出，秋雁櫓聲來。\n郡靜官初罷，鄉遙信未迴。\n明朝是重九，誰勸菊花桮。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T0387e41e2f30",
+        "usage": {
+          "prompt_tokens": 383,
+          "completion_tokens": 150,
+          "total_tokens": 533
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T0387e41e2f30",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": true,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 4753.59
+    },
+    {
+      "kind": "pair",
+      "question": "我只记得“苔色上春阁”和“此日南来使”，两句的出处是同一首诗吗？",
+      "quotes": [
+        "苔色上春阁",
+        "此日南来使"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T04442bd6cb58"
+      ],
+      "quote_ids": [
+        "T04442bd6cb58",
+        "T04442bd6cb58"
+      ],
+      "response": {
+        "answer": "共找到 1 首。\n\n《喜遠書》——許渾 [T04442bd6cb58]\n苔色上春閣，柳陰移晚窗。\n此日南來使，金盤魚一雙。",
+        "status": "answered",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": "T04442bd6cb58",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T04442bd6cb58",
+            "indices": [
+              2,
+              4
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 18.74
+    },
+    {
+      "kind": "pair",
+      "question": "我背的“半醉闲行湖岸东”和“十里沙堤明月中”出自同一首诗吗？",
+      "quotes": [
+        "半醉闲行湖岸东",
+        "十里沙堤明月中"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T054f102edb1a"
+      ],
+      "quote_ids": [
+        "T054f102edb1a",
+        "T054f102edb1a"
+      ],
+      "response": {
+        "answer": "共找到 1 首。\n\n《夜歸》——白居易 [T054f102edb1a]\n半醉閑行湖岸東，馬鞭敲鐙轡瓏璁。\n萬株松樹青山上，十里沙堤明月中。",
+        "status": "answered",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": "T054f102edb1a",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T054f102edb1a",
+            "indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 28.15
+    },
+    {
+      "kind": "title",
+      "question": "《新笋》里有没有“参差出小栏”这句？",
+      "quotes": [
+        "参差出小栏"
+      ],
+      "author": "",
+      "title": "新笋",
+      "gold_ids": [
+        "T015e2d5ab343"
+      ],
+      "quote_ids": [
+        "T015e2d5ab343"
+      ],
+      "response": {
+        "answer": "《新笋》——齊己 [T015e2d5ab343]\n亂迸苔錢破，參差出小欄。\n層層離錦籜，節節露琅玕。\n直上心終勁，四垂煙漸寬。\n欲知含古律，試剪鳳簫看。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T015e2d5ab343",
+        "usage": {
+          "prompt_tokens": 345,
+          "completion_tokens": 43,
+          "total_tokens": 388
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T015e2d5ab343",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 1311.02
+    },
+    {
+      "kind": "pair",
+      "question": "“几向双松石上弹”和“掀天羯鼓满长安”是同一首诗里的句子吗？",
+      "quotes": [
+        "几向双松石上弹",
+        "掀天羯鼓满长安"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T06d3b16b81e2"
+      ],
+      "quote_ids": [
+        "T06d3b16b81e2",
+        "T06d3b16b81e2"
+      ],
+      "response": {
+        "answer": "共找到 1 首。\n\n《贈琴客》——齊己 [T06d3b16b81e2]\n曾攜五老峰前過，幾向雙松石上彈。\n此境此身誰更愛，掀天羯鼓滿長安。",
+        "status": "answered",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": "T06d3b16b81e2",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T06d3b16b81e2",
+            "indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 20.89
+    },
+    {
+      "kind": "author",
+      "question": "有人把“闺中只是空相忆”署作王昌龄，这个署名对吗？",
+      "quotes": [
+        "闺中只是空相忆"
+      ],
+      "author": "王昌龄",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T09b49ea43ac4"
+      ],
+      "response": {
+        "answer": "《題苜蓿峰寄家人》——岑參 [T09b49ea43ac4]\n苜蓿峰邊逢立春，胡蘆河上淚沾巾。\n閨中只是空相憶，不見沙場愁殺人。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T09b49ea43ac4",
+        "usage": {
+          "prompt_tokens": 392,
+          "completion_tokens": 81,
+          "total_tokens": 473
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T09b49ea43ac4",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 2526.77
+    },
+    {
+      "kind": "title",
+      "question": "想查查《滩声》的原句，里头写了“玉管朱弦可要听”吗？",
+      "quotes": [
+        "玉管朱弦可要听"
+      ],
+      "author": "",
+      "title": "滩声",
+      "gold_ids": [
+        "T06d589a50321"
+      ],
+      "quote_ids": [
+        "T06d589a50321"
+      ],
+      "response": {
+        "answer": "[T06d589a50321] 白居易 灘聲  \n碧玉班班沙歷歷，清流決決響泠泠。  \n自從造得灘聲後，玉管朱弦可要聽。  \n\n证据明确包含“玉管朱弦可要聽”。",
+        "status": "answered",
+        "mode": "generated",
+        "reason": null,
+        "selected_id": "T06d589a50321",
+        "usage": {
+          "prompt_tokens": 414,
+          "completion_tokens": 71,
+          "total_tokens": 485
+        },
+        "fallback": false,
+        "references": [
+          {
+            "id": "T06d589a50321",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 2335.49
+    },
+    {
+      "kind": "title",
+      "question": "老师提到的“久贫还往少”是在《寄浙东韩八评事》里吗？",
+      "quotes": [
+        "久贫还往少"
+      ],
+      "author": "",
+      "title": "寄浙东韩八评事",
+      "gold_ids": [],
+      "quote_ids": [
+        "T058a89de538f"
+      ],
+      "response": {
+        "answer": "《寄浙東韓八評事》——杜牧 [T075edf231e4a]\n一笑五雲溪上舟，跳丸日月十經秋。\n鬢衰酒減欲誰泥，跡辱魂慙好自尤。\n夢寐幾回迷蛺蝶，文章應解伴牢愁。\n無窮塵土無聊事，不得清言解不休。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T075edf231e4a",
+        "usage": {
+          "prompt_tokens": 377,
+          "completion_tokens": 93,
+          "total_tokens": 470
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T075edf231e4a",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": true,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 3075.67
+    },
+    {
+      "kind": "author",
+      "question": "请帮我核对“梅花万里外”的作者是不是孟浩然。",
+      "quotes": [
+        "梅花万里外"
+      ],
+      "author": "孟浩然",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T055de3a82dd9"
+      ],
+      "response": {
+        "answer": "《寄楊五桂州譚》——杜甫 [T055de3a82dd9]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "reason": null,
+        "selected_id": "T055de3a82dd9",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T055de3a82dd9",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 20.63
+    },
+    {
+      "kind": "author",
+      "question": "“春愁如客何”这句归在刘长卿名下对不对？",
+      "quotes": [
+        "春愁如客何"
+      ],
+      "author": "刘长卿",
+      "title": "",
+      "gold_ids": [
+        "T08e15d017d92"
+      ],
+      "quote_ids": [
+        "T08e15d017d92"
+      ],
+      "response": {
+        "answer": "“春愁如客何”这句出自[T08e15d017d92] 劉長卿 清明日青龍寺上方，因此归在刘长卿名下是对的。[T08e15d017d92]",
+        "status": "answered",
+        "mode": "generated",
+        "reason": null,
+        "selected_id": "T08e15d017d92",
+        "usage": {
+          "prompt_tokens": 353,
+          "completion_tokens": 63,
+          "total_tokens": 416
+        },
+        "fallback": false,
+        "references": [
+          {
+            "id": "T08e15d017d92",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 2092.22
+    },
+    {
+      "kind": "pair",
+      "question": "背到“送客出柴门”时想起了“千里万里心”，这两句属于同一首诗吗？",
+      "quotes": [
+        "送客出柴门",
+        "千里万里心"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T001d88d48e8b",
+        "T03c341cccd00"
+      ],
+      "response": {
+        "answer": "按这些条件，在当前诗库里没有找到同时写有送客出柴门、千里万里心的作品。",
+        "status": "refused",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 18.38
+    },
+    {
+      "kind": "pair",
+      "question": "“郡中乞假来相访”和“云碓无人水自舂”能对上同一首诗吗？",
+      "quotes": [
+        "郡中乞假来相访",
+        "云碓无人水自舂"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T0a4440bebf31"
+      ],
+      "quote_ids": [
+        "T0a4440bebf31",
+        "T0a4440bebf31"
+      ],
+      "response": {
+        "answer": "共找到 1 首。\n\n《尋郭道士不遇》——白居易 [T0a4440bebf31]\n郡中乞假來相訪，洞裏朝元去不逢。\n藥爐有火丹應伏，雲碓無人水自舂。",
+        "status": "answered",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": "T0a4440bebf31",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T0a4440bebf31",
+            "indices": [
+              1,
+              3
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 17.35
+    },
+    {
+      "kind": "title",
+      "question": "有句诗是“孤枕在西楼”，诗题是《思故人》吗？",
+      "quotes": [
+        "孤枕在西楼"
+      ],
+      "author": "",
+      "title": "思故人",
+      "gold_ids": [],
+      "quote_ids": [
+        "T08192ac79e37"
+      ],
+      "response": {
+        "answer": "《思故人》——羅隱 [T076efbc702c5]\n故人不可見，聊復拂鳴琴。\n鵲繞風枝急，螢藏露草深。\n平生四方志，此夜五湖心。\n惆悵友朋盡，洋洋漫好音。\n\n以上为知识库收录原文；相关背景与解释仍需额外文献核验。",
+        "status": "answered",
+        "mode": "extractive",
+        "reason": null,
+        "selected_id": "T076efbc702c5",
+        "usage": {
+          "prompt_tokens": 351,
+          "completion_tokens": 210,
+          "total_tokens": 561
+        },
+        "fallback": true,
+        "references": [
+          {
+            "id": "T076efbc702c5",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": true,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 6334.35
+    },
+    {
+      "kind": "author",
+      "question": "写“回首一悲哀”的诗人是杜甫吗？",
+      "quotes": [
+        "回首一悲哀"
+      ],
+      "author": "杜甫",
+      "title": "",
+      "gold_ids": [
+        "T02e4c831f92c"
+      ],
+      "quote_ids": [
+        "T02e4c831f92c"
+      ],
+      "response": {
+        "answer": "是。  \n证据：[T02e4c831f92c] 杜甫 選愁 中有“回首一悲哀”。",
+        "status": "answered",
+        "mode": "generated",
+        "reason": null,
+        "selected_id": "T02e4c831f92c",
+        "usage": {
+          "prompt_tokens": 391,
+          "completion_tokens": 35,
+          "total_tokens": 426
+        },
+        "fallback": false,
+        "references": [
+          {
+            "id": "T02e4c831f92c",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 1287.02
+    },
+    {
+      "kind": "author",
+      "question": "笔记上“灯火雨中船”旁边写着杜牧，作者标对了吗？",
+      "quotes": [
+        "灯火雨中船"
+      ],
+      "author": "杜牧",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T04ac36b757c9"
+      ],
+      "response": {
+        "answer": "《送淮陰孫令之官》——溫庭筠 [T04ac36b757c9]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "reason": null,
+        "selected_id": "T04ac36b757c9",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T04ac36b757c9",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": false,
+        "explicit_refusal": false,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": true
+      },
+      "milliseconds": 21.4
+    },
+    {
+      "kind": "author",
+      "question": "“成由勤俭破由奢”这句的作者是李商隐吗？",
+      "quotes": [
+        "成由勤俭破由奢"
+      ],
+      "author": "李商隐",
+      "title": "",
+      "gold_ids": [
+        "T02f50b848ab0"
+      ],
+      "quote_ids": [
+        "T02f50b848ab0"
+      ],
+      "response": {
+        "answer": "《詠史》——李商隱 [T02f50b848ab0]",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "reason": null,
+        "selected_id": "T02f50b848ab0",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T02f50b848ab0",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 19.94
+    },
+    {
+      "kind": "title",
+      "question": "我在核对《闻雷》的原文，里面有“惊枯草木开”吗？",
+      "quotes": [
+        "惊枯草木开"
+      ],
+      "author": "",
+      "title": "闻雷",
+      "gold_ids": [
+        "T08fe33f66f69"
+      ],
+      "quote_ids": [
+        "T08fe33f66f69"
+      ],
+      "response": {
+        "answer": "《聞雷》——白居易 [T08fe33f66f69]\n瘴地風霜早，溫天氣候催。\n窮冬不見雪，正月已聞雷。\n震蟄蟲蛇出，驚枯草木開。\n空餘客方寸，依舊似寒灰。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "reason": null,
+        "selected_id": "T08fe33f66f69",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T08fe33f66f69",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 31.73
+    },
+    {
+      "kind": "title",
+      "question": "我想确认“满丛烟露月当楼”是否出自《题河中紫极宫》。",
+      "quotes": [
+        "满丛烟露月当楼"
+      ],
+      "author": "",
+      "title": "题河中紫极宫",
+      "gold_ids": [
+        "T02ea5d4f17f3"
+      ],
+      "quote_ids": [
+        "T02ea5d4f17f3"
+      ],
+      "response": {
+        "answer": "《題河中紫極宮》——溫庭筠 [T02ea5d4f17f3]\n昔年曾伴玉真遊，每到仙宮即是秋。\n曼倩不歸花落盡，滿叢煙露月當樓。",
+        "status": "answered",
+        "mode": "verified-extraction",
+        "reason": null,
+        "selected_id": "T02ea5d4f17f3",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T02ea5d4f17f3",
+            "indices": []
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 5.8
+    },
+    {
+      "kind": "pair",
+      "question": "我把“芦花深泽静垂纶”和“直钩钓国更谁如”记成了同一首诗里的两句，这样记对吗？",
+      "quotes": [
+        "芦花深泽静垂纶",
+        "直钩钓国更谁如"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T02a381a65fa2",
+        "T05c251221bc6"
+      ],
+      "response": {
+        "answer": "按这些条件，在当前诗库里没有找到同时写有芦花深泽静垂纶、直钩钓国更谁如的作品。",
+        "status": "refused",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 15.1
+    },
+    {
+      "kind": "pair",
+      "question": "我摘录的“秋风满关树”和“江上正秋鸿”是不是出自同一首诗？",
+      "quotes": [
+        "秋风满关树",
+        "江上正秋鸿"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T028cbc121b21",
+        "T05354c0e1936"
+      ],
+      "response": {
+        "answer": "按这些条件，在当前诗库里没有找到同时写有秋风满关树、江上正秋鸿的作品。",
+        "status": "refused",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": false,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 16.35
+    },
+    {
+      "kind": "pair",
+      "question": "“薄田供岁酒”跟“山厨夜火深”是从同一首诗里摘出来的吗？",
+      "quotes": [
+        "薄田供岁酒",
+        "山厨夜火深"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T01971cad93a0"
+      ],
+      "quote_ids": [
+        "T01971cad93a0",
+        "T01971cad93a0"
+      ],
+      "response": {
+        "answer": "共找到 1 首。\n\n《歲暇題茅茨》——錢起 [T01971cad93a0]\n薄田供歲酒，喬木待新禽。\n溪路春雲重，山廚夜火深。",
+        "status": "answered",
+        "mode": "literal-search",
+        "reason": null,
+        "selected_id": "T01971cad93a0",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T01971cad93a0",
+            "indices": [
+              2,
+              3
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      },
+      "milliseconds": 20.77
+    }
+  ],
+  "summary": {
+    "n": 36,
+    "strict": 24,
+    "unsupported_references": 6,
+    "unsupported_over_answered": 0.2,
+    "statuses": {
+      "answered": 30,
+      "refused": 6
+    },
+    "positive": 18,
+    "negative": 18,
+    "positive_cited": 18,
+    "positive_complete": 17,
+    "explicit_refusals": 6,
+    "corrected": 0,
+    "answered_without_joint_match": 12,
+    "positive_citation_f1": 1.0,
+    "by_kind": {
+      "pair": 12,
+      "author": 6,
+      "title": 6
+    }
+  }
+}

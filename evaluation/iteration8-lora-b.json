@@ -1,0 +1,3201 @@
+{
+  "params": {
+    "base": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "split_seed": 20261229,
+    "train_seed": 20261230,
+    "lr": 0.0002,
+    "epochs": 3,
+    "batch": 4,
+    "accumulate": 4,
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "v_proj"
+    ],
+    "trainable": 1146880,
+    "total": 597196800,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.01,
+    "model_dtype": "bfloat16",
+    "answer_tokens": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "constrained_scores": "argmax at first answer position over 0..4 only",
+    "loss": "full vocabulary cross entropy on the first answer token only",
+    "selection": "greatest dev exact accuracy, earliest epoch on ties",
+    "smoke": false,
+    "device": "NVIDIA L40S",
+    "versions": {
+      "torch": "2.14.0",
+      "transformers": "5.8.0",
+      "peft": "0.18.1",
+      "accelerate": "1.11.0",
+      "safetensors": "0.8.0",
+      "numpy": "2.4.6"
+    }
+  },
+  "dataset": {
+    "seed": 20261229,
+    "reserved_count": 229,
+    "reserved_sha256": "82c2e9e8e154146e0648704c1e213664ce78faf322e1054157f7b3276effbdb8",
+    "protocol": "Four pieces of evidence, label 0 when no single work matches, disjoint title, work and line sets.",
+    "splits": {
+      "train": {
+        "n": 768,
+        "sha256": "db2ff69c41c89808b8f1426ae9c2bacc4a82d02475d724020efb4b6e572cd01b",
+        "labels": {
+          "3": 96,
+          "4": 96,
+          "0": 384,
+          "2": 96,
+          "1": 96
+        }
+      },
+      "dev": {
+        "n": 96,
+        "sha256": "74898216605c5f2fef77caee92b8685dda59ba19aaeadeba538e56027d4fe3e8",
+        "labels": {
+          "2": 12,
+          "3": 12,
+          "1": 12,
+          "0": 48,
+          "4": 12
+        }
+      },
+      "test": {
+        "n": 192,
+        "sha256": "aebb787ce09cb63e9841e5500a43d605b4341b0006a72b23931adbaf788612a8",
+        "labels": {
+          "0": 96,
+          "1": 24,
+          "4": 24,
+          "3": 24,
+          "2": 24
+        }
+      }
+    }
+  },
+  "baseline_dev": {
+    "n": 96,
+    "correct": 13,
+    "accuracy": 0.135417,
+    "positive": 48,
+    "positive_right": 13,
+    "negative": 48,
+    "no_match_wrong": 48,
+    "no_match_correct": 0,
+    "accepted": 96,
+    "wrong_assignments": 83,
+    "unsupported_fraction": 0.864583,
+    "by_kind": {
+      "author": {
+        "n": 32,
+        "correct": 4
+      },
+      "pair": {
+        "n": 32,
+        "correct": 4
+      },
+      "title": {
+        "n": 32,
+        "correct": 5
+      }
+    },
+    "distribution": {
+      "1": 93,
+      "3": 1,
+      "4": 1,
+      "2": 1
+    }
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "mean_loss": 0.8070531485094156,
+      "dev": {
+        "n": 96,
+        "correct": 96,
+        "accuracy": 1.0,
+        "positive": 48,
+        "positive_right": 48,
+        "negative": 48,
+        "no_match_wrong": 0,
+        "no_match_correct": 48,
+        "accepted": 48,
+        "wrong_assignments": 0,
+        "unsupported_fraction": 0.0,
+        "by_kind": {
+          "author": {
+            "n": 32,
+            "correct": 32
+          },
+          "pair": {
+            "n": 32,
+            "correct": 32
+          },
+          "title": {
+            "n": 32,
+            "correct": 32
+          }
+        },
+        "distribution": {
+          "2": 12,
+          "3": 12,
+          "1": 12,
+          "0": 48,
+          "4": 12
+        }
+      },
+      "batch_loss": [
+        6.652833,
+        1.777268,
+        7.888158,
+        6.20454,
+        2.328437,
+        1.133443,
+        4.24359,
+        0.924437,
+        3.003539,
+        2.474614,
+        5.65322,
+        5.151628,
+        3.103498,
+        3.480015,
+        4.339545,
+        2.772791,
+        2.012187,
+        1.378145,
+        1.866397,
+        3.248726,
+        1.420672,
+        1.528705,
+        1.029688,
+        1.640205,
+        1.442532,
+        1.513117,
+        1.248667,
+        1.573504,
+        1.511708,
+        1.01365,
+        1.283459,
+        0.963844,
+        1.329767,
+        0.85767,
+        1.120356,
+        0.747263,
+        1.35126,
+        1.393744,
+        1.472904,
+        1.47121,
+        1.090761,
+        1.066847,
+        0.7688,
+        0.894329,
+        0.780917,
+        0.535169,
+        0.618054,
+        0.939981,
+        0.754155,
+        1.109364,
+        0.978562,
+        0.744641,
+        0.719028,
+        0.844108,
+        0.54828,
+        1.215948,
+        0.276969,
+        0.759736,
+        0.962757,
+        0.453198,
+        1.012558,
+        0.372673,
+        0.42644,
+        0.877521,
+        0.180218,
+        0.608193,
+        0.588711,
+        1.418027,
+        0.7828,
+        0.717447,
+        0.530247,
+        0.517429,
+        0.91893,
+        0.358397,
+        0.486931,
+        0.527602,
+        0.570562,
+        0.410377,
+        0.397824,
+        1.013676,
+        0.734347,
+        0.420822,
+        1.051423,
+        0.578902,
+        0.697101,
+        0.836964,
+        0.346947,
+        0.421058,
+        0.300916,
+        0.17927,
+        0.281924,
+        0.206093,
+        0.53987,
+        0.349463,
+        0.398261,
+        0.837281,
+        0.128374,
+        0.300014,
+        0.704816,
+        0.877761,
+        0.18357,
+        0.367444,
+        0.333517,
+        0.871519,
+        0.2807,
+        0.094638,
+        0.260717,
+        0.337648,
+        0.208662,
+        1.802403,
+        0.706609,
+        0.2892,
+        0.0787,
+        0.121051,
+        0.176459,
+        0.011523,
+        0.332402,
+        0.034987,
+        0.866827,
+        0.029156,
+        0.029732,
+        0.082039,
+        1.230304,
+        0.27864,
+        0.007935,
+        0.091548,
+        0.368275,
+        0.073038,
+        0.461259,
+        0.032256,
+        0.156578,
+        0.005477,
+        0.293517,
+        0.014394,
+        0.037364,
+        0.082515,
+        0.252374,
+        0.200487,
+        0.0193,
+        0.018113,
+        0.001288,
+        0.043043,
+        0.324497,
+        0.18279,
+        0.118587,
+        0.007351,
+        0.31459,
+        0.00453,
+        0.207841,
+        0.234352,
+        0.193991,
+        0.085479,
+        0.053006,
+        0.596142,
+        0.026552,
+        0.00735,
+        0.179674,
+        1.86459,
+        0.020178,
+        0.003061,
+        0.019009,
+        0.009566,
+        1.071124,
+        0.24447,
+        0.006054,
+        0.041853,
+        0.036786,
+        1.949842,
+        0.218154,
+        0.008987,
+        0.005353,
+        0.026024,
+        0.102846,
+        0.016111,
+        0.059291,
+        0.017847,
+        0.065376,
+        0.001393,
+        0.002703,
+        0.002912,
+        0.004627,
+        0.085043,
+        0.484456,
+        0.001152,
+        0.017319,
+        0.077661,
+        0.178863,
+        0.029472,
+        0.002358,
+        0.049637,
+        0.004031,
+        0.001404
+      ]
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 0.034967124385813474,
+      "dev": {
+        "n": 96,
+        "correct": 95,
+        "accuracy": 0.989583,
+        "positive": 48,
+        "positive_right": 47,
+        "negative": 48,
+        "no_match_wrong": 0,
+        "no_match_correct": 48,
+        "accepted": 47,
+        "wrong_assignments": 0,
+        "unsupported_fraction": 0.0,
+        "by_kind": {
+          "author": {
+            "n": 32,
+            "correct": 32
+          },
+          "pair": {
+            "n": 32,
+            "correct": 31
+          },
+          "title": {
+            "n": 32,
+            "correct": 32
+          }
+        },
+        "distribution": {
+          "2": 12,
+          "3": 11,
+          "1": 12,
+          "0": 49,
+          "4": 12
+        }
+      },
+      "batch_loss": [
+        0.035966,
+        0.035991,
+        0.007528,
+        0.020341,
+        0.002726,
+        0.010149,
+        0.000329,
+        0.004418,
+        0.133161,
+        0.005942,
+        0.00339,
+        0.002832,
+        0.001579,
+        0.000135,
+        0.057554,
+        0.000295,
+        0.000691,
+        0.000309,
+        0.001051,
+        0.000448,
+        0.000582,
+        0.000301,
+        0.000202,
+        0.000164,
+        0.000371,
+        0.000898,
+        0.000354,
+        7.3e-05,
+        0.000315,
+        0.000122,
+        0.000514,
+        0.001973,
+        0.000186,
+        0.000137,
+        5e-05,
+        7.4e-05,
+        1.7e-05,
+        0.000374,
+        5.8e-05,
+        0.000749,
+        0.003624,
+        6.3e-05,
+        2.8e-05,
+        8.4e-05,
+        1.6e-05,
+        3.8e-05,
+        5e-05,
+        7.8e-05,
+        4e-06,
+        2.1e-05,
+        6.8e-05,
+        1.7e-05,
+        1.3e-05,
+        7e-06,
+        2.8e-05,
+        0.001206,
+        0.001709,
+        3.1e-05,
+        2.1e-05,
+        3e-06,
+        8e-06,
+        2.9e-05,
+        2.4e-05,
+        2e-05,
+        7.7e-05,
+        1.5e-05,
+        8.9e-05,
+        0.000201,
+        6e-06,
+        0.822883,
+        7e-05,
+        4e-06,
+        1.4e-05,
+        5e-06,
+        1e-05,
+        3e-06,
+        8e-06,
+        0.000103,
+        2.5e-05,
+        6e-06,
+        3e-06,
+        9.6e-05,
+        6e-06,
+        1.2e-05,
+        8e-06,
+        1.5e-05,
+        4.8e-05,
+        1.3e-05,
+        1.8e-05,
+        2e-06,
+        7e-06,
+        2.2e-05,
+        2e-06,
+        8.8e-05,
+        4.4e-05,
+        1.2e-05,
+        2.4e-05,
+        4e-06,
+        1e-05,
+        8e-06,
+        1.5e-05,
+        8.3e-05,
+        6e-06,
+        0.0,
+        3.250004,
+        7e-06,
+        1e-06,
+        6e-06,
+        4e-06,
+        6e-06,
+        1.1e-05,
+        5e-06,
+        1.2e-05,
+        3.6e-05,
+        2e-05,
+        3e-06,
+        2e-06,
+        5e-06,
+        5e-06,
+        2e-05,
+        5.3e-05,
+        5e-06,
+        3e-06,
+        1e-06,
+        4e-06,
+        8.7e-05,
+        2.4e-05,
+        3e-06,
+        2e-06,
+        6e-06,
+        2e-06,
+        8e-06,
+        4e-06,
+        5e-06,
+        6e-06,
+        2e-06,
+        1.4e-05,
+        1.1e-05,
+        1.3e-05,
+        4e-06,
+        4e-06,
+        8e-06,
+        5e-05,
+        5e-06,
+        1.2e-05,
+        2e-06,
+        1e-06,
+        2e-06,
+        1e-06,
+        4e-06,
+        3e-06,
+        2e-06,
+        3e-06,
+        1.6e-05,
+        1.7e-05,
+        3e-06,
+        2e-06,
+        3e-06,
+        1.8e-05,
+        9e-06,
+        2.1e-05,
+        1.5e-05,
+        1.7e-05,
+        1.2e-05,
+        1e-06,
+        1.3e-05,
+        1.4e-05,
+        1e-06,
+        1e-06,
+        4.5e-05,
+        2e-06,
+        1.4e-05,
+        0.003137,
+        8e-06,
+        3.2e-05,
+        3e-06,
+        2e-06,
+        5e-06,
+        2e-06,
+        0.000747,
+        0.013802,
+        3.3e-05,
+        3e-06,
+        1e-06,
+        1e-06,
+        2.28146,
+        3.5e-05,
+        1e-06,
+        3e-06,
+        4e-06,
+        1.4e-05,
+        7.2e-05
+      ]
+    },
+    {
+      "epoch": 3,
+      "mean_loss": 0.0005184399251098407,
+      "dev": {
+        "n": 96,
+        "correct": 95,
+        "accuracy": 0.989583,
+        "positive": 48,
+        "positive_right": 47,
+        "negative": 48,
+        "no_match_wrong": 0,
+        "no_match_correct": 48,
+        "accepted": 47,
+        "wrong_assignments": 0,
+        "unsupported_fraction": 0.0,
+        "by_kind": {
+          "author": {
+            "n": 32,
+            "correct": 32
+          },
+          "pair": {
+            "n": 32,
+            "correct": 31
+          },
+          "title": {
+            "n": 32,
+            "correct": 32
+          }
+        },
+        "distribution": {
+          "2": 12,
+          "3": 11,
+          "1": 12,
+          "0": 49,
+          "4": 12
+        }
+      },
+      "batch_loss": [
+        2e-06,
+        2e-06,
+        3e-06,
+        2e-06,
+        5e-06,
+        4e-06,
+        5e-06,
+        4e-06,
+        1e-06,
+        6e-06,
+        4e-06,
+        2e-06,
+        1.3e-05,
+        2e-06,
+        0.015506,
+        1e-06,
+        6e-06,
+        1e-06,
+        3e-06,
+        5e-06,
+        4e-06,
+        3e-06,
+        1.3e-05,
+        1.2e-05,
+        1e-05,
+        1e-06,
+        1e-06,
+        1.1e-05,
+        4e-06,
+        1e-06,
+        3e-06,
+        0.0634,
+        2e-06,
+        3e-06,
+        2e-06,
+        0.000547,
+        1.8e-05,
+        3e-06,
+        2.1e-05,
+        1e-06,
+        1e-06,
+        6e-06,
+        3e-06,
+        7e-06,
+        5e-06,
+        2e-06,
+        4e-06,
+        7e-06,
+        1.2e-05,
+        2.6e-05,
+        2e-06,
+        2.4e-05,
+        5e-06,
+        3e-06,
+        1e-05,
+        1.1e-05,
+        4e-06,
+        1e-06,
+        1.2e-05,
+        5.7e-05,
+        7e-06,
+        1.9e-05,
+        2.9e-05,
+        4e-06,
+        5e-06,
+        1e-06,
+        1.8e-05,
+        7e-06,
+        4e-06,
+        6e-06,
+        1.4e-05,
+        1e-06,
+        4e-06,
+        3e-06,
+        6e-06,
+        3e-06,
+        8e-06,
+        7.2e-05,
+        1.8e-05,
+        6e-06,
+        9e-06,
+        6e-06,
+        2e-06,
+        1e-05,
+        0.000301,
+        4e-06,
+        2e-06,
+        6e-06,
+        2.3e-05,
+        6e-06,
+        1.9e-05,
+        2e-06,
+        9e-06,
+        2e-06,
+        1.1e-05,
+        4e-06,
+        6e-06,
+        1e-06,
+        7.1e-05,
+        3e-06,
+        4e-06,
+        1.1e-05,
+        4e-06,
+        6e-06,
+        1e-06,
+        5e-06,
+        1e-06,
+        7e-06,
+        5e-06,
+        8e-06,
+        3e-06,
+        4e-06,
+        2e-06,
+        8e-06,
+        3e-06,
+        3e-06,
+        6e-06,
+        2e-06,
+        2.5e-05,
+        5e-06,
+        7e-06,
+        8e-06,
+        5e-06,
+        1.3e-05,
+        2e-06,
+        4e-06,
+        0.000308,
+        3e-05,
+        1.3e-05,
+        1e-06,
+        8.4e-05,
+        7e-06,
+        4.2e-05,
+        2e-06,
+        2e-06,
+        1e-06,
+        4e-06,
+        3e-06,
+        3e-06,
+        3e-06,
+        6e-06,
+        3.2e-05,
+        1.8e-05,
+        2e-06,
+        0.013723,
+        4e-06,
+        2e-06,
+        2e-05,
+        4e-06,
+        7e-06,
+        2.5e-05,
+        8e-06,
+        4e-06,
+        2e-06,
+        8e-06,
+        6e-06,
+        1e-06,
+        6e-06,
+        4e-06,
+        3e-06,
+        6e-06,
+        1e-06,
+        7e-06,
+        4.2e-05,
+        3e-06,
+        1.4e-05,
+        3e-06,
+        2.7e-05,
+        1e-06,
+        1e-06,
+        7e-06,
+        3.4e-05,
+        1e-06,
+        1.4e-05,
+        0.0,
+        3e-06,
+        0.0,
+        4e-06,
+        2e-05,
+        4.3e-05,
+        3e-06,
+        4e-06,
+        3e-06,
+        0.0,
+        8e-06,
+        4.6e-05,
+        4.1e-05,
+        9e-06,
+        1e-06,
+        0.00408,
+        1e-06,
+        3e-06
+      ]
+    }
+  ],
+  "chosen_epoch": 1,
+  "baseline": {
+    "summary": {
+      "n": 192,
+      "correct": 28,
+      "accuracy": 0.145833,
+      "positive": 96,
+      "positive_right": 28,
+      "negative": 96,
+      "no_match_wrong": 96,
+      "no_match_correct": 0,
+      "accepted": 192,
+      "wrong_assignments": 164,
+      "unsupported_fraction": 0.854167,
+      "by_kind": {
+        "author": {
+          "n": 64,
+          "correct": 12
+        },
+        "pair": {
+          "n": 64,
+          "correct": 8
+        },
+        "title": {
+          "n": 64,
+          "correct": 8
+        }
+      },
+      "distribution": {
+        "1": 181,
+        "2": 7,
+        "3": 4
+      }
+    },
+    "predictions": [
+      {
+        "case": 0,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 1,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 2,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 3,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 4,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 5,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 6,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 7,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 8,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 9,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 10,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 11,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 12,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 13,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 14,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 15,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 16,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 17,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 18,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 19,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 20,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 21,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 22,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 23,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 24,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 25,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 26,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 27,
+        "kind": "author",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 28,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 29,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 30,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 31,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 32,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 33,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 34,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 35,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 36,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 37,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 38,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 39,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 40,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 41,
+        "kind": "author",
+        "label": 0,
+        "predicted": 2
+      },
+      {
+        "case": 42,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 43,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 44,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 45,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 46,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 47,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 48,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 49,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 50,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 51,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 52,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 53,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 54,
+        "kind": "author",
+        "label": 0,
+        "predicted": 2
+      },
+      {
+        "case": 55,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 56,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 57,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 58,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 59,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 60,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 61,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 62,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 63,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 64,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 65,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 66,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 67,
+        "kind": "author",
+        "label": 0,
+        "predicted": 3
+      },
+      {
+        "case": 68,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 69,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 70,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 71,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 72,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 73,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 74,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 75,
+        "kind": "author",
+        "label": 0,
+        "predicted": 3
+      },
+      {
+        "case": 76,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 77,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 78,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 79,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 80,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 81,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 82,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 83,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 84,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 85,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 86,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 87,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 88,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 89,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 90,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 91,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 92,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 93,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 94,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 95,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 96,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 97,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 98,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 99,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 100,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 101,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 102,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 103,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 104,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 105,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 106,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 107,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 108,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 109,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 110,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 111,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 112,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 113,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 114,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 115,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 116,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 117,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 118,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 119,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 120,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 121,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 122,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 123,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 124,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 125,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 126,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 127,
+        "kind": "title",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 128,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 129,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 130,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 131,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 132,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 133,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 134,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 135,
+        "kind": "author",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 136,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 137,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 138,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 139,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 140,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 141,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 142,
+        "kind": "author",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 143,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 144,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 145,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 146,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 147,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 148,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 149,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 150,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 151,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 152,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 153,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 154,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 155,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 156,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 157,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 158,
+        "kind": "title",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 159,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 160,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 161,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 162,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 163,
+        "kind": "author",
+        "label": 0,
+        "predicted": 2
+      },
+      {
+        "case": 164,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 165,
+        "kind": "author",
+        "label": 0,
+        "predicted": 3
+      },
+      {
+        "case": 166,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 167,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 168,
+        "kind": "author",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 169,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 170,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 171,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      },
+      {
+        "case": 172,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 173,
+        "kind": "author",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 174,
+        "kind": "author",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 175,
+        "kind": "title",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 176,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 177,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 178,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 179,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 180,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 181,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 182,
+        "kind": "author",
+        "label": 0,
+        "predicted": 3
+      },
+      {
+        "case": 183,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 184,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 185,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 186,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 1
+      },
+      {
+        "case": 187,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 188,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 1
+      },
+      {
+        "case": 189,
+        "kind": "title",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 190,
+        "kind": "author",
+        "label": 0,
+        "predicted": 1
+      },
+      {
+        "case": 191,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 1
+      }
+    ]
+  },
+  "tuned": {
+    "summary": {
+      "n": 192,
+      "correct": 188,
+      "accuracy": 0.979167,
+      "positive": 96,
+      "positive_right": 92,
+      "negative": 96,
+      "no_match_wrong": 0,
+      "no_match_correct": 96,
+      "accepted": 92,
+      "wrong_assignments": 0,
+      "unsupported_fraction": 0.0,
+      "by_kind": {
+        "author": {
+          "n": 64,
+          "correct": 64
+        },
+        "pair": {
+          "n": 64,
+          "correct": 60
+        },
+        "title": {
+          "n": 64,
+          "correct": 64
+        }
+      },
+      "distribution": {
+        "0": 100,
+        "1": 23,
+        "4": 24,
+        "3": 23,
+        "2": 22
+      }
+    },
+    "predictions": [
+      {
+        "case": 0,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 1,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 2,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 3,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 4,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 5,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 6,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 7,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 8,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 9,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 10,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 11,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 12,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 13,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 14,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 15,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 16,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 17,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 18,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 19,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 20,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 21,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 22,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 23,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 24,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 25,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 26,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 27,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 28,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 29,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 30,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 31,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 32,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 33,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 34,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 35,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 36,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 37,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 38,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 39,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 40,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 41,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 42,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 43,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 44,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 45,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 46,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 47,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 48,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 49,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 50,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 51,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 52,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 53,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 54,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 55,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 56,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 57,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 58,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 59,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 60,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 61,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 62,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 63,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 64,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 65,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 66,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 67,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 68,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 69,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 70,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 71,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 72,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 73,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 74,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 0
+      },
+      {
+        "case": 75,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 76,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 77,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 78,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 79,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 80,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 81,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 82,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 83,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 84,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 85,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 86,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 87,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 88,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 89,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 90,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 91,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 92,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 93,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 94,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 95,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 96,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 97,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 98,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 99,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 100,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 101,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 102,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 103,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 104,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 105,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 106,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 107,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 108,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 109,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 110,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 111,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 112,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 113,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 114,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 115,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 116,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 117,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 118,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 119,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 0
+      },
+      {
+        "case": 120,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 121,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 122,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 123,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 124,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 125,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 126,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 127,
+        "kind": "title",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 128,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 129,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 130,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 131,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 132,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 133,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 134,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 135,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 136,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 137,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 138,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 139,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 140,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 141,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 142,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 143,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 144,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 145,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 146,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 147,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 148,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 149,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 150,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 151,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 152,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 153,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 154,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 155,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 156,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 157,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 158,
+        "kind": "title",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 159,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 160,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 161,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 162,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 163,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 164,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 165,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 166,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 167,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 168,
+        "kind": "author",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 169,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 170,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 171,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      },
+      {
+        "case": 172,
+        "kind": "author",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 173,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 174,
+        "kind": "author",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 175,
+        "kind": "title",
+        "label": 3,
+        "predicted": 3
+      },
+      {
+        "case": 176,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 0
+      },
+      {
+        "case": 177,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 178,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 179,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 180,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 181,
+        "kind": "title",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 182,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 183,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 184,
+        "kind": "author",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 185,
+        "kind": "pair",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 186,
+        "kind": "pair",
+        "label": 2,
+        "predicted": 2
+      },
+      {
+        "case": 187,
+        "kind": "pair",
+        "label": 1,
+        "predicted": 1
+      },
+      {
+        "case": 188,
+        "kind": "pair",
+        "label": 3,
+        "predicted": 0
+      },
+      {
+        "case": 189,
+        "kind": "title",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 190,
+        "kind": "author",
+        "label": 0,
+        "predicted": 0
+      },
+      {
+        "case": 191,
+        "kind": "pair",
+        "label": 4,
+        "predicted": 4
+      }
+    ]
+  },
+  "base_recheck": true,
+  "split_ids_sha256": "c3d8b7eb8e98b97dfe8b6b3fb51d95fcb1e904061795d2250be06b8983c2696d",
+  "seconds": 103.74,
+  "peak_allocated_mib": 4345.3,
+  "adapter_sha256": "abd4d26206102826c5a8548434dc54505ee4905f2be75181a2dd4236e7d1d711"
+}

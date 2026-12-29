@@ -166,6 +166,7 @@ footer {padding:17px 0 28px; border-top:1px solid var(--rule); font:13px/1.7 sys
     <div id="examples">
         <h2>试着这样问</h2>
         <button class="sample">炉里的香烟像云，蝴蝶绕花飞，成双的鸳鸯在水里游。是哪首诗？</button>
+        <button class="sample">“孤舟蓑笠翁”和“清泉石上流”出自同一首诗吗？</button>
         <button class="sample">找一首原文里同时有“松间”和“石上”的诗</button>
         <button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
         <button class="sample">柳宗元《江雪》的首句是什么？</button>
@@ -349,6 +350,7 @@ function present(data, text) {
         }
         if (data.references?.length && !position) {
             const notes = {
+                'quote-check': '已按原句核对出处',
                 generated: '根据原文生成 · 可展开来源',
                 'source-choice': '已按原文摘录 · 展开查看所引诗句',
                 'literal-search': '正文逐词核对 · 展开查看命中位置',
@@ -364,6 +366,11 @@ function present(data, text) {
             entry.append(node('p', notes[data.mode] || '原文摘录 · 可展开来源', 'status'));
         }
         addSources(entry, data.references || [], position);
+        if (data.corrections?.length) {
+            entry.append(node('p', '这些原句在下面的作品里可以找到，展开查看。', 'status'));
+            addSources(entry, data.corrections);
+            addChoices(entry, data.corrections, false, text);
+        }
         addChoices(entry, data.options || [], true, text);
         addChoices(entry, data.candidates || [], false, text);
     }

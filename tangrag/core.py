@@ -11,6 +11,7 @@ from .evidence import QUOTE, checked_citations, matching_works, required_terms, 
 from .rerank import Reranker, candidate_indices
 from .text import _convert, norm
 from . import dialogue
+from .attribution import verify_claim
 from .passages import PassageIndex, combined_score, extend_pool, locate_evidence
 
 ROOT = pathlib.Path(os.environ.get('TANGRAG_ROOT', pathlib.Path(__file__).resolve().parents[1]))
@@ -334,6 +335,9 @@ class Assistant:
     def ask(self, question, selected_id=None, history=None, generate=True, strategy='hybrid', *, position=None):
         q=norm(question);docs=self.retriever.docs
         if not q or len(q)>3000:return {'answer':'请输入一条不超过3000字的唐诗问题。','status':'refused','references':[]}
+        checked = verify_claim(question, self.retriever, selected_id, self.reference)
+        if checked:
+            return checked
         terms = required_terms(question)
         if terms:
             return self._literal_lookup(question, terms)
