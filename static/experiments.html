@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>逐题看实验 · 唐诗原文助教</title>
+<style>
+:root{color-scheme:light;--paper:#f6f6ed;--ink:#173d36;--pine:#20624e;--green:#e7efe4;--muted:#536c63;--rule:#c7d5c9;--white:#fffef8;--ochre:#8f4a23;--warm:#fff0d6;--serif:"Noto Serif SC","Source Han Serif SC",SimSun,STSong,"Noto Serif CJK SC",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 "Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+.wrap{max-width:1256px;margin:auto;padding:0 42px}
+a{color:var(--pine);text-underline-offset:4px;overflow-wrap:anywhere}
+button,select,input{color:inherit;font:inherit;max-width:100%}
+input,select{background:var(--white);border:1px solid var(--rule);border-radius:4px;padding:7px 10px}
+button{border:0;background:none;cursor:pointer;padding:0;text-align:left}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #b77e30;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif)}
+header{padding:30px 0 18px;display:flex;align-items:end;justify-content:space-between;gap:16px}
+.small,.version,footer,summary,.hint{color:var(--muted);font-size:14px}
+h1{font-size:36px;line-height:1.4;margin-top:4px;letter-spacing:.04em}
+header aside{display:flex;align-items:center;gap:28px;text-align:right}
+nav{display:flex;gap:36px;border-bottom:1px solid var(--rule)}
+nav button{font-size:17px;font-weight:600;line-height:1.45;padding:12px 0 13px;border-bottom:3px solid transparent;white-space:nowrap;color:var(--muted)}
+nav button[aria-pressed=true]{color:var(--pine);border-color:var(--pine)}
+nav button:hover,.row:hover,.steps button:hover:enabled{color:#0a714f}
+#intro{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;padding:23px 0 25px}
+#intro h2{font-size:23px;letter-spacing:.01em;margin-bottom:4px}
+#metrics{display:flex;gap:20px;justify-content:space-between;align-items:start;font-variant-numeric:tabular-nums}
+#metrics>div{border-left:1px solid var(--rule);padding-left:20px}
+#metrics strong{display:block;font:600 25px/1.5 Georgia,"Microsoft YaHei",serif;white-space:nowrap;color:var(--pine)}
+#metrics small,.card small,.caption{display:block;color:var(--muted);font-size:13px}
+main{display:grid;grid-template-columns:282px 1fr;gap:34px;border-top:1px solid var(--rule)}
+.list{border-right:1px solid var(--rule);padding:20px 16px 16px 0;min-width:0}
+.search{display:flex;gap:8px;margin-bottom:10px}
+#find{min-width:0;flex:1}#filter{font-size:14px;padding:7px 4px;max-width:51%}
+#count{font-size:13px;margin:0 0 6px}
+#list{max-height:630px;overflow:auto;scrollbar-width:thin;scrollbar-color:#b7ccba transparent}
+.row{display:grid;width:100%;grid-template-columns:26px 1fr;gap:4px;padding:13px 8px 12px;border-bottom:1px solid var(--rule);color:var(--ink);align-items:baseline}
+.row[aria-current=true]{background:var(--green);box-shadow:inset 3px 0 var(--pine)}
+.row .number{font:15px/1.3 Georgia,serif;color:var(--muted)}
+.row .summary{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.6}
+.row small{grid-column:2;margin-top:2px;font-size:12px;color:var(--muted)}
+.row small.problem{color:var(--ochre)}
+article{min-width:0;padding:18px 0 12px}
+.steps,.tools,.line{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.steps{justify-content:space-between;margin-bottom:13px}
+.steps button{font-size:14px;border:1px solid var(--rule);background:var(--white);padding:3px 13px;border-radius:4px}
+#question{font:600 20px/1.7 var(--serif);margin-bottom:15px;overflow-wrap:anywhere}
+#controls{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 14px;font-size:14px;align-items:center}
+#controls:empty{display:none}#controls label select{margin-left:7px;padding:4px 8px}
+#evidence{margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
+#evidence h3{margin-bottom:8px;font-size:18px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.card{border:1px solid var(--rule);padding:16px 19px 17px;background:var(--white);border-radius:6px;min-width:0}
+.card h3{font:600 16px/1.6 "Microsoft YaHei",sans-serif;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.good,.bad{font-size:13px}.good{color:var(--pine)}.bad{color:var(--ochre)}
+.response{font-family:var(--serif);font-size:17px;line-height:1.8;white-space:pre-line;overflow-wrap:anywhere;margin:10px 0}
+.soft{font-size:14px;line-height:1.8;color:var(--muted)}
+details{font-size:14px}summary{cursor:pointer;color:var(--pine)}
+details div{line-height:1.95;margin-top:3px;overflow-wrap:anywhere}
+.poem{padding:13px 18px 15px;background:var(--green);border-radius:5px;min-width:0}
+.poem h3{font-size:18px;overflow-wrap:anywhere}
+.poem a{font:13px/1.5 "Microsoft YaHei",sans-serif}
+.para{display:grid;grid-template-columns:26px minmax(0,1fr);gap:5px;align-items:baseline;font:17px/1.95 var(--serif)}
+.para span:first-child{color:var(--muted);font:13px/1.4 Georgia,serif}
+mark{color:var(--ink);background:#f7df99;padding:2px 0}
+.longcard .response{font-size:16px;line-height:1.78}
+.stages{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:7px 0 9px;border-bottom:1px solid var(--rule);padding-bottom:9px}
+.stages strong{font-size:17px}.stages small{font-size:13px}
+table{border-collapse:collapse;width:100%;margin:6px 0 14px;font-size:15px;text-align:left}
+td,th{border-bottom:1px solid var(--rule);padding:9px 7px;overflow-wrap:anywhere}th{font-weight:500;font-size:14px;color:var(--muted);background:var(--green)}
+#hint{margin-top:12px}
+#pick{display:none}
+footer{margin:18px 0;padding:13px 0 22px;border-top:1px solid var(--rule);display:flex;gap:24px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media(max-width:1020px){
+ .wrap{padding:0 26px}main{grid-template-columns:231px minmax(0,1fr);gap:22px}#intro{gap:20px;grid-template-columns:1fr 1.15fr}#metrics{gap:8px}#metrics>div{padding-left:10px}#metrics strong{font-size:21px}#metrics small{font-size:12px}
+ .card,.poem{padding:13px}.pair{gap:10px}#question{font-size:18px}
+}
+@media(max-width:780px){
+ .wrap{padding:0 18px}header{padding:20px 0 6px}header aside{display:block}h1{font-size:28px}header aside .small{display:none}nav{gap:0;justify-content:space-between}nav button{font-size:14px;padding:12px 0}#intro{display:block;padding:16px 0}#intro h2{font-size:20px}#metrics{margin-top:12px;justify-content:flex-start;gap:22px}#metrics>div:first-child{padding-left:0;border:0}
+ main{display:block}.list{padding:13px 0 8px;border-right:none;border-bottom:1px solid var(--rule)}#list{display:none}#count{display:none}#pick{display:block;width:100%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-size:14px}#question{font-size:18px}.pair{grid-template-columns:1fr}article{padding-top:12px}
+ #metrics strong{font-size:19px}.tools{gap:10px}.steps{gap:5px}.steps button{padding:4px 9px}.stages{gap:12px}#controls{gap:9px}#controls label select{margin-left:4px}footer{gap:7px}table{font-size:14px}td,th{padding:6px 4px}
+}
+@media(max-width:402px){.wrap{padding:0 13px}nav button{font-size:13px}#metrics{gap:9px}#metrics strong{font-size:17px}#metrics small{font-size:11px}.steps button{font-size:13px;padding:3px 7px}header aside{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div><div class="small">唐诗原文助教　 /　 实验记录</div><h1>逐题看实验</h1></div>
+ <aside><span class="small">以下均为已保存的回答</span><a href="/" target="_self" id="home">回到问答 ↗</a></aside>
+</header>
+<nav id="tabs" aria-label="实验组"></nav>
+<section id="intro"><div><h2 id="headline"></h2><p class="small" id="sub"></p></div><div id="metrics"></div></section>
+<main>
+ <aside class="list" aria-label="选择题目">
+  <div class="search"><input id="find" type="search" placeholder="搜题目或诗名" aria-label="搜题目或诗名"><select id="filter" aria-label="筛选题目"></select></div>
+  <p class="small" id="count" role="status"></p>
+  <select id="pick" aria-label="选择问题"></select><div id="list"></div>
+ </aside>
+ <article>
+  <div class="steps"><div class="version" id="ordinal"></div><div class="tools"><button id="prev">上一题</button><button id="next">下一题</button></div></div>
+  <h2 id="question" aria-live="polite"></h2>
+  <div id="controls"></div><div id="answers"></div><p id="hint" class="hint"></p><section id="evidence"></section>
+ </article>
+</main>
+<footer><span>证据取自本组固定的《全唐诗》选本。金色标出题目所需的原文。</span><a id="origin" target="_blank" rel="noopener">查看实验原始记录 ↗</a></footer>
+</div>
+<script type="application/json" id="results">%%RESULTS%%</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('results').textContent);
+const get=id=>document.getElementById(id);
+const make=(tag,txt,cls='')=>{const out=document.createElement(tag); if(txt!==undefined)out.textContent=txt; if(cls)out.className=cls;return out};
+const sum=(arr,pred)=>arr.reduce((total,v)=>total+Number(pred(v)),0);
+const statuses={answered:'已回答',uncertain:'暂不确定',refused:'已指出不符',clarify:'待澄清'};
+const label={scene:'画面找诗',check:'原句核验',long:'长文选段',selector:'LoRA 选诗'};
+const origin='https://github.com/1nv1s1b1e/tang-poetry-rag/blob/v1.0.0/evaluation/';
+const sources=data.sources;
+const title=id=>id?sources[id].author+'《'+sources[id].title+'》':'没有匹配';
+const positions={early:'开头',middle:'中间',late:'末尾'};
+const groups={acceptance:'首测 8 题',checked:'回归 8 题',fresh:'换诗 10 题'};
+const kind={pair:'两句同诗',title:'题名',author:'作者'};
+let tab='scene',current=19,group='acceptance',mode='marked',where='middle',shift=0,rows=[],visible=[];
+if(location.protocol==='file:'){get('home').hidden=true}
+const written=(el,txt)=>{get(el).textContent=txt};
+function link(to,txt){
+    const a=make('a',txt);a.href=to;a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+function poem(id,needed=[]){
+    const src=sources[id],p=make('div',null,'poem'),h=make('h3',title(id)+'  ');
+    h.append(link(src.url,'查原文 ↗'));p.append(h);
+    src.paragraphs.forEach((line,i)=>{
+        const r=make('div',null,'para'),t=make('span');
+        t.append(needed.includes(i+1)?make('mark',line):document.createTextNode(line));
+        r.append(make('span',String(i+1).padStart(2,'0')),t);p.append(r);
+    });
+    return p;
+}
+function resetControls(){for(const id of ['controls','answers','evidence','hint'])get(id).replaceChildren()}
+function value(key,txt){
+    const n=make('div');n.append(make('small',key),make('strong',txt));get('metrics').append(n);
+}
+function header(){
+    for(const b of get('tabs').children)b.setAttribute('aria-pressed',String(tab===b.dataset.key));
+    const set=(txt,note,file)=>{
+        written('headline',txt);written('sub',note);
+        get('origin').href=origin+file+'.json';
+        get('metrics').replaceChildren();
+    };
+    const n=rows.length;
+    if(tab==='scene'){
+        set('换成分联检索，能多找回哪些诗？','同一组 36 道画面题。对照原诗重排和分联重排，直接作答且出处正确才算答对。','iteration7-blind');
+        value('第六版答对',sum(rows,x=>x.before.correct)+' / '+n);
+        value('第七版答对',sum(rows,x=>x.after.correct)+' / '+n);
+        value('第七版标全证据',sum(rows,x=>x.expected.every(p=>x.after.marked.includes(p)))+' / '+n);
+    }else if(tab==='check'){
+        set('诗句是真的，作者和题名也对吗？','18 道出处相符，18 道故意错配。错配题须指出不符，实际出处另列为纠正。','iteration8-final-v8');
+        value('第七版答对',sum(rows,x=>x.before.correct)+' / '+n);
+        value('第八版答对',sum(rows,x=>x.after.correct)+' / '+n);
+        value('错配题纠正',sum(rows,x=>x.after.clarified)+' / '+sum(rows,x=>!x.matches));
+    }else if(tab==='long'){
+        const long=rows.flatMap(x=>Object.values(x[mode]));
+        set('把这两首诗移到长文中间，会选哪一联？',groups[group]+'，'+(mode==='marked'?'标出作品边界':'普通排版')+'。每道题放在三个位置，汇总按两首诗同时命中计。','final-long-'+group);
+        value('长文初选',sum(long,x=>x.initial_ok)+' / '+long.length);
+        value('短复核选对',sum(rows,r=>sum(Object.values(r[mode]),t=>matches(t.reviewed,r)))+' / '+long.length);
+        value('最后通过',sum(long,x=>x.hit)+' / '+long.length);
+    }else{
+        set('调换候选顺序，模型还会选同一首吗？','给定四首候选，没有符合条件的作品可以选 0。每道题循环交换四种顺序。这组实验与网页核验分开。','iteration8-selector-checks');
+        value('基座 · 原顺序',sum(rows,x=>x.rotations[0].guesses[0]===x.rotations[0].label)+' / '+n);
+        value('A 组 · 原顺序',sum(rows,x=>x.rotations[0].guesses[1]===x.rotations[0].label)+' / '+n);
+        value('A 组 · 四次都对',sum(rows,x=>x.rotations.every(y=>y.guesses[1]===y.label))+' / '+n);
+    }
+}
+function matches(values,r){return Boolean(values&&values.length===2&&r.targets.every((a,j)=>a[1].includes(values[j])))}
+function select(label,items,chosen,id,change){
+    const ctrl=make('label',label),field=make('select');field.id=id;
+    for(const [v,l] of Object.entries(items))field.add(new Option(l,v));
+    field.value=chosen;field.addEventListener('change',()=>change(field.value));ctrl.append(field);get('controls').append(ctrl);
+}
+function card(label,verdict,ok,body,foot){
+    const section=make('section',null,'card'),h=make('h3',label);h.append(make('span',verdict,ok?'good':'bad'));section.append(h);
+    if(foot)section.append(make('small',foot));
+    section.append(make('p',body.replace(/\s*\[T[a-f0-9]{12}\]/g,''),'response'));return section;
+}
+function frame(place='answers'){
+    const block=make('div',null,'pair');get(place).append(block);return block;
+}
+function selectedEvidence(caption){
+    get('evidence').append(make('h3',caption));return get('evidence');
+}
+function scene(row){
+    const pair=frame();
+    for(const [name,t] of [['第六版 · 整诗',row.before],['第七版 · 分联',row.after]]){
+        const verdict=t.correct?'出处正确':t.status==='answered'?'出处有误':'未确认';
+        const rank=t.rank?'目标排第 '+t.rank+' 位':'前十未找到';
+        const part=card(name,verdict,t.correct,t.answer,rank+'　检索 '+Math.round(t.ms)+' ms');
+        const details=make('details');details.append(make('summary','查看前五首'));
+        t.choices.forEach((id,i)=>details.append(make('div',(i+1)+'　'+title(id),id===row.source?'good':'')));
+        part.append(details);pair.append(part);
+    }
+    const which=xs=>xs.length?'标出第 '+xs.join('、')+' 联':'未标出';
+    written('hint','需引第 '+row.expected.join('、')+' 联。旧版'+which(row.before.marked)+'，新版'+which(row.after.marked)+'。只统计目标作品上的标记。');
+    selectedEvidence('对照原诗').append(poem(row.source,row.expected));
+}
+function check(row){
+    const pair=frame();
+    for(const [name,t] of [['第七版',row.before],['第八版',row.after]]){
+        const part=card(name,t.correct?'通过':'未通过',t.correct,t.answer,statuses[t.status]||t.status);pair.append(part);
+        if(t.clarified)part.append(make('div','纠正出处　'+Object.keys(row.sources).map(title).join(' / '),'soft'));
+    }
+    written('hint',row.matches?'确有符合题意的原句。需明确回答并给出正确的作品编号。':'题中的限定和原文不符。单独列出原诗、没有回答所问条件，也计为未通过。');
+    const entries=Object.entries(row.sources);
+    const p=selectedEvidence('所问原句的实际出处'),place=entries.length>1?frame('evidence'):p;
+    entries.forEach(([wid,lines])=>place.append(poem(wid,lines)));
+}
+function compare(row){
+    select('题组',groups,group,'suite',v=>{group=v;switchTo('long',v==='fresh'?0:2,true)});
+    select('排版',{marked:'标出边界',unmarked:'普通'},mode,'style',v=>{mode=v;header();rebuild(false)});
+    select('位置',positions,where,'position',v=>{where=v;rebuild(false)});
+    const t=row[mode][where],section=make('section',null,'card longcard');
+    const h=make('h3',t.tokens.toLocaleString('zh-CN')+' tokens · 选段输入');
+    h.append(make('span',t.hit?'两联和格式都通过':'未完整通过',t.hit?'good':'bad'));section.append(h);
+    const stages=make('div',null,'stages');
+    const show=(label,values)=>{
+        const box=make('div'),pass=matches(values,row);
+        box.append(make('small',label),make('strong',values&&values.every(Boolean)?values.join(' / '):'未定位',pass?'good':'bad'));stages.append(box);
+    };
+    show('题目标注',row.targets.map(a=>a[1][0]));
+    show('长文初选',t.initial);show('单独复核',t.reviewed);show('最终选段',t.chosen);
+    section.append(stages);
+    if(t.literal)section.append(make('p','按原文核对“'+t.literal.phrase+'”'+(t.literal.corrected?'后调整了选段。':'，与复核一致。'),'soft'));
+    section.append(make('div',t.answer.replace(/\s*\[T[a-f0-9]{12}\]/g,''),'response'));
+    const details=make('details');details.append(make('summary','只给这两首诗时的回答'));
+    details.append(make('div',row.short.short.answer.replace(/\s*\[T[a-f0-9]{12}\]/g,''),'response'));section.append(details);
+    get('answers').append(section);
+    written('hint','两列数字按提问顺序表示两首诗的段号。单独复核时仅保留指定的两首诗。通过表示两处引文命中且解读通过格式检查，诗意仍需读者判断。');
+    selectedEvidence('题目需要的两联');
+    const pair=frame('evidence');
+    row.targets.forEach(([wid,expected])=>pair.append(poem(wid,expected)));
+}
+function selector(row){
+    select('候选顺序',{0:'原顺序',1:'左移一位',2:'左移两位',3:'左移三位'},String(shift),'rotate',v=>{shift=Number(v);draw(true,'rotate')});
+    const shown=row.rotations[shift],table=make('table'),head=table.createTHead().insertRow(),body=table.createTBody();
+    for(const key of ['模型','所选作品','结果'])head.append(make('th',key));
+    const choice=n=>n+'　'+title(n?shown.order[n-1]:null);
+    shown.guesses.forEach((n,i)=>{
+        const line=body.insertRow(),ok=n===shown.label;
+        line.append(make('td',['原始 0.6B','LoRA A','LoRA B','LoRA C'][i]),make('td',choice(n)),make('td',ok?'正确':'有误',ok?'good':'bad'));
+    });
+    get('answers').append(table,make('p','正确选择　'+choice(shown.label),'soft'));
+    written('hint','四种顺序使用同一组候选，数字随顺序变化。0 表示没有匹配。备选作品包含出题时已知的原句出处。');
+    selectedEvidence('本次提供的四个选项');
+    const list=make('div');get('evidence').append(list);
+    shown.order.forEach((id,i)=>{
+        const box=make('details');box.append(make('summary',choice(i+1)),poem(id));list.append(box);
+    });
+}
+function badge(row){
+    if(tab==='scene')return row.after.correct?(row.expected.every(p=>row.after.marked.includes(p))?'证据齐全':'有联未标出'):'需要确认';
+    if(tab==='check')return kind[row.kind]+' · '+(row.matches?'出处相符':'故意错配');
+    if(tab==='long')return row[mode][where].hit?'两联和格式通过':'未完整通过';
+    const all=sum(row.rotations,x=>x.guesses[1]===x.label);
+    return 'A 组四种顺序答对 '+all+' 次';
+}
+function failed(row){
+    if(tab==='scene')return !row.after.correct||!row.expected.every(n=>row.after.marked.includes(n));
+    if(tab==='check')return !row.before.correct;
+    if(tab==='long')return !row[mode][where].hit;
+    return row.rotations.some(r=>r.guesses[1]!==r.label);
+}
+function altered(row){
+    if(tab==='scene'||tab==='check')return row.before.correct!==row.after.correct;
+    if(tab==='long')return row[mode][where].initial_ok!==row[mode][where].hit;
+    return new Set(row.rotations.map(x=>x.guesses[1]===x.label)).size>1;
+}
+function searchText(row){
+    const ids=tab==='scene'?[row.source]:tab==='check'?Object.keys(row.sources):tab==='long'?row.targets.map(t=>t[0]):row.rotations[0].order;
+    return [row.question,...ids.map(title),...ids.map(wid=>sources[wid].search)].join(' ').toLowerCase();
+}
+function draw(keep=false,focusId=''){
+    const i=visible.indexOf(current),r=rows[current];
+    resetControls();
+    get('prev').disabled=i<=0;get('next').disabled=i<0||i+1===visible.length;
+    for(const b of get('list').children)b.setAttribute('aria-current',String(Number(b.dataset.index)===current));
+    get('pick').value=String(current);
+    if(i===-1||!r){
+        written('ordinal','无匹配题目');written('question','没有符合条件的题目，试试换个关键词。');
+        const clear=make('button','清除搜索和筛选');
+        clear.onclick=()=>switchTo(tab,0,true);get('answers').append(clear);get('evidence').hidden=true;return;
+    }
+    get('evidence').hidden=false;
+    written('ordinal','原题 '+String(current+1).padStart(2,'0')+'　·　'+(i+1)+' / '+visible.length);
+    written('question',r.question);
+    ({scene,check,long:compare,selector})[tab](r);
+    const active=get('list').querySelector('[aria-current="true"]');
+    if(active&&get('list').clientHeight){
+        const parent=get('list'),a=active.getBoundingClientRect(),l=parent.getBoundingClientRect();
+        if(a.top<l.top||a.bottom>l.bottom)parent.scrollTop+=a.top-l.top-0.4*parent.clientHeight;
+    }
+    if(!keep&&get('question').getBoundingClientRect().top<0)document.querySelector('article').scrollIntoView({block:'start'});
+    if(focusId)get(focusId)?.focus({preventScroll:true});
+}
+function rebuild(focus=true){
+    const text=get('find').value.trim().toLowerCase(),filter=get('filter').value;
+    visible=[];
+    const list=get('list'),select=get('pick');
+    const oldpos=list.scrollTop;
+    list.replaceChildren();select.replaceChildren();
+    rows.forEach((row,i)=>{
+        if((filter==='problem'&&!failed(row))||(filter==='change'&&!altered(row)))return;
+        if(text&&!searchText(row).includes(text))return;
+        const item=make('button',null,'row'),number=String(i+1).padStart(2,'0');
+        item.dataset.index=i;item.append(make('span',number,'number'),make('span',row.question,'summary'),
+                                        make('small',badge(row),failed(row)?'problem':''));
+        item.onclick=()=>{current=i;draw()};list.append(item);
+        select.add(new Option(number+'　'+row.question,i));visible.push(i);
+    });
+    if(!visible.length)select.add(new Option('没有符合条件的题目',-1));
+    select.disabled=!visible.length;
+    written('count','显示 '+visible.length+' / '+rows.length+' 题');
+    if(!visible.includes(current))current=visible[0]??-1;
+    list.scrollTop=oldpos;
+    draw(focus);
+}
+function switchTo(key,n=0,clean=true){
+    tab=key;rows=data[tab==='long'?group:tab];current=n;
+    if(clean){get('find').value='';get('list').scrollTop=0}
+    const filter=get('filter');filter.replaceChildren();
+    filter.add(new Option('全部','all'));
+    filter.add(new Option({scene:'证据不足',check:'旧版未过',long:'未通过',selector:'A 组有错'}[key],'problem'));
+    filter.add(new Option(key==='selector'?'换序有变':'前后有变','change'));
+    header();rebuild();
+}
+for(const [key,name] of Object.entries(label)){
+    const b=make('button',name);b.dataset.key=key;
+    b.onclick=()=>{if(key==='long'){group='acceptance';mode='marked';where='middle'}shift=0;switchTo(key,{scene:19,check:4,long:2,selector:2}[key])};
+    get('tabs').append(b);
+}
+get('filter').onchange=()=>rebuild();
+get('find').oninput=()=>rebuild();
+get('pick').onchange=e=>{current=Number(e.target.value);draw()};
+for(const [id,incr] of [['prev',-1],['next',1]]){
+    get(id).onclick=()=>{const v=visible[visible.indexOf(current)+incr];if(v!==undefined){current=v;draw()}};
+}
+switchTo('scene',19);
+</script>
+</body>
+</html>

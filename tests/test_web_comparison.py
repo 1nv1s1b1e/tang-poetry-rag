@@ -13,8 +13,8 @@ class WebComparisonTests(unittest.TestCase):
     def setUp(self):
         self.enterContext(patch.object(web, '_agent', object()))
         self.enterContext(patch.object(web, '_sessions', {}))
-        self.enterContext(patch.dict(os.environ, TANGRAG_TOKENIZER=''))
         self.directory = self.enterContext(tempfile.TemporaryDirectory())
+        self.enterContext(patch.dict(os.environ, TANGRAG_TOKENIZER=self.directory))
 
     def test_requires_tokenizer(self):
         with self.assertRaises(HTTPException) as raised:

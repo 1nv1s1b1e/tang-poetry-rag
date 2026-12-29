@@ -4,7 +4,7 @@ from unittest.mock import patch
 
 import numpy as np
 
-from tangrag.core import ROOT, Retriever
+from tangrag.core import CODE, ROOT, Retriever
 from tangrag.rerank import Reranker, candidate_indices, model_present
 
 
@@ -27,7 +27,7 @@ class RerankTests(unittest.TestCase):
         title = '柳宗元《江雪》的原文'
         self.assertEqual(engine.search(title, strategy='rerank'), engine.search(title))
         self.assertIsNone(engine.reranker)
-        scenes = json.loads((ROOT / 'evaluation/scene-queries.json').read_text(encoding='utf8'))
+        scenes = json.loads((CODE / 'evaluation/scene-queries.json').read_text(encoding='utf8'))
         for case in scenes:
             if case['title'] not in ('南湖早春', '客至'):
                 continue

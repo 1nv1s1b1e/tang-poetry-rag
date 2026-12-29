@@ -7,6 +7,7 @@ import re
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 from opencc import OpenCC
+from tangrag.core import ROOT as DATA_ROOT
 
 ROOT = Path(__file__).resolve().parents[1]
 convert = OpenCC('t2s').convert
@@ -27,7 +28,7 @@ def load_cases(suite='cases'):
         raise ValueError(f'Question set changed: {suite}')
     cases = json.loads(raw.decode('utf8'))
     ids = {v[0] for v in cases['works'].values()}
-    with (ROOT / 'data/documents.jsonl').open(encoding='utf8') as f:
+    with (DATA_ROOT / 'data/documents.jsonl').open(encoding='utf8') as f:
         docs = {d['id']: d for d in map(json.loads, f) if d['id'] in ids}
     works = {}
     for title, (wid, author) in cases['works'].items():
@@ -135,7 +136,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base-url', default='http://127.0.0.1:7860')
     parser.add_argument('--suite', choices=SUITES, default='cases')
-    parser.add_argument('--strategy', choices=['hybrid', 'rerank'], default='hybrid')
+    parser.add_argument('--strategy', choices=['hybrid', 'rerank', 'passage'], default='hybrid')
     parser.add_argument('--output', type=Path, default=Path('runtime/dialogue-eval.json'))
     args = parser.parse_args()
     if not re.fullmatch(r'http://(?:127\.0\.0\.1|localhost)(?::[0-9]{1,5})?/?', args.base_url):

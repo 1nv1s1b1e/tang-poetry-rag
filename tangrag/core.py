@@ -14,7 +14,8 @@ from . import dialogue
 from .attribution import verify_claim
 from .passages import PassageIndex, combined_score, extend_pool, locate_evidence
 
-ROOT = pathlib.Path(os.environ.get('TANGRAG_ROOT', pathlib.Path(__file__).resolve().parents[1]))
+CODE = pathlib.Path(__file__).resolve().parents[1]
+ROOT = pathlib.Path(os.environ.get('TANGRAG_ROOT', CODE)).resolve()
 STRATEGIES = ('hybrid', 'rerank', 'passage', 'hybrid_v2', 'vector', 'bm25')
 COMMIT = 'b8594f81a89752241442f2ce267d6f66f96704ee'
 PINNED = f'https://github.com/chinese-poetry/chinese-poetry/blob/{COMMIT}/'
@@ -22,6 +23,12 @@ PINNED = f'https://github.com/chinese-poetry/chinese-poetry/blob/{COMMIT}/'
 def grams(text):
     text=norm(text)
     return [text[i:i+n] for n in (1,2,3) for i in range(len(text)-n+1)]
+
+
+def is_scene_request(question):
+    query = norm(question).replace('有意思', '')
+    return not re.search('赏析|解读|解释|意思|意境|创作背景|生平|哪年|年代|典故|比较|对比|续写|'
+                         '创作时间|写作背景|历史背景|上一句|下一句|首句|末句|第一句|最后一句', query)
 
 def title_intent(question,title,author):
     q=norm(question)
@@ -54,18 +61,35 @@ def write_json(path, value):
 def ingest(limit=12000):
     """Keep original poem characters untouched; only the retrieval representation is normalized."""
     all_docs=[]; seen=set(); duplicate=0; manifest=[]
-    for path in sorted((ROOT/'data/raw').glob('poet.tang.*.json'), key=lambda p:int(p.stem.split('.')[-1])):
-        raw=path.read_bytes(); text=raw.decode('utf8'); records=json.loads(text)
-        # Source locations point to the exact record, even where the title occurs repeatedly.
-        positions=[m.start() for m in re.finditer(r'(?m)^\s*"author"\s*:',text)]
+    checks = json.loads((CODE / 'data/checksums.json').read_text(encoding='utf8'))
+    if checks['commit'] != COMMIT or len(checks['files']) != 58:
+        raise ValueError('语料清单与固定版本不一致')
+    source = ROOT / 'data/raw'
+    missing = [name for name in checks['files'] if not (source/name).is_file()]
+    if missing:
+        raise ValueError(f'缺少 {len(missing)} 份原始诗集，请先运行 python download.py')
+    skipped = 0
+    for name, digest in checks['files'].items():
+        path = source / name
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != digest:
+            raise ValueError(f'{path.name} 校验失败，请重新下载')
+        text = raw.decode('utf8')
+        records = json.loads(text)
+        positions = [line for line, content in enumerate(text.splitlines(), 1)
+                     if re.match(r'^\s*"author"\s*:', content)]
+        if len(positions) != len(records):
+            raise ValueError(f'无法定位 {name} 的原文记录')
         for i,r in enumerate(records):
-            if not r.get('paragraphs') or not r.get('author') or not r.get('title'): continue
-            if not all(isinstance(p,str) and p.strip() for p in r['paragraphs']): continue
+            if (not r.get('paragraphs') or not r.get('author') or not r.get('title')
+                    or not all(isinstance(p,str) and p.strip() for p in r['paragraphs'])):
+                skipped += 1
+                continue
             identity='\n'.join([r['author'],r['title'],*r['paragraphs']])
             key=norm(r['author'])+'|'+norm(r['title'])+'|'+norm(''.join(r['paragraphs']))
             if key in seen: duplicate+=1; continue
             seen.add(key)
-            line=text.count('\n',0,positions[i])+1 if i<len(positions) else 1
+            line = positions[i]
             wid='T'+hashlib.sha256(identity.encode()).hexdigest()[:12]
             all_docs.append({'id':wid,'author':r['author'],'title':r['title'],'paragraphs':r['paragraphs'],'source_id':r.get('id'),'source_file':path.name,'record_index':i,'source_line':line,'url':PINNED+'%E5%85%A8%E5%94%90%E8%AF%97/'+path.name+f'#L{line}','text':r['author']+' '+r['title']+'\n'+'\n'.join(r['paragraphs'])})
         manifest.append({'file':path.name,'records':len(records),'sha256':hashlib.sha256(raw).hexdigest()})
@@ -76,8 +100,10 @@ def ingest(limit=12000):
     docs=sorted(required+others[:max(0,limit-len(required))],key=lambda d:d['id']) if limit else all_docs
     if len(docs)<5000: raise ValueError(f'Only {len(docs)} documents: need >=5000')
     out=ROOT/'data/documents.jsonl'; out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(''.join(json.dumps(d,ensure_ascii=False)+'\n' for d in docs),encoding='utf8')
+    out.write_text(''.join(json.dumps(d,ensure_ascii=False)+'\n' for d in docs),encoding='utf8',newline='\n')
     stats={'source_commit':COMMIT,'source_files':manifest,'unique_available':len(all_docs),'duplicate_records_removed':duplicate,'indexed_documents':len(docs),'selection':'all named core titles, then deterministic SHA256 ID order' if limit else 'all unique works','unit':'one complete original poem, no fabricated QA pairs','source_license':'data/SOURCE-LICENSE'}
+    stats.update(skipped_incomplete=skipped, raw_count=sum(entry['records'] for entry in manifest),
+                 retained_core_titles=len(required) if limit else 0)
     write_json(ROOT/'data/manifest.json',stats)
     return stats
 
@@ -238,6 +264,8 @@ class Retriever:
         return hits
 
 def chat_completion(messages,max_tokens=700, *, schema=None):
+    if os.getenv('TANGRAG_OFFLINE') == '1':
+        raise OSError('Generation is disabled in the offline reader')
     base=os.environ.get('TANGRAG_API_BASE','http://127.0.0.1:8000/v1')
     model=os.environ.get('TANGRAG_MODEL','qwen3:4b-instruct-2507-q4_K_M')
     payload={'model':model,'messages':messages,'temperature':0,'max_tokens':max_tokens,'stream':False}
@@ -385,9 +413,7 @@ class Assistant:
             evidence=[preferred]+[d for d in evidence if d['id']!=preferred['id']]
         elif follow:evidence=[chosen]+[d for d in evidence if d['id']!=chosen['id']]
         if not explicit and not follow:
-            if (generate and 'rerank_score' in evidence[0] and
-                    not re.search('赏析|解读|解释|意思|意境|创作背景|生平|哪年|年代|典故|比较|对比|续写|'
-                                  '创作时间|写作背景|历史背景|上一句|下一句|首句|末句|第一句|最后一句', q)):
+            if generate and 'rerank_score' in evidence[0] and is_scene_request(question):
                 return self._scene_lookup(question, evidence)
             shared=max((len(set(grams(question)) & set(grams(d['text']))) for d in evidence),default=0)
             if shared<2 or max((d.get('lexical_score',0) for d in evidence),default=0)<2:
@@ -415,7 +441,8 @@ class Assistant:
                 candidate=result['choices'][0]['message']['content'];usage=result.get('usage')
                 if checked_citations(candidate, evidence):answer=candidate;mode='generated'
                 else:error='generation failed citation/quote validation; extractive answer returned'
-            except Exception as exc:error=f'{type(exc).__name__}: {exc}'
+            except (OSError, ValueError, KeyError, IndexError, AttributeError, TypeError) as exc:
+                error = type(exc).__name__
         # Only show references actually cited; model never controls URLs or source metadata.
         cited=set(re.findall(r'\[(T[0-9a-f]{12})\]',answer))
         confident=bool(explicit or follow or any(len(p)>=5 and p in q for p in cached[best['id']][2]))

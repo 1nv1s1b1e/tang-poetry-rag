@@ -5,10 +5,11 @@ from tempfile import NamedTemporaryFile
 import requests
 
 from tangrag.rerank import FILES, MODEL_DIR, REVISION, valid_file
+from tangrag.core import ROOT
 
 
 def main():
-    directory = Path(__file__).resolve().parents[1] / MODEL_DIR
+    directory = ROOT / MODEL_DIR
     directory.mkdir(parents=True, exist_ok=True)
     for name, checksum in FILES.items():
         target = directory / Path(name).name

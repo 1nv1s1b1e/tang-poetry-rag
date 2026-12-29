@@ -1,0 +1,3314 @@
+{
+  "suite": "acceptance",
+  "sha256": "bbe010e460451d129f7ea2322a32992c24a64796176368317cf8644110f76fb0",
+  "seed": 20261229,
+  "temperature": 0,
+  "check_terms": true,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "scope": "Known titles. Same filler order. Only target boundary markers change in long first pass.",
+  "rows": [
+    {
+      "question": "刘赞《赠罗隐》和白居易《赠梦得》分别写到谁的头发白了？请各引用描写头发变白的一联，比较诗人借此表达了怎样的感慨。",
+      "targets": [
+        {
+          "id": "T0024faacf42e",
+          "author": "劉贊",
+          "title": "贈羅隱",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "年虛侵雪鬢，塵枉汚麻衣。"
+          ]
+        },
+        {
+          "id": "T006dc52ae3bf",
+          "author": "白居易",
+          "title": "贈夢得",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "頭垂白髮我思退，脚蹋青雲君欲忙。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35599,
+            "completion_tokens": 21,
+            "total_tokens": 35620
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "f7754cd213752024a822c1b99e92d27b3d30a227b36b9c7eb3ed91ec4e0b804d",
+          "seconds": 15.495,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 329,
+              "completion_tokens": 21,
+              "total_tokens": 350
+            },
+            "policy": "review",
+            "review_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35599,
+            "completion_tokens": 21,
+            "total_tokens": 35620
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "2fbe93abc61801ca6d1559796d5c5bb6785123ce874746e9a7a969d7d04a2260",
+          "seconds": 15.495,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 329,
+              "completion_tokens": 21,
+              "total_tokens": 350
+            },
+            "policy": "review",
+            "review_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35599,
+            "completion_tokens": 21,
+            "total_tokens": 35620
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "036c7c26a43116c3e3031fb1be61ac3d1f36eb05b24462a04f032fb7675252fa",
+          "seconds": 15.237,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 329,
+              "completion_tokens": 21,
+              "total_tokens": 350
+            },
+            "policy": "review",
+            "review_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35565,
+            "completion_tokens": 21,
+            "total_tokens": 35586
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "312860591d3f62e9d0b4827c89a6ace0a8677b8e1ace2b736cd7067882a9f497",
+          "seconds": 15.648,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 329,
+              "completion_tokens": 21,
+              "total_tokens": 350
+            },
+            "policy": "review",
+            "review_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35565,
+            "completion_tokens": 21,
+            "total_tokens": 35586
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "4159eb0162e4143c99343fb996d46ca3c9d94590e832478f16c76d167ace6537",
+          "seconds": 15.241,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 329,
+              "completion_tokens": 21,
+              "total_tokens": 350
+            },
+            "policy": "review",
+            "review_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35565,
+            "completion_tokens": 21,
+            "total_tokens": 35586
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "1cba887e840e5693ff15c3b2e4bdceffb713a7bba339cf43660b97c3199eb359",
+          "seconds": 15.529,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 329,
+              "completion_tokens": 21,
+              "total_tokens": 350
+            },
+            "policy": "review",
+            "review_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+            "decision": "rescued",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 329,
+            "completion_tokens": 21,
+            "total_tokens": 350
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 78,
+            "total_tokens": 286
+          },
+          "input_sha256": "236045b42fcd019670bad3767f64f0abc5cb4ad2eeb110ed81e6af1e9c7d4339",
+          "seconds": 3.255,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《贈羅隱》——劉贊 [T0024faacf42e]\n年虛侵雪鬢，塵枉汚麻衣。\n\n《贈夢得》——白居易 [T006dc52ae3bf]\n頭垂白髮我思退，脚蹋青雲君欲忙。\n\n一种读法：刘赞诗“年虚侵雪鬢”写罗隐年岁增长，鬓发如雪。白居易诗“頭垂白髮我思退”写自己白发垂落，表达退隐之思。两处皆以白发显年老，一叹时移，一叹志倦，皆寓人生迟暮之慨。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "徐晶《同蔡孚五亭咏》和白居易《留题开元寺上方》都写到人与柳树的接触。请各引写柳的一联，比较人物的动作透露出怎样的心情。",
+      "targets": [
+        {
+          "id": "T008bead4651b",
+          "author": "徐晶",
+          "title": "同蔡孚五亭詠",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "拂琴鋪野席，牽柳挂朝衣。"
+          ]
+        },
+        {
+          "id": "T0094df0736e6",
+          "author": "白居易",
+          "title": "留題開元寺上方",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "最憐新岸柳，手種未全成。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 21,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "af05d07b4ae681dc2bf91e3588bee451f0f3bc062a75326bac144fa805998b8e",
+          "seconds": 15.242,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+            "decision": "rescued",
+            "literal": {
+              "phrase": "柳",
+              "positions": [
+                2,
+                4
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 20,
+            "total_tokens": 35630
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "40a531cebe85c347a8f8c9c6ab8571bcb80d3f70c0510e9a58e1f1b372f76977",
+          "seconds": 15.325,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+            "decision": "revised",
+            "literal": {
+              "phrase": "柳",
+              "positions": [
+                2,
+                4
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 21,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "66b2ad216c2517ab1ccc4046cf1591745d9e92761bbbb3a4c90d9366f54c9054",
+          "seconds": 15.162,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": [
+              2,
+              4
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "柳",
+              "positions": [
+                2,
+                4
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 22,
+            "total_tokens": 35598
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "c61e70138123c3b708ed0610593a526b006ac44beabc479b59e41e326ba262ac",
+          "seconds": 15.25,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+            "decision": "revised",
+            "literal": {
+              "phrase": "柳",
+              "positions": [
+                2,
+                4
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 22,
+            "total_tokens": 35598
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "83aab7af1700b26b1fea3672c0e838193301992ee124730fd392358444e2678e",
+          "seconds": 15.25,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+            "decision": "revised",
+            "literal": {
+              "phrase": "柳",
+              "positions": [
+                2,
+                4
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "666f8fde211446aa8a5d030592ba76cb1a37773bc8be6f2e2a7e5eed242a50a2",
+          "seconds": 15.053,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": [
+              2,
+              4
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "柳",
+              "positions": [
+                2,
+                4
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 340,
+            "completion_tokens": 21,
+            "total_tokens": 361
+          },
+          "reading_usage": {
+            "prompt_tokens": 214,
+            "completion_tokens": 69,
+            "total_tokens": 283
+          },
+          "input_sha256": "9e13813b4a443e4f82b24b9bbecb3480b2b5abfbd6712485122e6c74a0164c9d",
+          "seconds": 3.174,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《同蔡孚五亭詠》——徐晶 [T008bead4651b]\n拂琴鋪野席，牽柳挂朝衣。\n\n《留題開元寺上方》——白居易 [T0094df0736e6]\n最憐新岸柳，手種未全成。\n\n一种读法：徐晶诗“牽柳挂朝衣”，人牵柳枝，将柳条系于衣上，动作轻柔，透露出闲适与亲近自然的心情。  \n白居易诗“手種未全成”，人亲手植柳，尚未成形，动作专注，透露出期待与守候之情。",
+          "trace": {
+            "initial": [
+              2,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "黄滔《旅怀寄友人》和白居易《立秋日曲江忆元九》中的蝉声听起来有什么不同？请各引一联写蝉的诗句，比较两位诗人如何借声音传情。",
+      "targets": [
+        {
+          "id": "T019788271df2",
+          "author": "黃滔",
+          "title": "旅懷寄友人",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "鳴蟬似會悠揚意，陌上聲聲怨柳衰。"
+          ]
+        },
+        {
+          "id": "T02c05dc8cf2c",
+          "author": "白居易",
+          "title": "立秋日曲江憶元九",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "故人千萬里，新蟬三兩聲。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35622,
+            "completion_tokens": 21,
+            "total_tokens": 35643
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 82,
+            "total_tokens": 303
+          },
+          "input_sha256": "b938d8a2ad1a5718099973b909afbf188ffd510c7aacb6ea8080d19fe2ae25e8",
+          "seconds": 15.668,
+          "passage_ids": [
+            4,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：黄滔诗中蝉声悠扬，似有情意，鸣于陌上，伴柳衰之景，显孤旅之哀。白居易诗中蝉声稀疏，仅三两声，隔千山万水，显忆友之深。可读作“悠扬”与“三两”对比，一盛一微，传情各异。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 352,
+              "completion_tokens": 21,
+              "total_tokens": 373
+            },
+            "policy": "review",
+            "review_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+            "decision": "revised",
+            "literal": {
+              "phrase": "蝉",
+              "positions": [
+                4,
+                2
+              ],
+              "corrected": true
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35622,
+            "completion_tokens": 20,
+            "total_tokens": 35642
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 82,
+            "total_tokens": 303
+          },
+          "input_sha256": "9a26a3a73f2222dbda35b1e94e33b9e884ec007c6261540940a141f3b0f67aee",
+          "seconds": 15.439,
+          "passage_ids": [
+            4,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：黄滔诗中蝉声悠扬，似有情意，鸣于陌上，伴柳衰之景，显孤旅之哀。白居易诗中蝉声稀疏，仅三两声，隔千山万水，显忆友之深。可读作“悠扬”与“三两”对比，一盛一微，传情各异。",
+          "trace": {
+            "initial": [
+              4,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 352,
+              "completion_tokens": 21,
+              "total_tokens": 373
+            },
+            "policy": "review",
+            "review_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+            "decision": "revised",
+            "literal": {
+              "phrase": "蝉",
+              "positions": [
+                4,
+                2
+              ],
+              "corrected": true
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 1,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35622,
+            "completion_tokens": 21,
+            "total_tokens": 35643
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 82,
+            "total_tokens": 303
+          },
+          "input_sha256": "e48f8fd6581281364a43a52c3a5102130ab6a0ca00a027885c73b70ca9fc2d40",
+          "seconds": 15.376,
+          "passage_ids": [
+            4,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：黄滔诗中蝉声悠扬，似有情意，鸣于陌上，伴柳衰之景，显孤旅之哀。白居易诗中蝉声稀疏，仅三两声，隔千山万水，显忆友之深。可读作“悠扬”与“三两”对比，一盛一微，传情各异。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 352,
+              "completion_tokens": 21,
+              "total_tokens": 373
+            },
+            "policy": "review",
+            "review_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+            "decision": "rescued",
+            "literal": {
+              "phrase": "蝉",
+              "positions": [
+                4,
+                2
+              ],
+              "corrected": true
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35588,
+            "completion_tokens": 21,
+            "total_tokens": 35609
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 82,
+            "total_tokens": 303
+          },
+          "input_sha256": "b88b20f1b28d3ecf7a5c492d9a86e59df8699b71c3144221d4b4f935044a0698",
+          "seconds": 15.416,
+          "passage_ids": [
+            4,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：黄滔诗中蝉声悠扬，似有情意，鸣于陌上，伴柳衰之景，显孤旅之哀。白居易诗中蝉声稀疏，仅三两声，隔千山万水，显忆友之深。可读作“悠扬”与“三两”对比，一盛一微，传情各异。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 352,
+              "completion_tokens": 21,
+              "total_tokens": 373
+            },
+            "policy": "review",
+            "review_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+            "decision": "rescued",
+            "literal": {
+              "phrase": "蝉",
+              "positions": [
+                4,
+                2
+              ],
+              "corrected": true
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35588,
+            "completion_tokens": 20,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 82,
+            "total_tokens": 303
+          },
+          "input_sha256": "6ff310bf62475e9f668c4d1c194a0c800044e7ca91ea03c9088a4ef009d6e17d",
+          "seconds": 15.433,
+          "passage_ids": [
+            4,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：黄滔诗中蝉声悠扬，似有情意，鸣于陌上，伴柳衰之景，显孤旅之哀。白居易诗中蝉声稀疏，仅三两声，隔千山万水，显忆友之深。可读作“悠扬”与“三两”对比，一盛一微，传情各异。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 352,
+              "completion_tokens": 21,
+              "total_tokens": 373
+            },
+            "policy": "review",
+            "review_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "蝉",
+              "positions": [
+                4,
+                2
+              ],
+              "corrected": true
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35588,
+            "completion_tokens": 21,
+            "total_tokens": 35609
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 82,
+            "total_tokens": 303
+          },
+          "input_sha256": "4329f7bee21f899afb0ee613b8d9967580d47681f27677819731c9339253ea1c",
+          "seconds": 15.56,
+          "passage_ids": [
+            4,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n鳴蟬似會悠揚意，陌上聲聲怨柳衰。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：黄滔诗中蝉声悠扬，似有情意，鸣于陌上，伴柳衰之景，显孤旅之哀。白居易诗中蝉声稀疏，仅三两声，隔千山万水，显忆友之深。可读作“悠扬”与“三两”对比，一盛一微，传情各异。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 352,
+              "completion_tokens": 21,
+              "total_tokens": 373
+            },
+            "policy": "review",
+            "review_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+            "decision": "rescued",
+            "literal": {
+              "phrase": "蝉",
+              "positions": [
+                4,
+                2
+              ],
+              "corrected": true
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 352,
+            "completion_tokens": 21,
+            "total_tokens": 373
+          },
+          "reading_usage": {
+            "prompt_tokens": 218,
+            "completion_tokens": 72,
+            "total_tokens": 290
+          },
+          "input_sha256": "4804d278db7ee1472e7c0d797de20f811de5a0fd51a845f142b745868978eddb",
+          "seconds": 3.36,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅懷寄友人》——黃滔 [T019788271df2]\n一船風雨分襟處，千里煙波迴首時。\n\n《立秋日曲江憶元九》——白居易 [T02c05dc8cf2c]\n故人千萬里，新蟬三兩聲。\n\n一种读法：可读作“一船风雨分襟处”写风雨中离别，无蝉声；“新蝉三两声”写远隔千里，蝉声稀疏。前者静中见情，后者以微声衬孤寂。声音皆轻，却一在行旅之别，一在忆友之远。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 0,
+          "displayed_hits": 1
+        }
+      ]
+    },
+    {
+      "question": "杜荀鹤《题庐岳刘处士草堂》和李群玉《山中秋夕》分别从什么感官角度写山中的松树？请各引用写松的一联，说明诗人怎样让静景有了动感。",
+      "targets": [
+        {
+          "id": "T0095fdb0ddd4",
+          "author": "杜荀鶴",
+          "title": "題廬嶽劉處士草堂",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "泉領藕花來洞口，月將松影過溪東。"
+          ]
+        },
+        {
+          "id": "T00b83f7d923f",
+          "author": "李羣玉",
+          "title": "山中秋夕",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "松風吹天簫，竹路踏碎月。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35624,
+            "completion_tokens": 21,
+            "total_tokens": 35645
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "aff8b78bc26c3343cc8eae2ec4a32f744efe78fa87621fbc14e510e4d6f0785a",
+          "seconds": 16.306,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 354,
+              "completion_tokens": 21,
+              "total_tokens": 375
+            },
+            "policy": "review",
+            "review_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "松",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35624,
+            "completion_tokens": 21,
+            "total_tokens": 35645
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "bdb7e06470f9ba0b12ce7e80852936026632f669e01e920a4bcd80c88b248ad6",
+          "seconds": 16.131,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 354,
+              "completion_tokens": 21,
+              "total_tokens": 375
+            },
+            "policy": "review",
+            "review_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+            "decision": "rescued",
+            "literal": {
+              "phrase": "松",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35624,
+            "completion_tokens": 21,
+            "total_tokens": 35645
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "49676ceba98108224dfcec657fc74493a3e0c62064e881dd729649a491005bf8",
+          "seconds": 16.677,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 354,
+              "completion_tokens": 21,
+              "total_tokens": 375
+            },
+            "policy": "review",
+            "review_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "松",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35590,
+            "completion_tokens": 21,
+            "total_tokens": 35611
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "6a47fa943306fe7b2e1c0895f0dd3326e013215c30644788e776d340b5f04dbd",
+          "seconds": 16.173,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 354,
+              "completion_tokens": 21,
+              "total_tokens": 375
+            },
+            "policy": "review",
+            "review_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "松",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35590,
+            "completion_tokens": 21,
+            "total_tokens": 35611
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "c8591b5da2610e57b52498d32cbbfa3313c378b552dbeb998f177f7c6901f13c",
+          "seconds": 16.579,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 354,
+              "completion_tokens": 21,
+              "total_tokens": 375
+            },
+            "policy": "review",
+            "review_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+            "decision": "rescued",
+            "literal": {
+              "phrase": "松",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35590,
+            "completion_tokens": 21,
+            "total_tokens": 35611
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "711a2be06ca1efb98f617a77ba0490c981b8cd9769be395c55fc87a46cff36c6",
+          "seconds": 16.438,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 354,
+              "completion_tokens": 21,
+              "total_tokens": 375
+            },
+            "policy": "review",
+            "review_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+            "decision": "revised",
+            "literal": {
+              "phrase": "松",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 354,
+            "completion_tokens": 21,
+            "total_tokens": 375
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 106,
+            "total_tokens": 330
+          },
+          "input_sha256": "3677e94620d9ef5f409303d80b02734e340f91e4a5da6a3e9c97c48de9eebe82",
+          "seconds": 4.094,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《題廬嶽劉處士草堂》——杜荀鶴 [T0095fdb0ddd4]\n泉領藕花來洞口，月將松影過溪東。\n\n《山中秋夕》——李羣玉 [T00b83f7d923f]\n松風吹天簫，竹路踏碎月。\n\n一种读法：杜诗“泉領藕花來洞口”可读作以听觉写松，泉声引花来，松影映洞口，动静相生；“月將松影過溪東”以视觉写松，月影携松影过溪，松影随月移动，静景具动势。李诗“松風吹天簫”以触觉写松，松风拂箫，风动而声起，松之风动显其动态。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "秦系《题茅山李尊师山居》和贯休《别性空禅师》笔下的瀑布，分别与什么活动或景物相连？请从两首诗中各引用写瀑布的一联作比较。",
+      "targets": [
+        {
+          "id": "T01a47990445c",
+          "author": "秦系",
+          "title": "題茅山李尊師山居",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "洗藥每臨新瀑水，步虛時上最高峰。"
+          ]
+        },
+        {
+          "id": "T0264087dbace",
+          "author": "貫休",
+          "title": "別性空禪師",
+          "valid_paragraphs": [
+            1
+          ],
+          "evidence": [
+            "積翠迸一瀑，紅霞碧霧開。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35621,
+            "completion_tokens": 21,
+            "total_tokens": 35642
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "695f546fa2240ed20d9f5d0989d69cf5159c6e31c5710fb2157608fa025911b6",
+          "seconds": 16.483,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35621,
+            "completion_tokens": 21,
+            "total_tokens": 35642
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "970d4299d90cf8375c8cbd2378c144ab5743de1a3dd4419847c218e023208cb9",
+          "seconds": 16.023,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": [
+              1,
+              3
+            ],
+            "reviewed": [
+              2,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35621,
+            "completion_tokens": 21,
+            "total_tokens": 35642
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "27c5ec21a594c8c3abf68c63fd7039a7372e81f4f4cfcb819b902584830f47f0",
+          "seconds": 16.358,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": [
+              1,
+              2
+            ],
+            "reviewed": [
+              2,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35587,
+            "completion_tokens": 21,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "671c724e2f73a0910e53559df9eacdd2bf52630a001e6ec3134282350d3c65aa",
+          "seconds": 16.458,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              2,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+            "decision": "rescued",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35587,
+            "completion_tokens": 21,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "220bf78fe833e2732a3f73cb7e238c2b23a390207f40d6e827159352321ef7a1",
+          "seconds": 16.333,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": [
+              1,
+              3
+            ],
+            "reviewed": [
+              2,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35587,
+            "completion_tokens": 21,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "a99167b1d252c417d91223d400255ed021c46da442e9da8600f09be608b5d8cb",
+          "seconds": 15.324,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": [
+              2,
+              1
+            ],
+            "reviewed": [
+              2,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+            "decision": "confirmed",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 21,
+            "total_tokens": 372
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 63,
+            "total_tokens": 284
+          },
+          "input_sha256": "24b84551f7fa90586b46a69213cee89a77dc29886f793d38dba0d0ea518477bf",
+          "seconds": 3.878,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《題茅山李尊師山居》——秦系 [T01a47990445c]\n洗藥每臨新瀑水，步虛時上最高峰。\n\n《別性空禪師》——貫休 [T0264087dbace]\n積翠迸一瀑，紅霞碧霧開。\n\n一种读法：秦系诗中瀑水伴洗药，是修行之仪。  \n贯休诗中瀑起于翠峰，与霞雾共展山色。",
+          "trace": {
+            "initial": [
+              2,
+              1
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 181,
+              "completion_tokens": 35,
+              "total_tokens": 216
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "崔峒《润州送友人》和杜甫《春望》中的家书为何让人牵挂？请各引用直接写到家书的一联，比较两位诗人各自最在意的事。",
+      "targets": [
+        {
+          "id": "T0deb9edfa034",
+          "author": "崔峒",
+          "title": "潤州送友人",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "國士勞相問，家書無處傳。"
+          ]
+        },
+        {
+          "id": "T1fcef83c2680",
+          "author": "杜甫",
+          "title": "春望",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "烽火連三月，家書抵萬金。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 21,
+            "total_tokens": 35601
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "d454ec51b87eacd3775373ac4358fedb6444e661fde5220d88c62ea65b3e4a76",
+          "seconds": 14.904,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+            "decision": "revised",
+            "literal": {
+              "phrase": "家书",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 20,
+            "total_tokens": 35600
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "a2a0034905e493cdc23f9c17553ca1b43bd807061df53cb0e8700a6e579b4664",
+          "seconds": 14.983,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "家书",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 21,
+            "total_tokens": 35601
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "d6972578982613375e25c86427452ee89b302c02d0f0dc25f8154b5d717a182f",
+          "seconds": 15.204,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+            "decision": "revised",
+            "literal": {
+              "phrase": "家书",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35546,
+            "completion_tokens": 21,
+            "total_tokens": 35567
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "8cac28c9fca87712b62bca0cfb698cbe51dbc7619329b16b552159011064f959",
+          "seconds": 15.082,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+            "decision": "revised",
+            "literal": {
+              "phrase": "家书",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35546,
+            "completion_tokens": 20,
+            "total_tokens": 35566
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "05e6af69a4afb1f9f0e60f159a13555ecd03e9043186520032d8cccc7e7ce79a",
+          "seconds": 14.739,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "家书",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35546,
+            "completion_tokens": 21,
+            "total_tokens": 35567
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "f7f376ca78fb2cd42e84cb1f61d7400fa970be7798a50c20eb6937bdb973425a",
+          "seconds": 14.898,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+            "decision": "revised",
+            "literal": {
+              "phrase": "家书",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 310,
+            "completion_tokens": 21,
+            "total_tokens": 331
+          },
+          "reading_usage": {
+            "prompt_tokens": 200,
+            "completion_tokens": 63,
+            "total_tokens": 263
+          },
+          "input_sha256": "f34446c0354ce81cbbbca8c17cd4d130f6c80395c9ae2458e97f007ef6e614d9",
+          "seconds": 3.069,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《潤州送友人》——崔峒 [T0deb9edfa034]\n國士勞相問，家書無處傳。\n\n《春望》——杜甫 [T1fcef83c2680]\n烽火連三月，家書抵萬金。\n\n一种读法：崔峒诗中“家書無處傳”写家书难递，凸显友人离别之苦，最在意的是友人处境与亲情维系。杜甫诗中“家書抵萬金”写家书珍贵，最在意的是战乱中家人安危。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "皮日休《褚家林亭》和杜荀鹤《题德玄上人院》怎样把茶事写进周围的景色？请从每首诗中各引一联写茶的诗句，比较两处的生活情趣。",
+      "targets": [
+        {
+          "id": "T0024ee62effb",
+          "author": "皮日休",
+          "title": "褚家林亭",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "蕭疎桂影移茶具，狼籍蘋花上釣筒。"
+          ]
+        },
+        {
+          "id": "T04d9915929db",
+          "author": "杜荀鶴",
+          "title": "題德玄上人院",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "罷定磬敲松罅月，解眠茶煮石根泉。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35598,
+            "completion_tokens": 21,
+            "total_tokens": 35619
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "9a32b8060dc58c0e10937be456808b2d56fa8a23c6853b6d994ba2f4f60e0105",
+          "seconds": 18.614,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 371,
+              "completion_tokens": 21,
+              "total_tokens": 392
+            },
+            "policy": "review",
+            "review_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "茶",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35598,
+            "completion_tokens": 21,
+            "total_tokens": 35619
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "b4ae247259085fc8deb38758658a1f6751ecc554acf23a05bed58b34c3f6db37",
+          "seconds": 16.151,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 371,
+              "completion_tokens": 21,
+              "total_tokens": 392
+            },
+            "policy": "review",
+            "review_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "茶",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35598,
+            "completion_tokens": 21,
+            "total_tokens": 35619
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "0cd4c6e08c8012d3cd6977898cd30e6a6d8d49058acb8c71d94f6b97a705c107",
+          "seconds": 15.526,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 371,
+              "completion_tokens": 21,
+              "total_tokens": 392
+            },
+            "policy": "review",
+            "review_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "茶",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35564,
+            "completion_tokens": 21,
+            "total_tokens": 35585
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "bbc8989aa7f6cf598ed1790d4ef68994d1f8af6f687015cca6c21228e8b37985",
+          "seconds": 17.989,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 371,
+              "completion_tokens": 21,
+              "total_tokens": 392
+            },
+            "policy": "review",
+            "review_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "茶",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35564,
+            "completion_tokens": 21,
+            "total_tokens": 35585
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "88747cbe2259c0847469d26ab103be9a7be070b6b551f042e2fb95c09380c071",
+          "seconds": 15.341,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 371,
+              "completion_tokens": 21,
+              "total_tokens": 392
+            },
+            "policy": "review",
+            "review_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "茶",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35564,
+            "completion_tokens": 21,
+            "total_tokens": 35585
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "35f0afabf8812cee1b7054d41e3eecbe8fc0f09d873514f573e18c3c695682fb",
+          "seconds": 15.234,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 371,
+              "completion_tokens": 21,
+              "total_tokens": 392
+            },
+            "policy": "review",
+            "review_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "茶",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 371,
+            "completion_tokens": 21,
+            "total_tokens": 392
+          },
+          "reading_usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 75,
+            "total_tokens": 304
+          },
+          "input_sha256": "b7bb4a49c5f9e337eb712c6861bc9131053e2bf899569de0abc6c10512176386",
+          "seconds": 3.277,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《褚家林亭》——皮日休 [T0024ee62effb]\n蕭疎桂影移茶具，狼籍蘋花上釣筒。\n\n《題德玄上人院》——杜荀鶴 [T04d9915929db]\n罷定磬敲松罅月，解眠茶煮石根泉。\n\n一种读法：萧疏桂影移茶具，茶具随桂影移动，显闲适之境。  \n解眠茶煮石根泉，煮茶于石泉旁，显静谧之趣。  \n一在林亭幽景，一在禅院清幽，皆以茶融景，却一动一静，情趣迥异。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "李白《千里思》和鲍溶《赠远》都提到托雁传信。请各引一联同时写到雁和书信的诗句，比较诗中人对这种传信方式的态度。",
+      "targets": [
+        {
+          "id": "T049fbe6a6c3d",
+          "author": "李白",
+          "title": "千里思",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "鴻雁向西北，因書報天涯。"
+          ]
+        },
+        {
+          "id": "T1a22886b9b3b",
+          "author": "鮑溶",
+          "title": "贈遠",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "莫勞鴈足傳書信，願向凌煙閣上看。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35601,
+            "completion_tokens": 21,
+            "total_tokens": 35622
+          },
+          "reading_usage": {},
+          "input_sha256": "c05ba725877386f1fa1b6188fdd09414175477b41027316619555658ab8d8ed5",
+          "seconds": 13.046,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": null,
+            "reviewed": null,
+            "review_usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 21,
+              "total_tokens": 352
+            },
+            "policy": "review",
+            "review_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+            "decision": "abstain",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 0,
+          "review_hits": 0,
+          "displayed_hits": 0
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35601,
+            "completion_tokens": 21,
+            "total_tokens": 35622
+          },
+          "reading_usage": {},
+          "input_sha256": "247d4c81f32f526f9ba8988d36ee0bad55999c7f172deb58b6b6755f08d2fc6b",
+          "seconds": 13.004,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 21,
+              "total_tokens": 352
+            },
+            "policy": "review",
+            "review_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+            "decision": "abstain",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 0,
+          "displayed_hits": 0
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35601,
+            "completion_tokens": 21,
+            "total_tokens": 35622
+          },
+          "reading_usage": {},
+          "input_sha256": "69423d28de4e438104710a00d14c8cc25a6f69cf7f23f67e577697e38c158dd8",
+          "seconds": 14.129,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 21,
+              "total_tokens": 352
+            },
+            "policy": "review",
+            "review_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+            "decision": "abstain",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 0
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35567,
+            "completion_tokens": 21,
+            "total_tokens": 35588
+          },
+          "reading_usage": {},
+          "input_sha256": "11a7cf7922447ea499839bbae30f6709f8c2c6069201f45a2988919d186a958b",
+          "seconds": 13.141,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": null,
+            "reviewed": null,
+            "review_usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 21,
+              "total_tokens": 352
+            },
+            "policy": "review",
+            "review_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+            "decision": "abstain",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 0,
+          "review_hits": 0,
+          "displayed_hits": 0
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35567,
+            "completion_tokens": 21,
+            "total_tokens": 35588
+          },
+          "reading_usage": {},
+          "input_sha256": "f16d1d8e064c5003776a84ff665258e56d94d789c5a9d445be57aaf32f80f9c5",
+          "seconds": 13.09,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 21,
+              "total_tokens": 352
+            },
+            "policy": "review",
+            "review_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+            "decision": "abstain",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 0,
+          "displayed_hits": 0
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35567,
+            "completion_tokens": 20,
+            "total_tokens": 35587
+          },
+          "reading_usage": {},
+          "input_sha256": "a02a51c843736db0511bf97a9b86dca4bab4d6ab3c03ece96892041b20799118",
+          "seconds": 15.552,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {
+              "prompt_tokens": 331,
+              "completion_tokens": 21,
+              "total_tokens": 352
+            },
+            "policy": "review",
+            "review_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+            "decision": "abstain",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 0
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 331,
+            "completion_tokens": 21,
+            "total_tokens": 352
+          },
+          "reading_usage": {},
+          "input_sha256": "0a896a0786162a644790b12e44eae00e124f971dc127931c6e4bc8831f9b1a3b",
+          "seconds": 0.998,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《千里思》——李白 [T049fbe6a6c3d]\n李陵沒胡沙，蘇武還漢家。\n迢迢五原關，朔雪亂邊花。\n一去隔絕國，思歸但長嗟。\n鴻雁向西北，因書報天涯。\n\n《贈遠》——鮑溶 [T1a22886b9b3b]\n辛苦關西車騎官，幾年旌節客河蘭。\n金泥舞虎精神暗，銀縷交龍氣色寒。\n欲和古詩成竇錦，倍悲秋扇損齊紈。\n莫勞鴈足傳書信，願向凌煙閣上看。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": null,
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ],
+          "initial_hits": 0,
+          "review_hits": 0,
+          "displayed_hits": 0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "short": {
+      "n": 8,
+      "min_tokens": 310,
+      "max_tokens": 371,
+      "median_seconds": 3.266,
+      "initial_both": 6,
+      "reviewed_both": 0,
+      "displayed_both": 6,
+      "format_pass": 7,
+      "complete": 6,
+      "retries": 1,
+      "initial_by_position": {
+        "short": 6
+      },
+      "decisions": {
+        "direct": 8
+      }
+    },
+    "unmarked": {
+      "n": 24,
+      "min_tokens": 35546,
+      "max_tokens": 35590,
+      "median_seconds": 15.378,
+      "initial_both": 10,
+      "reviewed_both": 18,
+      "displayed_both": 21,
+      "format_pass": 21,
+      "complete": 21,
+      "retries": 3,
+      "initial_by_position": {
+        "early": 7,
+        "middle": 2,
+        "late": 1
+      },
+      "decisions": {
+        "confirmed": 10,
+        "rescued": 5,
+        "revised": 6,
+        "abstain": 3
+      }
+    },
+    "marked": {
+      "n": 24,
+      "min_tokens": 35580,
+      "max_tokens": 35624,
+      "median_seconds": 15.467,
+      "initial_both": 10,
+      "reviewed_both": 18,
+      "displayed_both": 21,
+      "format_pass": 21,
+      "complete": 21,
+      "retries": 3,
+      "initial_by_position": {
+        "early": 7,
+        "late": 2,
+        "middle": 1
+      },
+      "decisions": {
+        "confirmed": 8,
+        "revised": 10,
+        "rescued": 3,
+        "abstain": 3
+      }
+    }
+  }
+}

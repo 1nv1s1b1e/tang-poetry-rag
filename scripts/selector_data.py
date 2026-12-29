@@ -6,7 +6,7 @@ from pathlib import Path
 import random
 import re
 
-from tangrag.core import ROOT, load_docs
+from tangrag.core import CODE, load_docs
 from tangrag.evaluation import benchmark_cases
 from tangrag.text import norm
 
@@ -22,7 +22,7 @@ SUITES = ('scene-queries', 'scene-holdout', 'scene-audit', 'scene-multi-blind',
 
 
 def read_case_file(name):
-    return json.loads((ROOT / 'evaluation' / (name + '.json')).read_text(encoding='utf8'))
+    return json.loads((CODE / 'evaluation' / (name + '.json')).read_text(encoding='utf8'))
 
 
 def reserved_ids(docs):

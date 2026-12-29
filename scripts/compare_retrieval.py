@@ -9,7 +9,7 @@ from statistics import median
 from tempfile import NamedTemporaryFile
 from time import perf_counter
 
-from tangrag.core import ROOT, Assistant, Retriever
+from tangrag.core import CODE, ROOT, Assistant, Retriever
 from tangrag.evaluation import benchmark_cases
 from tangrag.rerank import REVISION
 
@@ -27,7 +27,7 @@ def scene_cases(by_id, dev, *, split='scene'):
         'holdout': ('scene-holdout.json', 36, HOLDOUT_SHA256),
         'audit': ('scene-audit.json', 24, AUDIT_SHA256),
     }[split]
-    raw = (ROOT / 'evaluation' / name).read_bytes()
+    raw = (CODE / 'evaluation' / name).read_bytes()
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError(f'{name} checksum mismatch')
     cases = json.loads(raw)

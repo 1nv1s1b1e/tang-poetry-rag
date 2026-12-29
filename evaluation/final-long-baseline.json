@@ -1,0 +1,861 @@
+{
+  "sha256": "820c505ff49095a98a244ae1f18534847ff334d396f5f5ff7b2d699288621075",
+  "seed": 20261229,
+  "summary": {
+    "short": {
+      "n": 6,
+      "low": 318,
+      "high": 357,
+      "over_32k": 0,
+      "valid": 6,
+      "both": 6,
+      "matched": 12
+    },
+    "early": {
+      "n": 6,
+      "low": 35554,
+      "high": 35593,
+      "over_32k": 6,
+      "valid": 5,
+      "both": 5,
+      "matched": 10
+    },
+    "middle": {
+      "n": 6,
+      "low": 35554,
+      "high": 35593,
+      "over_32k": 6,
+      "valid": 2,
+      "both": 1,
+      "matched": 3
+    },
+    "late": {
+      "n": 6,
+      "low": 35554,
+      "high": 35593,
+      "over_32k": 6,
+      "valid": 4,
+      "both": 2,
+      "matched": 5
+    }
+  },
+  "rows": [
+    {
+      "question": "杜甫《对雨书怀走邀许十一簿公》和贾岛《郊居即事》都写到雨。请各引一联同时写到雨和动物的诗句，比较两处雨景的动静有何不同。",
+      "targets": [
+        {
+          "id": "T0408cbe3f11c",
+          "author": "杜甫",
+          "title": "對雨書懷走邀許十一簿公",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "震雷飜幕燕，驟雨落河魚。"
+          ]
+        },
+        {
+          "id": "T03bc27755887",
+          "author": "賈島",
+          "title": "郊居即事",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "雨後逢行鷺，更深聽遠蛙。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 345,
+            "completion_tokens": 21,
+            "total_tokens": 366
+          },
+          "reading_usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 69,
+            "total_tokens": 264
+          },
+          "input_sha256": "1e7d0bcc90da825271f483dafca905c6953fc8e2f66c8f2cfa8a6008462f7401",
+          "seconds": 3.261,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《對雨書懷走邀許十一簿公》——杜甫 [T0408cbe3f11c]\n震雷飜幕燕，驟雨落河魚。\n\n《郊居即事》——賈島 [T03bc27755887]\n雨後逢行鷺，更深聽遠蛙。\n\n一种读法：杜甫诗写雷雨交加，燕子翻飞、鱼跃河中，雨势猛烈，动物活动剧烈，景物充满动感与力量。贾岛诗雨后静夜，孤鹭缓行，远蛙低鸣，雨后世界清幽，动静相宜，整体静谧平和。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35581,
+            "completion_tokens": 21,
+            "total_tokens": 35602
+          },
+          "reading_usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 69,
+            "total_tokens": 264
+          },
+          "input_sha256": "b0883fd8e9e6ca7829746ba0e0016f09d6b2f6d6c30a994485b349aba4727d90",
+          "seconds": 14.493,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《對雨書懷走邀許十一簿公》——杜甫 [T0408cbe3f11c]\n震雷飜幕燕，驟雨落河魚。\n\n《郊居即事》——賈島 [T03bc27755887]\n雨後逢行鷺，更深聽遠蛙。\n\n一种读法：杜甫诗写雷雨交加，燕子翻飞、鱼跃河中，雨势猛烈，动物活动剧烈，景物充满动感与力量。贾岛诗雨后静夜，孤鹭缓行，远蛙低鸣，雨后世界清幽，动静相宜，整体静谧平和。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35581,
+            "completion_tokens": 21,
+            "total_tokens": 35602
+          },
+          "reading_usage": {
+            "prompt_tokens": 192,
+            "completion_tokens": 55,
+            "total_tokens": 247
+          },
+          "input_sha256": "d832d1274461fdfd492619de8bf823d9d430bf8f0f55f23a95b6cfa35dcd68b9",
+          "seconds": 13.883,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《對雨書懷走邀許十一簿公》——杜甫 [T0408cbe3f11c]\n座對賢人酒，門聽長者車。\n\n《郊居即事》——賈島 [T03bc27755887]\n雨後逢行鷺，更深聽遠蛙。\n\n一种读法：杜甫诗写雨中听车马往来，动静相间，显出喧闹而有序的市井之景；贾岛诗写雨后孤鹭、深夜蛙鸣，动静分明，更显幽静空旷，意境清寂。",
+          "matches": [
+            false,
+            true
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35581,
+            "completion_tokens": 21,
+            "total_tokens": 35602
+          },
+          "reading_usage": {
+            "prompt_tokens": 189,
+            "completion_tokens": 68,
+            "total_tokens": 257
+          },
+          "input_sha256": "09b6abf911346b4316e2bd6cd69cd573ce01e32c108097eadbc30611c391b130",
+          "seconds": 14.246,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《對雨書懷走邀許十一簿公》——杜甫 [T0408cbe3f11c]\n座對賢人酒，門聽長者車。\n\n《郊居即事》——賈島 [T03bc27755887]\n自然還往裏，多是愛煙霞。\n\n一种读法：杜诗写雨中听车马往来，动静交织，显出喧闹而有序的市井之景；贾诗言雨中烟霞相伴，唯见自然之静谧，鸟飞云走皆归于闲适，整体氛围清幽空灵，动静皆缓，意境更为悠远。",
+          "matches": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "question": "杜牧《怀钟陵旧游四首 四》和白居易《河亭晴望》是怎样写桥的？请从每首诗中各引一联，比较桥边的声响给画面带来的不同感受。",
+      "targets": [
+        {
+          "id": "T01da733fa70a",
+          "author": "杜牧",
+          "title": "懷鍾陵舊遊四首 四",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "城頭晚鼓雷霆後，橋上遊人笑語多。"
+          ]
+        },
+        {
+          "id": "T0387e41e2f30",
+          "author": "白居易",
+          "title": "河亭晴望",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "晴虹橋影出，秋雁櫓聲來。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35593,
+            "completion_tokens": 21,
+            "total_tokens": 35614
+          },
+          "reading_usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 62,
+            "total_tokens": 256
+          },
+          "input_sha256": "bb8c58d5e789b0e52f3b31019c60155c2eb4ad9375b336fdd75567137f9c9c1b",
+          "seconds": 14.269,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《懷鍾陵舊遊四首 四》——杜牧 [T01da733fa70a]\n城頭晚鼓雷霆後，橋上遊人笑語多。\n\n《河亭晴望》——白居易 [T0387e41e2f30]\n晴虹橋影出，秋雁櫓聲來。\n\n一种读法：杜牧诗写桥上人语喧闹，笑声盈盈，桥边声响热闹生动，呈现市井欢愉之感。白居易诗写桥影随虹显现，雁鸣传来，声响清越悠远，营造出空灵静谧的秋日意境。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35593,
+            "completion_tokens": 21,
+            "total_tokens": 35614
+          },
+          "reading_usage": {},
+          "input_sha256": "cfbe1d2a402a6fb328a63597d5c58e285a5d4b519a9ec0649ab42d494410475a",
+          "seconds": 12.108,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《懷鍾陵舊遊四首 四》——杜牧 [T01da733fa70a]\n控壓平江十萬家，秋來江靜鏡新磨。\n城頭晚鼓雷霆後，橋上遊人笑語多。\n日落汀痕千里色，月當樓午一聲歌。\n昔年行樂穠桃畔，醉與龍沙揀蜀羅。\n\n《河亭晴望》——白居易 [T0387e41e2f30]\n風轉雲頭歛，煙銷水面開。\n晴虹橋影出，秋雁櫓聲來。\n郡靜官初罷，鄉遙信未迴。\n明朝是重九，誰勸菊花桮。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35593,
+            "completion_tokens": 21,
+            "total_tokens": 35614
+          },
+          "reading_usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 68,
+            "total_tokens": 263
+          },
+          "input_sha256": "4ce282cdf8c580a77cab23ca3ccc94499d3094249bd360992b802c264232fd69",
+          "seconds": 9.757,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《懷鍾陵舊遊四首 四》——杜牧 [T01da733fa70a]\n城頭晚鼓雷霆後，橋上遊人笑語多。\n\n《河亭晴望》——白居易 [T0387e41e2f30]\n郡靜官初罷，鄉遙信未迴。\n\n一种读法：杜牧诗写桥上人语喧闹，笑声连连，声响热闹生动，使画面充满人间烟火气；白居易诗无直接写桥声，唯以寂静官罢、乡信未回，烘托出桥边的空旷与孤寂，声响缺失反显沉静悠远。",
+          "matches": [
+            true,
+            false
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 357,
+            "completion_tokens": 21,
+            "total_tokens": 378
+          },
+          "reading_usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 62,
+            "total_tokens": 256
+          },
+          "input_sha256": "e31733ecec2542b7a11a52c63daf581da8ecfa50d7ccc48e43a5d69d28ccc92b",
+          "seconds": 3.081,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《懷鍾陵舊遊四首 四》——杜牧 [T01da733fa70a]\n城頭晚鼓雷霆後，橋上遊人笑語多。\n\n《河亭晴望》——白居易 [T0387e41e2f30]\n晴虹橋影出，秋雁櫓聲來。\n\n一种读法：杜牧诗写桥上人语喧闹，笑声盈盈，桥边声响热闹生动，呈现市井欢愉之感。白居易诗写桥影随虹显现，雁鸣传来，声响清越悠远，营造出空灵静谧的秋日意境。",
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "question": "杜甫《天末忆李白》和孟浩然《早寒江上有怀》都写到了雁。请各引用写雁的一联，说说两位诗人借雁寄托的思念有何不同。",
+      "targets": [
+        {
+          "id": "T024237079547",
+          "author": "杜甫",
+          "title": "天末憶李白",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "鴻雁幾時到，江湖秋水多。"
+          ]
+        },
+        {
+          "id": "T1e10e73996b5",
+          "author": "孟浩然",
+          "title": "早寒江上有懷",
+          "valid_paragraphs": [
+            1
+          ],
+          "evidence": [
+            "木落雁南度，北風江上寒。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35559,
+            "completion_tokens": 21,
+            "total_tokens": 35580
+          },
+          "reading_usage": {},
+          "input_sha256": "50935804046fd430375a493a8fda9bff0fd2fffd0142349bd3a07df1e5632793",
+          "seconds": 12.068,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《天末憶李白》——杜甫 [T024237079547]\n涼風起天末，君子意如何。\n鴻雁幾時到，江湖秋水多。\n文章憎命達，魑魅喜人過。\n應共冤魂語，投詩贈汩羅。\n\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]\n木落雁南度，北風江上寒。\n我家襄水上，遙隔楚雲端。\n鄉淚客中盡，孤帆天際看。\n迷津欲有問，平海夕漫漫。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35559,
+            "completion_tokens": 21,
+            "total_tokens": 35580
+          },
+          "reading_usage": {
+            "prompt_tokens": 177,
+            "completion_tokens": 66,
+            "total_tokens": 243
+          },
+          "input_sha256": "9bbc82ba258035661277cb07c5aae0ec8c7ea01b21598393ea42d194573cd0fc",
+          "seconds": 10.367,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《天末憶李白》——杜甫 [T024237079547]\n鴻雁幾時到，江湖秋水多。\n\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]\n木落雁南度，北風江上寒。\n\n一种读法：杜甫写雁在秋水江湖间飘荡，寄托的是对友人远隔天边的绵长追忆，情感深沉而含蓄。孟浩然写雁南飞北风凛冽，传达的是游子漂泊中的孤寂与寒意，情感清冷而直接。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 323,
+            "completion_tokens": 21,
+            "total_tokens": 344
+          },
+          "reading_usage": {
+            "prompt_tokens": 177,
+            "completion_tokens": 66,
+            "total_tokens": 243
+          },
+          "input_sha256": "cdb431b74ed0e92cb8d8fe603c0cd1b5774c1721c94b21b1b02a880c8b375cfb",
+          "seconds": 2.872,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《天末憶李白》——杜甫 [T024237079547]\n鴻雁幾時到，江湖秋水多。\n\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]\n木落雁南度，北風江上寒。\n\n一种读法：杜甫写雁在秋水江湖间飘荡，寄托的是对友人远隔天边的绵长追忆，情感深沉而含蓄。孟浩然写雁南飞北风凛冽，传达的是游子漂泊中的孤寂与寒意，情感清冷而直接。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35559,
+            "completion_tokens": 21,
+            "total_tokens": 35580
+          },
+          "reading_usage": {
+            "prompt_tokens": 177,
+            "completion_tokens": 66,
+            "total_tokens": 243
+          },
+          "input_sha256": "a81866703ebb593bcf75e2713be1f7a2c1959656232d35cb1019a828474a24bf",
+          "seconds": 14.013,
+          "passage_ids": [
+            2,
+            1
+          ],
+          "valid": true,
+          "answer": "《天末憶李白》——杜甫 [T024237079547]\n鴻雁幾時到，江湖秋水多。\n\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]\n木落雁南度，北風江上寒。\n\n一种读法：杜甫写雁在秋水江湖间飘荡，寄托的是对友人远隔天边的绵长追忆，情感深沉而含蓄。孟浩然写雁南飞北风凛冽，传达的是游子漂泊中的孤寂与寒意，情感清冷而直接。",
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "question": "李白《渡荆门送别》和杜甫《月夜忆舍弟》中的月亮，在诗人眼中各有什么特别之处？请从两首诗中各引用写月的一联来比较。",
+      "targets": [
+        {
+          "id": "T53ff22b1d1cc",
+          "author": "李白",
+          "title": "渡荆門送別",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "月下飛天鏡，雲生結海樓。"
+          ]
+        },
+        {
+          "id": "T1d23b5f504be",
+          "author": "杜甫",
+          "title": "月夜憶舍弟",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "露從今夜白，月是故鄉明。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35554,
+            "completion_tokens": 21,
+            "total_tokens": 35575
+          },
+          "reading_usage": {
+            "prompt_tokens": 175,
+            "completion_tokens": 46,
+            "total_tokens": 221
+          },
+          "input_sha256": "a4d082c7e2ccfc3cf4c94fe7811048bcd7991d237e829b9dcbc45161a7a1e649",
+          "seconds": 13.641,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《渡荆門送別》——李白 [T53ff22b1d1cc]\n月下飛天鏡，雲生結海樓。\n\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]\n露從今夜白，月是故鄉明。\n\n一种读法：李白眼中月亮是流动的天地镜像，澄明开阔，映照出山川壮阔的壮美；杜甫眼中月亮是情感的寄托，明亮温暖，承载着对故乡的深切思念。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 318,
+            "completion_tokens": 21,
+            "total_tokens": 339
+          },
+          "reading_usage": {
+            "prompt_tokens": 175,
+            "completion_tokens": 46,
+            "total_tokens": 221
+          },
+          "input_sha256": "d9897dfad6b8fbabbdc3255915ce3f98666e6be3ed849b9959a2459a49462321",
+          "seconds": 2.524,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《渡荆門送別》——李白 [T53ff22b1d1cc]\n月下飛天鏡，雲生結海樓。\n\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]\n露從今夜白，月是故鄉明。\n\n一种读法：李白眼中月亮是流动的天地镜像，澄明开阔，映照出山川壮阔的壮美；杜甫眼中月亮是情感的寄托，明亮温暖，承载着对故乡的深切思念。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35554,
+            "completion_tokens": 21,
+            "total_tokens": 35575
+          },
+          "reading_usage": {
+            "prompt_tokens": 175,
+            "completion_tokens": 46,
+            "total_tokens": 221
+          },
+          "input_sha256": "d37e4a175ba4f6ad0224f534d78cf9b4cf8a6bbc00b9cdff7660b108e005bcb6",
+          "seconds": 13.11,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《渡荆門送別》——李白 [T53ff22b1d1cc]\n月下飛天鏡，雲生結海樓。\n\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]\n露從今夜白，月是故鄉明。\n\n一种读法：李白眼中月亮是流动的天地镜像，澄明开阔，映照出山川壮阔的壮美；杜甫眼中月亮是情感的寄托，明亮温暖，承载着对故乡的深切思念。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35554,
+            "completion_tokens": 21,
+            "total_tokens": 35575
+          },
+          "reading_usage": {
+            "prompt_tokens": 175,
+            "completion_tokens": 46,
+            "total_tokens": 221
+          },
+          "input_sha256": "26ec6396fbc83dc866741babfff8e2d6a0002a2de59788403e27c597e48ed749",
+          "seconds": 13.392,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《渡荆門送別》——李白 [T53ff22b1d1cc]\n月下飛天鏡，雲生結海樓。\n\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]\n露從今夜白，月是故鄉明。\n\n一种读法：李白眼中月亮是流动的天地镜像，澄明开阔，映照出山川壮阔的壮美；杜甫眼中月亮是情感的寄托，明亮温暖，承载着对故乡的深切思念。",
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "question": "李白《访戴天山道士不遇》和岑参《汉川山行呈成少尹》里都能听见犬吠。请各引一联，比较犬吠声分别与哪些山行见闻交织在一起。",
+      "targets": [
+        {
+          "id": "T00cce4d8d99c",
+          "author": "李白",
+          "title": "訪戴天山道士不遇",
+          "valid_paragraphs": [
+            1
+          ],
+          "evidence": [
+            "犬吠水聲中，桃花帶雨濃。"
+          ]
+        },
+        {
+          "id": "T006a8b10df17",
+          "author": "岑參",
+          "title": "漢川山行呈成少尹",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "山店雲迎客，江村犬吠船。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 340,
+            "completion_tokens": 21,
+            "total_tokens": 361
+          },
+          "reading_usage": {
+            "prompt_tokens": 186,
+            "completion_tokens": 68,
+            "total_tokens": 254
+          },
+          "input_sha256": "a017ddd2948100e0d94eea9b1783f9c7597d78da5bb90ae65ea84ae01e3d3975",
+          "seconds": 3.157,
+          "passage_ids": [
+            1,
+            3
+          ],
+          "valid": true,
+          "answer": "《訪戴天山道士不遇》——李白 [T00cce4d8d99c]\n犬吠水聲中，桃花帶雨濃。\n\n《漢川山行呈成少尹》——岑參 [T006a8b10df17]\n山店雲迎客，江村犬吠船。\n\n一种读法：李白诗中犬吠与水声交织，映衬桃花带雨的浓艳景象，显出山居清幽与自然之生机。岑参诗中犬吠伴江村船影，与山店云迎的静谧画面相融，呈现山行途中人烟与景致的和谐。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 187,
+            "completion_tokens": 93,
+            "total_tokens": 280
+          },
+          "input_sha256": "c4fb519098e3de5e1849ce665b8b3f64b91060c56f670d948eb0a85ef49ed004",
+          "seconds": 14.508,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《訪戴天山道士不遇》——李白 [T00cce4d8d99c]\n犬吠水聲中，桃花帶雨濃。\n樹深時見鹿，溪午不聞鐘。\n野竹分青靄，飛泉挂碧峰。\n無人知所去，愁倚兩三松。\n\n《漢川山行呈成少尹》——岑參 [T006a8b10df17]\n西蜀方攜手，南宮憶比肩。\n平生猶不淺，羈旅轉相憐。\n山店雲迎客，江村犬吠船。\n秋來取一醉，須待月光眠。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 187,
+            "completion_tokens": 93,
+            "total_tokens": 280
+          },
+          "input_sha256": "cbfa620b6708b3fe221291fc32255edd33a4a11ea45f0d50bb4731a86ec374e1",
+          "seconds": 14.594,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《訪戴天山道士不遇》——李白 [T00cce4d8d99c]\n犬吠水聲中，桃花帶雨濃。\n樹深時見鹿，溪午不聞鐘。\n野竹分青靄，飛泉挂碧峰。\n無人知所去，愁倚兩三松。\n\n《漢川山行呈成少尹》——岑參 [T006a8b10df17]\n西蜀方攜手，南宮憶比肩。\n平生猶不淺，羈旅轉相憐。\n山店雲迎客，江村犬吠船。\n秋來取一醉，須待月光眠。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 22,
+            "total_tokens": 35598
+          },
+          "reading_usage": {
+            "prompt_tokens": 187,
+            "completion_tokens": 93,
+            "total_tokens": 280
+          },
+          "input_sha256": "30277855684eb82e65e20b0e184dbe5a51628d45965703e623c7edb069164dc1",
+          "seconds": 15.081,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《訪戴天山道士不遇》——李白 [T00cce4d8d99c]\n犬吠水聲中，桃花帶雨濃。\n樹深時見鹿，溪午不聞鐘。\n野竹分青靄，飛泉挂碧峰。\n無人知所去，愁倚兩三松。\n\n《漢川山行呈成少尹》——岑參 [T006a8b10df17]\n西蜀方攜手，南宮憶比肩。\n平生猶不淺，羈旅轉相憐。\n山店雲迎客，江村犬吠船。\n秋來取一醉，須待月光眠。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "question": "李白《送友人》和岑参《送张直公归南郑拜省》如何把落日写进送别场景？请各引用含有落日意象的一联，比较它在两首诗中的作用。",
+      "targets": [
+        {
+          "id": "T4ed3205446f7",
+          "author": "李白",
+          "title": "送友人",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "浮雲遊子意，落日故人情。"
+          ]
+        },
+        {
+          "id": "T0256d40b80d1",
+          "author": "岑參",
+          "title": "送張直公歸南鄭拜省",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "對酒落日後，還家飛雪時。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35574,
+            "completion_tokens": 21,
+            "total_tokens": 35595
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 66,
+            "total_tokens": 250
+          },
+          "input_sha256": "cf842507bcf8fda00a30d3dfdc706621f2621e5feeed78af7d81d13eb70d2546",
+          "seconds": 13.708,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《送友人》——李白 [T4ed3205446f7]\n浮雲遊子意，落日故人情。\n\n《送張直公歸南鄭拜省》——岑參 [T0256d40b80d1]\n對酒落日後，還家飛雪時。\n\n一种读法：李白以落日烘托友情的悠长，情意随浮云飘远，落日成别情的背景；岑参则借落日与飞雪交织，写归途的清冷与孤寂，落日成为时空转换的节点，渲染离别的冷峻与静谧。",
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35574,
+            "completion_tokens": 21,
+            "total_tokens": 35595
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 68,
+            "total_tokens": 252
+          },
+          "input_sha256": "63b0850534654f7f65236b8c276e8a9c6c91269782ea5fd3ae0aba684a873e58",
+          "seconds": 13.929,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《送友人》——李白 [T4ed3205446f7]\n青山橫北郭，白水遶東城。\n此地一爲別，孤蓬萬里征。\n浮雲遊子意，落日故人情。\n揮手自茲去，蕭蕭班馬鳴。\n\n《送張直公歸南鄭拜省》——岑參 [T0256d40b80d1]\n夫子思何速，世人皆歎奇。\n萬言不加點，七步猶嫌遲。\n對酒落日後，還家飛雪時。\n北堂應久待，鄉夢促征期。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35574,
+            "completion_tokens": 21,
+            "total_tokens": 35595
+          },
+          "reading_usage": {
+            "prompt_tokens": 186,
+            "completion_tokens": 85,
+            "total_tokens": 271
+          },
+          "input_sha256": "2cf250b839803e3d6fb05467597920ac0cf11bbc1c287d2c223f4dc8e3c1a025",
+          "seconds": 14.782,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《送友人》——李白 [T4ed3205446f7]\n青山橫北郭，白水遶東城。\n此地一爲別，孤蓬萬里征。\n浮雲遊子意，落日故人情。\n揮手自茲去，蕭蕭班馬鳴。\n\n《送張直公歸南鄭拜省》——岑參 [T0256d40b80d1]\n夫子思何速，世人皆歎奇。\n萬言不加點，七步猶嫌遲。\n對酒落日後，還家飛雪時。\n北堂應久待，鄉夢促征期。\n\n这次未能核对全部选段，先列出各首原文。",
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 338,
+            "completion_tokens": 21,
+            "total_tokens": 359
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 66,
+            "total_tokens": 250
+          },
+          "input_sha256": "2281b2bf75a773febde8be7f5ec7d4ff4bcb802bda5b36533a3885481c8d91c4",
+          "seconds": 3.145,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《送友人》——李白 [T4ed3205446f7]\n浮雲遊子意，落日故人情。\n\n《送張直公歸南鄭拜省》——岑參 [T0256d40b80d1]\n對酒落日後，還家飛雪時。\n\n一种读法：李白以落日烘托友情的悠长，情意随浮云飘远，落日成别情的背景；岑参则借落日与飞雪交织，写归途的清冷与孤寂，落日成为时空转换的节点，渲染离别的冷峻与静谧。",
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "smoke": false,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "temperature": 0
+}

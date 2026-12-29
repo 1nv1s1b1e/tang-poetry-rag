@@ -8,11 +8,11 @@ from scripts.evaluate_attribution import DATASETS, load_cases, score, summarize
 from scripts.selector_data import SEED, fingerprint, split_cases
 from scripts.stress_selector import literal_predictions, suites
 from scripts.train_selector import metrics
-from tangrag.core import ROOT, load_docs
+from tangrag.core import CODE, load_docs
 
 
 def read(name):
-    return json.loads((ROOT / 'evaluation' / f'iteration8-{name}.json').read_text(encoding='utf8'))
+    return json.loads((CODE / 'evaluation' / f'iteration8-{name}.json').read_text(encoding='utf8'))
 
 
 def verify_quotes():

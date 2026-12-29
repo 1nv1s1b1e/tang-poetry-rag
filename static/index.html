@@ -9,10 +9,10 @@
     color-scheme: light;
     --ink:#183f39; --muted:#506c62; --pine:#275f51; --paper:#f6f6ed;
     --page:#fffef7; --gold:#f6df98; --rule:#cbd6c9; --mist:#e7efe4;
-    --serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;
+    --serif:"Noto Serif SC","Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;
 }
 * {box-sizing:border-box}
-body {margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+body {margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 "Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
 .wrap {max-width:1160px; margin:auto; padding:0 42px}
 h1,h2,p {margin:0}
 a {color:var(--pine); text-decoration-thickness:1px; text-underline-offset:4px}
@@ -91,6 +91,47 @@ footer {padding:17px 0 28px; border-top:1px solid var(--rule); font:13px/1.7 sys
 .stanza {font:600 24px/1.6 var(--serif); letter-spacing:.035em}
 .attribution {color:var(--muted); font:14px/1.7 system-ui; margin-top:5px}
 .compact {white-space:normal; color:var(--muted); font-size:13px}
+.alternates {margin:8px 0; padding:8px 12px; border-left:3px solid #be8949; background:#fbf3de; white-space:normal}
+.alternates summary {font-size:14px; color:#724419}
+.alternates p {margin:6px 0 0; font:17px/1.76 var(--serif)}
+.alternates small {font:13px/1.7 "Microsoft YaHei",sans-serif; color:#6a5437; display:block}
+.service {display:flex; flex-wrap:wrap; align-items:center; gap:7px 18px; justify-content:end}
+.service .compact {display:flex; align-items:center; gap:7px}
+.service .compact::before {content:""; width:8px; height:8px; border-radius:100%; background:var(--muted)}
+.service .compact[data-ready="yes"]::before {background:#36835c}
+.service .compact[data-ready="no"]::before {background:#b17129}
+.intro {padding:32px 34px 38px}
+.intro .verse {font-size:clamp(25px,2.25vw,32px)}
+.reading {max-height:calc(100dvh - 54px); overflow:auto}
+.reading .lines {max-height:min(41vh,420px)}
+.reading .line {padding:3px 7px}
+.byline {font-size:14px; color:var(--muted); margin-bottom:7px}
+.poem-block {padding:12px 0 14px; border-bottom:1px solid var(--rule); white-space:normal}
+.poem-block:last-child {border:none}
+.quote {font:600 21px/1.9 var(--serif); letter-spacing:.03em; margin:0}
+.reading-note {margin:15px 0 8px; font-size:16px; line-height:1.88; white-space:pre-wrap}
+.reading-note strong {display:block; font-weight:600; font-size:13px; color:var(--pine); margin-bottom:5px}
+.option .excerpt {margin-top:4px}
+.where {font-size:13px; font-weight:500; padding:0 0 0 10px; color:var(--muted)}
+.correction-heading {margin:14px 0 2px; font-weight:600; color:var(--pine)}
+.correct-one {border-left:3px solid #9caa8f; padding:2px 0 3px 15px; margin:16px 0 0; white-space:normal}
+.correct-one .option {border:0; background:none; padding:0; margin:5px 0; text-decoration:underline; text-underline-offset:4px; font-size:14px; width:auto}
+.correct-one .quote {font-size:19px; font-weight:500}
+#check-status {font-size:13px; color:var(--muted); padding:1px 0; text-decoration:underline; text-underline-offset:4px}
+.sample strong {display:block; font-size:13px; line-height:1.7; color:var(--muted)}
+.sample:has(strong):before {content:none}
+.sample:has(strong) {padding:12px 0}
+.extra-choices summary {margin-top:10px; color:var(--muted); font-size:14px}
+.extra-choices .sample {font-size:14px}
+.settings {margin-top:18px}
+.ref-state {display:block; color:var(--muted); font-size:13px; padding-top:5px}
+#messages {scroll-margin-top:16px}
+@media(min-width:741px) and (max-height:795px) {
+    aside {position:static}
+    aside:has(.reading:not([hidden])) {position:sticky; top:12px}
+    .settings {margin-top:12px}
+    .reading:not([hidden]) ~ .settings {display:none}
+}
 [hidden] {display:none!important}
 @media(max-width:960px) {
     .wrap {padding:0 26px}
@@ -122,14 +163,23 @@ footer {padding:17px 0 28px; border-top:1px solid var(--rule); font:13px/1.7 sys
     .refs pre {font-size:17px}
     .line {min-height:42px}
     #busy:not(:empty) {flex-basis:100%}
+    .service {width:100%; justify-content:space-between}
+    .reading {max-height:none; overflow:visible}
+    .quote {font-size:19px; letter-spacing:0}
+    .where {display:block; padding:2px 0}
+    .intro {padding-bottom:25px}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-    <div><div class="brand">全唐诗选 · 12,000 首</div><h1>唐诗原文助教</h1></div>
-    <a href="/comparison" target="_blank" rel="noopener">查看检索实验 ↗</a>
+    <div><div class="brand" id="corpus">全唐诗选</div><h1>唐诗原文助教</h1></div>
+    <div class="service">
+        <span id="model-state" class="compact" role="status">正在检查模型</span>
+        <button type="button" id="check-status" hidden>重新检查</button>
+        <a href="/experiments" target="_blank" rel="noopener">查看检索实验 ↗</a>
+    </div>
 </header>
 <main>
 <section aria-label="问答">
@@ -165,13 +215,17 @@ footer {padding:17px 0 28px; border-top:1px solid var(--rule); font:13px/1.7 sys
     <div class="reading" id="reading" hidden></div>
     <div id="examples">
         <h2>试着这样问</h2>
-        <button class="sample">炉里的香烟像云，蝴蝶绕花飞，成双的鸳鸯在水里游。是哪首诗？</button>
-        <button class="sample">“孤舟蓑笠翁”和“清泉石上流”出自同一首诗吗？</button>
-        <button class="sample">找一首原文里同时有“松间”和“石上”的诗</button>
-        <button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
-        <button class="sample">柳宗元《江雪》的首句是什么？</button>
-        <button class="sample">登鹳雀楼是谁写的？</button>
-        <button class="sample" id="compare-example" hidden>比较柳宗元《江雪》和王维《山居秋暝》中的山水意象，并引用原文。</button>
+        <button class="sample"><strong>按画面找诗</strong><span>开头是炉子里的香烟浓得快成了云，后面一边写蝴蝶围着花飞，一边写成对的鸳鸯游出水纹。求这首诗的出处。</span></button>
+        <button class="sample"><strong>核对出处</strong><span>“孤舟蓑笠翁”和“清泉石上流”出自同一首诗吗？</span></button>
+        <button class="sample"><strong>连续接句</strong><span>王维《山居秋暝》里，“明月松间照”的下一句是什么？</span></button>
+        <button class="sample" id="compare-example" hidden><strong>长上下文比较</strong><span>比较柳宗元《江雪》和王维《山居秋暝》中的山水意象，并引用原文。</span></button>
+        <details class="extra-choices">
+            <summary>更多问法</summary>
+            <button class="sample">找一首原文里同时有“松间”和“石上”的诗</button>
+            <button class="sample">一位老人独自在下雪的江面上钓鱼，这是哪首唐诗？</button>
+            <button class="sample">柳宗元《江雪》的首句是什么？</button>
+            <button class="sample">登鹳雀楼是谁写的？</button>
+        </details>
     </div>
     <div class="settings">
         <label for="strategy">检索方式</label>
@@ -187,7 +241,7 @@ footer {padding:17px 0 28px; border-top:1px solid var(--rule); font:13px/1.7 sys
     </div>
 </aside>
 </main>
-<footer>课程实验 · 诗文取自 chinese-poetry，每条出处可展开核对原文。</footer>
+<footer>原文取自 <a href="https://github.com/chinese-poetry/chinese-poetry/tree/b8594f81a89752241442f2ce267d6f66f96704ee" target="_blank" rel="noopener">chinese-poetry</a>。诗库保留所收版本的原字，查到的写法可能与课本不同。</footer>
 </div>
 <script>
 let sid = null;
@@ -205,8 +259,40 @@ const initialTip = tip.textContent;
 const initialPlaceholder = question.placeholder;
 const welcome = box.firstElementChild;
 const start = document.querySelector('#start');
+const stateLabel = document.querySelector('#model-state');
+const checkStatus = document.querySelector('#check-status');
+const sampleText = button => (button.querySelector('span') || button).textContent;
+async function checkModel() {
+    stateLabel.textContent = '正在检查模型';
+    checkStatus.hidden = true;
+    let listed = false;
+    try {
+        const info = await (await fetch('/model-health')).json();
+        if (info.status === 'offline') {
+            stateLabel.textContent = '离线查诗 · 仅核对原文';
+            stateLabel.dataset.ready = 'offline';
+            return;
+        }
+        listed = info.listed;
+        stateLabel.textContent = listed ? info.model.split('-instruct')[0].replace('qwen3:4b','Qwen3-4B') + ' 可用' : '模型未就绪，仍可查原文';
+    } catch (error) {
+        stateLabel.textContent = '暂时无法确认模型状态';
+    }
+    stateLabel.dataset.ready = listed ? 'yes' : 'no';
+    checkStatus.hidden = listed;
+}
+checkStatus.onclick = checkModel;
+checkModel();
 
 fetch('/health').then(response => response.json()).then(health => {
+    const corpus = document.querySelector('#corpus');
+    corpus.textContent = health.corpus_documents ? '全唐诗选 · ' + health.corpus_documents.toLocaleString('zh-CN') + ' 首' : '全唐诗选';
+    if (health.status !== 'ready') {
+        busy.textContent = '诗库索引未就绪，请先完成建库。';
+        send.disabled = true;
+        start.disabled = true;
+        return;
+    }
     if (health.reranker_available) {
         strategy.querySelector('[value="rerank"]').disabled = false;
         if (!sid && !send.disabled && strategy.value === 'hybrid') strategy.value = 'rerank';
@@ -232,9 +318,9 @@ function node(tag, text, className) {
 
 function updateMode() {
     strategy.disabled = send.disabled || longContext.checked;
-    question.placeholder = longContext.checked ? compareExample.textContent : initialPlaceholder;
+    question.placeholder = longContext.checked ? sampleText(compareExample) : initialPlaceholder;
     tip.textContent = longContext.checked
-        ? '用《》标出两到四首诗，题名前可写作者。这次会先从长上下文选段，再比较诗意。'
+        ? '用《》标出两到四首诗。系统先在长文中选段，再单独复核指定作品。'
         : initialTip;
 }
 
@@ -334,6 +420,96 @@ function addChoices(entry, works, disambiguate, originalQuestion) {
     }
 }
 
+function presentPoems(body, data) {
+    body.replaceChildren();
+    for (const work of data.references) {
+        const panel = node('div', null, 'poem-block');
+        const title = node('p', work.author + '《' + work.title + '》', 'byline');
+        const selection = work.evidence_indices || [];
+        if (selection.length) title.append(node('span', '第 ' + selection.join('、') + ' 段', 'where'));
+        panel.append(title);
+        const paragraphs = work.paragraphs.filter(line => data.answer.includes(line));
+        if (!paragraphs.length) {
+            body.textContent = data.answer;
+            return;
+        }
+        for (const line of paragraphs) panel.append(node('p', line, 'quote'));
+        body.append(panel);
+    }
+    if (data.selection_trace) {
+        const last = data.answer.split('\n\n').at(-1);
+        const description = node('p', null, 'reading-note');
+        if (last.startsWith('一种读法：')) {
+            description.append(node('strong', '一种读法'), last.slice('一种读法：'.length));
+        } else {
+            description.textContent = last;
+        }
+        body.append(description);
+    }
+}
+
+function comparisonStats(entry, data) {
+    const initial = data.usage?.prompt_tokens;
+    const review = data.selection_trace?.review_usage?.prompt_tokens;
+    const readingLength = data.reading_usage?.prompt_tokens;
+    const retryLength = data.selection_trace?.retry_usage?.prompt_tokens;
+    if (!initial) return;
+    const details = node('details', null, 'compact');
+    const header = '选段输入 ' + initial.toLocaleString('zh-CN') + ' tokens · ' + data.evidence_works + ' 首诗';
+    details.append(node('summary', header));
+    const explain = (label, value) => {
+        if (value) details.append(node('div', label + '输入 ' + value.toLocaleString('zh-CN') + ' tokens'));
+    };
+    explain('指定作品复核', review);
+    explain('解读', readingLength);
+    explain('解读重试', retryLength);
+    const choices = data.selection_trace || {};
+    const lineInfo = values => values ? values.map((pos, idx) => '《' + data.references[idx].title + '》第 ' + pos + ' 段').join('，') : '未能定位全部作品';
+    if (choices.reviewed) {
+        details.append(node('div', '初选 · ' + lineInfo(choices.initial)));
+        details.append(node('div', '复核 · ' + lineInfo(choices.reviewed)));
+    }
+    if (choices.literal) {
+        details.append(node('div', '按“' + choices.literal.phrase + '”核对 · ' + lineInfo(choices.literal.positions)));
+    }
+    const alternatives = node('details', null, 'alternates');
+    const positions = [['长文初选', choices.initial], ['单独复核', choices.reviewed]];
+    if (choices.literal?.corrected) positions.push(['原词核对', choices.literal.positions]);
+    for (const [i, work] of data.references.entries()) {
+        const found = positions.filter(([, values]) => Number.isInteger(values?.[i]) && work.paragraphs[values[i]-1]);
+        if (new Set(found.map(([, values]) => values[i])).size < 2) continue;
+        for (const [label, values] of found) {
+            const text = node('p');
+            text.append(node('small', label + ' · 《' + work.title + '》第 ' + values[i] + ' 段'),
+                        work.paragraphs[values[i] - 1]);
+            alternatives.append(text);
+        }
+    }
+    if (alternatives.childElementCount) {
+        alternatives.prepend(node('summary', '两次选段有差异，展开对照原句'));
+        entry.append(alternatives);
+    }
+    if (!data.measured_input_over_32768) details.append(node('div', '本次返回的输入用量未达到 32K。'));
+    entry.append(details);
+}
+
+function addCorrections(entry, works) {
+    entry.append(node('p', '查到的实际出处', 'correction-heading'));
+    for (const work of works) {
+        const piece = node('div', null, 'correct-one');
+        const name = work.author + '《' + work.title + '》';
+        for (const number of work.evidence_indices) {
+            piece.append(node('p', work.paragraphs[number - 1], 'quote'));
+        }
+        const choose = node('button', '转到' + name + '继续读 →', 'option');
+        choose.type = 'button';
+        choose.onclick = () => ask('查看这首诗的原文', work.id, '查看' + name + '的原文', false);
+        piece.append(choose);
+        addSources(piece, [work]);
+        entry.append(piece);
+    }
+}
+
 function present(data, text) {
     const uncertain = data.status === 'uncertain' && data.candidates?.length;
     const entry = article('assistant', uncertain && data.mode === 'extractive'
@@ -342,39 +518,36 @@ function present(data, text) {
         addChoices(entry, data.candidates, false, text);
     } else {
         const position = data.position;
-        if (position && data.answer.split('\n')[0] === data.reading_lines?.[position.index - 1]) {
+        const lines = data.answer.split('\n');
+        if (position && lines[0] === data.reading_lines?.[position.index - 1]) {
             entry.lastElementChild.replaceChildren(
                 node('p', data.reading_lines[position.index - 1], 'stanza'),
-                node('p', data.answer.split('\n')[1] + ' · 第 ' + position.index + ' 句', 'attribution')
+                node('p', lines[1].replace(/\s*\[T[a-f0-9]{12}\]/g, '') + ' · 第 ' + position.index + ' 句', 'attribution')
             );
+        } else if (data.references?.length && (data.mode === 'source-choice' || data.mode === 'quote-check' || data.selection_trace)) {
+            presentPoems(entry.lastElementChild, data);
         }
         if (data.references?.length && !position) {
             const notes = {
-                'quote-check': '已按原句核对出处',
+                'quote-check': '原文与所问条件相符',
                 generated: '根据原文生成 · 可展开来源',
-                'source-choice': '已按原文摘录 · 展开查看所引诗句',
+                'source-choice': '按原文摘录 · 展开核对所引诗句',
                 'literal-search': '正文逐词核对 · 展开查看命中位置',
                 'verified-extraction-fallback': '展开核对原诗及出处'
             };
-            if (data.mode === 'long-context-generated') {
-                const tokens = data.usage?.prompt_tokens;
-                const length = tokens ? ' · 选段输入 ' + tokens.toLocaleString('zh-CN') + ' token' : '';
-                const readingLength = data.reading_usage?.prompt_tokens;
-                notes[data.mode] = '上下文共 ' + data.evidence_works + ' 首' + length
-                    + (readingLength ? ' · 解读输入 ' + readingLength + ' token' : '');
+            if (data.selection_trace) {
+                comparisonStats(entry, data);
+            } else {
+                entry.append(node('p', notes[data.mode] || '原文摘录 · 可展开来源', 'status'));
             }
-            entry.append(node('p', notes[data.mode] || '原文摘录 · 可展开来源', 'status'));
         }
         addSources(entry, data.references || [], position);
-        if (data.corrections?.length) {
-            entry.append(node('p', '这些原句在下面的作品里可以找到，展开查看。', 'status'));
-            addSources(entry, data.corrections);
-            addChoices(entry, data.corrections, false, text);
-        }
+        if (data.corrections?.length) addCorrections(entry, data.corrections);
         addChoices(entry, data.options || [], true, text);
         addChoices(entry, data.candidates || [], false, text);
     }
     showReading(data);
+    if (data.generation_error === 'unavailable') checkModel();
     return entry;
 }
 
@@ -423,7 +596,7 @@ document.querySelectorAll('.sample').forEach(button => {
         if (send.disabled) return;
         longContext.checked = button === compareExample;
         updateMode();
-        question.value = button.textContent;
+        question.value = sampleText(button);
         question.focus();
     };
 });

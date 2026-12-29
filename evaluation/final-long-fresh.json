@@ -1,0 +1,4049 @@
+{
+  "suite": "fresh",
+  "sha256": "91ed12406c8b0ac1e824b1bbceab4a65a5b573a2385e9f12a7d3fa49aa56f942",
+  "seed": 20261229,
+  "temperature": 0,
+  "check_terms": true,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "scope": "Known titles. Same filler order. Only target boundary markers change in long first pass.",
+  "rows": [
+    {
+      "question": "请从杜荀鹤《舟行即事》和朱庆余《送浙东周判官》中各引写鹭的一联，比较鹭的动作和周围景色如何相互映衬。",
+      "targets": [
+        {
+          "id": "T075de1634b6b",
+          "author": "杜荀鶴",
+          "title": "舟行即事",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "秋水鷺飛紅蓼晚，暮山猿叫白雲深。"
+          ]
+        },
+        {
+          "id": "T0a4f04793c43",
+          "author": "朱慶餘",
+          "title": "送浙東周判官",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35599,
+            "completion_tokens": 21,
+            "total_tokens": 35620
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "18499c0ace82ee00ae6546919c0e07218692521dfcbc2c7d8688cf5f3b53d167",
+          "seconds": 18.047,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 372,
+              "completion_tokens": 21,
+              "total_tokens": 393
+            },
+            "policy": "review",
+            "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "鹭",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35599,
+            "completion_tokens": 21,
+            "total_tokens": 35620
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "66360d181485af1b8e8dba5dc911108c106e135baaf9f9763187ea8c4fdcebec",
+          "seconds": 15.706,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 372,
+              "completion_tokens": 21,
+              "total_tokens": 393
+            },
+            "policy": "review",
+            "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "鹭",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35599,
+            "completion_tokens": 21,
+            "total_tokens": 35620
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "cf4009a8a9f3c5e79fe58aff3ff792c86d7e53d68ae9135ce4920a6e7959d643",
+          "seconds": 15.37,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 372,
+              "completion_tokens": 21,
+              "total_tokens": 393
+            },
+            "policy": "review",
+            "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+            "decision": "revised",
+            "literal": {
+              "phrase": "鹭",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35565,
+            "completion_tokens": 21,
+            "total_tokens": 35586
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "9de9731e83c978fd0c0788a1c4f20b63e44d0dbaf65212136312f89ea7033af9",
+          "seconds": 17.513,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 372,
+              "completion_tokens": 21,
+              "total_tokens": 393
+            },
+            "policy": "review",
+            "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "鹭",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35565,
+            "completion_tokens": 21,
+            "total_tokens": 35586
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "4b936b218fd8d5b75c7f1c97e58f13208bc1d3ff360062949799abedbe2a4d02",
+          "seconds": 15.349,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 372,
+              "completion_tokens": 21,
+              "total_tokens": 393
+            },
+            "policy": "review",
+            "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "鹭",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35565,
+            "completion_tokens": 21,
+            "total_tokens": 35586
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "9ba1619584533cddc8e1860372ff9a3eab5f11d835391dd412b97b228be7dc28",
+          "seconds": 15.796,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 372,
+              "completion_tokens": 21,
+              "total_tokens": 393
+            },
+            "policy": "review",
+            "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "鹭",
+              "positions": [
+                3,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 372,
+            "completion_tokens": 21,
+            "total_tokens": 393
+          },
+          "reading_usage": {
+            "prompt_tokens": 222,
+            "completion_tokens": 84,
+            "total_tokens": 306
+          },
+          "input_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+          "seconds": 3.629,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "李咸用《旅馆秋夕》和罗隐《思故人》里的萤火虫分别出现在什么位置？请各引用一联，比较两位诗人怎样写出夜景的层次。",
+      "targets": [
+        {
+          "id": "T04504cfd8f83",
+          "author": "李咸用",
+          "title": "旅館秋夕",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "秋風螢影隨高柳，夜雨蛬聲上短牆。"
+          ]
+        },
+        {
+          "id": "T076efbc702c5",
+          "author": "羅隱",
+          "title": "思故人",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "鵲繞風枝急，螢藏露草深。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35603,
+            "completion_tokens": 21,
+            "total_tokens": 35624
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "e3dfd702fe5e4c9b128ce4c7081e6f141ceb7909a879d6e9cdd3e09668bb7f06",
+          "seconds": 14.91,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 21,
+              "total_tokens": 354
+            },
+            "policy": "review",
+            "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35603,
+            "completion_tokens": 21,
+            "total_tokens": 35624
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "7c8b44fea278ef68e2395946d8b73650681520224eb28358fc95901d904208a7",
+          "seconds": 15.258,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 21,
+              "total_tokens": 354
+            },
+            "policy": "review",
+            "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35603,
+            "completion_tokens": 20,
+            "total_tokens": 35623
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "ae36760a4df7c05d771728369ce92054d668e771fef1469963142f1faa923766",
+          "seconds": 15.086,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 21,
+              "total_tokens": 354
+            },
+            "policy": "review",
+            "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35569,
+            "completion_tokens": 22,
+            "total_tokens": 35591
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "3f48268cd219021966b9f0764f256b9c7298e792086545aec227ccf556ce042d",
+          "seconds": 15.204,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 21,
+              "total_tokens": 354
+            },
+            "policy": "review",
+            "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35569,
+            "completion_tokens": 21,
+            "total_tokens": 35590
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "660b36f8a569c508d01950ad0e3b19e4404983318fdc54d9bd74d2d6967d8ec2",
+          "seconds": 14.84,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 21,
+              "total_tokens": 354
+            },
+            "policy": "review",
+            "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35569,
+            "completion_tokens": 21,
+            "total_tokens": 35590
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "7bbec26df98ce08e9d54e6f09f4ad8b4d92d89f150aec16bbea394f4de35afd6",
+          "seconds": 15.288,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": [
+              2,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 333,
+              "completion_tokens": 21,
+              "total_tokens": 354
+            },
+            "policy": "review",
+            "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 333,
+            "completion_tokens": 21,
+            "total_tokens": 354
+          },
+          "reading_usage": {
+            "prompt_tokens": 208,
+            "completion_tokens": 66,
+            "total_tokens": 274
+          },
+          "input_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+          "seconds": 3.093,
+          "passage_ids": [
+            2,
+            2
+          ],
+          "valid": true,
+          "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "读韩翃《送夏侯校书归上都》和唐求《涂次偶作》，请各引用写马的一联，比较诗人如何借人马行进的情形表现路途的特点。",
+      "targets": [
+        {
+          "id": "T003c74b61f03",
+          "author": "韓翃",
+          "title": "送夏侯校書歸上都",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "暮雪重裘醉，寒山匹馬行。"
+          ]
+        },
+        {
+          "id": "T011e7d52a87a",
+          "author": "唐求",
+          "title": "塗次偶作",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "問人尋野寺，牽馬渡危橋。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 20,
+            "total_tokens": 35630
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "bc928b4987176bd0afe535ac013fff76449ccf64408e77578445b5dd1c305740",
+          "seconds": 14.714,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+            "decision": "revised",
+            "literal": {
+              "phrase": "马",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 20,
+            "total_tokens": 35630
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "90dcdd4109273dfd13fc6feb89be12f96144635e4a9c1ed394b0f2faa544eb31",
+          "seconds": 14.702,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "马",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 21,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "6411e3dd68c84d3fb4f4a8be5c121cfd2efbb4271aaf806094f4b4455ee73140",
+          "seconds": 14.646,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              4,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+            "decision": "revised",
+            "literal": {
+              "phrase": "马",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "962060e15f3eb7bd5cb902fcef74338f56bc8e7d96d4bff3bffcbe1602277981",
+          "seconds": 14.507,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+            "decision": "revised",
+            "literal": {
+              "phrase": "马",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "95f2c60f01a96ea9c549f35a47a7ccc2eef71d4dc54b58c4fd4fde6bd1490932",
+          "seconds": 14.9,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "马",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "7fe49d7bdaaaf088da8f698302ee5813548bc0d997db77dc6cd2764ad5753e2b",
+          "seconds": 14.692,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 340,
+              "completion_tokens": 21,
+              "total_tokens": 361
+            },
+            "policy": "review",
+            "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+            "decision": "revised",
+            "literal": {
+              "phrase": "马",
+              "positions": [
+                3,
+                2
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 340,
+            "completion_tokens": 21,
+            "total_tokens": 361
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 51,
+            "total_tokens": 260
+          },
+          "input_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+          "seconds": 2.688,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "王勃《对酒春园作》和罗邺《野花》怎样写蝴蝶的飞舞？请各引一联，比较同联中的另一种生灵或人物怎样衬托蝶的活动。",
+      "targets": [
+        {
+          "id": "T023c0beb1be4",
+          "author": "王勃",
+          "title": "對酒春園作",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "繁鶯歌似曲，疎蝶舞成行。"
+          ]
+        },
+        {
+          "id": "T02457632d152",
+          "author": "羅鄴",
+          "title": "野花",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "時逢舞蝶尋香至，少有行人輟櫂攀。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35609,
+            "completion_tokens": 21,
+            "total_tokens": 35630
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "99341bb653ec87b6044c530e87793de32969bc7c9b025c4490192eb9be872d5e",
+          "seconds": 17.273,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 339,
+              "completion_tokens": 21,
+              "total_tokens": 360
+            },
+            "policy": "review",
+            "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+            "decision": "confirmed",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35609,
+            "completion_tokens": 21,
+            "total_tokens": 35630
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "96f9a6326e25f44ed4d29348f11863850d6da640b740d13ba504e8dac76db155",
+          "seconds": 20.354,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 339,
+              "completion_tokens": 21,
+              "total_tokens": 360
+            },
+            "policy": "review",
+            "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+            "decision": "rescued",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35609,
+            "completion_tokens": 22,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "fbda0f5f9396d672f722b382efd3a5c9873faf48e427bbf988a9cea9345a985f",
+          "seconds": 17.722,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": [
+              4,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 339,
+              "completion_tokens": 21,
+              "total_tokens": 360
+            },
+            "policy": "review",
+            "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35575,
+            "completion_tokens": 20,
+            "total_tokens": 35595
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "91fc7a04788554e73f852c1b7ba000668d03773ce516094ee37f98664c5bc3fb",
+          "seconds": 16.986,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 339,
+              "completion_tokens": 21,
+              "total_tokens": 360
+            },
+            "policy": "review",
+            "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35575,
+            "completion_tokens": 20,
+            "total_tokens": 35595
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "d06b4a4b78f134a0b323d3bb33e27a1ba415d1a4985fdced24489f36b605b079",
+          "seconds": 20.025,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 339,
+              "completion_tokens": 21,
+              "total_tokens": 360
+            },
+            "policy": "review",
+            "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+            "decision": "rescued",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35575,
+            "completion_tokens": 20,
+            "total_tokens": 35595
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "e936bbe0073597847155410e87478238e81f0b8fe978aa2c5332c77bd9d1fe84",
+          "seconds": 17.396,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": [
+              4,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 339,
+              "completion_tokens": 21,
+              "total_tokens": 360
+            },
+            "policy": "review",
+            "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+            "decision": "revised",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 339,
+            "completion_tokens": 21,
+            "total_tokens": 360
+          },
+          "reading_usage": {
+            "prompt_tokens": 213,
+            "completion_tokens": 98,
+            "total_tokens": 311
+          },
+          "input_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+          "seconds": 5.332,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": false,
+            "retry_usage": {
+              "prompt_tokens": 173,
+              "completion_tokens": 41,
+              "total_tokens": 214
+            },
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "请从苏颋《经三泉路作》和皇甫曾《送孔征士》中各找出写竹的一联并引用，比较竹与周围事物的位置关系如何呈现山间环境。",
+      "targets": [
+        {
+          "id": "T023ac5746ef8",
+          "author": "蘇頲",
+          "title": "經三泉路作",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "竹障山鳥路，藤蔓野人家。"
+          ]
+        },
+        {
+          "id": "T0245648a32de",
+          "author": "皇甫曾",
+          "title": "送孔徵士",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "掃雪開松徑，疏泉過竹林。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35592,
+            "completion_tokens": 21,
+            "total_tokens": 35613
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "770d417d5690f3f647f771fa26bc3ffa5df67b44d9b9dd5b166bafb1ce20c588",
+          "seconds": 18.961,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 322,
+              "completion_tokens": 21,
+              "total_tokens": 343
+            },
+            "policy": "review",
+            "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+            "decision": "revised",
+            "literal": {
+              "phrase": "竹",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35592,
+            "completion_tokens": 21,
+            "total_tokens": 35613
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "3367776eee2b12d20c1b85b56f91304e4d5056f6f461f8325b2f283ff4845ffc",
+          "seconds": 17.38,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 322,
+              "completion_tokens": 21,
+              "total_tokens": 343
+            },
+            "policy": "review",
+            "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+            "decision": "revised",
+            "literal": {
+              "phrase": "竹",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35592,
+            "completion_tokens": 20,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "9c83e389877a4936e2cef5afedf556d47cd012cc39ef4a526a2fb3d0b29fa1ad",
+          "seconds": 18.004,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 322,
+              "completion_tokens": 21,
+              "total_tokens": 343
+            },
+            "policy": "review",
+            "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "竹",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35558,
+            "completion_tokens": 20,
+            "total_tokens": 35578
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "fab44b9bfe2206f15a4f3883109152fefa8a97938f901e3c8ccfdadf56d5c1bd",
+          "seconds": 17.694,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 322,
+              "completion_tokens": 21,
+              "total_tokens": 343
+            },
+            "policy": "review",
+            "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+            "decision": "revised",
+            "literal": {
+              "phrase": "竹",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35558,
+            "completion_tokens": 20,
+            "total_tokens": 35578
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "36aedd3fd1147913bddf5f0fdc1d47e941c98cb98e33ddf12c57173e238cfb61",
+          "seconds": 21.316,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 322,
+              "completion_tokens": 21,
+              "total_tokens": 343
+            },
+            "policy": "review",
+            "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+            "decision": "revised",
+            "literal": {
+              "phrase": "竹",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35558,
+            "completion_tokens": 21,
+            "total_tokens": 35579
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "8b84c7b9e9335935c8ff92edf5e68a2e941eed95f40128e525ada3701feda406",
+          "seconds": 18.677,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 322,
+              "completion_tokens": 21,
+              "total_tokens": 343
+            },
+            "policy": "review",
+            "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+            "decision": "confirmed",
+            "literal": {
+              "phrase": "竹",
+              "positions": [
+                2,
+                3
+              ],
+              "corrected": false
+            },
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 322,
+            "completion_tokens": 21,
+            "total_tokens": 343
+          },
+          "reading_usage": {
+            "prompt_tokens": 206,
+            "completion_tokens": 86,
+            "total_tokens": 292
+          },
+          "input_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+          "seconds": 3.548,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "刘允济《怨情》和鱼玄机《赋得江边柳》都写到人在睡梦中受到外界干扰。请各引用一联，比较是什么打扰了睡眠，人物的心情又是怎样表现出来的。",
+      "targets": [
+        {
+          "id": "T037b39bb5aa7",
+          "author": "劉允濟",
+          "title": "怨情",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "虛牖風驚夢，空牀月厭人。"
+          ]
+        },
+        {
+          "id": "T0bab2252482f",
+          "author": "魚玄機",
+          "title": "賦得江邊柳",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "蕭蕭風雨夜，驚夢復添愁。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35595,
+            "completion_tokens": 21,
+            "total_tokens": 35616
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "caedb952415a44d9293569c29fa1b0c82282dc88a97cf32a61341925c6e012e5",
+          "seconds": 19.226,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 325,
+              "completion_tokens": 21,
+              "total_tokens": 346
+            },
+            "policy": "review",
+            "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35595,
+            "completion_tokens": 20,
+            "total_tokens": 35615
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "2f2adaca5002532a423bf2c372501e3e94f3268e4f04f1e6f1ea67c4fc9bc4c4",
+          "seconds": 18.052,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 325,
+              "completion_tokens": 21,
+              "total_tokens": 346
+            },
+            "policy": "review",
+            "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35595,
+            "completion_tokens": 21,
+            "total_tokens": 35616
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "227a35792993236b3a924bbee0b4b232fc1139f44894a2399ca959812ca63330",
+          "seconds": 17.526,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 325,
+              "completion_tokens": 21,
+              "total_tokens": 346
+            },
+            "policy": "review",
+            "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35561,
+            "completion_tokens": 21,
+            "total_tokens": 35582
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "911cda1eedd5dcbb475733ab27fc0989667ef479f3b73a337c79c084d36164ee",
+          "seconds": 15.59,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 325,
+              "completion_tokens": 21,
+              "total_tokens": 346
+            },
+            "policy": "review",
+            "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35561,
+            "completion_tokens": 21,
+            "total_tokens": 35582
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "e2bbca3dd5f1f5322e50de0380d7f084f7dc76dec0933fd5cd9937a75828e19b",
+          "seconds": 15.383,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 325,
+              "completion_tokens": 21,
+              "total_tokens": 346
+            },
+            "policy": "review",
+            "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35561,
+            "completion_tokens": 20,
+            "total_tokens": 35581
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "0c972b663d176a0bdf35e6104f3ef9c7414fd67c73a1782de8f19dfc7c5b85fe",
+          "seconds": 17.03,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 325,
+              "completion_tokens": 21,
+              "total_tokens": 346
+            },
+            "policy": "review",
+            "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 325,
+            "completion_tokens": 21,
+            "total_tokens": 346
+          },
+          "reading_usage": {
+            "prompt_tokens": 211,
+            "completion_tokens": 44,
+            "total_tokens": 255
+          },
+          "input_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+          "seconds": 5.197,
+          "passage_ids": [
+            3,
+            4
+          ],
+          "valid": true,
+          "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "李山甫《夜吟》和元稹《落月》中，哪一联明确交代了人物整晚没有睡着？请各引用这一联，比较两人如何度过这段时间。",
+      "targets": [
+        {
+          "id": "T070fa31c12ad",
+          "author": "李山甫",
+          "title": "夜吟",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "終篇渾不寐，危坐到晨鐘。"
+          ]
+        },
+        {
+          "id": "T2904bbd42091",
+          "author": "元稹",
+          "title": "落月",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "不吟復不寐，竟夕池水傍。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 20,
+            "total_tokens": 35600
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "41a212783ac9edc4e131aea740b1238bdad536d00a49940edc1b7f5dc8ba343e",
+          "seconds": 17.408,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              4,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 20,
+            "total_tokens": 35600
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "42a4efcf91272ab0b789199967883fe9c85505545eb9efa343f95c9dd838205d",
+          "seconds": 20.317,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              4,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 20,
+            "total_tokens": 35600
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "c504a83b0a8db03555d7fc8ffe401d9d56d34d5797288ebbb0e03915ec6322b3",
+          "seconds": 17.748,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              4,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35546,
+            "completion_tokens": 20,
+            "total_tokens": 35566
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "aac1806e40278aaa9426307fc04a6cf5373ba916ca5882c282a69407af8cf286",
+          "seconds": 20.343,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              4,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35546,
+            "completion_tokens": 21,
+            "total_tokens": 35567
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "e6cad08bd1db49037c4061352029362629eb10ee801e9b2c3156712a50a01922",
+          "seconds": 20.742,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              4,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35546,
+            "completion_tokens": 20,
+            "total_tokens": 35566
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "b321dad7d3253cb22ce28b7cb03b444ece2c049642a227e6517f09fc48a521df",
+          "seconds": 17.556,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              4,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 310,
+              "completion_tokens": 21,
+              "total_tokens": 331
+            },
+            "policy": "review",
+            "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 310,
+            "completion_tokens": 21,
+            "total_tokens": 331
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 91,
+            "total_tokens": 289
+          },
+          "input_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+          "seconds": 6.405,
+          "passage_ids": [
+            4,
+            4
+          ],
+          "valid": true,
+          "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    },
+    {
+      "question": "白居易《题新居寄元八》和于鹄《过张老园林》中，住处的入口分别是敞着还是关着？请各引一联，联系同联中的其他活动，比较两处日常生活的节奏。",
+      "targets": [
+        {
+          "id": "T0168a0341cac",
+          "author": "白居易",
+          "title": "題新居寄元八",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "冷巷閉門無客到，暖簷移榻向陽眠。"
+          ]
+        },
+        {
+          "id": "T04779ea09fc7",
+          "author": "于鵠",
+          "title": "過張老園林",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "開門朝掃徑，輦水夜澆花。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35625,
+            "completion_tokens": 21,
+            "total_tokens": 35646
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "91101fe2f0baebe3f84bf39527913819229ac8805417560659f6a42589fe8118",
+          "seconds": 19.498,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35625,
+            "completion_tokens": 21,
+            "total_tokens": 35646
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "80b804c27abd484b50ce4bec4c022d5e786529c53bb950e94645564501086b5a",
+          "seconds": 16.288,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35625,
+            "completion_tokens": 21,
+            "total_tokens": 35646
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "58f586b73347dae01f8c9a46cd6c7391f6eea1dc2f23ba916c5826e683e60e2f",
+          "seconds": 17.558,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 1
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35591,
+            "completion_tokens": 21,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "cc93d30a9b7aa4692400904f88d0941fd7e8de73763dcd2af54c5a9484be18e6",
+          "seconds": 17.891,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35591,
+            "completion_tokens": 21,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "b5653d50d3e9db3f10dd61f6f45f2304d10c26af0e27ef23bb6a6167891005ab",
+          "seconds": 19.717,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35591,
+            "completion_tokens": 21,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "1395da15f1e8013e93e25c6fafc46673b2356d7bbabdc9daba304010aecdf98d",
+          "seconds": 19.461,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              2,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 1
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 355,
+            "completion_tokens": 21,
+            "total_tokens": 376
+          },
+          "reading_usage": {
+            "prompt_tokens": 224,
+            "completion_tokens": 78,
+            "total_tokens": 302
+          },
+          "input_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+          "seconds": 7.219,
+          "passage_ids": [
+            2,
+            3
+          ],
+          "valid": true,
+          "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            false
+          ],
+          "initial_hits": 1,
+          "review_hits": 0,
+          "displayed_hits": 1
+        }
+      ]
+    },
+    {
+      "question": "请从沈千运《赠史修文》和李白《南阳送客》中各引一联，找出友人之间用手表达情意的动作，比较这些动作发生在什么场合，又传达出怎样的感情。",
+      "targets": [
+        {
+          "id": "T01da5d7dee9f",
+          "author": "沈千運",
+          "title": "贈史脩文",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "握手於此地，當歡反成悲。"
+          ]
+        },
+        {
+          "id": "T1175e78b3878",
+          "author": "李白",
+          "title": "南陽送客",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "揮手再三別，臨岐空斷腸。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 21,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "98e3c72b70823631eba579bc969d270a8d31005507cb9e4c8d8c4826800f2173",
+          "seconds": 17.129,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              8,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 383,
+              "completion_tokens": 21,
+              "total_tokens": 404
+            },
+            "policy": "review",
+            "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 21,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "b60eee8c06fc4fe1dad8d070afab6ffa194742e12eb790ee4896932068c57d99",
+          "seconds": 19.081,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": [
+              2,
+              4
+            ],
+            "reviewed": [
+              8,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 383,
+              "completion_tokens": 21,
+              "total_tokens": 404
+            },
+            "policy": "review",
+            "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35610,
+            "completion_tokens": 21,
+            "total_tokens": 35631
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "27433ae31a7eee46da1e79691a273479e9e093cb5d5eb66c9ea610ed9c6014d0",
+          "seconds": 16.106,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              8,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 383,
+              "completion_tokens": 21,
+              "total_tokens": 404
+            },
+            "policy": "review",
+            "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 1
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "d61c90169b367b867049dcdd371360170dc0f2ea6dbd98dc9fc37618dd411f1e",
+          "seconds": 17.357,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              8,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 383,
+              "completion_tokens": 21,
+              "total_tokens": 404
+            },
+            "policy": "review",
+            "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+            "decision": "rescued",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 21,
+            "total_tokens": 35597
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "8f5ee8d56fc84bc2c4b4a82d51a965f288e557d26eeb5c38183db818302c07d5",
+          "seconds": 18.888,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": [
+              2,
+              4
+            ],
+            "reviewed": [
+              8,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 383,
+              "completion_tokens": 21,
+              "total_tokens": 404
+            },
+            "policy": "review",
+            "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 1,
+          "displayed_hits": 1
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35576,
+            "completion_tokens": 22,
+            "total_tokens": 35598
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "cfc6a1dd1fa403597c8b6a05790f81cf9cbddc590215521a108e962844bd4ad0",
+          "seconds": 16.369,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              8,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 383,
+              "completion_tokens": 21,
+              "total_tokens": 404
+            },
+            "policy": "review",
+            "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 1,
+          "displayed_hits": 1
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 383,
+            "completion_tokens": 21,
+            "total_tokens": 404
+          },
+          "reading_usage": {
+            "prompt_tokens": 209,
+            "completion_tokens": 69,
+            "total_tokens": 278
+          },
+          "input_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+          "seconds": 5.094,
+          "passage_ids": [
+            8,
+            4
+          ],
+          "valid": true,
+          "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+          "trace": {
+            "initial": [
+              8,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            false,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 0,
+          "displayed_hits": 1
+        }
+      ]
+    },
+    {
+      "question": "杜荀鹤《山中寡妇》和韦庄《山墅闲题》中，人们各自用什么食材做饭？请各引用一联，比较备饭的细节反映出怎样的生活境况。",
+      "targets": [
+        {
+          "id": "T09125df774fc",
+          "author": "杜荀鶴",
+          "title": "山中寡婦",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "時挑野菜和根煮，旋斫生柴帶葉燒。"
+          ]
+        },
+        {
+          "id": "T10f078ff8d91",
+          "author": "韋莊",
+          "title": "山墅閑題",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "主人饋餉炊紅黍，鄰父攜竿釣紫魴。"
+          ]
+        }
+      ],
+      "marked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35589,
+            "completion_tokens": 21,
+            "total_tokens": 35610
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "946389b51da0664034a816bfcaebc60f040aa08e69603ceaff5f32890f2b06c9",
+          "seconds": 16.93,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 21,
+              "total_tokens": 383
+            },
+            "policy": "review",
+            "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+            "decision": "confirmed",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35589,
+            "completion_tokens": 21,
+            "total_tokens": 35610
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "9d30336647d417aacd54050598258a3c1e885c02affce1988e529b1c793b54d3",
+          "seconds": 17.9,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 21,
+              "total_tokens": 383
+            },
+            "policy": "review",
+            "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+            "decision": "rescued",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35589,
+            "completion_tokens": 21,
+            "total_tokens": 35610
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "5d97aeab6d41f65230ced0e1b0c80de6bb0d9fd87fb4d6c19fc22f8c4f2bec16",
+          "seconds": 18.37,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 21,
+              "total_tokens": 383
+            },
+            "policy": "review",
+            "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "unmarked": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35555,
+            "completion_tokens": 21,
+            "total_tokens": 35576
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "673af55254d6963644bae62620777f9c4317d7948e0c9594775bfb9199024dd7",
+          "seconds": 18.667,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": [
+              2,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 21,
+              "total_tokens": 383
+            },
+            "policy": "review",
+            "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35555,
+            "completion_tokens": 21,
+            "total_tokens": 35576
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "25ad5c04562fa2dc63e9eed8597d8d43e04c2c32fc49e2fe842f84f1e0d00187",
+          "seconds": 18.828,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 21,
+              "total_tokens": 383
+            },
+            "policy": "review",
+            "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+            "decision": "rescued",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 0,
+          "review_hits": 2,
+          "displayed_hits": 2
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35555,
+            "completion_tokens": 21,
+            "total_tokens": 35576
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "8a45208bd2022feb3a5cfeb11619e028306f11d792e5ed660b48ddf7c7a0b811",
+          "seconds": 17.606,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 362,
+              "completion_tokens": 21,
+              "total_tokens": 383
+            },
+            "policy": "review",
+            "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+            "decision": "revised",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 1,
+          "review_hits": 2,
+          "displayed_hits": 2
+        }
+      ],
+      "short": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 362,
+            "completion_tokens": 21,
+            "total_tokens": 383
+          },
+          "reading_usage": {
+            "prompt_tokens": 221,
+            "completion_tokens": 55,
+            "total_tokens": 276
+          },
+          "input_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+          "seconds": 6.216,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "initial_reading_valid": true,
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ],
+          "initial_hits": 2,
+          "review_hits": 0,
+          "displayed_hits": 2
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "short": {
+      "n": 10,
+      "min_tokens": 310,
+      "max_tokens": 383,
+      "median_seconds": 5.146,
+      "initial_both": 8,
+      "reviewed_both": 0,
+      "displayed_both": 8,
+      "format_pass": 10,
+      "complete": 8,
+      "retries": 1,
+      "initial_by_position": {
+        "short": 8
+      },
+      "decisions": {
+        "direct": 10
+      }
+    },
+    "unmarked": {
+      "n": 30,
+      "min_tokens": 35546,
+      "max_tokens": 35591,
+      "median_seconds": 17.455,
+      "initial_both": 10,
+      "reviewed_both": 24,
+      "displayed_both": 24,
+      "format_pass": 30,
+      "complete": 24,
+      "retries": 3,
+      "initial_by_position": {
+        "early": 6,
+        "middle": 2,
+        "late": 2
+      },
+      "decisions": {
+        "confirmed": 11,
+        "revised": 16,
+        "rescued": 3
+      }
+    },
+    "marked": {
+      "n": 30,
+      "min_tokens": 35580,
+      "max_tokens": 35625,
+      "median_seconds": 17.467,
+      "initial_both": 14,
+      "reviewed_both": 24,
+      "displayed_both": 24,
+      "format_pass": 30,
+      "complete": 24,
+      "retries": 3,
+      "initial_by_position": {
+        "early": 9,
+        "middle": 3,
+        "late": 2
+      },
+      "decisions": {
+        "confirmed": 16,
+        "revised": 12,
+        "rescued": 2
+      }
+    }
+  }
+}

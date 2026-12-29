@@ -3,12 +3,12 @@ from collections import Counter
 import json
 import re
 
-from tangrag.core import ROOT, load_docs, norm
+from tangrag.core import CODE, load_docs, norm
 from scripts.evaluate_terms import verified_cases
 
 
 def read(name):
-    return json.loads((ROOT / 'evaluation' / f'{name}.json').read_text(encoding='utf8'))
+    return json.loads((CODE / 'evaluation' / f'{name}.json').read_text(encoding='utf8'))
 
 
 def verify_scenes(earlier, later, docs):

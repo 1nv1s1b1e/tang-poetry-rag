@@ -1,0 +1,2333 @@
+{
+  "summary": {
+    "no_retrieval": {
+      "n": 36,
+      "correct_attribution": 0,
+      "every_line_exact": 0,
+      "every_line_normalized": 0,
+      "has_a_complete_paragraph": 0,
+      "covers_all": 0,
+      "exact_set": 0,
+      "lines": 0,
+      "paragraphs": 0,
+      "missing": 89,
+      "additional": 0,
+      "non_identical": 0,
+      "unmatched_normalized": 0,
+      "necessary": 89,
+      "recovered": 0
+    },
+    "retrieval": {
+      "n": 36,
+      "correct_attribution": 36,
+      "every_line_exact": 33,
+      "every_line_normalized": 36,
+      "has_a_complete_paragraph": 36,
+      "covers_all": 30,
+      "exact_set": 21,
+      "lines": 191,
+      "paragraphs": 95,
+      "missing": 6,
+      "additional": 12,
+      "non_identical": 7,
+      "unmatched_normalized": 0,
+      "necessary": 89,
+      "recovered": 83
+    },
+    "verified": {
+      "n": 36,
+      "correct_attribution": 35,
+      "every_line_exact": 35,
+      "every_line_normalized": 35,
+      "has_a_complete_paragraph": 35,
+      "covers_all": 34,
+      "exact_set": 26,
+      "lines": 188,
+      "paragraphs": 94,
+      "missing": 3,
+      "additional": 8,
+      "non_identical": 0,
+      "unmatched_normalized": 0,
+      "necessary": 89,
+      "recovered": 86
+    }
+  },
+  "rows": [
+    {
+      "question": "离家已经五个秋天，又往江南走了上千里，画面最后只剩层层山里的一条小船。请问这是哪首绝句？",
+      "expected": "T12ae7e4b0264",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 2,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2
+        ],
+        "missing": [
+          1
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "清明那天村子里家家生火都晚，高树上搭了红绳，还有人戴的铜钗太重老往下坠。哪首诗里写过？",
+      "expected": "T192de57a24b7",
+      "needed": [
+        1,
+        2,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "想找首写日常烦恼的诗，早上钟声把人吵醒，集市上柴火贵，看过的书转眼就忘，想赊点酒还经常空手回来。",
+      "expected": "T311e3df2ee93",
+      "needed": [
+        1,
+        2,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          4
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "有人坐在山里的客舍等天亮，风斜着吹动枯叶，烛光照着发愁的他，末尾说出门也不光是为自己打算。出自哪首？",
+      "expected": "T2550d04c4c70",
+      "needed": [
+        1,
+        2,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          3
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "有人傍晚骑马回去，任马沿着矮墙走，宫里的水渠绕过坊巷，风里不时飘来牡丹的香气。是哪首写春天的诗？",
+      "expected": "T0d756be9c886",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "想查一首写猿叫的诗，声音在云外慢慢消失，又从树林里传出来。天快亮时残月正往下落，听到第三声人就哭了。",
+      "expected": "T03ff7eb87023",
+      "needed": [
+        2,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          1
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "路两边稀稀落落的槐树露出老根，宫殿的屋顶很高，宫前老人跑来问如今皇帝算开元那位的第几代子孙。哪首诗结尾有这么一问？",
+      "expected": "T2b0f61f3d767",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "想找写边地春天的诗，客店里梨花飘落，做梦常回家却收不到几封信，都三月中旬了还穿着冬衣。",
+      "expected": "T14ac46bfbeb1",
+      "needed": [
+        2,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "有个从洛阳来的客人，下了马先掸掸衣裳。后面我只记得人往深巷里走，雪地上还有点落日的光。能找出原诗吗？",
+      "expected": "T2c347631f3a6",
+      "needed": [
+        1,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [
+          2
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "有首诗先写柳岸边杏花已经稀了，小燕子在梁间飞，接着画面一转，女子对着镜子笑，马从雁门回来嘶鸣。能找一下吗？",
+      "expected": "T04d0b74f5ff0",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "我想找写一座寺院的诗。高处的寺院晒着夕阳，能望见春水上的远帆，蝴蝶飞向红芍药，绿藤里鸟叫得热闹。",
+      "expected": "T2f5a4640d941",
+      "needed": [
+        2,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "有座院子的锁都不太好开了，门口映着浓密的竹子，前面的树林里还住着小鹿。想查一下写这个地方的诗。",
+      "expected": "T2649de8c08b3",
+      "needed": [
+        2,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          3
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          1
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "想找一首写求雨应验的诗。开头一到那儿就汗毛直竖，两边峭壁夹着急流，后面附近种田养蚕的人都在庆贺有好收成。",
+      "expected": "T3128c645ac77",
+      "needed": [
+        1,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "在荷塘里乘着彩船，水暖了鱼老往上跳，席上有人跳舞像雪花打转，散场时月光洒满城。找的是哪一首？",
+      "expected": "T102ea1ade212",
+      "needed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [
+          "水暖鱼频跃",
+          "烟秋雁早鸣",
+          "舞疑回雪态",
+          "歌转遏云声",
+          "风高月满城"
+        ],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [
+          1
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "山里砍柴的人都快走光了，鸟也刚歇下，偏偏还有个人守着琴在藤萝小路边等朋友来过夜。这首叫什么来着？",
+      "expected": "T28d17f884544",
+      "needed": [
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "早早把一重重门都打开，坐立不安地听有没有车来，一直等到傍晚钟响，城里还飘过一阵小雨。写等人扑空的是哪首？",
+      "expected": "T2502bc8909c2",
+      "needed": [
+        1,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          2
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "有个和尚坐船过了越地还没上岸，路上碰到打雷闪电，他自己说这次回去大概要在海边终老了。求写这趟行程的诗。",
+      "expected": "T064b97a1a1a6",
+      "needed": [
+        2,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 5,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          4
+        ],
+        "missing": [
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "广武城边春天快过完了，归乡的人眼泪打湿了手巾，山鸟在叫，柳树绿了，还有人在过河。想找同时写这些的诗。",
+      "expected": "T21e37a1755c7",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "想查一首寄给出家人的诗。两人三十年没见，写信时直掉泪，还想起对方穿着袈裟上船游湖的样子。",
+      "expected": "T292fb8207881",
+      "needed": [
+        1,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          2,
+          4
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "想找送朋友去当县官的诗，记得是冒雨骑马出发的，出了关就难得碰见人，最后用一片飘下来的叶子写秋天刚到。",
+      "expected": "T16f485639ee2",
+      "needed": [
+        1,
+        2,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          4
+        ],
+        "missing": [
+          1
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          4
+        ],
+        "missing": [
+          1
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "记得有两座塔，古台边还有野菊花，旧宫殿已经找不到进去的路，从西边来的溪水斜绕着城。是哪首登临诗？",
+      "expected": "T181bb47e87d4",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "在寺里聊得正起劲，太阳快落山了才催着骑马回去。那里有泉水绕着台阶流，连讲经的座位都能闻到荷香。想找这一篇。",
+      "expected": "T273af558a4f6",
+      "needed": [
+        1,
+        2,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          3
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "记不清原句了，帘子放下来，帐子只卷起一半，枕头凉了被子却还有香味，做梦又去了潇湘。能查到诗名吗？",
+      "expected": "T0958ca016ac4",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "被贬到南方以后反觉得庆幸，清早下地翻起带露水的草，晚上划船的声音在溪石间回响，来来去去遇不到人。这是哪一首？",
+      "expected": "T306d26e48705",
+      "needed": [
+        1,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [
+          "閒依農圃鄰"
+        ],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          2
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "秋天一个人病倒了，夜里灯光很暗，香炉里剩的火也灭了，想知道谁能给自己盖件衣服。哪首小诗写了这个？",
+      "expected": "T134d33d32f26",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "去别人园子里做客，看到池塘里的鹅忙着梳毛，还有竹管从远处引水，自己却穿着破袍子登门。哪首诗写了这些？",
+      "expected": "T32ebfeeb0c04",
+      "needed": [
+        2,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          1
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "大家都出去玩了，偏偏有个老头独自在家，肺不好喝不了酒，连赏花都怕眼睛疼。哪首诗写得这么惨？",
+      "expected": "T264e03527d80",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          3,
+          4
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "花枝带着香味擦过酒壶，到了傍晚好像也喝醉了，全靠春风扶着。想查查把花写得这么有意思的那首诗。",
+      "expected": "T071d63c0ab41",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "想找一首哭朋友的诗，去吊唁时停灵的地方已经长了秋草，想解下佩剑却不知挂在哪根树枝上，一路哭到泪都流干了。",
+      "expected": "T026e5f1bc935",
+      "needed": [
+        2,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3
+        ],
+        "missing": [
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "哪篇诗写一家人战乱以后隐居起来，松树间的小路通到幽静的屋子，山涧旁开着杏花，连水都带香味，日子也像变长了一倍？",
+      "expected": "T0582bb570d84",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "送别诗里有一首挺有画面感的，下着小雨，天晚了城里传来钟声，迎面来的帆好像变重了，飞走的鸟也慢了。求出处。",
+      "expected": "T3431348b3401",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          4
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "有首诗夸一个九十三岁的老人还跟小伙子一样，常带着镶玉的剑，教侍女配药，还听说他偷偷学修仙。题目有人知道吗？",
+      "expected": "T05d1dddb64e0",
+      "needed": [
+        1,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          2
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "找一首写闲日子的诗，早先读的时候觉得枕着书睡觉特别有意思。还记得他关上竹林里的门，在松树底下扫地，坐着看了一整天山。",
+      "expected": "T0f7721d1cd96",
+      "needed": [
+        1,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 8,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          2,
+          4
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [
+          2
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "哪首写宫中春景的诗把黄莺写得像喝醉了？还写到梅花间的雪消尽了，屋檐下燕子边叫边飞。",
+      "expected": "T24b2f285a893",
+      "needed": [
+        1,
+        2
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          2
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          2
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    },
+    {
+      "question": "有首诗写别人家的宅子，台阶旁专门打井浇药草，临街盖楼方便看山，客人赏花一直看到晚上。能找下是哪篇吗？",
+      "expected": "T0daf4c284874",
+      "needed": [
+        2,
+        3
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          2,
+          3
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [
+          "栖禽戀竹明猶在"
+        ],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          2,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [
+          4
+        ],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": false
+      }
+    },
+    {
+      "question": "找写一位老太太的诗。出嫁时那面镜子背后有一对金凤凰，她十年没打开用，总摸黑梳白头发，后来又拿出来照了。",
+      "expected": "T16315ca6ae62",
+      "needed": [
+        1,
+        3,
+        4
+      ],
+      "no_retrieval": {
+        "correct_attribution": false,
+        "lines": 0,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": false,
+        "every_line_normalized": false,
+        "paragraphs": [],
+        "missing": [
+          1,
+          3,
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": false,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "retrieval": {
+        "correct_attribution": true,
+        "lines": 4,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3
+        ],
+        "missing": [
+          4
+        ],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": false,
+        "exact_set": false
+      },
+      "verified": {
+        "correct_attribution": true,
+        "lines": 6,
+        "non_identical": [],
+        "unmatched_normalized": [],
+        "every_line_exact": true,
+        "every_line_normalized": true,
+        "paragraphs": [
+          1,
+          3,
+          4
+        ],
+        "missing": [],
+        "additional": [],
+        "has_a_complete_paragraph": true,
+        "covers_all": true,
+        "exact_set": true
+      }
+    }
+  ],
+  "sha256": "a305d05c4b772f8f7082854b901fac17f856dc654b97f882e8a5854c69589101",
+  "paired": {
+    "both": 29,
+    "neither": 1,
+    "generation_only": 1,
+    "extraction_only": 5,
+    "exact_two_sided_p": 0.21875
+  },
+  "normalized_passages": true,
+  "scope": "One to four supporting paragraphs requested. Check all displayed lines against the original work. Ignore punctuation and escaped newlines. Passages use simplified characters."
+}

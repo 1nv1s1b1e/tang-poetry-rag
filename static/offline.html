@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>唐诗原文助教 · 离线读本</title>
+<style>
+:root{--paper:#f5f5eb;--ink:#163e37;--muted:#4b685f;--border:#c8d5c7;--pine:#246353;--mist:#e4eddf;--page:#fffef7;--gold:#f6df98;--serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 "Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+.wrap{max-width:1160px;margin:auto;padding:28px 38px}header,.bar,nav,form,.tabs{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{margin-bottom:30px;border-bottom:1px solid var(--border);padding-bottom:20px}
+a{color:var(--pine);text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:40px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.55}h1{font-size:38px;letter-spacing:.08em}h2{font-size:26px}h3{font-size:19px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;line-height:1.5;border:1px solid var(--border);background:none;padding:8px 16px;border-radius:4px;text-align:left}
+button:hover{background:var(--mist)}button:disabled{opacity:.42;cursor:default}button[aria-pressed=true],button.primary{background:var(--pine);color:white;border-color:var(--pine)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--pine);outline-offset:3px}
+article{background:var(--page);padding:28px 34px;border-top:4px solid var(--pine);min-width:0;align-self:start}
+#lines{margin:22px 0;max-height:465px;overflow:auto;overscroll-behavior:contain;padding:3px}
+.verse{width:100%;font:500 22px/1.7 var(--serif);padding:6px 12px;display:block;border:none;border-radius:0}
+.verse[aria-current=true]{background:var(--gold);font-weight:bold}
+.verse span{display:inline-block;color:var(--muted);font:13px system-ui,sans-serif;min-width:34px;vertical-align:middle}
+.muted,small,.tag{font-size:13px;color:var(--muted)}.tag{letter-spacing:.1em}
+nav{margin:16px 0 19px;justify-content:flex-start} .bar{border-bottom:1px solid var(--border);padding-bottom:16px}
+label{display:block;margin:0 0 8px;font-size:14px}
+input{min-width:80px;flex:1;background:var(--page);border:1px solid #a7bcaf;border-radius:5px;padding:9px 12px}
+#matches{margin:12px 0 18px}#matches button,.sample{width:100%;display:block;border:none;border-radius:0;border-bottom:1px solid var(--border);padding:12px 3px;overflow-wrap:anywhere}
+#matches button small{display:block;font:15px/1.65 var(--serif)}
+#result{margin-top:10px}#reset{padding:4px 9px;font-size:13px}aside{min-width:0}
+#source{font-size:14px}.section{margin-top:18px}.section .muted{margin-top:6px}
+#replay{padding:20px 23px;background:var(--mist);margin-top:20px;border-radius:4px}
+#record{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 7px}#links{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+#links button{background:var(--page);padding:7px 10px;font-size:14px}
+footer{margin-top:30px;border-top:1px solid var(--border);padding-top:14px;font-size:13px;color:var(--muted)}
+footer pre{white-space:pre-wrap}summary{cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:800px){.wrap{padding:21px 17px}main{grid-template-columns:1fr;gap:23px}header{margin-bottom:18px}h1{font-size:31px}article{padding:20px 16px}.verse{font-size:20px;padding:4px 6px}.bar{padding-bottom:10px}#lines{margin:15px 0;max-height:367px}input{font-size:15px}#replay{padding:16px}}
+</style></head>
+<body><div class="wrap">
+<header><div><div class="tag">全唐诗选 · 12,000 首</div><h1>唐诗原文助教</h1></div>
+<div><h3>离线读本</h3><div class="muted">本机查诗与接读 · 生成回答为实测回放</div></div></header>
+<main>
+<section>
+<article id="sheet">
+<div class="bar"><h2 id="title"></h2><span id="author"></span></div>
+<div id="lines" aria-label="原诗逐句阅读"></div>
+<nav aria-label="上下句"><button id="prev">上一句</button><span id="index" class="muted" aria-live="polite"></span><button id="next">下一句</button></nav>
+<a id="source" target="_blank" rel="noopener">查看原始记录 ↗</a>
+<p id="locator" class="muted"></p>
+</article>
+<section id="replay" hidden><div class="bar"><h3>服务器实测回放</h3><button id="hide">收起</button></div>
+<p id="prompt" class="section"></p><p id="record"></p><p class="muted" id="tokens"></p><div id="links"></div></section>
+</section>
+<aside>
+<h3>查原诗</h3>
+<label for="q" class="muted">输入诗名、作者或原句，空格分开多个条件。</label>
+<form id="form"><input type="search" id="q" placeholder="如 王维 清泉" maxlength="100" value="王维 山居秋暝"><button class="primary">查找</button></form>
+<div class="bar" id="result"><span id="count" class="muted" role="status"></span><button id="reset">清空</button></div>
+<div id="matches"></div>
+<button id="more" hidden>继续显示</button>
+<section class="section"><h3>看三次实测</h3><p class="muted">点问题查看录下的回答，可切到对应原诗继续读。</p><div id="demos"></div></section>
+</aside></main>
+<footer>诗库和检索随本文件保存，查看 GitHub 原始文件时需要联网。在线问答请使用项目的 FastAPI 服务。
+<details><summary>数据来源及许可</summary><p>chinese-poetry / chinese-poetry · 全唐诗</p><pre id="license"></pre></details></footer>
+</div>
+<script id="corpus" type="application/json">%%DATA%%</script>
+<script>
+const {entries,commit,license,demos}=JSON.parse(document.querySelector('#corpus').textContent);
+const el=id=>document.getElementById(id);
+const works=new Map(entries.map(row=>[row[0],row]));
+let current=[],position=0,matched=[],shown=0;
+const make=(tag,text,cls='')=>{const item=document.createElement(tag);item.textContent=text;item.className=cls;return item};
+const letters=value=>value.replace(/[^\u3400-\u9fffa-zA-Z0-9]/g,'').toLowerCase();
+function choose(n){
+    position=Math.max(0,Math.min(n,current.length-1));
+    const list=el('lines');
+    Array.from(list.children).forEach((node,index)=>node.setAttribute('aria-current',String(position===index)));
+    const node=list.children[position];
+    list.scrollTop=node.offsetTop-list.offsetTop-list.clientHeight/2+node.offsetHeight/2;
+    el('index').textContent='第 '+(position+1)+' 句 · 共 '+current.length+' 句';
+    el('prev').disabled=position===0;
+    el('next').disabled=position===current.length-1;
+}
+function openWork(wid,mark=0){
+    const [id,author,title,paragraphs,,,,source,line]=works.get(wid);
+    el('title').textContent=title;
+    el('author').textContent=author;
+    el('source').href='https://github.com/chinese-poetry/chinese-poetry/blob/'+commit+'/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.'+source+'.json#L'+line;
+    el('locator').textContent='poet.tang.'+source+'.json · 第 '+line+' 行 · '+id;
+    current=[];
+    paragraphs.forEach((para,index)=>{
+        const group=para.match(/[^，。！？；、,.!?;]+[，。！？；、,.!?;]?/g)||[];
+        for(const text of group)if(letters(text))current.push({text:text.trim(),para:index+1});
+    });
+    el('lines').replaceChildren();
+    current.forEach(({text},index)=>{
+        const slot=make('button','','verse');
+        slot.append(make('span',String(index+1).padStart(2,'0')),text);
+        slot.onclick=()=>choose(index);
+        el('lines').append(slot);
+    });
+    choose(mark ? current.findIndex(row=>row.para===mark) : 0);
+}
+function showMore(){
+    for(const row of matched.slice(shown,shown+7)){
+        const target=make('button',row[1]+'《'+row[2]+'》');
+        const matchedLine=row[6].findIndex((line,index)=>tokens().some(t=>line.includes(t)||letters(row[3][index]).includes(t)));
+        target.append(make('small',row[3][Math.max(0,matchedLine)]));
+        target.onclick=()=>{
+            el('replay').hidden=true;
+            openWork(row[0],matchedLine+1);
+            el('sheet').scrollIntoView({block:'nearest'});
+        };
+        el('matches').append(target);
+    }
+    shown=el('matches').children.length;
+    el('more').hidden=shown>=matched.length;
+}
+function tokens(){return el('q').value.trim().split(/\s+/).map(letters).filter(Boolean)}
+function search(){
+    const terms=tokens();
+    el('matches').replaceChildren();
+    shown=0;
+    const hit=row=>terms.every(term=>row[4].includes(term)||row[5].includes(term)||letters(row[1]+row[2]).includes(term)
+         ||row[6].some(line=>line.includes(term))||row[3].some(line=>letters(line).includes(term)));
+    matched=terms.length?entries.filter(hit):[];
+    const exact=row=>terms.some(term=>row[5]===term||letters(row[2])===term);
+    matched.sort((a,b)=>Number(exact(b))-Number(exact(a)));
+    el('count').textContent=!terms.length?'可以试试“江雪”或“杜甫 春望”':matched.length?'共找到 '+matched.length+' 首':'当前诗库没有满足这些条件的诗';
+    showMore();
+}
+el('form').onsubmit=event=>{event.preventDefault();search()};
+el('reset').onclick=()=>{el('q').value='';search();el('q').focus()};
+el('prev').onclick=()=>choose(position-1);
+el('next').onclick=()=>choose(position+1);
+el('hide').onclick=()=>{el('replay').hidden=true};
+el('more').onclick=showMore;
+el('license').textContent=license;
+for(const demo of demos){
+    const item=make('button',demo.question,'sample');
+    item.onclick=()=>{
+        el('replay').hidden=false;
+        el('prompt').textContent=demo.question;
+        el('record').textContent=demo.answer;
+        el('tokens').textContent=[['选段',demo.input_tokens],['复核',demo.review_tokens],['解读',demo.reading_tokens]].filter(row=>row[1]).map(row=>row[0]+'输入 '+row[1].toLocaleString('zh-CN')+' tokens').join(' · ');
+        el('links').replaceChildren();
+        for(const [id,indices] of demo.citations){
+            const doc=works.get(id);
+            const button=make('button',doc[1]+'《'+doc[2]+'》');
+            button.onclick=()=>{openWork(id,indices[0]);el('sheet').scrollIntoView({block:'nearest'})};
+            el('links').append(button);
+        }
+        openWork(demo.citations[0][0],demo.citations[0][1][0]);
+        el('replay').scrollIntoView({block:'nearest'});
+    };
+    el('demos').append(item);
+}
+search();
+openWork('T5fe40b59c1a2',2);
+</script></body></html>

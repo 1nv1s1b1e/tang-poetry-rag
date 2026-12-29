@@ -1,6 +1,6 @@
-import hashlib,html,json,os,re,time,urllib.request
+import hashlib,json,os,re,time
 from .core import ROOT,Assistant,Retriever,load_docs,norm,write_json,chat_completion
-from .evidence import checked_citations
+from .evidence import QUOTE, checked_citations
 from .dialogue import stated_author
 
 # A small transparent development benchmark, not an unseen academic test set.
@@ -69,71 +69,103 @@ def evaluate(generate=True):
     return {'metrics':metrics,'behavior_passed':sum(b['passed'] for b in behaviors),'behavior_total':len(behaviors),'report':str(ROOT/'reports/report.html')}
 
 def render_report(result):
-    esc=lambda x:html.escape(str(x))
-    body='<h1>唐诗原文 RAG · 可复现实验报告</h1><p>'+esc(result['created_at'])+'</p>'
-    body+='<h2>项目与数据</h2><p>单首完整唐诗作为一个文档，保留原文，简繁归一仅用于检索。原始 JSON 的固定 commit、SHA256、记录序号和行号均保存在 data/manifest.json 与 documents.jsonl。按诗题消歧，多轮沿用明确选定的作品；普通 RAG 仅取3条证据。长上下文另行实测。</p>'
-    body+='<p>原始去重作品 '+str(result['dataset']['unique_available'])+'；本次索引 '+str(result['dataset']['indexed_documents'])+'；去重 '+str(result['dataset']['duplicate_records_removed'])+' 条。固定版本 '+esc(result['dataset']['source_commit'])+'。</p>'
-    body+='<h2>受控比较</h2><p>'+esc(result['settings']['selection_notice'])+'</p><table><tr><th>策略</th><th>Top1</th><th>Recall@5</th><th>归属准确率代理</th><th>引用F1</th><th>检索耗时均值/s</th><th>抽取回退数</th></tr>'
-    for key,m in result['metrics'].items():
-        body+='<tr><td>'+esc(key)+'</td>'+''.join('<td>'+esc(f'{m[k]:.3f}')+'</td>' for k in ['top1_accuracy','recall_at_5','answer_attribution_accuracy_proxy','citation_f1_macro','retrieval_latency_mean_seconds','extractive_fallback_count'])+'</tr>'
-    body+='</table><svg viewBox="0 0 600 150" role="img" aria-label="Recall at five comparison">'
-    for i,(key,m) in enumerate(result['metrics'].items()):
-        body+=f'<text x="0" y="{30+i*45}">{esc(key)}</text><rect x="90" y="{10+i*45}" width="{m["recall_at_5"]*420}" height="25" fill="#287672"/><text x="530" y="{30+i*45}">{m["recall_at_5"]:.2f}</text>'
-    body+='</svg><h3>Recall@k 曲线</h3>'
-    curves={}
-    for strategy in result['metrics']:
-        samples=[x for x in result['rows'] if x['strategy']==strategy]
-        curves[strategy]=[sum(bool(set(x['gold_ids'])&set(x['retrieved_ids'][:k])) for x in samples)/len(samples) for k in range(1,6)]
-    svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 300" role="img" aria-label="Recall at k curves"><rect width="650" height="300" fill="#faf8f2"/><path d="M60 20V240H560" fill="none" stroke="#61796d"/><text x="10" y="30">1.0</text><text x="10" y="245">0.0</text>'
-    for k in range(1,6):svg+=f'<text x="{60+(k-1)*120}" y="265">{k}</text>'
-    svg+='<text x="300" y="290">k</text>'
-    for i,(strategy,values) in enumerate(curves.items()):
-        color=['#27766c','#b37b2a','#5d65a7'][i]
-        points=' '.join(f'{60+j*120},{240-value*220}' for j,value in enumerate(values))
-        svg+=f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="3"/><text x="{80+i*160}" y="16" fill="{color}">{strategy}</text>'
-    svg+='</svg>';body+=svg
-    plot=ROOT/'reports/recall_curve.svg';plot.parent.mkdir(parents=True,exist_ok=True);plot.write_text(svg,encoding='utf8')
-    body+='<h2>方法</h2><p>BGE-small-zh-v1.5 的固定 Xenova int8 ONNX 导出做 CLS/L2 向量；中文字符1/2/3gram BM25；混合检索取两路各前 100 名。缺少明确诗题和完整诗句时，若向量第一与第五名的相似度相差至少 0.02，就降低字词排名的权重。普通证据3首；同名先消歧，原文/作者/上下句由程序核验，解读由 '+esc(result['settings']['model'])+' 生成，温度0。代码检查语料哈希、引用ID与逐字引文，不能据此保证所有自由陈述语义正确。</p>'
-    body+='<h2>行为验收</h2><ul>'+''.join('<li>'+esc(b['question'])+'：'+('通过' if b['passed'] else '失败')+'</li>' for b in result['behaviors'])+'</ul>'
-    body+='<h2>逐例证据</h2>'
-    for row in result['rows']:
-        out=row['response'];body+='<details><summary>'+esc(row['strategy']+' · '+row['question'])+'</summary><pre>'+esc(out.get('answer',''))+'</pre>'
-        body+=''.join('<p><a href="'+esc(ref['url'])+'">'+esc(ref['id']+' '+ref['author']+'《'+ref['title']+'》')+'</a>，记录 '+str(ref['record_index'])+' (从0开始)</p>' for ref in out.get('references',[]))+'</details>'
-    long_path=ROOT/'evaluation/long_context.json'
-    body+='<h2>长上下文验收</h2>'
-    if long_path.exists():body+='<pre>'+esc(long_path.read_text(encoding='utf8'))+'</pre>'
-    else:body+='<p>本次没有三位置长文本测试记录。</p>'
-    pilot=ROOT/'runtime/independent-long-context.json'
-    if pilot.exists():body+='<h3>独立生产后端定位实测</h3><pre>'+esc(pilot.read_text(encoding='utf8'))+'</pre>'
-    long_answer=ROOT/'evaluation/last_long_answer.json'
-    if long_answer.exists():body+='<h3>用户问题的长证据问答实测</h3><pre>'+esc(long_answer.read_text(encoding='utf8'))+'</pre>'
-    body+='<h2>限制与下一步</h2><ul>'+''.join('<li>'+esc(x)+'</li>' for x in result['limitations'])+'</ul><p>未来：增加独立人工标注测试集、用两名评审核验诗意解释、比较 embedding 与重排、扩展长诗分块检索，按需做 LoRA。可选微调脚本只准备可追溯训练数据，不宣称已训练或提升。</p>'
-    body+='<h2>运行与部署</h2><p>Web Demo 默认监听 127.0.0.1:7860；代码和启动步骤见 README.md。当前逐例结果见 evaluation/results.json。</p>'
-    content='<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>唐诗RAG实验报告</title><style>body{max-width:1050px;margin:40px auto;padding:0 24px;font:17px/1.75 system-ui;color:#203b3a;background:#faf8f2}h1,h2{line-height:1.3}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccd7d1;padding:10px;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf1eb;padding:18px}details{border-bottom:1px solid #ccd7d1;padding:12px}a{color:#126a76}svg{width:100%;max-height:200px;margin:20px 0}</style>'+body+'</html>'
-    path=ROOT/'reports/report.html';path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content,encoding='utf8')
-    md='# 唐诗原文助教：中文领域 RAG 实验报告\n\n'
-    md+='## 项目概述\n\n面向唐诗阅读的中文领域问答系统，支持原文、作者、诗句来源、诗意解读、多轮追问、同名消歧、引用与不确定回答。普通 Web 使用短 RAG；CLI 提供可交互长证据问答与定位验收。\n\n'
-    md+='## 数据来源与处理\n\n固定 chinese-poetry/chinese-poetry commit `'+result['dataset']['source_commit']+'`，58个全唐诗JSON，去重后57,432首；本实验索引12,000首完整原诗。作者、诗题、段落保持原文，简繁归一用于检索。先保留指定常见诗题全部版本，再以稳定SHA256 ID补足；不是独立随机盲测。每个作品附源文件、记录序号、行号、URL和稳定ID。\n\n'
-    md+='## 模型与方法\n\nBGE-small-zh-v1.5，固定 Xenova int8 ONNX 导出，CLS/L2，查询指令，CPU；词法对照为字符1/2/3gram BM25。先合并两路各前 100 名，再按诗题、作者和原句加分。没有明确题名和完整诗句且向量第一与第五名相差至少 0.02 时，降低字词排名的权重。生成器 `'+result['settings']['model']+'`，温度0、普通输出700 tokens、3首证据。三个策略使用同一消歧和生成策略。事实型原文/作者/首末上下句直接核验；解释生成后验证引用与引文。\n\n'
-    md+='## 真实实验结果\n\n12条公开开发问题，包含简繁、引用片段、误引和语义描述；gold依据固定原诗。\n\n|策略|Top1|Recall@5|回答归属准确率代理|引用F1|检索均值/s|\n|---|---:|---:|---:|---:|---:|\n'
-    for strategy,m in result['metrics'].items():md+='|'+strategy+'|'+ '|'.join(f'{m[k]:.3f}' for k in ['top1_accuracy','recall_at_5','answer_attribution_accuracy_proxy','citation_f1_macro','retrieval_latency_mean_seconds'])+'|\n'
-    md+='\n![Recall@k曲线](recall_curve.svg)\n\n归属准确率代理要求非不确定状态、正确引用gold且包含作者。引用F1按文档身份计算；gold替代版本任一命中即recall=1。这些不是人工语义准确率。无效引用率为0只表示程序最终输出的ID有效；语义幻觉率未完成独立人工评审，不能声称为0。\n\n'
-    md+='## 长上下文与多轮\n\n'
+    """Render only this evaluation and explicitly label separately saved long runs."""
+    from html import escape
+
+    data = result['dataset']
+    metrics = result['metrics']
+    rows = result['rows']
+    enabled = any(record.get('generation_enabled') for record in metrics.values())
+    usage_count = sum(bool(row['response'].get('usage')) for row in rows)
+    mode = (f'已启用生成，{usage_count}/{len(rows)} 个回答返回了模型用量' if enabled
+            else '未启用生成，本次只复测检索和原文抽取')
+    tags = [f"运行时间 {result['created_at']}", mode,
+            f"所用版本 {data['source_commit']}",
+            f"读取 {len(data['source_files'])} 份原文，去重后 {data['unique_available']:,} 首，本次索引 {data['indexed_documents']:,} 首。"]
+    headings = ['检索方式', 'Top1', 'Recall@5', '答对出处', '引用 F1', '平均检索耗时（毫秒）', '抽取回退']
+    table = []
+    for strategy, scores in metrics.items():
+        table.append([strategy, f"{scores['top1_accuracy']:.1%}", f"{scores['recall_at_5']:.1%}",
+                      f"{scores['answer_attribution_accuracy_proxy']:.1%}", f"{scores['citation_f1_macro']:.1%}",
+                      f"{1000 * scores['retrieval_latency_mean_seconds']:.1f}", str(scores['extractive_fallback_count'])])
+    directory = ROOT / 'reports'
+    directory.mkdir(parents=True, exist_ok=True)
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img" aria-label="不同检索方法前五的命中率">',
+           '<rect width="720" height="320" fill="#fffef8"/>']
+    for tick in range(5):
+        level = 250 - 49 * tick
+        svg.append(f'<line x1="72" x2="654" y1="{level}" y2="{level}" stroke="#dbe6dd"/>')
+        svg.append(f'<text x="16" y="{level+5}" fill="#456159">{tick*25}%</text>')
+    for cutoff in range(1, 6):
+        horizontal = 72 + (cutoff-1)*145
+        svg.append(f'<text x="{horizontal-9}" y="282" fill="#456159">K={cutoff}</text>')
+    for order, strategy in enumerate(metrics):
+        examples = [row for row in rows if row['strategy'] == strategy]
+        counts = [sum(bool(set(row['gold_ids']).intersection(row['retrieved_ids'][:cutoff]))
+                      for row in examples) for cutoff in range(1, 6)]
+        color = ['#166b5a', '#99542b', '#456c98', '#754973', '#5f6740'][order % 5]
+        points = ' '.join(f'{72+offset*145},{250-196*count/len(examples):.2f}' for offset, count in enumerate(counts))
+        svg.append(f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="3"/>')
+        svg.append(f'<text x="{70+120*order}" y="28" fill="{color}">{escape(strategy)}</text>')
+    graph = ''.join(svg) + '</svg>'
+    (directory / 'recall_curve.svg').write_text(graph, encoding='utf8')
+    md = ['# 唐诗原文助教 · 开发题复测', *tags, '## 检索与引用',
+          '| ' + ' | '.join(headings) + ' |\n|' + '---|' * len(headings) + '\n' +
+          '\n'.join('| ' + ' | '.join(record) + ' |' for record in table), '![命中曲线](recall_curve.svg)']
+    html = ['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width">',
+            '<title>开发题复测 · 唐诗原文助教</title><style>body{max-width:960px;margin:32px auto;padding:0 22px;'
+            'font:16px/1.8 system-ui;color:#183f39;background:#f6f6ed}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
+            'table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #cbd6c9;padding:9px;text-align:left}'
+            'details{padding:10px 0}summary{cursor:pointer}a{color:#275f51}svg{max-width:720px;width:100%}'
+            'div{overflow-x:auto}</style><h1>唐诗原文助教 · 开发题复测</h1>',
+            *[f'<p>{escape(tag)}</p>' for tag in tags], '<h2>检索与引用</h2><div><table><tr>',
+            ''.join(f'<th>{escape(title)}</th>' for title in headings), '</tr>']
+    for record in table:
+        html.append('<tr>' + ''.join(f'<td>{escape(cell)}</td>' for cell in record) + '</tr>')
+    html.extend(['</table></div>', graph])
+    notes = ['命中率按每道题预先指定的作品编号计算。答对出处要求明确作答、引用目标作品并写出作者。'
+             '引用 F1 也计入候选中的出处。这里的开发题已用于调整策略，不能代表全部唐诗问题。']
+    checks = result['behaviors']
+    passed = sum(test['passed'] for test in checks)
+    notes.append(f'拒答、同名选择和追问通过 {passed}/{len(checks)} 项。')
+    saved = ROOT / 'evaluation/last_long_answer.json'
+    if saved.exists():
+        sample = json.loads(saved.read_text(encoding='utf8'))
+        tokens = (sample.get('usage') or {}).get('prompt_tokens')
+        usage = f'实际输入 {tokens:,} tokens' if tokens else '后端未返回用量'
+        notes.append(f"另存的长上下文请求（单独运行）{sample['question']} · {usage} · {sample['mode']}")
+    long_path = ROOT / 'evaluation/long_context.json'
     if long_path.exists():
-        for test in json.loads(long_path.read_text(encoding='utf8'))['tests']:
-            md+='- '+test['position']+'：后端实际输入 '+str(test['backend_usage'].get('prompt_tokens'))+' tokens，精确复制 '+('通过' if test['passed'] else '未通过')+'，'+str(test['seconds'])+'秒。\n'
-    if long_answer.exists():
-        sample=json.loads(long_answer.read_text(encoding='utf8'));md+='\n可交互 `ask-long` 实测：'+sample['question']+'；后端输入 '+str(sample['usage']['prompt_tokens'])+' tokens，'+sample['mode']+'，引用与逐字引文校验 '+str(sample['generation_validation_passed'])+'。完整输出见 evaluation/last_long_answer.json。\n'
-    md+='\n拒答、同名消歧与三轮作品记忆 '+str(sum(b['passed'] for b in result['behaviors']))+'/'+str(len(result['behaviors']))+' 项通过；单元测试命令见 README.md。长定位测试只证明复制定位能力，不等于长文复杂推理准确率。\n\n'
-    md+='## 问题分析与迭代\n\n首次混合实现中，短诗题作为任意子串误匹配普通提问；修正为明确标题意图，并对完整半句匹配加分。首次真实结果保存在 evaluation/iteration1-results.json，逐例可核验。某些纯语义描述仍检索错误；无可靠生成时只显示不确定候选。原文存在异文，例如课本常见版本不一定等于本库版本。精确上下句使用原文锚点，避免生成器凭记忆续错。\n\n'
-    md+='## Demo与运行\n\n本地 Web 默认监听127.0.0.1:7860。`python -m tangrag serve`，`bash run.sh evaluate`，`bash run.sh long-context`，`bash run.sh ask-long --question ...`。详细步骤见README，完整可独立阅读HTML为 reports/report.html。\n\n'
-    md+='## 创新与改进方向\n\n用原文版本与可点击记录锚点支持可追溯引用；以诗句精确规则补足语义检索；把多轮作品选择与生成文字分开，明确事实提取和阅读解读。未来扩展独立人工标注集、人工陈述级幻觉审查、长诗分块与重排。LoRA可选，本次没有训练；已准备1000条保留来源的抽取示范并排除开发评测作品，不能称为已测提升。\n\n'
-    (ROOT/'reports/current.md').write_text(md,encoding='utf8')
+        for item in json.loads(long_path.read_text(encoding='utf8'))['tests']:
+            used = (item.get('backend_usage') or {}).get('prompt_tokens')
+            notes.append(f"另存的定位测试 {item['position']}，输入 {used if used else '未返回用量'}，"
+                         + ('通过。' if item['passed'] else '未通过。'))
+    md.extend(['## 评分说明与运行检查', *notes, '详细回答见 evaluation/results.json。'])
+    html.extend(['<h2>评分说明与运行检查</h2>', *[f'<p>{escape(note)}</p>' for note in notes],
+                 '<h2>逐题回答</h2>'])
+    for row in rows:
+        out = row['response']
+        html.append('<details><summary>' + escape(row['strategy'] + ' · ' + row['question']) +
+                    '</summary><pre>' + escape(out.get('answer', '')) + '</pre>')
+        for ref in out.get('references', []):
+            html.append('<p><a href="' + escape(ref['url'], quote=True) + '">' +
+                        escape(f"{ref['author']}《{ref['title']}》 · {ref['id']}") + '</a></p>')
+        html.append('</details>')
+    html.append('</html>')
+    (directory / 'report.html').write_text('\n'.join(html), encoding='utf8')
+    (directory / 'current.md').write_text('\n\n'.join(md) + '\n', encoding='utf8')
+
+
+def tokenizer_file():
+    from pathlib import Path
+    specific = os.getenv('TANGRAG_TOKENIZER')
+    folder = Path(specific) if specific else ROOT / 'models/qwen-tokenizer'
+    return folder / 'tokenizer.json'
 
 def long_context():
     from tokenizers import Tokenizer
-    docs=load_docs();tokenizer_path=os.environ['TANGRAG_TOKENIZER']
-    tokenizer=Tokenizer.from_file(str(__import__('pathlib').Path(tokenizer_path)/'tokenizer.json'))
+    docs=load_docs()
+    tokenizer=Tokenizer.from_file(str(tokenizer_file()))
     # Local token count is an estimate when tokenizer revisions differ. Backend usage is authoritative.
     known=next(d for d in docs if norm(d['title'])=='江雪' and norm(d['author'])=='柳宗元')
     obscure=next(d for d in docs if len(d['paragraphs']) in (2,3) and d['id']!=known['id'])
@@ -196,7 +228,72 @@ def comparison_targets(question, docs, normalized=None):
     return resolved if 2 <= len(resolved) <= 4 else []
 
 
-def compare_passages(question, evidence, targets):
+def numbered_block(work):
+    numbered = '\n'.join(f'({index}){line}' for index, line in enumerate(work['paragraphs'], 1))
+    return f"[{work['id']}] {work['author']}《{work['title']}》\n{numbered}\n"
+
+
+def marked_block(work, position):
+    return f'【指定作品 {position} 开始】\n{numbered_block(work)}【指定作品 {position} 结束】\n'
+
+
+def place_targets(targets, fillers, placement):
+    offsets = {'short': 0, 'early': 0, 'middle': len(fillers) // 2, 'late': len(fillers)}
+    if placement not in offsets:
+        raise ValueError('Unknown placement')
+    offset = offsets[placement]
+    order = [] if placement == 'short' else fillers.copy()
+    order[offset:offset] = targets
+    return order, offset
+
+
+def passage_numbers(response, keys, targets):
+    try:
+        choice = json.loads(response['choices'][0]['message']['content'])
+        if not isinstance(choice, dict) or set(choice) != set(keys):
+            return None
+        numbers = [choice[key] for key in keys]
+    except (KeyError, ValueError, TypeError, IndexError):
+        return None
+    return numbers if all(type(number) is int and 1 <= number <= len(work['paragraphs'])
+                          for number, work in zip(numbers, targets)) else None
+
+
+def safe_reading(text, excerpts):
+    if not 0 < len(text) <= 200 or re.search(r"""[\[\]']|https?://|<[^>]+>""", text, re.I):
+        return False
+    remainder = QUOTE.sub('', text)
+    if re.search('[“”‘’「」『』"]', remainder):
+        return False
+    allowed = [norm(line) for line in excerpts]
+    for quoted in QUOTE.finditer(text):
+        value = norm(quoted[quoted.lastindex])
+        if not value or not any(value in line for line in allowed):
+            return False
+    return True
+
+
+def explicit_evidence(question, targets):
+    """Use an explicitly requested literal phrase only when it has one match in each work."""
+    text = norm(re.sub(r'《[^》]+》', '', question))
+    if re.search('不要|不含|不写|没有|不出现|不是|除去|避开|去掉|无须|别引|或是|或者|未写', text):
+        return None
+    hints = re.findall(r'(?:引用?|找出|挑出|选出)(?:一联|一句)?(?:直接|同时)?(?:描写|写到|写|提到|包含|含有)'
+                       r'([\u3400-\u9fff]{1,6}?)的(?:一联|一句|诗句|两句|原句|段落)', text)
+    if len(hints) != 1 or re.search('和|与|以及|或|及|意象', hints[0]):
+        return None
+    positions = []
+    for work in targets:
+        hits = [index for index, paragraph in enumerate(work['paragraphs'], 1)
+                if hints[0] in norm(paragraph)]
+        if len(hits) != 1:
+            return None
+        positions.append(hits[0])
+    return hints[0], positions
+
+
+def compare_passages(question, evidence, targets, *, review=False, trace=None, retain=True,
+                     retry_reading=False, precise=False, check_terms=False):
     """Copy citations from the source even when generation misses part of the comparison."""
     fields = {f'passage_{position}': {'type': 'integer', 'minimum': 0,
                                      'maximum': len(work['paragraphs'])}
@@ -211,37 +308,77 @@ def compare_passages(question, evidence, targets):
     usage = {}
     reading_usage = {}
     unavailable = False
+    valid = False
+    numbers = None
+    trace = {} if trace is None else trace
+    trace.update(initial=None, reviewed=None, review_usage={}, policy='review' if review else 'direct')
     try:
         response = chat_completion([{'role': 'system', 'content': system},
                                     {'role': 'user', 'content': prompt}], 100, schema=schema)
         usage = response.get('usage') or {}
-        choice = json.loads(response['choices'][0]['message']['content'])
-        numbers = [choice[key] for key in keys]
-        valid = set(choice) == set(fields) and all(
-            type(number) is int and 1 <= number <= len(work['paragraphs'])
-            for number, work in zip(numbers, targets))
+        numbers = passage_numbers(response, keys, targets)
+        trace['initial'] = numbers
+        if review:
+            focused = '\n'.join(numbered_block(work) for work in targets)
+            check_prompt = '原文证据：\n' + focused + '\n问题：' + question + '\n' + mapping
+            check = chat_completion([{'role': 'system', 'content': system},
+                                     {'role': 'user', 'content': check_prompt}], 100, schema=schema)
+            trace['review_usage'] = check.get('usage') or {}
+            trace['review_sha256'] = hashlib.sha256(check_prompt.encode()).hexdigest()
+            trace['reviewed'] = passage_numbers(check, keys, targets)
+            numbers = trace['reviewed']
+            trace['decision'] = ('abstain' if not numbers else 'rescued' if not trace['initial']
+                                 else 'confirmed' if numbers == trace['initial'] else 'revised')
+            literal = explicit_evidence(question, targets) if check_terms else None
+            if literal and numbers:
+                text, positions = literal
+                trace['literal'] = dict(phrase=text, positions=positions, corrected=numbers != positions)
+                numbers = positions
+        valid = numbers is not None
         if valid:
             lines = '\n'.join(f"{work['author']}《{work['title']}》 {work['paragraphs'][number - 1]}"
                               for number, work in zip(numbers, targets))
+            instruction = ('只根据提供的诗句，用简洁自然的简体中文比较这些诗的景物和感受。'
+                           '写一小段约八十字的解读。不要引用原句，不用任何引号，不加标题或网址，原文由系统另附。'
+                           '不要推断作者生平或写作背景。')
+            if precise:
+                instruction = ('只根据给出的诗联回答问题，逐句区分谁在何处做了什么。'
+                               '不要把另一句里的人物、地点或动作移用到这里，原文没交代的地点与进度不要猜。'
+                               '以简体中文给出一段约八十字的对照，分别指出两处细节。可以说“可读作”提示推测。'
+                               '不直接引语，不使用引号，不附网址、标题、编号或背景。')
             analysis = chat_completion([
-                {'role': 'system', 'content': '只根据提供的诗句，用简洁自然的简体中文比较这些诗的景物和感受。'
-                 '写一小段约八十字的解读。不要引用原句，不用任何引号，不加标题或网址，原文由系统另附。'
-                 '不要推断作者生平或写作背景。'},
+                {'role': 'system', 'content': instruction},
                 {'role': 'user', 'content': '原诗选段：\n' + lines + '\n问题（程序会附原诗）：' + question},
             ], 240)
             reading_usage = analysis.get('usage') or {}
             reading = analysis['choices'][0]['message']['content'].strip()
-            valid = (0 < len(reading) <= 200 and
-                     not re.search(r"""[\[\]“”‘’「」『』"']|https?://""", reading, re.I))
+            excerpts = [work['paragraphs'][number - 1] for work, number in zip(targets, numbers)]
+            valid = safe_reading(reading, excerpts) if retain else (
+                0 < len(reading) <= 200 and not re.search(r"""[\[\]“”‘’「」『』"']|https?://""", reading, re.I))
+            trace['initial_reading_valid'] = valid
+            if retry_reading and not valid:
+                trace['retry_usage'] = {}
+                style = ('请用自己的话回答提问，只解释两处或多处场景的差别，不复述字词。'
+                         '每首一句，总长不超过一百字。不要使用直接引语、作品编号、网址或引号。'
+                         '不得编造任何额外事件、背景与人物。')
+                retry = chat_completion([
+                    {'role': 'system', 'content': style},
+                    {'role': 'user', 'content': '待解读的原文：\n' + lines + '\n问题：' + question},
+                ], 200)
+                trace['retry_usage'] = retry.get('usage') or {}
+                reading = retry['choices'][0]['message']['content'].strip()
+                valid = safe_reading(reading, excerpts)
     except OSError:
         valid = False
         unavailable = True
     except (KeyError, TypeError, AttributeError, ValueError, IndexError):
         valid = False
+    has_passages = bool(numbers and (not review or trace['reviewed']) and (valid or (retain and review)))
+    trace.update(has_passages=has_passages, reading_valid=valid)
     parts, references = [], []
     for position, work in enumerate(targets):
         reference = Assistant.reference(work)
-        if valid:
+        if has_passages:
             number = numbers[position]
             reference['evidence_indices'] = [number]
             text = work['paragraphs'][number - 1]
@@ -249,17 +386,18 @@ def compare_passages(question, evidence, targets):
             text = '\n'.join(work['paragraphs'])
         parts.append(f"《{work['title']}》——{work['author']} [{work['id']}]\n{text}")
         references.append(reference)
-    if unavailable:
+    if has_passages and not valid:
+        parts.append('解读暂时不可用或未通过引文核对，以上保留选中的原句。')
+    elif unavailable:
         parts.append('生成服务暂时无法完成比较，先列出各首原文。')
     else:
         parts.append('一种读法：' + reading if valid else '这次未能核对全部选段，先列出各首原文。')
     return prompt, '\n\n'.join(parts), references, usage, reading_usage, valid
 
 
-def ask_long(question, *, agent=None, save=True, require_comparison=False):
+def ask_long(question, *, agent=None, save=True, require_comparison=False, review=None):
     """User-callable long evidence QA; measured context, fixed source references."""
     from tokenizers import Tokenizer
-    from pathlib import Path
     if agent is None:
         r = Retriever()
         agent = Assistant(r)
@@ -273,8 +411,7 @@ def ask_long(question, *, agent=None, save=True, require_comparison=False):
     policy = agent.ask(question, generate=False)
     if policy['status'] == 'refused' or (policy['status'] == 'clarify' and not targets) or policy.get('mode') == 'literal-search':
         return policy
-    tokenizer_path=os.environ['TANGRAG_TOKENIZER']
-    tokenizer=Tokenizer.from_file(str(Path(tokenizer_path)/'tokenizer.json'))
+    tokenizer=Tokenizer.from_file(str(tokenizer_file()))
     target_ids = {work['id'] for work in targets}
     top = targets + [work for work in r.search(question, 5, 'hybrid') if work['id'] not in target_ids]
     seen = {work['id'] for work in top}
@@ -282,8 +419,8 @@ def ask_long(question, *, agent=None, save=True, require_comparison=False):
     blocks=[];used=[];count=0
     for d in ordered:
         if d['id'] in target_ids:
-            numbered = '\n'.join(f'({index}){line}' for index, line in enumerate(d['paragraphs'], 1))
-            block = f"[{d['id']}] {d['author']}《{d['title']}》\n{numbered}\n"
+            position = next(idx for idx, work in enumerate(targets, 1) if work['id'] == d['id'])
+            block = marked_block(d, position)
         else:
             block = f'[{d["id"]}] {d["text"]}\n'
         blocks.append(block)
@@ -295,16 +432,23 @@ def ask_long(question, *, agent=None, save=True, require_comparison=False):
     if targets:
         if not target_ids <= {work['id'] for work in used}:
             return {'status': 'clarify', 'answer': '所选原诗超过输入长度，请减少比较的作品。', 'references': []}
-        prompt, answer, references, usage, reading_usage, verified = compare_passages(question, '\n'.join(blocks), targets)
+        trace = {}
+        review = require_comparison if review is None else review
+        prompt, answer, references, usage, reading_usage, verified = compare_passages(
+            question, '\n'.join(blocks), targets, review=review, trace=trace, retry_reading=review, precise=True,
+            check_terms=review)
     else:
         system = '你是唐诗原文助教。只依据证据回答，找不到就说不确定。原句逐字复制，解释标为一种读法。年代生平等无证据事实不要猜。引用真实作品ID如 [Txxxxxxxxxxxx]，不得生成网址。'
         prompt = '原文证据：\n' + '\n'.join(blocks) + '\n用户问题：' + question
-        response = chat_completion([{'role': 'system', 'content': system},
-                                    {'role': 'user', 'content': prompt}], 1000)
-        answer = response['choices'][0]['message']['content']
-        cited = checked_citations(answer, used)
+        try:
+            response = chat_completion([{'role': 'system', 'content': system},
+                                        {'role': 'user', 'content': prompt}], 1000)
+            answer = response['choices'][0]['message']['content']
+            cited = checked_citations(answer, used)
+            usage = response.get('usage') or {}
+        except (KeyError, TypeError, AttributeError, OSError, ValueError, IndexError):
+            cited, usage = set(), {}
         verified = bool(cited)
-        usage = response.get('usage') or {}
         references = [agent.reference(r.by_id[wid]) for wid in sorted(cited)] if verified else policy['references']
         if not verified:
             answer = policy['answer']
@@ -317,6 +461,8 @@ def ask_long(question, *, agent=None, save=True, require_comparison=False):
               'limitation': 'Citation and quote validation do not establish semantic correctness of free-form claims.'}
     if targets:
         output['reading_usage'] = reading_usage
+        output['selection_trace'] = trace
+    output['status'] = 'answered' if verified else 'uncertain'
     if save:
         write_json(ROOT/'evaluation/last_long_answer.json',output)
     return output

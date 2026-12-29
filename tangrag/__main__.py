@@ -21,7 +21,7 @@ def main():
         result = Assistant().ask(args.question, generate=not args.no_generation, strategy=args.strategy)
     elif args.command=='ask-long':
         from .evaluation import ask_long
-        result=ask_long(args.question)
+        result=ask_long(args.question, review=True)
     elif args.command=='evaluate':
         from .evaluation import evaluate
         result=evaluate(generate=not args.no_generation)

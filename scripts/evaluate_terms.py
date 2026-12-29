@@ -8,7 +8,7 @@ import re
 import urllib.request
 from urllib.parse import urlsplit
 
-from tangrag.core import ROOT, load_docs, norm
+from tangrag.core import CODE, ROOT, load_docs, norm
 
 
 SHA256 = {
@@ -33,7 +33,7 @@ def checksums(extra):
 
 def verified_cases(extra=None):
     for name, expected in checksums(extra).items():
-        contents = (ROOT / name).read_bytes().replace(b'\r\n', b'\n')
+        contents = ((CODE if name.startswith('evaluation/') else ROOT) / name).read_bytes().replace(b'\r\n', b'\n')
         if hashlib.sha256(contents).hexdigest() != expected:
             raise ValueError(f'SHA-256 mismatch: {name}')
     docs = {d['id']: norm(''.join(d['paragraphs'])) for d in load_docs()}
@@ -42,7 +42,7 @@ def verified_cases(extra=None):
     cases = []
     sources = (extra,) if extra else ('no-source', 'with-source')
     for source in sources:
-        rows = json.loads((ROOT / 'evaluation' / f'{source}.json').read_text(encoding='utf8'))
+        rows = json.loads((CODE / 'evaluation' / f'{source}.json').read_text(encoding='utf8'))
         for index, case in enumerate(rows, 1):
             group = ('with-source' if case['gold_ids'] else 'no-source') if extra else source
             terms = re.findall('[“「"]([^”」"]+)[”」"]', case['question'])

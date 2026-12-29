@@ -4,7 +4,7 @@ import json
 import re
 
 from scripts.evaluate_passages import CORPUS_SHA, STRATEGIES, dataset, summarize
-from tangrag.core import ROOT, Retriever
+from tangrag.core import CODE, ROOT, Retriever
 from tangrag.passages import file_sha
 
 
@@ -70,7 +70,7 @@ def main():
         raise ValueError('Rebuild the pinned corpus')
     engine = Retriever(dense=False)
     for suffix, suite in [('regression', 'dev'), ('blind', 'blind')]:
-        verify(ROOT / 'evaluation' / f'iteration7-{suffix}.json', engine, suite)
+        verify(CODE / 'evaluation' / f'iteration7-{suffix}.json', engine, suite)
 
 
 if __name__ == '__main__':

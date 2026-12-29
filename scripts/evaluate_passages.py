@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import median
 from time import perf_counter
 
-from tangrag.core import Assistant, ROOT, Retriever, norm
+from tangrag.core import Assistant, CODE, ROOT, Retriever, norm
 from tangrag.passages import CLUE_K, CLUE_WEIGHT, WHOLE_K, clue_parts
 from scripts.compare_retrieval import datasets_for, save, score_answer
 
@@ -24,7 +24,7 @@ def dataset(retriever, name):
         return first['scene'] + first['holdout'] + audit['audit']
     if name == 'pilot':
         return audit['audit'][:3] + first['scene'][:3]
-    raw = (ROOT / 'evaluation/scene-multi-blind.json').read_bytes().replace(b'\r\n', b'\n')
+    raw = (CODE / 'evaluation/scene-multi-blind.json').read_bytes().replace(b'\r\n', b'\n')
     if hashlib.sha256(raw).hexdigest() != SUITE_SHA:
         raise ValueError('Unexpected multi-clue question set')
     cases = json.loads(raw.decode('utf8'))

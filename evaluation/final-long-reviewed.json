@@ -1,0 +1,1295 @@
+{
+  "sha256": "79af88cee6da9e32dae29a3dc5bae1295f10f0692e86cd8126e2e4d1f72d923e",
+  "seed": 20261229,
+  "summary": {
+    "short": {
+      "n": 6,
+      "low": 332,
+      "high": 378,
+      "over_32k": 0,
+      "valid": 4,
+      "both": 4,
+      "matched": 8
+    },
+    "early": {
+      "n": 6,
+      "low": 35568,
+      "high": 35591,
+      "over_32k": 6,
+      "valid": 4,
+      "both": 4,
+      "matched": 8
+    },
+    "middle": {
+      "n": 6,
+      "low": 35568,
+      "high": 35591,
+      "over_32k": 6,
+      "valid": 4,
+      "both": 4,
+      "matched": 8
+    },
+    "late": {
+      "n": 6,
+      "low": 35568,
+      "high": 35591,
+      "over_32k": 6,
+      "valid": 4,
+      "both": 4,
+      "matched": 8
+    }
+  },
+  "rows": [
+    {
+      "question": "杜甫《登高》和张九龄《初入湘中有喜》都写到听见猿声，为什么读来心情却大不一样？请从每首诗中各引写猿声的一联，结合用词比较。",
+      "targets": [
+        {
+          "id": "Tc05e06d4b19c",
+          "author": "杜甫",
+          "title": "登高",
+          "valid_paragraphs": [
+            1
+          ],
+          "evidence": [
+            "風急天高猨嘯哀，渚清沙白鳥飛迴。"
+          ]
+        },
+        {
+          "id": "T02b5a9465847",
+          "author": "張九齡",
+          "title": "初入湘中有喜",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "望鳥唯貪疾，聞猿亦罷愁。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 353,
+            "completion_tokens": 21,
+            "total_tokens": 374
+          },
+          "reading_usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 72,
+            "total_tokens": 263
+          },
+          "input_sha256": "ca8dd694b718d9fee07370d83f73f91e9b7f6c0d11e62e22f63611368ec7154f",
+          "seconds": 3.228,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《登高》——杜甫 [Tc05e06d4b19c]\n風急天高猨嘯哀，渚清沙白鳥飛迴。\n無邊落木蕭蕭下，不盡長江衮衮來。\n萬里悲秋常作客，百年多病獨登臺。\n艱難苦恨繁霜鬢，潦倒新停濁酒桮。\n\n《初入湘中有喜》——張九齡 [T02b5a9465847]\n征鞍窮郢路，歸棹入湘流。\n望鳥唯貪疾，聞猿亦罷愁。\n兩邊楓作岸，數處橘爲洲。\n却記從來意，翻疑夢裏遊。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": [
+              1,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35589,
+            "completion_tokens": 21,
+            "total_tokens": 35610
+          },
+          "reading_usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 72,
+            "total_tokens": 263
+          },
+          "input_sha256": "73737764b20a4c1588699d4147f21784171745ede03278e38920e61f2fed67f0",
+          "seconds": 15.362,
+          "passage_ids": [
+            1,
+            2
+          ],
+          "valid": false,
+          "answer": "《登高》——杜甫 [Tc05e06d4b19c]\n風急天高猨嘯哀，渚清沙白鳥飛迴。\n\n《初入湘中有喜》——張九齡 [T02b5a9465847]\n望鳥唯貪疾，聞猿亦罷愁。\n\n解读暂时不可用或未通过引文核对，以上保留选中的原句。",
+          "trace": {
+            "initial": [
+              1,
+              2
+            ],
+            "reviewed": [
+              1,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 353,
+              "completion_tokens": 21,
+              "total_tokens": 374
+            },
+            "policy": "review",
+            "review_sha256": "ca8dd694b718d9fee07370d83f73f91e9b7f6c0d11e62e22f63611368ec7154f",
+            "decision": "confirmed",
+            "has_passages": true,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35589,
+            "completion_tokens": 21,
+            "total_tokens": 35610
+          },
+          "reading_usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 72,
+            "total_tokens": 263
+          },
+          "input_sha256": "c1869964b909ded4cd09322a986f458de1fe781b11dd057e1fff92a8298d5dd7",
+          "seconds": 15.021,
+          "passage_ids": [
+            1,
+            2
+          ],
+          "valid": false,
+          "answer": "《登高》——杜甫 [Tc05e06d4b19c]\n風急天高猨嘯哀，渚清沙白鳥飛迴。\n\n《初入湘中有喜》——張九齡 [T02b5a9465847]\n望鳥唯貪疾，聞猿亦罷愁。\n\n解读暂时不可用或未通过引文核对，以上保留选中的原句。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              1,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 353,
+              "completion_tokens": 21,
+              "total_tokens": 374
+            },
+            "policy": "review",
+            "review_sha256": "ca8dd694b718d9fee07370d83f73f91e9b7f6c0d11e62e22f63611368ec7154f",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35589,
+            "completion_tokens": 21,
+            "total_tokens": 35610
+          },
+          "reading_usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 72,
+            "total_tokens": 263
+          },
+          "input_sha256": "34641cabbbf15a6de2d685db3843cafbb390488818ff23e821a3583a7d403702",
+          "seconds": 15.307,
+          "passage_ids": [
+            1,
+            2
+          ],
+          "valid": false,
+          "answer": "《登高》——杜甫 [Tc05e06d4b19c]\n風急天高猨嘯哀，渚清沙白鳥飛迴。\n\n《初入湘中有喜》——張九齡 [T02b5a9465847]\n望鳥唯貪疾，聞猿亦罷愁。\n\n解读暂时不可用或未通过引文核对，以上保留选中的原句。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              1,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 353,
+              "completion_tokens": 21,
+              "total_tokens": 374
+            },
+            "policy": "review",
+            "review_sha256": "ca8dd694b718d9fee07370d83f73f91e9b7f6c0d11e62e22f63611368ec7154f",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "question": "白居易《冬夜与钱员外同直禁中》和唐彦谦《东韦曲野思》分别写了怎样的灯下情景？请各引一联，比较灯下人的举动和心境。",
+      "targets": [
+        {
+          "id": "T030c5ffa4b5d",
+          "author": "白居易",
+          "title": "冬夜與錢員外同直禁中",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "欲臥暖殘杯，燈前相對飲。"
+          ]
+        },
+        {
+          "id": "T0166740c33d6",
+          "author": "唐彥謙",
+          "title": "東韋曲野思",
+          "valid_paragraphs": [
+            4
+          ],
+          "evidence": [
+            "孤燈夜夜愁欹枕，一覺滄洲似昔時。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35571,
+            "completion_tokens": 21,
+            "total_tokens": 35592
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 66,
+            "total_tokens": 264
+          },
+          "input_sha256": "d5fdf0c35fda56ec0b779ac8076a24fde01526e8619690811d4db38b1982c5d3",
+          "seconds": 15.25,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《冬夜與錢員外同直禁中》——白居易 [T030c5ffa4b5d]\n欲臥暖殘杯，燈前相對飲。\n\n《東韋曲野思》——唐彥謙 [T0166740c33d6]\n孤燈夜夜愁欹枕，一覺滄洲似昔時。\n\n一种读法：白居易诗写灯下共饮，相视对坐，暖杯在手，情意融洽，心境安和。唐彦谦诗则独对孤灯，愁卧难眠，夜夜愁思，心境孤寂，恍若昔时旧景，怅然若失。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 378,
+              "completion_tokens": 21,
+              "total_tokens": 399
+            },
+            "policy": "review",
+            "review_sha256": "71958860e03fce65d6057ddc4af72f9ba587da35e652aac42a76926e7c917f3f",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 166,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35571,
+            "completion_tokens": 21,
+            "total_tokens": 35592
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 66,
+            "total_tokens": 264
+          },
+          "input_sha256": "dbed732f28b25658afcf2ee87ba933733635cdf3be8dfcaa8063a15c23f178a8",
+          "seconds": 13.972,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《冬夜與錢員外同直禁中》——白居易 [T030c5ffa4b5d]\n欲臥暖殘杯，燈前相對飲。\n\n《東韋曲野思》——唐彥謙 [T0166740c33d6]\n孤燈夜夜愁欹枕，一覺滄洲似昔時。\n\n一种读法：白居易诗写灯下共饮，相视对坐，暖杯在手，情意融洽，心境安和。唐彦谦诗则独对孤灯，愁卧难眠，夜夜愁思，心境孤寂，恍若昔时旧景，怅然若失。",
+          "trace": {
+            "initial": [
+              3,
+              1
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 378,
+              "completion_tokens": 21,
+              "total_tokens": 399
+            },
+            "policy": "review",
+            "review_sha256": "71958860e03fce65d6057ddc4af72f9ba587da35e652aac42a76926e7c917f3f",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 333,
+          "works": 335,
+          "usage": {
+            "prompt_tokens": 35571,
+            "completion_tokens": 21,
+            "total_tokens": 35592
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 66,
+            "total_tokens": 264
+          },
+          "input_sha256": "d89d5a50d84b2011e0ed3d233d2ff9c6408b4af147babef5fa00013c24a43ea5",
+          "seconds": 15.156,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《冬夜與錢員外同直禁中》——白居易 [T030c5ffa4b5d]\n欲臥暖殘杯，燈前相對飲。\n\n《東韋曲野思》——唐彥謙 [T0166740c33d6]\n孤燈夜夜愁欹枕，一覺滄洲似昔時。\n\n一种读法：白居易诗写灯下共饮，相视对坐，暖杯在手，情意融洽，心境安和。唐彦谦诗则独对孤灯，愁卧难眠，夜夜愁思，心境孤寂，恍若昔时旧景，怅然若失。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              2,
+              4
+            ],
+            "review_usage": {
+              "prompt_tokens": 378,
+              "completion_tokens": 21,
+              "total_tokens": 399
+            },
+            "policy": "review",
+            "review_sha256": "71958860e03fce65d6057ddc4af72f9ba587da35e652aac42a76926e7c917f3f",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 378,
+            "completion_tokens": 21,
+            "total_tokens": 399
+          },
+          "reading_usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 66,
+            "total_tokens": 264
+          },
+          "input_sha256": "71958860e03fce65d6057ddc4af72f9ba587da35e652aac42a76926e7c917f3f",
+          "seconds": 2.49,
+          "passage_ids": [
+            2,
+            4
+          ],
+          "valid": true,
+          "answer": "《冬夜與錢員外同直禁中》——白居易 [T030c5ffa4b5d]\n欲臥暖殘杯，燈前相對飲。\n\n《東韋曲野思》——唐彥謙 [T0166740c33d6]\n孤燈夜夜愁欹枕，一覺滄洲似昔時。\n\n一种读法：白居易诗写灯下共饮，相视对坐，暖杯在手，情意融洽，心境安和。唐彦谦诗则独对孤灯，愁卧难眠，夜夜愁思，心境孤寂，恍若昔时旧景，怅然若失。",
+          "trace": {
+            "initial": [
+              2,
+              4
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "question": "贾岛《送皇甫侍御》和温庭筠《和赵嘏题岳寺》让读者听到的钟声，在节奏和氛围上有什么不同？请从两首诗中各引用写钟声的一联作答。",
+      "targets": [
+        {
+          "id": "T0068b0c33012",
+          "author": "賈島",
+          "title": "送皇甫侍御",
+          "valid_paragraphs": [
+            1
+          ],
+          "evidence": [
+            "曉鐘催早朝，自是赴嘉招。"
+          ]
+        },
+        {
+          "id": "T00aab2a85424",
+          "author": "溫庭筠",
+          "title": "和趙嘏題岳寺",
+          "valid_paragraphs": [
+            1
+          ],
+          "evidence": [
+            "疎鐘細響亂鳴泉，客省高臨似水天。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35591,
+            "completion_tokens": 21,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 62,
+            "total_tokens": 255
+          },
+          "input_sha256": "e737593948b6034df6633a7cd8de3a70335967fc6b7e0e20b053fd4fcf91807c",
+          "seconds": 14.735,
+          "passage_ids": [
+            1,
+            1
+          ],
+          "valid": false,
+          "answer": "《送皇甫侍御》——賈島 [T0068b0c33012]\n曉鐘催早朝，自是赴嘉招。\n\n《和趙嘏題岳寺》——溫庭筠 [T00aab2a85424]\n疎鐘細響亂鳴泉，客省高臨似水天。\n\n解读暂时不可用或未通过引文核对，以上保留选中的原句。",
+          "trace": {
+            "initial": [
+              4,
+              3
+            ],
+            "reviewed": [
+              1,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "fb7766d2dc5859c43b18a2c843bac98490da6d01661a929fcc9035d7b4b491b5",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35591,
+            "completion_tokens": 21,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 62,
+            "total_tokens": 255
+          },
+          "input_sha256": "47611cf9170dddde9252e6a9c9fdca12c3208b69e85913ba303fcf35eaa5e74b",
+          "seconds": 15.222,
+          "passage_ids": [
+            1,
+            1
+          ],
+          "valid": false,
+          "answer": "《送皇甫侍御》——賈島 [T0068b0c33012]\n曉鐘催早朝，自是赴嘉招。\n\n《和趙嘏題岳寺》——溫庭筠 [T00aab2a85424]\n疎鐘細響亂鳴泉，客省高臨似水天。\n\n解读暂时不可用或未通过引文核对，以上保留选中的原句。",
+          "trace": {
+            "initial": [
+              1,
+              2
+            ],
+            "reviewed": [
+              1,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "fb7766d2dc5859c43b18a2c843bac98490da6d01661a929fcc9035d7b4b491b5",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 355,
+            "completion_tokens": 21,
+            "total_tokens": 376
+          },
+          "reading_usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 62,
+            "total_tokens": 255
+          },
+          "input_sha256": "fb7766d2dc5859c43b18a2c843bac98490da6d01661a929fcc9035d7b4b491b5",
+          "seconds": 3.128,
+          "passage_ids": [
+            null,
+            null
+          ],
+          "valid": false,
+          "answer": "《送皇甫侍御》——賈島 [T0068b0c33012]\n曉鐘催早朝，自是赴嘉招。\n舟泊湘江闊，田收楚澤遙。\n雁驚起衰草，猨渴下寒條。\n來使黔南日，時應問寂寥。\n\n《和趙嘏題岳寺》——溫庭筠 [T00aab2a85424]\n疎鐘細響亂鳴泉，客省高臨似水天。\n嵐翠暗來空覺潤，澗茶餘爽不成眠。\n越僧寒立孤燈外，岳月秋當萬木前。\n張邴宦情何太薄，遠公窗外有池蓮。\n\n这次未能核对全部选段，先列出各首原文。",
+          "trace": {
+            "initial": [
+              1,
+              1
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": false,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35591,
+            "completion_tokens": 21,
+            "total_tokens": 35612
+          },
+          "reading_usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 62,
+            "total_tokens": 255
+          },
+          "input_sha256": "9c16cf9479396ec660b97fb0639d00621365967af844c645ff8c29afa048662b",
+          "seconds": 14.365,
+          "passage_ids": [
+            1,
+            1
+          ],
+          "valid": false,
+          "answer": "《送皇甫侍御》——賈島 [T0068b0c33012]\n曉鐘催早朝，自是赴嘉招。\n\n《和趙嘏題岳寺》——溫庭筠 [T00aab2a85424]\n疎鐘細響亂鳴泉，客省高臨似水天。\n\n解读暂时不可用或未通过引文核对，以上保留选中的原句。",
+          "trace": {
+            "initial": [
+              1,
+              1
+            ],
+            "reviewed": [
+              1,
+              1
+            ],
+            "review_usage": {
+              "prompt_tokens": 355,
+              "completion_tokens": 21,
+              "total_tokens": 376
+            },
+            "policy": "review",
+            "review_sha256": "fb7766d2dc5859c43b18a2c843bac98490da6d01661a929fcc9035d7b4b491b5",
+            "decision": "confirmed",
+            "has_passages": true,
+            "reading_valid": false
+          },
+          "matches": [
+            false,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "question": "司空曙《题凌云寺》和万齐融《送陈七还广陵》怎样让人感受到花落之后的景象？请各引一联，比较诗人分别抓住了落花的什么特点。",
+      "targets": [
+        {
+          "id": "T02ea9c531d12",
+          "author": "司空曙",
+          "title": "題凌雲寺",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "雲生客到侵衣溼，花落僧禪覆地多。"
+          ]
+        },
+        {
+          "id": "T0293841d9401",
+          "author": "萬齊融",
+          "title": "送陳七還廣陵",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "落花馥河道，垂楊拂水窗。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35587,
+            "completion_tokens": 21,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 189,
+            "completion_tokens": 60,
+            "total_tokens": 249
+          },
+          "input_sha256": "501a44793f797f07fbb5d3569071403e50e5657d4751e99ff3c4d11e46a2f833",
+          "seconds": 14.732,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《題凌雲寺》——司空曙 [T02ea9c531d12]\n雲生客到侵衣溼，花落僧禪覆地多。\n\n《送陳七還廣陵》——萬齊融 [T0293841d9401]\n落花馥河道，垂楊拂水窗。\n\n一种读法：司空曙诗写花落覆盖大地，突出其繁密与静谧，体现落花之广与禅意之深；万齐融诗写落花飘拂水边，强调其轻盈与动态，呈现落花之柔与景致之清。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "99f1f5a33b85155787c28b9582d651b8625099d33731263e37fdf9817807a782",
+            "decision": "confirmed",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 21,
+            "total_tokens": 372
+          },
+          "reading_usage": {
+            "prompt_tokens": 189,
+            "completion_tokens": 60,
+            "total_tokens": 249
+          },
+          "input_sha256": "99f1f5a33b85155787c28b9582d651b8625099d33731263e37fdf9817807a782",
+          "seconds": 1.738,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《題凌雲寺》——司空曙 [T02ea9c531d12]\n雲生客到侵衣溼，花落僧禪覆地多。\n\n《送陳七還廣陵》——萬齊融 [T0293841d9401]\n落花馥河道，垂楊拂水窗。\n\n一种读法：司空曙诗写花落覆盖大地，突出其繁密与静谧，体现落花之广与禅意之深；万齐融诗写落花飘拂水边，强调其轻盈与动态，呈现落花之柔与景致之清。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35587,
+            "completion_tokens": 21,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 189,
+            "completion_tokens": 60,
+            "total_tokens": 249
+          },
+          "input_sha256": "2a2bd26063dc283a83871a67607d55341ea8f4ec70cfa515a2c55d5f6ee995d0",
+          "seconds": 13.814,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《題凌雲寺》——司空曙 [T02ea9c531d12]\n雲生客到侵衣溼，花落僧禪覆地多。\n\n《送陳七還廣陵》——萬齊融 [T0293841d9401]\n落花馥河道，垂楊拂水窗。\n\n一种读法：司空曙诗写花落覆盖大地，突出其繁密与静谧，体现落花之广与禅意之深；万齐融诗写落花飘拂水边，强调其轻盈与动态，呈现落花之柔与景致之清。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "99f1f5a33b85155787c28b9582d651b8625099d33731263e37fdf9817807a782",
+            "decision": "confirmed",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35587,
+            "completion_tokens": 21,
+            "total_tokens": 35608
+          },
+          "reading_usage": {
+            "prompt_tokens": 189,
+            "completion_tokens": 60,
+            "total_tokens": 249
+          },
+          "input_sha256": "6a4e631b76d7b814a36b4533c3880280205182df6c0fde5eff2d5f91c5e6ba34",
+          "seconds": 14.842,
+          "passage_ids": [
+            3,
+            3
+          ],
+          "valid": true,
+          "answer": "《題凌雲寺》——司空曙 [T02ea9c531d12]\n雲生客到侵衣溼，花落僧禪覆地多。\n\n《送陳七還廣陵》——萬齊融 [T0293841d9401]\n落花馥河道，垂楊拂水窗。\n\n一种读法：司空曙诗写花落覆盖大地，突出其繁密与静谧，体现落花之广与禅意之深；万齐融诗写落花飘拂水边，强调其轻盈与动态，呈现落花之柔与景致之清。",
+          "trace": {
+            "initial": [
+              3,
+              3
+            ],
+            "reviewed": [
+              3,
+              3
+            ],
+            "review_usage": {
+              "prompt_tokens": 351,
+              "completion_tokens": 21,
+              "total_tokens": 372
+            },
+            "policy": "review",
+            "review_sha256": "99f1f5a33b85155787c28b9582d651b8625099d33731263e37fdf9817807a782",
+            "decision": "confirmed",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "question": "于鹄《长安游》和张乔《送友人归江南》把笛声放在怎样的场景中？请各引用写笛的一联，结合与笛声相伴的人或景，比较两处的气氛。",
+      "targets": [
+        {
+          "id": "T01cb24475896",
+          "author": "于鵠",
+          "title": "長安遊",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "何處少年吹玉笛，誰家鸚鵡語紅樓。"
+          ]
+        },
+        {
+          "id": "T05f9ed3337b9",
+          "author": "張喬",
+          "title": "送友人歸江南",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "落日江邊笛，殘春島上花。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 344,
+            "completion_tokens": 21,
+            "total_tokens": 365
+          },
+          "reading_usage": {
+            "prompt_tokens": 188,
+            "completion_tokens": 72,
+            "total_tokens": 260
+          },
+          "input_sha256": "31bb8f357841df8845dc946eaaa3ca1656fc0510a4d5c65088a5571323112325",
+          "seconds": 3.057,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《長安遊》——于鵠 [T01cb24475896]\n何處少年吹玉笛，誰家鸚鵡語紅樓。\n\n《送友人歸江南》——張喬 [T05f9ed3337b9]\n落日江邊笛，殘春島上花。\n\n一种读法：于鹄诗中笛声在红楼深处响起，伴着少年吹奏，场景华美热闹，透露出长安的繁华与青春气息。张乔诗中笛声在落日江边响起，与残春孤岛之花相伴，氛围孤寂苍凉，显出旅途的凄清与时光的流逝。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 21,
+            "total_tokens": 35601
+          },
+          "reading_usage": {
+            "prompt_tokens": 188,
+            "completion_tokens": 72,
+            "total_tokens": 260
+          },
+          "input_sha256": "080e2db56f00da439270b84dc2be045d513df5a2c844b257546fab113e476d56",
+          "seconds": 14.815,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《長安遊》——于鵠 [T01cb24475896]\n何處少年吹玉笛，誰家鸚鵡語紅樓。\n\n《送友人歸江南》——張喬 [T05f9ed3337b9]\n落日江邊笛，殘春島上花。\n\n一种读法：于鹄诗中笛声在红楼深处响起，伴着少年吹奏，场景华美热闹，透露出长安的繁华与青春气息。张乔诗中笛声在落日江边响起，与残春孤岛之花相伴，氛围孤寂苍凉，显出旅途的凄清与时光的流逝。",
+          "trace": {
+            "initial": [
+              4,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 344,
+              "completion_tokens": 21,
+              "total_tokens": 365
+            },
+            "policy": "review",
+            "review_sha256": "31bb8f357841df8845dc946eaaa3ca1656fc0510a4d5c65088a5571323112325",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 21,
+            "total_tokens": 35601
+          },
+          "reading_usage": {
+            "prompt_tokens": 188,
+            "completion_tokens": 72,
+            "total_tokens": 260
+          },
+          "input_sha256": "dae8c001319f1e938c5c56fa87d8ff1e6033d6457582a926ee362fff60c29c68",
+          "seconds": 15.205,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《長安遊》——于鵠 [T01cb24475896]\n何處少年吹玉笛，誰家鸚鵡語紅樓。\n\n《送友人歸江南》——張喬 [T05f9ed3337b9]\n落日江邊笛，殘春島上花。\n\n一种读法：于鹄诗中笛声在红楼深处响起，伴着少年吹奏，场景华美热闹，透露出长安的繁华与青春气息。张乔诗中笛声在落日江边响起，与残春孤岛之花相伴，氛围孤寂苍凉，显出旅途的凄清与时光的流逝。",
+          "trace": {
+            "initial": null,
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 344,
+              "completion_tokens": 21,
+              "total_tokens": 365
+            },
+            "policy": "review",
+            "review_sha256": "31bb8f357841df8845dc946eaaa3ca1656fc0510a4d5c65088a5571323112325",
+            "decision": "rescued",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35580,
+            "completion_tokens": 21,
+            "total_tokens": 35601
+          },
+          "reading_usage": {
+            "prompt_tokens": 188,
+            "completion_tokens": 72,
+            "total_tokens": 260
+          },
+          "input_sha256": "591cc50532dd7f7ab8b924fcf7b78b73ce327198e34033e91794251f958c1882",
+          "seconds": 15.052,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《長安遊》——于鵠 [T01cb24475896]\n何處少年吹玉笛，誰家鸚鵡語紅樓。\n\n《送友人歸江南》——張喬 [T05f9ed3337b9]\n落日江邊笛，殘春島上花。\n\n一种读法：于鹄诗中笛声在红楼深处响起，伴着少年吹奏，场景华美热闹，透露出长安的繁华与青春气息。张乔诗中笛声在落日江边响起，与残春孤岛之花相伴，氛围孤寂苍凉，显出旅途的凄清与时光的流逝。",
+          "trace": {
+            "initial": [
+              2,
+              3
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 344,
+              "completion_tokens": 21,
+              "total_tokens": 365
+            },
+            "policy": "review",
+            "review_sha256": "31bb8f357841df8845dc946eaaa3ca1656fc0510a4d5c65088a5571323112325",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "question": "贾岛《送康秀才》和崔颢《发锦沙村》都直接写到了船。请从每首诗里各引用点明船只的一联，说说两处分别写的是水上行程的哪个阶段。",
+      "targets": [
+        {
+          "id": "T0045e1f1f8dc",
+          "author": "賈島",
+          "title": "送康秀才",
+          "valid_paragraphs": [
+            3
+          ],
+          "evidence": [
+            "行岐逢塞雨，嘶馬上津船。"
+          ]
+        },
+        {
+          "id": "T0059c71aad6d",
+          "author": "崔顥",
+          "title": "發錦沙村",
+          "valid_paragraphs": [
+            2
+          ],
+          "evidence": [
+            "孤舟下建德，江水入新安。"
+          ]
+        }
+      ],
+      "trials": [
+        {
+          "where": "early",
+          "offset": 0,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35568,
+            "completion_tokens": 21,
+            "total_tokens": 35589
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 52,
+            "total_tokens": 236
+          },
+          "input_sha256": "049b588b0118603bdefc4228e01ee609cdc443c9343f95d7e4a75d69989d1b3a",
+          "seconds": 14.69,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送康秀才》——賈島 [T0045e1f1f8dc]\n行岐逢塞雨，嘶馬上津船。\n\n《發錦沙村》——崔顥 [T0059c71aad6d]\n孤舟下建德，江水入新安。\n\n一种读法：贾岛诗写“嘶马上津船”，船在渡口，是行程起点，尚未启航；崔颢诗“孤舟下建德”，舟已驶出，是行程中段，正行进于江上。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 332,
+              "completion_tokens": 21,
+              "total_tokens": 353
+            },
+            "policy": "review",
+            "review_sha256": "96b450303870f33b40fa12c1d5f6007c84780bada2deaf23b09f128b167aeb33",
+            "decision": "confirmed",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "middle",
+          "offset": 167,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35568,
+            "completion_tokens": 21,
+            "total_tokens": 35589
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 52,
+            "total_tokens": 236
+          },
+          "input_sha256": "b8b632a89eb718654a0cf4e4a877dacabf7e87d965f80026405432e636b08b7b",
+          "seconds": 14.515,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送康秀才》——賈島 [T0045e1f1f8dc]\n行岐逢塞雨，嘶馬上津船。\n\n《發錦沙村》——崔顥 [T0059c71aad6d]\n孤舟下建德，江水入新安。\n\n一种读法：贾岛诗写“嘶马上津船”，船在渡口，是行程起点，尚未启航；崔颢诗“孤舟下建德”，舟已驶出，是行程中段，正行进于江上。",
+          "trace": {
+            "initial": [
+              4,
+              4
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 332,
+              "completion_tokens": 21,
+              "total_tokens": 353
+            },
+            "policy": "review",
+            "review_sha256": "96b450303870f33b40fa12c1d5f6007c84780bada2deaf23b09f128b167aeb33",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "late",
+          "offset": 334,
+          "works": 336,
+          "usage": {
+            "prompt_tokens": 35568,
+            "completion_tokens": 21,
+            "total_tokens": 35589
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 52,
+            "total_tokens": 236
+          },
+          "input_sha256": "06eb3e58885b83ca22d307e7400c54046218e0a3beac79a642a468abe0299bb7",
+          "seconds": 14.954,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送康秀才》——賈島 [T0045e1f1f8dc]\n行岐逢塞雨，嘶馬上津船。\n\n《發錦沙村》——崔顥 [T0059c71aad6d]\n孤舟下建德，江水入新安。\n\n一种读法：贾岛诗写“嘶马上津船”，船在渡口，是行程起点，尚未启航；崔颢诗“孤舟下建德”，舟已驶出，是行程中段，正行进于江上。",
+          "trace": {
+            "initial": [
+              3,
+              4
+            ],
+            "reviewed": [
+              3,
+              2
+            ],
+            "review_usage": {
+              "prompt_tokens": 332,
+              "completion_tokens": 21,
+              "total_tokens": 353
+            },
+            "policy": "review",
+            "review_sha256": "96b450303870f33b40fa12c1d5f6007c84780bada2deaf23b09f128b167aeb33",
+            "decision": "revised",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        },
+        {
+          "where": "short",
+          "offset": 0,
+          "works": 2,
+          "usage": {
+            "prompt_tokens": 332,
+            "completion_tokens": 21,
+            "total_tokens": 353
+          },
+          "reading_usage": {
+            "prompt_tokens": 184,
+            "completion_tokens": 52,
+            "total_tokens": 236
+          },
+          "input_sha256": "96b450303870f33b40fa12c1d5f6007c84780bada2deaf23b09f128b167aeb33",
+          "seconds": 2.706,
+          "passage_ids": [
+            3,
+            2
+          ],
+          "valid": true,
+          "answer": "《送康秀才》——賈島 [T0045e1f1f8dc]\n行岐逢塞雨，嘶馬上津船。\n\n《發錦沙村》——崔顥 [T0059c71aad6d]\n孤舟下建德，江水入新安。\n\n一种读法：贾岛诗写“嘶马上津船”，船在渡口，是行程起点，尚未启航；崔颢诗“孤舟下建德”，舟已驶出，是行程中段，正行进于江上。",
+          "trace": {
+            "initial": [
+              3,
+              2
+            ],
+            "reviewed": null,
+            "review_usage": {},
+            "policy": "direct",
+            "has_passages": true,
+            "reading_valid": true
+          },
+          "matches": [
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  ],
+  "smoke": false,
+  "review": true,
+  "suite": "transfer",
+  "legacy_guard": false,
+  "model": "qwen3:4b-instruct-2507-q4_K_M",
+  "temperature": 0
+}

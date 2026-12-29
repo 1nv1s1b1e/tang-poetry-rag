@@ -1,0 +1,966 @@
+{
+  "rows": [
+    {
+      "answer": {
+        "question": "请从杜荀鹤《舟行即事》和朱庆余《送浙东周判官》中各引写鹭的一联，比较鹭的动作和周围景色如何相互映衬。",
+        "answer": "《舟行即事》——杜荀鶴 [T075de1634b6b]\n秋水鷺飛紅蓼晚，暮山猿叫白雲深。\n\n《送浙東周判官》——朱慶餘 [T0a4f04793c43]\n蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。\n\n一种读法：秋水鹭飞红蓼晚，暮山猿叫白云深。鹭飞于红蓼暮色，水阔蓼繁，飞动与晚景相映，动静相谐。  \n蝉鸣远驿残阳树，鹭起湖田片雨秋。鹭起于湖田细雨，雨雾微茫，起动与秋野相衬，幽远清寂。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T075de1634b6b",
+            "author": "杜荀鶴",
+            "title": "舟行即事",
+            "paragraphs": [
+              "年少髭鬚雪欲侵，別家三日幾般心。",
+              "朝隨賈客憂風色，夜逐漁翁宿葦林。",
+              "秋水鷺飛紅蓼晚，暮山猿叫白雲深。",
+              "重陽酒熟茱萸紫，却向江頭倚棹吟。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.38000.json#L9343",
+            "source_file": "poet.tang.38000.json",
+            "record_index": 842,
+            "source_line": 9343,
+            "evidence_indices": [
+              3
+            ]
+          },
+          {
+            "id": "T0a4f04793c43",
+            "author": "朱慶餘",
+            "title": "送浙東周判官",
+            "paragraphs": [
+              "久聞從事滄江外，誰謂無官已白頭。",
+              "來備戎裝嘶數騎，去持丹詔入孤舟。",
+              "蟬鳴遠驛殘陽樹，鷺起湖田片雨秋。",
+              "到日重陪丞相宴，鏡湖新月在城樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.27000.json#L10434",
+            "source_file": "poet.tang.27000.json",
+            "record_index": 965,
+            "source_line": 10434,
+            "evidence_indices": [
+              3
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35629,
+          "completion_tokens": 21,
+          "total_tokens": 35650
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 15.744,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 222,
+          "completion_tokens": 84,
+          "total_tokens": 306
+        },
+        "selection_trace": {
+          "initial": [
+            3,
+            3
+          ],
+          "reviewed": [
+            3,
+            3
+          ],
+          "review_usage": {
+            "prompt_tokens": 372,
+            "completion_tokens": 21,
+            "total_tokens": 393
+          },
+          "policy": "review",
+          "review_sha256": "de74c14e4a95b641044e5936319393a80fa2cfbc51e540368979fb2b0560bfad",
+          "decision": "confirmed",
+          "literal": {
+            "phrase": "鹭",
+            "positions": [
+              3,
+              3
+            ],
+            "corrected": false
+          },
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          3,
+          3
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "李咸用《旅馆秋夕》和罗隐《思故人》里的萤火虫分别出现在什么位置？请各引用一联，比较两位诗人怎样写出夜景的层次。",
+        "answer": "《旅館秋夕》——李咸用 [T04504cfd8f83]\n秋風螢影隨高柳，夜雨蛬聲上短牆。\n\n《思故人》——羅隱 [T076efbc702c5]\n鵲繞風枝急，螢藏露草深。\n\n一种读法：李咸用诗中萤火虫在高柳枝头随风飘动，夜雨中映于墙头；罗隐诗中萤火虫藏于露水浸润的草丛深处。前者写风动光影，后者写露中隐匿，一显一隐，层次分明。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T04504cfd8f83",
+            "author": "李咸用",
+            "title": "旅館秋夕",
+            "paragraphs": [
+              "牢落生涯在水鄉，只思歸去泛滄浪。",
+              "秋風螢影隨高柳，夜雨蛬聲上短牆。",
+              "百歲易爲成荏苒，丹霄誰肯借梯航。",
+              "若教名路無知己，匹馬塵中是自忙。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.35000.json#L8940",
+            "source_file": "poet.tang.35000.json",
+            "record_index": 814,
+            "source_line": 8940,
+            "evidence_indices": [
+              2
+            ]
+          },
+          {
+            "id": "T076efbc702c5",
+            "author": "羅隱",
+            "title": "思故人",
+            "paragraphs": [
+              "故人不可見，聊復拂鳴琴。",
+              "鵲繞風枝急，螢藏露草深。",
+              "平生四方志，此夜五湖心。",
+              "惆悵友朋盡，洋洋漫好音。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.36000.json#L7523",
+            "source_file": "poet.tang.36000.json",
+            "record_index": 700,
+            "source_line": 7523,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35569,
+          "completion_tokens": 21,
+          "total_tokens": 35590
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 15.176,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 208,
+          "completion_tokens": 66,
+          "total_tokens": 274
+        },
+        "selection_trace": {
+          "initial": [
+            2,
+            2
+          ],
+          "reviewed": [
+            2,
+            2
+          ],
+          "review_usage": {
+            "prompt_tokens": 333,
+            "completion_tokens": 21,
+            "total_tokens": 354
+          },
+          "policy": "review",
+          "review_sha256": "f93569d6b1513c51ba614e0b945d648c969a2f8b5ea48bff0fcce2b68cd4532b",
+          "decision": "confirmed",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          2,
+          2
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "读韩翃《送夏侯校书归上都》和唐求《涂次偶作》，请各引用写马的一联，比较诗人如何借人马行进的情形表现路途的特点。",
+        "answer": "《送夏侯校書歸上都》——韓翃 [T003c74b61f03]\n暮雪重裘醉，寒山匹馬行。\n\n《塗次偶作》——唐求 [T011e7d52a87a]\n問人尋野寺，牽馬渡危橋。\n\n一种读法：韩诗“寒山匹马行”，写孤马独行于寒山，显路途荒寒寂寥。唐诗“牵马渡危桥”，写人牵马过险桥，显路途艰险曲折。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T003c74b61f03",
+            "author": "韓翃",
+            "title": "送夏侯校書歸上都",
+            "paragraphs": [
+              "後輩傳佳句，高流愛美名。",
+              "青春事賀監，黃卷問張生。",
+              "暮雪重裘醉，寒山匹馬行。",
+              "此回將詣闕，幾日諫書成。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.12000.json#L10264",
+            "source_file": "poet.tang.12000.json",
+            "record_index": 861,
+            "source_line": 10264,
+            "evidence_indices": [
+              3
+            ]
+          },
+          {
+            "id": "T011e7d52a87a",
+            "author": "唐求",
+            "title": "塗次偶作",
+            "paragraphs": [
+              "歲月客中銷，崎嶇力自招。",
+              "問人尋野寺，牽馬渡危橋。",
+              "爲雨疑天晚，因山覺路遙。",
+              "前程何處是，一望又迢迢。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.40000.json#L8212",
+            "source_file": "poet.tang.40000.json",
+            "record_index": 761,
+            "source_line": 8212,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35577,
+          "completion_tokens": 21,
+          "total_tokens": 35598
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 14.886,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 209,
+          "completion_tokens": 51,
+          "total_tokens": 260
+        },
+        "selection_trace": {
+          "initial": [
+            3,
+            2
+          ],
+          "reviewed": [
+            3,
+            2
+          ],
+          "review_usage": {
+            "prompt_tokens": 340,
+            "completion_tokens": 21,
+            "total_tokens": 361
+          },
+          "policy": "review",
+          "review_sha256": "4e8d0a618a225aa5155459fd203ed480639734573f2911536ea7bfbca064a29b",
+          "decision": "confirmed",
+          "literal": {
+            "phrase": "马",
+            "positions": [
+              3,
+              2
+            ],
+            "corrected": false
+          },
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          3,
+          2
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "王勃《对酒春园作》和罗邺《野花》怎样写蝴蝶的飞舞？请各引一联，比较同联中的另一种生灵或人物怎样衬托蝶的活动。",
+        "answer": "《對酒春園作》——王勃 [T023c0beb1be4]\n繁鶯歌似曲，疎蝶舞成行。\n\n《野花》——羅鄴 [T02457632d152]\n時逢舞蝶尋香至，少有行人輟櫂攀。\n\n一种读法：王诗以莺歌蝶舞，衬以繁莺清曲，显春园之静。  \n罗诗蝶寻香至，衬行人停舟，显人迹之稀。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T023c0beb1be4",
+            "author": "王勃",
+            "title": "對酒春園作",
+            "paragraphs": [
+              "投簪下山閣，攜酒對河梁。",
+              "狹水牽長鏡，高花送斷香。",
+              "繁鶯歌似曲，疎蝶舞成行。",
+              "自然催一醉，非但閱年光。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.3000.json#L6405",
+            "source_file": "poet.tang.3000.json",
+            "record_index": 486,
+            "source_line": 6405,
+            "evidence_indices": [
+              3
+            ]
+          },
+          {
+            "id": "T02457632d152",
+            "author": "羅鄴",
+            "title": "野花",
+            "paragraphs": [
+              "拂露叢開血色殷，枉無名字對空山。",
+              "時逢舞蝶尋香至，少有行人輟櫂攀。",
+              "若在侯門看不足，爲生江岸見如閑。",
+              "結根畢竟輸桃李，長近都城紫陌間。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.36000.json#L4535",
+            "source_file": "poet.tang.36000.json",
+            "record_index": 420,
+            "source_line": 4535,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35551,
+          "completion_tokens": 21,
+          "total_tokens": 35572
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 17.241,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 213,
+          "completion_tokens": 98,
+          "total_tokens": 311
+        },
+        "selection_trace": {
+          "initial": null,
+          "reviewed": [
+            3,
+            2
+          ],
+          "review_usage": {
+            "prompt_tokens": 339,
+            "completion_tokens": 21,
+            "total_tokens": 360
+          },
+          "policy": "review",
+          "review_sha256": "313380a5e78dba7a66accbeff6694fb5ea7d4ec3ff2b580753ede714ccf2f7a6",
+          "decision": "rescued",
+          "initial_reading_valid": false,
+          "retry_usage": {
+            "prompt_tokens": 173,
+            "completion_tokens": 41,
+            "total_tokens": 214
+          },
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 0,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          3,
+          2
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "请从苏颋《经三泉路作》和皇甫曾《送孔征士》中各找出写竹的一联并引用，比较竹与周围事物的位置关系如何呈现山间环境。",
+        "answer": "《經三泉路作》——蘇頲 [T023ac5746ef8]\n竹障山鳥路，藤蔓野人家。\n\n《送孔徵士》——皇甫曾 [T0245648a32de]\n掃雪開松徑，疏泉過竹林。\n\n一种读法：苏诗“藤蔓野人家”中竹未明现，可读作“竹障山鸟路”，竹障于山侧，隔断鸟路，显其横亘山间，与山体并列。皇诗“疏泉过竹林”中泉穿竹林，竹列于泉侧，呈随地生长之态，竹为泉之伴，环境流动。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T023ac5746ef8",
+            "author": "蘇頲",
+            "title": "經三泉路作",
+            "paragraphs": [
+              "三月松作花，春行日漸賒。",
+              "竹障山鳥路，藤蔓野人家。",
+              "透石飛梁下，尋雲絕磴斜。",
+              "此中誰與樂，揮涕語年華。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.4000.json#L600",
+            "source_file": "poet.tang.4000.json",
+            "record_index": 49,
+            "source_line": 600,
+            "evidence_indices": [
+              2
+            ]
+          },
+          {
+            "id": "T0245648a32de",
+            "author": "皇甫曾",
+            "title": "送孔徵士",
+            "paragraphs": [
+              "谷口山多處，君歸不可尋。",
+              "家貧青史在，身老白雲深。",
+              "掃雪開松徑，疏泉過竹林。",
+              "餘生負丘壑，相送亦何心。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.10000.json#L3172",
+            "source_file": "poet.tang.10000.json",
+            "record_index": 277,
+            "source_line": 3172,
+            "evidence_indices": [
+              3
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35649,
+          "completion_tokens": 21,
+          "total_tokens": 35670
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 16.004,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 206,
+          "completion_tokens": 86,
+          "total_tokens": 292
+        },
+        "selection_trace": {
+          "initial": [
+            2,
+            3
+          ],
+          "reviewed": [
+            2,
+            3
+          ],
+          "review_usage": {
+            "prompt_tokens": 322,
+            "completion_tokens": 21,
+            "total_tokens": 343
+          },
+          "policy": "review",
+          "review_sha256": "4f7ee62a94cf44a2dfd7363564f2ac73460cb14f78ce34106efa2e7cbddd7884",
+          "decision": "confirmed",
+          "literal": {
+            "phrase": "竹",
+            "positions": [
+              2,
+              3
+            ],
+            "corrected": false
+          },
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          2,
+          3
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "刘允济《怨情》和鱼玄机《赋得江边柳》都写到人在睡梦中受到外界干扰。请各引用一联，比较是什么打扰了睡眠，人物的心情又是怎样表现出来的。",
+        "answer": "《怨情》——劉允濟 [T037b39bb5aa7]\n虛牖風驚夢，空牀月厭人。\n\n《賦得江邊柳》——魚玄機 [T0bab2252482f]\n蕭蕭風雨夜，驚夢復添愁。\n\n一种读法：刘诗“虚牖风惊梦”，风入虚牖扰梦，心境孤寂冷清。  \n鱼诗“萧萧风雨夜”，风雨交加惊梦，愁绪叠加难消。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T037b39bb5aa7",
+            "author": "劉允濟",
+            "title": "怨情",
+            "paragraphs": [
+              "玉關芳信斷，蘭閨錦字新。",
+              "愁來好自抑，念切已含嚬。",
+              "虛牖風驚夢，空牀月厭人。",
+              "歸期倘可促，勿度柳園春。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.3000.json#L10414",
+            "source_file": "poet.tang.3000.json",
+            "record_index": 819,
+            "source_line": 10414,
+            "evidence_indices": [
+              3
+            ]
+          },
+          {
+            "id": "T0bab2252482f",
+            "author": "魚玄機",
+            "title": "賦得江邊柳",
+            "paragraphs": [
+              "翠色連荒岸，煙姿入遠樓。",
+              "影鋪秋水面，花落釣人頭。",
+              "根老藏魚窟，枝低繫客舟。",
+              "蕭蕭風雨夜，驚夢復添愁。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.44000.json#L1998",
+            "source_file": "poet.tang.44000.json",
+            "record_index": 210,
+            "source_line": 1998,
+            "evidence_indices": [
+              4
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35587,
+          "completion_tokens": 21,
+          "total_tokens": 35608
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 14.391,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 211,
+          "completion_tokens": 44,
+          "total_tokens": 255
+        },
+        "selection_trace": {
+          "initial": [
+            3,
+            4
+          ],
+          "reviewed": [
+            3,
+            4
+          ],
+          "review_usage": {
+            "prompt_tokens": 325,
+            "completion_tokens": 21,
+            "total_tokens": 346
+          },
+          "policy": "review",
+          "review_sha256": "2b27d4cb1d308ffa89905dfb65c1116f76ba53f9e9b0c6c8c8ed503223f307b5",
+          "decision": "confirmed",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          3,
+          4
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "李山甫《夜吟》和元稹《落月》中，哪一联明确交代了人物整晚没有睡着？请各引用这一联，比较两人如何度过这段时间。",
+        "answer": "《夜吟》——李山甫 [T070fa31c12ad]\n終篇渾不寐，危坐到晨鐘。\n\n《落月》——元稹 [T2904bbd42091]\n不吟復不寐，竟夕池水傍。\n\n一种读法：李山甫“終篇渾不寐，危坐到晨鐘”可读作整晚未眠，坐于危坐之位至晨钟。元稹“不吟復不寐，竟夕池水傍”可读作整夜未眠，独坐池畔水边。二人皆不寐，一坐于室内危坐，一倚池畔水旁，动作不同，环境各异。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T070fa31c12ad",
+            "author": "李山甫",
+            "title": "夜吟",
+            "paragraphs": [
+              "除却閑吟外，人間事事慵。",
+              "更深成一句，月冷上孤峯。",
+              "窮理多瞑目，含毫靜倚松。",
+              "終篇渾不寐，危坐到晨鐘。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.35000.json#L7048",
+            "source_file": "poet.tang.35000.json",
+            "record_index": 655,
+            "source_line": 7048,
+            "evidence_indices": [
+              4
+            ]
+          },
+          {
+            "id": "T2904bbd42091",
+            "author": "元稹",
+            "title": "落月",
+            "paragraphs": [
+              "落月沈餘影，陰渠流暗光。",
+              "蚊聲靄窗戶，螢火繞屋梁。",
+              "飛幌翠雲薄，新荷清露香。",
+              "不吟復不寐，竟夕池水傍。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.21000.json#L4188",
+            "source_file": "poet.tang.21000.json",
+            "record_index": 260,
+            "source_line": 4188,
+            "evidence_indices": [
+              4
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35595,
+          "completion_tokens": 20,
+          "total_tokens": 35615
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 380,
+        "seconds": 15.796,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 198,
+          "completion_tokens": 91,
+          "total_tokens": 289
+        },
+        "selection_trace": {
+          "initial": [
+            4,
+            4
+          ],
+          "reviewed": [
+            4,
+            4
+          ],
+          "review_usage": {
+            "prompt_tokens": 310,
+            "completion_tokens": 21,
+            "total_tokens": 331
+          },
+          "policy": "review",
+          "review_sha256": "74189f4ce709fdcb01fc302045b3096e4e8c3010f6b7fe681dfa2d07e97ce0f2",
+          "decision": "confirmed",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          4,
+          4
+        ],
+        "complete": true
+      }
+    },
+    {
+      "answer": {
+        "question": "白居易《题新居寄元八》和于鹄《过张老园林》中，住处的入口分别是敞着还是关着？请各引一联，联系同联中的其他活动，比较两处日常生活的节奏。",
+        "answer": "《題新居寄元八》——白居易 [T0168a0341cac]\n冷巷閉門無客到，暖簷移榻向陽眠。\n\n《過張老園林》——于鵠 [T04779ea09fc7]\n藥氣聞深巷，桐陰到數家。\n\n一种读法：白居易诗“冷巷閉門無客到”可读作入口关闭，无人来访；“暖簷移榻向陽眠”显示闲适安逸，节奏缓慢。于鹄诗“藥氣聞深巷”可读作入口敞着，气息弥漫；“桐陰到數家”显出自然延伸，节奏舒缓。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T0168a0341cac",
+            "author": "白居易",
+            "title": "題新居寄元八",
+            "paragraphs": [
+              "青龍岡北近西邊，移入新居便泰然。",
+              "冷巷閉門無客到，暖簷移榻向陽眠。",
+              "階庭寬窄纔容足，牆壁高低粗及肩。",
+              "莫羨昇平元八宅，自思買用幾多錢。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.23000.json#L1423",
+            "source_file": "poet.tang.23000.json",
+            "record_index": 129,
+            "source_line": 1423,
+            "evidence_indices": [
+              2
+            ]
+          },
+          {
+            "id": "T04779ea09fc7",
+            "author": "于鵠",
+            "title": "過張老園林",
+            "paragraphs": [
+              "身老無修飾，頭巾用白紗。",
+              "開門朝掃徑，輦水夜澆花。",
+              "藥氣聞深巷，桐陰到數家。",
+              "不愁還酒債，腰下有丹砂。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.16000.json#L7428",
+            "source_file": "poet.tang.16000.json",
+            "record_index": 712,
+            "source_line": 7428,
+            "evidence_indices": [
+              3
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35611,
+          "completion_tokens": 21,
+          "total_tokens": 35632
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 15.308,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 224,
+          "completion_tokens": 78,
+          "total_tokens": 302
+        },
+        "selection_trace": {
+          "initial": [
+            2,
+            3
+          ],
+          "reviewed": [
+            2,
+            3
+          ],
+          "review_usage": {
+            "prompt_tokens": 355,
+            "completion_tokens": 21,
+            "total_tokens": 376
+          },
+          "policy": "review",
+          "review_sha256": "e61d37a537f840fbcb92bb9f4691526cc66d3a0bf1d10bb2c5b0b437ae6744a7",
+          "decision": "confirmed",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 1,
+        "review": 1,
+        "displayed": 1,
+        "indices": [
+          2,
+          3
+        ],
+        "complete": false
+      }
+    },
+    {
+      "answer": {
+        "question": "请从沈千运《赠史修文》和李白《南阳送客》中各引一联，找出友人之间用手表达情意的动作，比较这些动作发生在什么场合，又传达出怎样的感情。",
+        "answer": "《贈史脩文》——沈千運 [T01da5d7dee9f]\n別路漸欲少，不覺生涕洟。\n\n《南陽送客》——李白 [T1175e78b3878]\n揮手再三別，臨岐空斷腸。\n\n一种读法：沈千运诗中“别路渐欲少”可读作行路渐远，友人于分途之际目送，动作隐含于视线延伸；李白诗“挥手再三别”明确写出挥手动作，发生在临岐送别时，传达离情深切、难舍难分之感。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T01da5d7dee9f",
+            "author": "沈千運",
+            "title": "贈史脩文",
+            "paragraphs": [
+              "故人阻千里，會面非別期。",
+              "握手於此地，當歡反成悲。",
+              "念離宛猶昨，俄已經數期。",
+              "疇昔皆少年，別來鬢如絲。",
+              "不道舊姓名，相逢知是誰。",
+              "曩遊盡騫翥，與君仍布衣。",
+              "豈曰無其才，命理應有時。",
+              "別路漸欲少，不覺生涕洟。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L5952",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 508,
+            "source_line": 5952,
+            "evidence_indices": [
+              8
+            ]
+          },
+          {
+            "id": "T1175e78b3878",
+            "author": "李白",
+            "title": "南陽送客",
+            "paragraphs": [
+              "斗酒勿爲薄，寸心貴不忘。",
+              "坐惜故人去，偏令遊子傷。",
+              "離顏怨芳草，春思結垂楊。",
+              "揮手再三別，臨岐空斷腸。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.8000.json#L7456",
+            "source_file": "poet.tang.8000.json",
+            "record_index": 431,
+            "source_line": 7456,
+            "evidence_indices": [
+              4
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35620,
+          "completion_tokens": 21,
+          "total_tokens": 35641
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 376,
+        "seconds": 15.112,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 209,
+          "completion_tokens": 69,
+          "total_tokens": 278
+        },
+        "selection_trace": {
+          "initial": [
+            2,
+            4
+          ],
+          "reviewed": [
+            8,
+            4
+          ],
+          "review_usage": {
+            "prompt_tokens": 383,
+            "completion_tokens": 21,
+            "total_tokens": 404
+          },
+          "policy": "review",
+          "review_sha256": "ed30d5e12ea9ae4e685b8ee55d284594956157c8489c41e5350381eb126e7f1a",
+          "decision": "revised",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 2,
+        "review": 1,
+        "displayed": 1,
+        "indices": [
+          8,
+          4
+        ],
+        "complete": false
+      }
+    },
+    {
+      "answer": {
+        "question": "杜荀鹤《山中寡妇》和韦庄《山墅闲题》中，人们各自用什么食材做饭？请各引用一联，比较备饭的细节反映出怎样的生活境况。",
+        "answer": "《山中寡婦》——杜荀鶴 [T09125df774fc]\n時挑野菜和根煮，旋斫生柴帶葉燒。\n\n《山墅閑題》——韋莊 [T10f078ff8d91]\n主人饋餉炊紅黍，鄰父攜竿釣紫魴。\n\n一种读法：杜诗“时挑野菜和根煮”，以野菜为料，煮食根部，显生活简朴。韦诗“主人馈饷炊红黍”，用红黍作饭，备饭有序，显邻里相待之温。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "T09125df774fc",
+            "author": "杜荀鶴",
+            "title": "山中寡婦",
+            "paragraphs": [
+              "夫因兵死守蓬茅，麻苧衣衫鬢髮焦。",
+              "桑柘廢來猶納稅，田園荒後尚徵苗。",
+              "時挑野菜和根煮，旋斫生柴帶葉燒。",
+              "任是深山更深處，也應無計避征徭。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.38000.json#L9596",
+            "source_file": "poet.tang.38000.json",
+            "record_index": 865,
+            "source_line": 9596,
+            "evidence_indices": [
+              3
+            ]
+          },
+          {
+            "id": "T10f078ff8d91",
+            "author": "韋莊",
+            "title": "山墅閑題",
+            "paragraphs": [
+              "邐迤前岡壓後岡，一川桑柘好殘陽。",
+              "主人饋餉炊紅黍，鄰父攜竿釣紫魴。",
+              "靜極却嫌流水鬧，閑多翻笑野雲忙。",
+              "有名不那無名客，獨閉衡門避建康。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.39000.json#L2495",
+            "source_file": "poet.tang.39000.json",
+            "record_index": 224,
+            "source_line": 2495,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35599,
+          "completion_tokens": 21,
+          "total_tokens": 35620
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 14.504,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 221,
+          "completion_tokens": 55,
+          "total_tokens": 276
+        },
+        "selection_trace": {
+          "initial": [
+            2,
+            2
+          ],
+          "reviewed": [
+            3,
+            2
+          ],
+          "review_usage": {
+            "prompt_tokens": 362,
+            "completion_tokens": 21,
+            "total_tokens": 383
+          },
+          "policy": "review",
+          "review_sha256": "fe7f339f69b9761e0a3721b2586ea5f82a8bb804243bf027ba5c52f96b10b528",
+          "decision": "revised",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "score": {
+        "initial": 1,
+        "review": 2,
+        "displayed": 2,
+        "indices": [
+          3,
+          2
+        ],
+        "complete": true
+      }
+    }
+  ],
+  "summary": {
+    "n": 10,
+    "low": 35551,
+    "high": 35649,
+    "initial": 7,
+    "reviewed": 8,
+    "complete": 8,
+    "statuses": {
+      "answered": 10
+    }
+  },
+  "sha256": "91ed12406c8b0ac1e824b1bbceab4a65a5b573a2385e9f12a7d3fa49aa56f942"
+}

@@ -1,0 +1,5609 @@
+{
+  "corpus_documents": 12000,
+  "passages": 56236,
+  "mode": "complete",
+  "examples": [
+    {
+      "kind": "passages",
+      "question": "开头是炉子里的香烟浓得快成了云，后面一边写蝴蝶围着花飞，一边写成对的鸳鸯游出水纹。求这首诗的出处。",
+      "answer": {
+        "status": "answered",
+        "mode": "source-choice",
+        "answer": "《博山》——溫庭筠 [T0f879d57b059]\n博山香重欲成雲，錦段機絲妬鄂君。\n粉蝶團飛花轉影，彩鴛雙泳水生紋。",
+        "selected_id": "T0f879d57b059",
+        "references": [
+          {
+            "id": "T0f879d57b059",
+            "author": "溫庭筠",
+            "title": "博山",
+            "paragraphs": [
+              "博山香重欲成雲，錦段機絲妬鄂君。",
+              "粉蝶團飛花轉影，彩鴛雙泳水生紋。",
+              "青樓二月春將半，碧瓦千家日未曛。",
+              "見說楊朱無限淚，豈能空爲路岐分。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.32000.json#L4143",
+            "source_file": "poet.tang.32000.json",
+            "record_index": 339,
+            "source_line": 4143,
+            "evidence_indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 568,
+          "completion_tokens": 18,
+          "total_tokens": 586
+        },
+        "selection": "selected",
+        "evidence_index": 2
+      },
+      "passed": true,
+      "seconds": 1.903
+    },
+    {
+      "kind": "two_sources",
+      "question": "“孤舟蓑笠翁”和“清泉石上流”出自同一首诗吗？",
+      "answer": {
+        "status": "refused",
+        "reason": "attribution_mismatch",
+        "mode": "quote-check",
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "references": [],
+        "selected_id": null,
+        "corrections": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172,
+            "evidence_indices": [
+              2
+            ]
+          },
+          {
+            "id": "T5fe40b59c1a2",
+            "author": "王維",
+            "title": "山居秋暝",
+            "paragraphs": [
+              "空山新雨後，天氣晚來秋。",
+              "明月松間照，清泉石上流。",
+              "竹喧歸浣女，蓮動下漁舟。",
+              "隨意春芳歇，王孫自可留。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L129",
+            "source_file": "poet.tang.6000.json",
+            "record_index": 11,
+            "source_line": 129,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "passed": true,
+      "seconds": 0.004
+    },
+    {
+      "kind": "author",
+      "question": "“独钓寒江雪”是《山居秋暝》里的原句吗？",
+      "answer": {
+        "status": "refused",
+        "reason": "attribution_mismatch",
+        "mode": "quote-check",
+        "answer": "按当前诗库核对，没有在《山居秋暝》中找到这句原文。",
+        "references": [],
+        "selected_id": null,
+        "corrections": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "passed": true,
+      "seconds": 0.001
+    },
+    {
+      "kind": "disambiguation",
+      "question": "《登鹳雀楼》的首句是什么？",
+      "answer": {
+        "answer": "同名作品有多首，请选择作者和原文后继续。",
+        "status": "clarify",
+        "options": [
+          {
+            "id": "T038feff6d59d",
+            "author": "暢當",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "逈臨飛鳥上，高出世塵間。",
+              "天勢圍平野，河流入斷山。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.15000.json#L6189",
+            "source_file": "poet.tang.15000.json",
+            "record_index": 524,
+            "source_line": 6189
+          },
+          {
+            "id": "T547ac5b7df84",
+            "author": "耿湋",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "久客心常醉，高樓日漸低。",
+              "黃河經海內，華嶽鎮關西。",
+              "去遠千帆小，來遲獨鳥迷。",
+              "終年不得意，空覺負東溪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L11531",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 978,
+            "source_line": 11531
+          },
+          {
+            "id": "T9881038ed74e",
+            "author": "吳融",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "鳥在林梢脚底看，夕陽無際戍煙殘。",
+              "凍開河水奔渾急，雪洗條山錯落寒。",
+              "始爲一名拋故國，近因多難怕長安。",
+              "祖鞭掉折徒爲爾，贏得雲溪負釣竿。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.38000.json#L3381",
+            "source_file": "poet.tang.38000.json",
+            "record_index": 314,
+            "source_line": 3381
+          },
+          {
+            "id": "Tb23c598ea5df",
+            "author": "王之渙",
+            "title": "登鸛雀樓",
+            "paragraphs": [
+              "白日依山盡，黃河入海流。",
+              "欲窮千里目，更上一層樓。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.13000.json#L4252",
+            "source_file": "poet.tang.13000.json",
+            "record_index": 378,
+            "source_line": 4252
+          }
+        ],
+        "references": []
+      },
+      "passed": true,
+      "seconds": 0.005
+    },
+    {
+      "kind": "terms",
+      "question": "找一首原文里同时有“松间”和“石上”的诗",
+      "answer": {
+        "answer": "共找到 1 首。\n\n《山居秋暝》——王維 [T5fe40b59c1a2]\n明月松間照，清泉石上流。",
+        "status": "answered",
+        "mode": "literal-search",
+        "references": [
+          {
+            "id": "T5fe40b59c1a2",
+            "author": "王維",
+            "title": "山居秋暝",
+            "paragraphs": [
+              "空山新雨後，天氣晚來秋。",
+              "明月松間照，清泉石上流。",
+              "竹喧歸浣女，蓮動下漁舟。",
+              "隨意春芳歇，王孫自可留。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L129",
+            "source_file": "poet.tang.6000.json",
+            "record_index": 11,
+            "source_line": 129,
+            "evidence_indices": [
+              2
+            ]
+          }
+        ],
+        "selected_id": "T5fe40b59c1a2",
+        "match_count": 1
+      },
+      "passed": true,
+      "seconds": 0.016
+    },
+    {
+      "kind": "compare",
+      "question": "比较柳宗元《江雪》和王维《山居秋暝》中的山水意象，并引用原文。",
+      "answer": {
+        "question": "比较柳宗元《江雪》和王维《山居秋暝》中的山水意象，并引用原文。",
+        "answer": "《江雪》——柳宗元 [Te0bd3a728b2b]\n千山鳥飛絕，萬逕人蹤滅。\n\n《山居秋暝》——王維 [T5fe40b59c1a2]\n竹喧歸浣女，蓮動下漁舟。\n\n一种读法：千山鸟飞绝，万径人踪灭，展现孤寂空旷的山野，鸟无踪迹，人无足迹，山川寂然。  \n竹喧归浣女，莲动下渔舟，呈现生机盎然的山居，竹林喧闹，莲动渔舟，人与自然互动。",
+        "mode": "long-context-generated",
+        "generation_validation_passed": true,
+        "references": [
+          {
+            "id": "Te0bd3a728b2b",
+            "author": "柳宗元",
+            "title": "江雪",
+            "paragraphs": [
+              "千山鳥飛絕，萬逕人蹤滅。",
+              "孤舟蓑笠翁，獨釣寒江雪。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.18000.json#L9172",
+            "source_file": "poet.tang.18000.json",
+            "record_index": 671,
+            "source_line": 9172,
+            "evidence_indices": [
+              1
+            ]
+          },
+          {
+            "id": "T5fe40b59c1a2",
+            "author": "王維",
+            "title": "山居秋暝",
+            "paragraphs": [
+              "空山新雨後，天氣晚來秋。",
+              "明月松間照，清泉石上流。",
+              "竹喧歸浣女，蓮動下漁舟。",
+              "隨意春芳歇，王孫自可留。"
+            ],
+            "url": "https://github.com/chinese-poetry/chinese-poetry/blob/b8594f81a89752241442f2ce267d6f66f96704ee/%E5%85%A8%E5%94%90%E8%AF%97/poet.tang.6000.json#L129",
+            "source_file": "poet.tang.6000.json",
+            "record_index": 11,
+            "source_line": 129,
+            "evidence_indices": [
+              3
+            ]
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 35611,
+          "completion_tokens": 20,
+          "total_tokens": 35631
+        },
+        "measured_input_over_32768": true,
+        "evidence_works": 379,
+        "seconds": 19.54,
+        "limitation": "Citation and quote validation do not establish semantic correctness of free-form claims.",
+        "reading_usage": {
+          "prompt_tokens": 187,
+          "completion_tokens": 72,
+          "total_tokens": 259
+        },
+        "selection_trace": {
+          "initial": [
+            1,
+            2
+          ],
+          "reviewed": [
+            1,
+            3
+          ],
+          "review_usage": {
+            "prompt_tokens": 271,
+            "completion_tokens": 21,
+            "total_tokens": 292
+          },
+          "policy": "review",
+          "review_sha256": "2ff0e3939a9302b590e1fc1cbe09ec6d63ed431ffe851e1e99e9700a46c886c5",
+          "decision": "revised",
+          "initial_reading_valid": true,
+          "has_passages": true,
+          "reading_valid": true
+        },
+        "status": "answered"
+      },
+      "passed": true,
+      "seconds": 20.019
+    },
+    {
+      "kind": "off_topic",
+      "question": "明天南京的天气怎么样？",
+      "answer": {
+        "answer": "知识库只含唐诗原文，无法据此回答这个问题。",
+        "status": "refused",
+        "references": []
+      },
+      "passed": true,
+      "seconds": 0.006
+    },
+    {
+      "kind": "unknown",
+      "question": "《一篇没有收录的诗》的原文",
+      "answer": {
+        "status": "clarify",
+        "answer": "这首诗暂未收录，请核对诗名或提供原句。",
+        "references": [],
+        "selected_id": null
+      },
+      "passed": true,
+      "seconds": 0.005
+    }
+  ],
+  "dialogue": {
+    "cases": {
+      "suite": "cases",
+      "sha256": "363b13e3f4461e4dcc88f90ab67358597a994b73dc3554e88ec6eb77c550364c",
+      "strategy": "passage",
+      "turns": {
+        "passed": 47,
+        "total": 47
+      },
+      "groups": {
+        "passed": 11,
+        "total": 11
+      },
+      "sessions": {
+        "passed": 12,
+        "total": 12
+      },
+      "by_kind": {
+        "单句": {
+          "passed": 40,
+          "total": 40
+        },
+        "首句边界": {
+          "passed": 1,
+          "total": 1
+        },
+        "末句边界": {
+          "passed": 1,
+          "total": 1
+        },
+        "作者": {
+          "passed": 3,
+          "total": 3
+        },
+        "候选": {
+          "passed": 1,
+          "total": 1
+        },
+        "缺少诗句": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "by_group": {
+        "连续接句": {
+          "passed": 4,
+          "total": 4
+        },
+        "连续往前找": {
+          "passed": 4,
+          "total": 4
+        },
+        "从首句开始": {
+          "passed": 4,
+          "total": 4
+        },
+        "首句边界": {
+          "passed": 4,
+          "total": 4
+        },
+        "末句边界": {
+          "passed": 4,
+          "total": 4
+        },
+        "中途问作者": {
+          "passed": 4,
+          "total": 4
+        },
+        "切换作品": {
+          "passed": 5,
+          "total": 5
+        },
+        "交错会话": {
+          "passed": 6,
+          "total": 6
+        },
+        "选择同名诗": {
+          "passed": 4,
+          "total": 4
+        },
+        "没有指定诗句": {
+          "passed": 4,
+          "total": 4
+        },
+        "重新指定诗句": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      "details": [
+        {
+          "group": "连续接句",
+          "turn": 1,
+          "lane": "A",
+          "question": "王维《山居秋暝》里，“明月松间照”的下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "单句",
+            "line": 4,
+            "text": "清泉石上流"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "清泉石上流。\n《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续接句",
+          "turn": 2,
+          "lane": "A",
+          "question": "再下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "单句",
+            "line": 5,
+            "text": "竹喧歸浣女"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "竹喧歸浣女，\n《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续接句",
+          "turn": 3,
+          "lane": "A",
+          "question": "继续，下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "单句",
+            "line": 6,
+            "text": "蓮動下漁舟"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "蓮動下漁舟。\n《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续接句",
+          "turn": 4,
+          "lane": "A",
+          "question": "回头看，这句的上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "单句",
+            "line": 5,
+            "text": "竹喧歸浣女"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "竹喧歸浣女，\n《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续往前找",
+          "turn": 1,
+          "lane": "A",
+          "question": "杜甫《春望》中，“家书抵万金”的上一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 5,
+            "text": "烽火連三月"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "烽火連三月，\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续往前找",
+          "turn": 2,
+          "lane": "A",
+          "question": "再上一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 4,
+            "text": "恨別鳥驚心"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "恨別鳥驚心。\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续往前找",
+          "turn": 3,
+          "lane": "A",
+          "question": "那这句的上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 3,
+            "text": "感時花濺淚"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "感時花濺淚，\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "连续往前找",
+          "turn": 4,
+          "lane": "A",
+          "question": "下一句是什么来着？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 4,
+            "text": "恨別鳥驚心"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "恨別鳥驚心。\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从首句开始",
+          "turn": 1,
+          "lane": "A",
+          "question": "孟浩然《春晓》的首句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 1,
+            "text": "春眠不覺曉"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "春眠不覺曉，\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从首句开始",
+          "turn": 2,
+          "lane": "A",
+          "question": "下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 2,
+            "text": "處處聞啼鳥"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "處處聞啼鳥。\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从首句开始",
+          "turn": 3,
+          "lane": "A",
+          "question": "再下一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 3,
+            "text": "夜來風雨聲"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "夜來風雨聲，\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从首句开始",
+          "turn": 4,
+          "lane": "A",
+          "question": "下一句怎么说？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 4,
+            "text": "花落知多少"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "花落知多少。\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "首句边界",
+          "turn": 1,
+          "lane": "A",
+          "question": "李商隐《夜雨寄北》里，“巴山夜雨涨秋池”的上一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T4eb80f9eb0bb",
+            "title": "夜雨寄北",
+            "author": "李商隐",
+            "kind": "单句",
+            "line": 1,
+            "text": "君問歸期未有期"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "君問歸期未有期，\n《夜雨寄北》——李商隱 [T4eb80f9eb0bb]",
+            "selected_id": "T4eb80f9eb0bb",
+            "references": [
+              "T4eb80f9eb0bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "首句边界",
+          "turn": 2,
+          "lane": "A",
+          "question": "还有上一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T4eb80f9eb0bb",
+            "title": "夜雨寄北",
+            "author": "李商隐",
+            "kind": "首句边界"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "已到首句，没有上一句。\n《夜雨寄北》——李商隱 [T4eb80f9eb0bb]",
+            "selected_id": "T4eb80f9eb0bb",
+            "references": [
+              "T4eb80f9eb0bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "首句边界",
+          "turn": 3,
+          "lane": "A",
+          "question": "那下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T4eb80f9eb0bb",
+            "title": "夜雨寄北",
+            "author": "李商隐",
+            "kind": "单句",
+            "line": 2,
+            "text": "巴山夜雨漲秋池"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "巴山夜雨漲秋池。\n《夜雨寄北》——李商隱 [T4eb80f9eb0bb]",
+            "selected_id": "T4eb80f9eb0bb",
+            "references": [
+              "T4eb80f9eb0bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "首句边界",
+          "turn": 4,
+          "lane": "A",
+          "question": "再下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T4eb80f9eb0bb",
+            "title": "夜雨寄北",
+            "author": "李商隐",
+            "kind": "单句",
+            "line": 3,
+            "text": "何當共剪西窗燭"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "何當共剪西窗燭，\n《夜雨寄北》——李商隱 [T4eb80f9eb0bb]",
+            "selected_id": "T4eb80f9eb0bb",
+            "references": [
+              "T4eb80f9eb0bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "末句边界",
+          "turn": 1,
+          "lane": "A",
+          "question": "柳宗元《江雪》里，“孤舟蓑笠翁”的下一句是？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "单句",
+            "line": 4,
+            "text": "獨釣寒江雪"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "獨釣寒江雪。\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "末句边界",
+          "turn": 2,
+          "lane": "A",
+          "question": "还有下一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "末句边界"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "已到末句，没有下一句。\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "末句边界",
+          "turn": 3,
+          "lane": "A",
+          "question": "那上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "单句",
+            "line": 3,
+            "text": "孤舟蓑笠翁"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "孤舟蓑笠翁，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "末句边界",
+          "turn": 4,
+          "lane": "A",
+          "question": "再上一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "单句",
+            "line": 2,
+            "text": "萬逕人蹤滅"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "萬逕人蹤滅。\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途问作者",
+          "turn": 1,
+          "lane": "A",
+          "question": "李白《静夜思》中，“疑是地上霜”的下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0ecc9b2f584f",
+            "title": "静夜思",
+            "author": "李白",
+            "kind": "单句",
+            "line": 3,
+            "text": "舉頭望山月"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "舉頭望山月，\n《靜夜思》——李白 [T0ecc9b2f584f]",
+            "selected_id": "T0ecc9b2f584f",
+            "references": [
+              "T0ecc9b2f584f"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途问作者",
+          "turn": 2,
+          "lane": "A",
+          "question": "这首诗的作者是谁？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0ecc9b2f584f",
+            "title": "静夜思",
+            "author": "李白",
+            "kind": "作者"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "《靜夜思》——李白 [T0ecc9b2f584f]",
+            "selected_id": "T0ecc9b2f584f",
+            "references": [
+              "T0ecc9b2f584f"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途问作者",
+          "turn": 3,
+          "lane": "A",
+          "question": "接着刚才那句，下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0ecc9b2f584f",
+            "title": "静夜思",
+            "author": "李白",
+            "kind": "单句",
+            "line": 4,
+            "text": "低頭思故鄉"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "低頭思故鄉。\n《靜夜思》——李白 [T0ecc9b2f584f]",
+            "selected_id": "T0ecc9b2f584f",
+            "references": [
+              "T0ecc9b2f584f"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途问作者",
+          "turn": 4,
+          "lane": "A",
+          "question": "这句的上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0ecc9b2f584f",
+            "title": "静夜思",
+            "author": "李白",
+            "kind": "单句",
+            "line": 3,
+            "text": "舉頭望山月"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "舉頭望山月，\n《靜夜思》——李白 [T0ecc9b2f584f]",
+            "selected_id": "T0ecc9b2f584f",
+            "references": [
+              "T0ecc9b2f584f"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "切换作品",
+          "turn": 1,
+          "lane": "A",
+          "question": "杜甫《春望》中，“国破山河在”的下一句是？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 2,
+            "text": "城春草木深"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "城春草木深。\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "切换作品",
+          "turn": 2,
+          "lane": "A",
+          "question": "再下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 3,
+            "text": "感時花濺淚"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "感時花濺淚，\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "切换作品",
+          "turn": 3,
+          "lane": "A",
+          "question": "换一首，王维《相思》的第一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T597ac9a06eec",
+            "title": "相思",
+            "author": "王维",
+            "kind": "单句",
+            "line": 1,
+            "text": "紅豆生南國"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "紅豆生南國，\n《相思》——王維 [T597ac9a06eec]",
+            "selected_id": "T597ac9a06eec",
+            "references": [
+              "T597ac9a06eec"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "切换作品",
+          "turn": 4,
+          "lane": "A",
+          "question": "它的下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T597ac9a06eec",
+            "title": "相思",
+            "author": "王维",
+            "kind": "单句",
+            "line": 2,
+            "text": "秋來發故枝"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "秋來發故枝。\n《相思》——王維 [T597ac9a06eec]",
+            "selected_id": "T597ac9a06eec",
+            "references": [
+              "T597ac9a06eec"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "切换作品",
+          "turn": 5,
+          "lane": "A",
+          "question": "这首是谁写的？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T597ac9a06eec",
+            "title": "相思",
+            "author": "王维",
+            "kind": "作者"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "《相思》——王維 [T597ac9a06eec]",
+            "selected_id": "T597ac9a06eec",
+            "references": [
+              "T597ac9a06eec"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交错会话",
+          "turn": 1,
+          "lane": "A",
+          "question": "孟浩然《春晓》的第一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 1,
+            "text": "春眠不覺曉"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "春眠不覺曉，\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交错会话",
+          "turn": 2,
+          "lane": "B",
+          "question": "柳宗元《江雪》的末句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "单句",
+            "line": 4,
+            "text": "獨釣寒江雪"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "獨釣寒江雪。\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交错会话",
+          "turn": 3,
+          "lane": "A",
+          "question": "下一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 2,
+            "text": "處處聞啼鳥"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "處處聞啼鳥。\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交错会话",
+          "turn": 4,
+          "lane": "B",
+          "question": "上一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "单句",
+            "line": 3,
+            "text": "孤舟蓑笠翁"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "孤舟蓑笠翁，\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交错会话",
+          "turn": 5,
+          "lane": "A",
+          "question": "再下一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582e3cf2da8",
+            "title": "春晓",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 3,
+            "text": "夜來風雨聲"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "夜來風雨聲，\n《春曉》——孟浩然 [T1582e3cf2da8]",
+            "selected_id": "T1582e3cf2da8",
+            "references": [
+              "T1582e3cf2da8"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交错会话",
+          "turn": 6,
+          "lane": "B",
+          "question": "再上一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Te0bd3a728b2b",
+            "title": "江雪",
+            "author": "柳宗元",
+            "kind": "单句",
+            "line": 2,
+            "text": "萬逕人蹤滅"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "萬逕人蹤滅。\n《江雪》——柳宗元 [Te0bd3a728b2b]",
+            "selected_id": "Te0bd3a728b2b",
+            "references": [
+              "Te0bd3a728b2b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "选择同名诗",
+          "turn": 1,
+          "lane": "A",
+          "question": "《登鹳雀楼》的首句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "clarify",
+            "id": "Tb23c598ea5df",
+            "title": "登鹳雀楼",
+            "author": "王之涣",
+            "kind": "候选"
+          },
+          "actual": {
+            "status": "clarify",
+            "answer": "同名作品有多首，请选择作者和原文后继续。",
+            "selected_id": null,
+            "references": [],
+            "options": [
+              "T038feff6d59d",
+              "T547ac5b7df84",
+              "T9881038ed74e",
+              "Tb23c598ea5df"
+            ]
+          },
+          "pass": true
+        },
+        {
+          "group": "选择同名诗",
+          "turn": 2,
+          "lane": "A",
+          "question": "请告诉我这首诗的首句。",
+          "choice": "Tb23c598ea5df",
+          "expected": {
+            "status": "answered",
+            "id": "Tb23c598ea5df",
+            "title": "登鹳雀楼",
+            "author": "王之涣",
+            "kind": "单句",
+            "line": 1,
+            "text": "白日依山盡"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "白日依山盡，\n《登鸛雀樓》——王之渙 [Tb23c598ea5df]",
+            "selected_id": "Tb23c598ea5df",
+            "references": [
+              "Tb23c598ea5df"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "选择同名诗",
+          "turn": 3,
+          "lane": "A",
+          "question": "下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Tb23c598ea5df",
+            "title": "登鹳雀楼",
+            "author": "王之涣",
+            "kind": "单句",
+            "line": 2,
+            "text": "黃河入海流"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "黃河入海流。\n《登鸛雀樓》——王之渙 [Tb23c598ea5df]",
+            "selected_id": "Tb23c598ea5df",
+            "references": [
+              "Tb23c598ea5df"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "选择同名诗",
+          "turn": 4,
+          "lane": "A",
+          "question": "再下一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "Tb23c598ea5df",
+            "title": "登鹳雀楼",
+            "author": "王之涣",
+            "kind": "单句",
+            "line": 3,
+            "text": "欲窮千里目"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "欲窮千里目，\n《登鸛雀樓》——王之渙 [Tb23c598ea5df]",
+            "selected_id": "Tb23c598ea5df",
+            "references": [
+              "Tb23c598ea5df"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "没有指定诗句",
+          "turn": 1,
+          "lane": "A",
+          "question": "《山居秋暝》的作者是谁？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "作者"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "没有指定诗句",
+          "turn": 2,
+          "lane": "A",
+          "question": "下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "clarify",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "缺少诗句"
+          },
+          "actual": {
+            "status": "clarify",
+            "answer": "请先指定哪一句，或先问某首诗的首句。",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "没有指定诗句",
+          "turn": 3,
+          "lane": "A",
+          "question": "我想问王维《山居秋暝》里“清泉石上流”的下一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "单句",
+            "line": 5,
+            "text": "竹喧歸浣女"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "竹喧歸浣女，\n《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "没有指定诗句",
+          "turn": 4,
+          "lane": "A",
+          "question": "上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T5fe40b59c1a2",
+            "title": "山居秋暝",
+            "author": "王维",
+            "kind": "单句",
+            "line": 4,
+            "text": "清泉石上流"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "清泉石上流。\n《山居秋暝》——王維 [T5fe40b59c1a2]",
+            "selected_id": "T5fe40b59c1a2",
+            "references": [
+              "T5fe40b59c1a2"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "重新指定诗句",
+          "turn": 1,
+          "lane": "A",
+          "question": "杜甫《春望》的最后一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 8,
+            "text": "渾欲不勝簪"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "渾欲不勝簪。\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "重新指定诗句",
+          "turn": 2,
+          "lane": "A",
+          "question": "上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 7,
+            "text": "白頭搔更短"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "白頭搔更短，\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "重新指定诗句",
+          "turn": 3,
+          "lane": "A",
+          "question": "这首诗里“城春草木深”的下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 3,
+            "text": "感時花濺淚"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "感時花濺淚，\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "重新指定诗句",
+          "turn": 4,
+          "lane": "A",
+          "question": "再下一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1fcef83c2680",
+            "title": "春望",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 4,
+            "text": "恨別鳥驚心"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "恨別鳥驚心。\n《春望》——杜甫 [T1fcef83c2680]",
+            "selected_id": "T1fcef83c2680",
+            "references": [
+              "T1fcef83c2680"
+            ],
+            "options": []
+          },
+          "pass": true
+        }
+      ]
+    },
+    "transfer": {
+      "suite": "transfer",
+      "sha256": "a7646d0ffaee3c739c87afc7cb9e640f8fa263e088565eae9b79998b26831f65",
+      "strategy": "passage",
+      "turns": {
+        "passed": 33,
+        "total": 33
+      },
+      "groups": {
+        "passed": 7,
+        "total": 7
+      },
+      "sessions": {
+        "passed": 7,
+        "total": 7
+      },
+      "by_kind": {
+        "单句": {
+          "passed": 28,
+          "total": 28
+        },
+        "末句边界": {
+          "passed": 1,
+          "total": 1
+        },
+        "首句边界": {
+          "passed": 1,
+          "total": 1
+        },
+        "作者": {
+          "passed": 2,
+          "total": 2
+        },
+        "缺少诗句": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "by_group": {
+        "顺着背到结尾": {
+          "passed": 5,
+          "total": 5
+        },
+        "从中间回到开头": {
+          "passed": 5,
+          "total": 5
+        },
+        "改从别处接句": {
+          "passed": 5,
+          "total": 5
+        },
+        "换作者再往下读": {
+          "passed": 5,
+          "total": 5
+        },
+        "核对署名后倒推": {
+          "passed": 5,
+          "total": 5
+        },
+        "补充起点": {
+          "passed": 4,
+          "total": 4
+        },
+        "交替核对前后句": {
+          "passed": 4,
+          "total": 4
+        }
+      },
+      "details": [
+        {
+          "group": "顺着背到结尾",
+          "turn": 1,
+          "lane": "A",
+          "question": "杜甫《春夜喜雨》里，“润物细无声”后面紧接着哪一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T212b5459ba28",
+            "title": "春夜喜雨",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 5,
+            "text": "野徑雲俱黑"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "野徑雲俱黑，\n《春夜喜雨》——杜甫 [T212b5459ba28]",
+            "selected_id": "T212b5459ba28",
+            "references": [
+              "T212b5459ba28"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "顺着背到结尾",
+          "turn": 2,
+          "lane": "A",
+          "question": "接着读一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T212b5459ba28",
+            "title": "春夜喜雨",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 6,
+            "text": "江船火獨明"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "江船火獨明。\n《春夜喜雨》——杜甫 [T212b5459ba28]",
+            "selected_id": "T212b5459ba28",
+            "references": [
+              "T212b5459ba28"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "顺着背到结尾",
+          "turn": 3,
+          "lane": "A",
+          "question": "顺着往下再来一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T212b5459ba28",
+            "title": "春夜喜雨",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 7,
+            "text": "曉看紅濕處"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "曉看紅濕處，\n《春夜喜雨》——杜甫 [T212b5459ba28]",
+            "selected_id": "T212b5459ba28",
+            "references": [
+              "T212b5459ba28"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "顺着背到结尾",
+          "turn": 4,
+          "lane": "A",
+          "question": "再往下读一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T212b5459ba28",
+            "title": "春夜喜雨",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 8,
+            "text": "花重錦官城"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "花重錦官城。\n《春夜喜雨》——杜甫 [T212b5459ba28]",
+            "selected_id": "T212b5459ba28",
+            "references": [
+              "T212b5459ba28"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "顺着背到结尾",
+          "turn": 5,
+          "lane": "A",
+          "question": "后面还有下一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T212b5459ba28",
+            "title": "春夜喜雨",
+            "author": "杜甫",
+            "kind": "末句边界"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "已到末句，没有下一句。\n《春夜喜雨》——杜甫 [T212b5459ba28]",
+            "selected_id": "T212b5459ba28",
+            "references": [
+              "T212b5459ba28"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从中间回到开头",
+          "turn": 1,
+          "lane": "A",
+          "question": "孟浩然《早寒江上有怀》中，“遥隔楚云端”前面那一句怎么背？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1e10e73996b5",
+            "title": "早寒江上有怀",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 3,
+            "text": "我家襄水上"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "我家襄水上，\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]",
+            "selected_id": "T1e10e73996b5",
+            "references": [
+              "T1e10e73996b5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从中间回到开头",
+          "turn": 2,
+          "lane": "A",
+          "question": "再向前找一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1e10e73996b5",
+            "title": "早寒江上有怀",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 2,
+            "text": "北風江上寒"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "北風江上寒。\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]",
+            "selected_id": "T1e10e73996b5",
+            "references": [
+              "T1e10e73996b5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从中间回到开头",
+          "turn": 3,
+          "lane": "A",
+          "question": "再往前数一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1e10e73996b5",
+            "title": "早寒江上有怀",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 1,
+            "text": "木落雁南度"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "木落雁南度，\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]",
+            "selected_id": "T1e10e73996b5",
+            "references": [
+              "T1e10e73996b5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从中间回到开头",
+          "turn": 4,
+          "lane": "A",
+          "question": "这句前头还有一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1e10e73996b5",
+            "title": "早寒江上有怀",
+            "author": "孟浩然",
+            "kind": "首句边界"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "已到首句，没有上一句。\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]",
+            "selected_id": "T1e10e73996b5",
+            "references": [
+              "T1e10e73996b5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从中间回到开头",
+          "turn": 5,
+          "lane": "A",
+          "question": "那就往下读一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1e10e73996b5",
+            "title": "早寒江上有怀",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 2,
+            "text": "北風江上寒"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "北風江上寒。\n《早寒江上有懷》——孟浩然 [T1e10e73996b5]",
+            "selected_id": "T1e10e73996b5",
+            "references": [
+              "T1e10e73996b5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "改从别处接句",
+          "turn": 1,
+          "lane": "A",
+          "question": "刘禹锡的《西塞山怀古》是怎么起头的？只要第一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T175f5c59fab1",
+            "title": "西塞山怀古",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 1,
+            "text": "西晉樓船下益州"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "西晉樓船下益州，\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]",
+            "selected_id": "T175f5c59fab1",
+            "references": [
+              "T175f5c59fab1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "改从别处接句",
+          "turn": 2,
+          "lane": "A",
+          "question": "接下来那一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T175f5c59fab1",
+            "title": "西塞山怀古",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 2,
+            "text": "金陵王氣黯然收"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "金陵王氣黯然收。\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]",
+            "selected_id": "T175f5c59fab1",
+            "references": [
+              "T175f5c59fab1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "改从别处接句",
+          "turn": 3,
+          "lane": "A",
+          "question": "跳到“山形依旧枕江流”，它的上一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T175f5c59fab1",
+            "title": "西塞山怀古",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 5,
+            "text": "人世幾回傷往事"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "人世幾回傷往事，\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]",
+            "selected_id": "T175f5c59fab1",
+            "references": [
+              "T175f5c59fab1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "改从别处接句",
+          "turn": 4,
+          "lane": "A",
+          "question": "再往前找一句给我看看。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T175f5c59fab1",
+            "title": "西塞山怀古",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 4,
+            "text": "一片降旛出石頭"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "一片降旛出石頭。\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]",
+            "selected_id": "T175f5c59fab1",
+            "references": [
+              "T175f5c59fab1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "改从别处接句",
+          "turn": 5,
+          "lane": "A",
+          "question": "接着这句往下背一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T175f5c59fab1",
+            "title": "西塞山怀古",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 5,
+            "text": "人世幾回傷往事"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "人世幾回傷往事，\n《西塞山懷古》——劉禹錫 [T175f5c59fab1]",
+            "selected_id": "T175f5c59fab1",
+            "references": [
+              "T175f5c59fab1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "换作者再往下读",
+          "turn": 1,
+          "lane": "A",
+          "question": "李白《渡荆门送别》里，“山随平野尽”下面一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T53ff22b1d1cc",
+            "title": "渡荆门送别",
+            "author": "李白",
+            "kind": "单句",
+            "line": 4,
+            "text": "江入大荒流"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "江入大荒流。\n《渡荆門送別》——李白 [T53ff22b1d1cc]",
+            "selected_id": "T53ff22b1d1cc",
+            "references": [
+              "T53ff22b1d1cc"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "换作者再往下读",
+          "turn": 2,
+          "lane": "A",
+          "question": "往下再来一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T53ff22b1d1cc",
+            "title": "渡荆门送别",
+            "author": "李白",
+            "kind": "单句",
+            "line": 5,
+            "text": "月下飛天鏡"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "月下飛天鏡，\n《渡荆門送別》——李白 [T53ff22b1d1cc]",
+            "selected_id": "T53ff22b1d1cc",
+            "references": [
+              "T53ff22b1d1cc"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "换作者再往下读",
+          "turn": 3,
+          "lane": "A",
+          "question": "换成白居易的《南湖早春》吧，先读首句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0b37be59e72b",
+            "title": "南湖早春",
+            "author": "白居易",
+            "kind": "单句",
+            "line": 1,
+            "text": "風迴雲斷雨初晴"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "風迴雲斷雨初晴，\n《南湖早春》——白居易 [T0b37be59e72b]",
+            "selected_id": "T0b37be59e72b",
+            "references": [
+              "T0b37be59e72b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "换作者再往下读",
+          "turn": 4,
+          "lane": "A",
+          "question": "接下去的一句怎么念？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0b37be59e72b",
+            "title": "南湖早春",
+            "author": "白居易",
+            "kind": "单句",
+            "line": 2,
+            "text": "返照湖邊暖復明"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "返照湖邊暖復明。\n《南湖早春》——白居易 [T0b37be59e72b]",
+            "selected_id": "T0b37be59e72b",
+            "references": [
+              "T0b37be59e72b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "换作者再往下读",
+          "turn": 5,
+          "lane": "A",
+          "question": "再接一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0b37be59e72b",
+            "title": "南湖早春",
+            "author": "白居易",
+            "kind": "单句",
+            "line": 3,
+            "text": "亂點碎紅山杏發"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "亂點碎紅山杏發，\n《南湖早春》——白居易 [T0b37be59e72b]",
+            "selected_id": "T0b37be59e72b",
+            "references": [
+              "T0b37be59e72b"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "核对署名后倒推",
+          "turn": 1,
+          "lane": "A",
+          "question": "《寄李儋元锡》的最后一句怎么写来着？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T31a546bca3e1",
+            "title": "寄李儋元锡",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 8,
+            "text": "西樓望月幾廻圓"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "西樓望月幾廻圓。\n《寄李儋元錫》——韋應物 [T31a546bca3e1]",
+            "selected_id": "T31a546bca3e1",
+            "references": [
+              "T31a546bca3e1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "核对署名后倒推",
+          "turn": 2,
+          "lane": "A",
+          "question": "往前退一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T31a546bca3e1",
+            "title": "寄李儋元锡",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 7,
+            "text": "聞道欲來相問訊"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "聞道欲來相問訊，\n《寄李儋元錫》——韋應物 [T31a546bca3e1]",
+            "selected_id": "T31a546bca3e1",
+            "references": [
+              "T31a546bca3e1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "核对署名后倒推",
+          "turn": 3,
+          "lane": "A",
+          "question": "对了，这首诗是谁写的？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T31a546bca3e1",
+            "title": "寄李儋元锡",
+            "author": "韦应物",
+            "kind": "作者"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "《寄李儋元錫》——韋應物 [T31a546bca3e1]",
+            "selected_id": "T31a546bca3e1",
+            "references": [
+              "T31a546bca3e1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "核对署名后倒推",
+          "turn": 4,
+          "lane": "A",
+          "question": "回到刚才读的那句，再往前找一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T31a546bca3e1",
+            "title": "寄李儋元锡",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 6,
+            "text": "邑有流亡愧俸錢"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "邑有流亡愧俸錢。\n《寄李儋元錫》——韋應物 [T31a546bca3e1]",
+            "selected_id": "T31a546bca3e1",
+            "references": [
+              "T31a546bca3e1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "核对署名后倒推",
+          "turn": 5,
+          "lane": "A",
+          "question": "上一句也给我看看吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T31a546bca3e1",
+            "title": "寄李儋元锡",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 5,
+            "text": "身多疾病思田里"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "身多疾病思田里，\n《寄李儋元錫》——韋應物 [T31a546bca3e1]",
+            "selected_id": "T31a546bca3e1",
+            "references": [
+              "T31a546bca3e1"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "补充起点",
+          "turn": 1,
+          "lane": "A",
+          "question": "《辋川别业》这首诗的作者是谁呀？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T17b8df92c8bb",
+            "title": "辋川别业",
+            "author": "王维",
+            "kind": "作者"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "《輞川別業》——王維 [T17b8df92c8bb]",
+            "selected_id": "T17b8df92c8bb",
+            "references": [
+              "T17b8df92c8bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "补充起点",
+          "turn": 2,
+          "lane": "A",
+          "question": "能接着往下读一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "clarify",
+            "id": "T17b8df92c8bb",
+            "title": "辋川别业",
+            "author": "王维",
+            "kind": "缺少诗句"
+          },
+          "actual": {
+            "status": "clarify",
+            "answer": "请先指定哪一句，或先问某首诗的首句。",
+            "selected_id": "T17b8df92c8bb",
+            "references": [],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "补充起点",
+          "turn": 3,
+          "lane": "A",
+          "question": "从王维《辋川别业》里的“雨中草色绿堪染”接起，下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T17b8df92c8bb",
+            "title": "辋川别业",
+            "author": "王维",
+            "kind": "单句",
+            "line": 4,
+            "text": "水上桃花紅欲然"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "水上桃花紅欲然。\n《輞川別業》——王維 [T17b8df92c8bb]",
+            "selected_id": "T17b8df92c8bb",
+            "references": [
+              "T17b8df92c8bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "补充起点",
+          "turn": 4,
+          "lane": "A",
+          "question": "再往下念一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T17b8df92c8bb",
+            "title": "辋川别业",
+            "author": "王维",
+            "kind": "单句",
+            "line": 5,
+            "text": "優婁比丘經論學"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "優婁比丘經論學，\n《輞川別業》——王維 [T17b8df92c8bb]",
+            "selected_id": "T17b8df92c8bb",
+            "references": [
+              "T17b8df92c8bb"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交替核对前后句",
+          "turn": 1,
+          "lane": "A",
+          "question": "杜甫《月夜忆舍弟》里，“月是故乡明”前一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1d23b5f504be",
+            "title": "月夜忆舍弟",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 3,
+            "text": "露從今夜白"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "露從今夜白，\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]",
+            "selected_id": "T1d23b5f504be",
+            "references": [
+              "T1d23b5f504be"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交替核对前后句",
+          "turn": 2,
+          "lane": "A",
+          "question": "往后接一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1d23b5f504be",
+            "title": "月夜忆舍弟",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 4,
+            "text": "月是故鄉明"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "月是故鄉明。\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]",
+            "selected_id": "T1d23b5f504be",
+            "references": [
+              "T1d23b5f504be"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交替核对前后句",
+          "turn": 3,
+          "lane": "A",
+          "question": "继续往下读一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1d23b5f504be",
+            "title": "月夜忆舍弟",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 5,
+            "text": "有弟皆分散"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "有弟皆分散，\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]",
+            "selected_id": "T1d23b5f504be",
+            "references": [
+              "T1d23b5f504be"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "交替核对前后句",
+          "turn": 4,
+          "lane": "A",
+          "question": "刚读的这句，前面一句怎么说的？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1d23b5f504be",
+            "title": "月夜忆舍弟",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 4,
+            "text": "月是故鄉明"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "月是故鄉明。\n《月夜憶舍弟》——杜甫 [T1d23b5f504be]",
+            "selected_id": "T1d23b5f504be",
+            "references": [
+              "T1d23b5f504be"
+            ],
+            "options": []
+          },
+          "pass": true
+        }
+      ]
+    },
+    "audit": {
+      "suite": "audit",
+      "sha256": "1d1cebc14a55e346ce12e1d767c21a0e0c7d7f34fb4a6626692c148ea97fd0b3",
+      "strategy": "passage",
+      "turns": {
+        "passed": 34,
+        "total": 34
+      },
+      "groups": {
+        "passed": 7,
+        "total": 7
+      },
+      "sessions": {
+        "passed": 8,
+        "total": 8
+      },
+      "by_kind": {
+        "单句": {
+          "passed": 31,
+          "total": 31
+        },
+        "末句边界": {
+          "passed": 1,
+          "total": 1
+        },
+        "首句边界": {
+          "passed": 1,
+          "total": 1
+        },
+        "作者": {
+          "passed": 1,
+          "total": 1
+        }
+      },
+      "by_group": {
+        "逐句背完绝句": {
+          "passed": 5,
+          "total": 5
+        },
+        "倒着核对开篇": {
+          "passed": 5,
+          "total": 5
+        },
+        "中途确认作者": {
+          "passed": 5,
+          "total": 5
+        },
+        "从尾联跳回前半首": {
+          "passed": 5,
+          "total": 5
+        },
+        "来回复习一联": {
+          "passed": 4,
+          "total": 4
+        },
+        "从末句往回背": {
+          "passed": 4,
+          "total": 4
+        },
+        "两人交错练习": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      "details": [
+        {
+          "group": "逐句背完绝句",
+          "turn": 1,
+          "lane": "A",
+          "question": "孟浩然《宿建德江》的第一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T3417da6970d5",
+            "title": "宿建德江",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 1,
+            "text": "移舟泊煙渚"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "移舟泊煙渚，\n《宿建德江》——孟浩然 [T3417da6970d5]",
+            "selected_id": "T3417da6970d5",
+            "references": [
+              "T3417da6970d5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "逐句背完绝句",
+          "turn": 2,
+          "lane": "A",
+          "question": "下一句怎么背来着？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T3417da6970d5",
+            "title": "宿建德江",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 2,
+            "text": "日暮客愁新"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "日暮客愁新。\n《宿建德江》——孟浩然 [T3417da6970d5]",
+            "selected_id": "T3417da6970d5",
+            "references": [
+              "T3417da6970d5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "逐句背完绝句",
+          "turn": 3,
+          "lane": "A",
+          "question": "接着念一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T3417da6970d5",
+            "title": "宿建德江",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 3,
+            "text": "野曠天低樹"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "野曠天低樹，\n《宿建德江》——孟浩然 [T3417da6970d5]",
+            "selected_id": "T3417da6970d5",
+            "references": [
+              "T3417da6970d5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "逐句背完绝句",
+          "turn": 4,
+          "lane": "A",
+          "question": "再接一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T3417da6970d5",
+            "title": "宿建德江",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 4,
+            "text": "江清月近人"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "江清月近人。\n《宿建德江》——孟浩然 [T3417da6970d5]",
+            "selected_id": "T3417da6970d5",
+            "references": [
+              "T3417da6970d5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "逐句背完绝句",
+          "turn": 5,
+          "lane": "A",
+          "question": "这后头还有下一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T3417da6970d5",
+            "title": "宿建德江",
+            "author": "孟浩然",
+            "kind": "末句边界"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "已到末句，没有下一句。\n《宿建德江》——孟浩然 [T3417da6970d5]",
+            "selected_id": "T3417da6970d5",
+            "references": [
+              "T3417da6970d5"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "倒着核对开篇",
+          "turn": 1,
+          "lane": "A",
+          "question": "李白《赠孟浩然》里，“白首卧松云”的上一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582541afe25",
+            "title": "赠孟浩然",
+            "author": "李白",
+            "kind": "单句",
+            "line": 3,
+            "text": "紅顏棄軒冕"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "紅顏棄軒冕，\n《贈孟浩然》——李白 [T1582541afe25]",
+            "selected_id": "T1582541afe25",
+            "references": [
+              "T1582541afe25"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "倒着核对开篇",
+          "turn": 2,
+          "lane": "A",
+          "question": "再往前一句怎么说？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582541afe25",
+            "title": "赠孟浩然",
+            "author": "李白",
+            "kind": "单句",
+            "line": 2,
+            "text": "風流天下聞"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "風流天下聞。\n《贈孟浩然》——李白 [T1582541afe25]",
+            "selected_id": "T1582541afe25",
+            "references": [
+              "T1582541afe25"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "倒着核对开篇",
+          "turn": 3,
+          "lane": "A",
+          "question": "往前再找一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582541afe25",
+            "title": "赠孟浩然",
+            "author": "李白",
+            "kind": "单句",
+            "line": 1,
+            "text": "吾愛孟夫子"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "吾愛孟夫子，\n《贈孟浩然》——李白 [T1582541afe25]",
+            "selected_id": "T1582541afe25",
+            "references": [
+              "T1582541afe25"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "倒着核对开篇",
+          "turn": 4,
+          "lane": "A",
+          "question": "这句之前还有上一句吗？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582541afe25",
+            "title": "赠孟浩然",
+            "author": "李白",
+            "kind": "首句边界"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "已到首句，没有上一句。\n《贈孟浩然》——李白 [T1582541afe25]",
+            "selected_id": "T1582541afe25",
+            "references": [
+              "T1582541afe25"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "倒着核对开篇",
+          "turn": 5,
+          "lane": "A",
+          "question": "那就从第一句往下接一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T1582541afe25",
+            "title": "赠孟浩然",
+            "author": "李白",
+            "kind": "单句",
+            "line": 2,
+            "text": "風流天下聞"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "風流天下聞。\n《贈孟浩然》——李白 [T1582541afe25]",
+            "selected_id": "T1582541afe25",
+            "references": [
+              "T1582541afe25"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途确认作者",
+          "turn": 1,
+          "lane": "A",
+          "question": "《城东闲游》中“千金买绝境”的下一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T03655da09601",
+            "title": "城东闲游",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 4,
+            "text": "永日屬閑人"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "永日屬閑人。\n《城東閑遊》——劉禹錫 [T03655da09601]",
+            "selected_id": "T03655da09601",
+            "references": [
+              "T03655da09601"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途确认作者",
+          "turn": 2,
+          "lane": "A",
+          "question": "顺着读下一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T03655da09601",
+            "title": "城东闲游",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 5,
+            "text": "竹徑縈紆入"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "竹徑縈紆入，\n《城東閑遊》——劉禹錫 [T03655da09601]",
+            "selected_id": "T03655da09601",
+            "references": [
+              "T03655da09601"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途确认作者",
+          "turn": 3,
+          "lane": "A",
+          "question": "这首诗的作者是谁来着？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T03655da09601",
+            "title": "城东闲游",
+            "author": "刘禹锡",
+            "kind": "作者"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "《城東閑遊》——劉禹錫 [T03655da09601]",
+            "selected_id": "T03655da09601",
+            "references": [
+              "T03655da09601"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途确认作者",
+          "turn": 4,
+          "lane": "A",
+          "question": "接着刚才那句诗再往下读一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T03655da09601",
+            "title": "城东闲游",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 6,
+            "text": "花林委曲巡"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "花林委曲巡。\n《城東閑遊》——劉禹錫 [T03655da09601]",
+            "selected_id": "T03655da09601",
+            "references": [
+              "T03655da09601"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "中途确认作者",
+          "turn": 5,
+          "lane": "A",
+          "question": "下面一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T03655da09601",
+            "title": "城东闲游",
+            "author": "刘禹锡",
+            "kind": "单句",
+            "line": 7,
+            "text": "斜陽衆客散"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "斜陽衆客散，\n《城東閑遊》——劉禹錫 [T03655da09601]",
+            "selected_id": "T03655da09601",
+            "references": [
+              "T03655da09601"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从尾联跳回前半首",
+          "turn": 1,
+          "lane": "A",
+          "question": "杜牧的《渡吴江》最后一句怎么写？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0a887c7fd518",
+            "title": "渡吴江",
+            "author": "杜牧",
+            "kind": "单句",
+            "line": 8,
+            "text": "莫醉笙歌掩華堂"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "莫醉笙歌掩華堂。\n《渡吳江》——杜牧 [T0a887c7fd518]",
+            "selected_id": "T0a887c7fd518",
+            "references": [
+              "T0a887c7fd518"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从尾联跳回前半首",
+          "turn": 2,
+          "lane": "A",
+          "question": "它前面那一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0a887c7fd518",
+            "title": "渡吴江",
+            "author": "杜牧",
+            "kind": "单句",
+            "line": 7,
+            "text": "文園詩侶應多思"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "文園詩侶應多思，\n《渡吳江》——杜牧 [T0a887c7fd518]",
+            "selected_id": "T0a887c7fd518",
+            "references": [
+              "T0a887c7fd518"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从尾联跳回前半首",
+          "turn": 3,
+          "lane": "A",
+          "question": "再看“江湖潮落高楼迥”，这句后面接哪一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0a887c7fd518",
+            "title": "渡吴江",
+            "author": "杜牧",
+            "kind": "单句",
+            "line": 4,
+            "text": "河漢秋歸廣殿涼"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "河漢秋歸廣殿涼。\n《渡吳江》——杜牧 [T0a887c7fd518]",
+            "selected_id": "T0a887c7fd518",
+            "references": [
+              "T0a887c7fd518"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从尾联跳回前半首",
+          "turn": 4,
+          "lane": "A",
+          "question": "接下去再念一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0a887c7fd518",
+            "title": "渡吴江",
+            "author": "杜牧",
+            "kind": "单句",
+            "line": 5,
+            "text": "月轉碧梧移鵲影"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "月轉碧梧移鵲影，\n《渡吳江》——杜牧 [T0a887c7fd518]",
+            "selected_id": "T0a887c7fd518",
+            "references": [
+              "T0a887c7fd518"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从尾联跳回前半首",
+          "turn": 5,
+          "lane": "A",
+          "question": "往下还有哪一句？只念一句就好。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0a887c7fd518",
+            "title": "渡吴江",
+            "author": "杜牧",
+            "kind": "单句",
+            "line": 6,
+            "text": "露低紅草溼螢光"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "露低紅草溼螢光。\n《渡吳江》——杜牧 [T0a887c7fd518]",
+            "selected_id": "T0a887c7fd518",
+            "references": [
+              "T0a887c7fd518"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "来回复习一联",
+          "turn": 1,
+          "lane": "A",
+          "question": "王维《赠刘蓝田》里，“岁晏输井税”后面是哪一句？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T07c1728c35c7",
+            "title": "赠刘蓝田",
+            "author": "王维",
+            "kind": "单句",
+            "line": 4,
+            "text": "山村人夜歸"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "山村人夜歸。\n《贈劉藍田》——王維 [T07c1728c35c7]",
+            "selected_id": "T07c1728c35c7",
+            "references": [
+              "T07c1728c35c7"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "来回复习一联",
+          "turn": 2,
+          "lane": "A",
+          "question": "回头看一下上一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T07c1728c35c7",
+            "title": "赠刘蓝田",
+            "author": "王维",
+            "kind": "单句",
+            "line": 3,
+            "text": "歲晏輸井稅"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "歲晏輸井稅，\n《贈劉藍田》——王維 [T07c1728c35c7]",
+            "selected_id": "T07c1728c35c7",
+            "references": [
+              "T07c1728c35c7"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "来回复习一联",
+          "turn": 3,
+          "lane": "A",
+          "question": "再顺着背下一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T07c1728c35c7",
+            "title": "赠刘蓝田",
+            "author": "王维",
+            "kind": "单句",
+            "line": 4,
+            "text": "山村人夜歸"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "山村人夜歸。\n《贈劉藍田》——王維 [T07c1728c35c7]",
+            "selected_id": "T07c1728c35c7",
+            "references": [
+              "T07c1728c35c7"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "来回复习一联",
+          "turn": 4,
+          "lane": "A",
+          "question": "往下再背一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T07c1728c35c7",
+            "title": "赠刘蓝田",
+            "author": "王维",
+            "kind": "单句",
+            "line": 5,
+            "text": "晚田始家食"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "晚田始家食，\n《贈劉藍田》——王維 [T07c1728c35c7]",
+            "selected_id": "T07c1728c35c7",
+            "references": [
+              "T07c1728c35c7"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从末句往回背",
+          "turn": 1,
+          "lane": "A",
+          "question": "孟浩然《广陵别薛八》的末句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0050e974fb7e",
+            "title": "广陵别薛八",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 8,
+            "text": "何處更追攀"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "何處更追攀。\n《廣陵別薛八》——孟浩然 [T0050e974fb7e]",
+            "selected_id": "T0050e974fb7e",
+            "references": [
+              "T0050e974fb7e"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从末句往回背",
+          "turn": 2,
+          "lane": "A",
+          "question": "上一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0050e974fb7e",
+            "title": "广陵别薛八",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 7,
+            "text": "風帆明日遠"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "風帆明日遠，\n《廣陵別薛八》——孟浩然 [T0050e974fb7e]",
+            "selected_id": "T0050e974fb7e",
+            "references": [
+              "T0050e974fb7e"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从末句往回背",
+          "turn": 3,
+          "lane": "A",
+          "question": "再往前推一句。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0050e974fb7e",
+            "title": "广陵别薛八",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 6,
+            "text": "波連海上山"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "波連海上山。\n《廣陵別薛八》——孟浩然 [T0050e974fb7e]",
+            "selected_id": "T0050e974fb7e",
+            "references": [
+              "T0050e974fb7e"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "从末句往回背",
+          "turn": 4,
+          "lane": "A",
+          "question": "紧挨着它的前一句怎么念？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T0050e974fb7e",
+            "title": "广陵别薛八",
+            "author": "孟浩然",
+            "kind": "单句",
+            "line": 5,
+            "text": "檣出江中樹"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "檣出江中樹，\n《廣陵別薛八》——孟浩然 [T0050e974fb7e]",
+            "selected_id": "T0050e974fb7e",
+            "references": [
+              "T0050e974fb7e"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "两人交错练习",
+          "turn": 1,
+          "lane": "A",
+          "question": "韦应物《夜对流萤作》开头第一句怎么念？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T001ab608fdb7",
+            "title": "夜对流萤作",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 1,
+            "text": "月暗竹亭幽"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "月暗竹亭幽，\n《夜對流螢作》——韋應物 [T001ab608fdb7]",
+            "selected_id": "T001ab608fdb7",
+            "references": [
+              "T001ab608fdb7"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "两人交错练习",
+          "turn": 2,
+          "lane": "B",
+          "question": "杜甫《天末忆李白》里，“文章憎命达”前一句是什么？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T024237079547",
+            "title": "天末忆李白",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 4,
+            "text": "江湖秋水多"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "江湖秋水多。\n《天末憶李白》——杜甫 [T024237079547]",
+            "selected_id": "T024237079547",
+            "references": [
+              "T024237079547"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "两人交错练习",
+          "turn": 3,
+          "lane": "A",
+          "question": "接下来一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T001ab608fdb7",
+            "title": "夜对流萤作",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 2,
+            "text": "螢光拂席流"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "螢光拂席流。\n《夜對流螢作》——韋應物 [T001ab608fdb7]",
+            "selected_id": "T001ab608fdb7",
+            "references": [
+              "T001ab608fdb7"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "两人交错练习",
+          "turn": 4,
+          "lane": "B",
+          "question": "往前再背一句吧。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T024237079547",
+            "title": "天末忆李白",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 3,
+            "text": "鴻雁幾時到"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "鴻雁幾時到，\n《天末憶李白》——杜甫 [T024237079547]",
+            "selected_id": "T024237079547",
+            "references": [
+              "T024237079547"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "两人交错练习",
+          "turn": 5,
+          "lane": "B",
+          "question": "再往前一句呢？",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T024237079547",
+            "title": "天末忆李白",
+            "author": "杜甫",
+            "kind": "单句",
+            "line": 2,
+            "text": "君子意如何"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "君子意如何。\n《天末憶李白》——杜甫 [T024237079547]",
+            "selected_id": "T024237079547",
+            "references": [
+              "T024237079547"
+            ],
+            "options": []
+          },
+          "pass": true
+        },
+        {
+          "group": "两人交错练习",
+          "turn": 6,
+          "lane": "A",
+          "question": "再往下读一句给我听。",
+          "choice": null,
+          "expected": {
+            "status": "answered",
+            "id": "T001ab608fdb7",
+            "title": "夜对流萤作",
+            "author": "韦应物",
+            "kind": "单句",
+            "line": 3,
+            "text": "還思故園夜"
+          },
+          "actual": {
+            "status": "answered",
+            "answer": "還思故園夜，\n《夜對流螢作》——韋應物 [T001ab608fdb7]",
+            "selected_id": "T001ab608fdb7",
+            "references": [
+              "T001ab608fdb7"
+            ],
+            "options": []
+          },
+          "pass": true
+        }
+      ]
+    }
+  },
+  "terms": [
+    {
+      "question": "记得有首边塞诗，远处起了烟，还能听见笛子。能查查哪首诗的正文里既有“羌笛”又有“狼烟”吗？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "夜里有人在灯下听人捣衣，这个画面出自哪首诗？我记得“砧声”和“孤灯”两个词都在原诗里，请按这两个词一起核对。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "想找一首写船靠岸时看见乌鸦的诗。原文要同时写到“落帆”和“寒鸦”，能帮我查下出处吗？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "山里煮茶，松林里有风声。我想找的那首诗里有“松风”，也有“茶烟”，哪首的诗句里这两个词都能找到？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "我记得有人划船采莲，附近还有水鸟。能帮我找找原诗吗？“白鹭”和“莲舟”要在同一首的正文里出现，隔几句也行。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "夕阳照着渡口的那首诗叫什么？请只找诗句里同时用了“古渡”和“斜晖”这两个词的。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "天还没亮就骑马赶路，抬头还能看见月亮。有没有一首诗原文既写了“残月”又写了“马蹄”？两个词都得对得上。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "想查一首写旧宫殿荒凉景象的诗，印象里角落都结了网。哪首诗正文里有“行宫”和“蛛网”这两个原词？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "烛光下有人弹瑟，我只记得这个场景了。请帮我查一下出处，原诗中“锦瑟”和“红烛”缺一不可。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "有首田园诗写村里的草房和庄稼，能帮忙找一下吗？我记得诗句里用的是“茅屋”和“桑麻”，这两个词必须都在原文中。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "旅人住在郊外的客店，清早听见鸡叫。能查到哪首诗的原文同时包含“野店”和“鸡声”吗？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "我记得有首诗写坐小船经过山峡，听见两岸猿啼。能帮我对一下出处吗？只算正文里“轻舟”和“猿声”两个词都出现的。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "记得有首诗，笳声让我想起边关。能查查哪首诗的正文里既有“胡笳”又有“关山”吗？",
+      "gold_ids": [
+        "T15f655dd6d94",
+        "T22822530f1d8"
+      ],
+      "status": "answered",
+      "cited": [
+        "T15f655dd6d94",
+        "T22822530f1d8"
+      ],
+      "passed": true
+    },
+    {
+      "question": "露水和捣衣的声音让我想起一首诗，能查查出处吗？我记得“砧杵”和“白露”两个词都在原诗里，请按这两个词一起核对。",
+      "gold_ids": [
+        "T0db708fd6120"
+      ],
+      "status": "answered",
+      "cited": [
+        "T0db708fd6120"
+      ],
+      "passed": true
+    },
+    {
+      "question": "想找一首写船和沙滩上水鸟的诗。原文要同时写到“客船”和“沙鸟”，能帮我查下出处吗？",
+      "gold_ids": [
+        "T3069da6507fa"
+      ],
+      "status": "answered",
+      "cited": [
+        "T3069da6507fa"
+      ],
+      "passed": true
+    },
+    {
+      "question": "闻着茶的香气，望见天上的云。我想找的那首诗里有“茶香”，也有“白云”，哪首的诗句里这两个词都能找到？",
+      "gold_ids": [
+        "T2defcf6c79dc"
+      ],
+      "status": "answered",
+      "cited": [
+        "T2defcf6c79dc"
+      ],
+      "passed": true
+    },
+    {
+      "question": "我记得有摘莲的场景，水里还有成双的鸟。能帮我找找原诗吗？“采莲”和“鸳鸯”要在同一首的正文里出现，隔几句也行。",
+      "gold_ids": [
+        "T06c7c82785ef",
+        "T1c08f9ce0613",
+        "T21438d882177"
+      ],
+      "status": "answered",
+      "cited": [
+        "T06c7c82785ef",
+        "T1c08f9ce0613",
+        "T21438d882177"
+      ],
+      "passed": true
+    },
+    {
+      "question": "天色渐晚时渡口的景象让我想起一首诗，诗名是什么？请只找诗句里同时用了“渡头”和“日暮”这两个词的。",
+      "gold_ids": [
+        "T0add8efbf578",
+        "T1859cae90ce6"
+      ],
+      "status": "answered",
+      "cited": [
+        "T0add8efbf578",
+        "T1859cae90ce6"
+      ],
+      "passed": true
+    },
+    {
+      "question": "月亮快落下去了，还有人在赶路。有没有一首诗原文既写了“月落”又写了“行客”？两个词都得对得上。",
+      "gold_ids": [
+        "T32dd78be0fad"
+      ],
+      "status": "answered",
+      "cited": [
+        "T32dd78be0fad"
+      ],
+      "passed": true
+    },
+    {
+      "question": "想查一首让我联想到旧时宫苑的诗，印象里还有苔藓。哪首诗正文里有“宫殿”和“青苔”这两个原词？",
+      "gold_ids": [
+        "T27ccd5010340"
+      ],
+      "status": "answered",
+      "cited": [
+        "T27ccd5010340"
+      ],
+      "passed": true
+    },
+    {
+      "question": "月色和琴音，我只记得这点线索了。请帮我查一下出处，原诗中“琴声”和“明月”缺一不可。",
+      "gold_ids": [
+        "T286a3440252b"
+      ],
+      "status": "answered",
+      "cited": [
+        "T286a3440252b"
+      ],
+      "passed": true
+    },
+    {
+      "question": "有首诗写农户和庄稼，能帮忙找一下吗？我记得诗句里用的是“田家”和“禾黍”，这两个词必须都在原文中。",
+      "gold_ids": [
+        "T1afe591b049b"
+      ],
+      "status": "answered",
+      "cited": [
+        "T1afe591b049b"
+      ],
+      "passed": true
+    },
+    {
+      "question": "旅人投宿的地方，清早传来鸡叫。能查到哪首诗的原文同时包含“孤馆”和“鸡唱”吗？",
+      "gold_ids": [
+        "T308fe1c5f561"
+      ],
+      "status": "answered",
+      "cited": [
+        "T308fe1c5f561"
+      ],
+      "passed": true
+    },
+    {
+      "question": "我记得有首诗写江面上一条孤零零的船。能帮我对一下出处吗？只算正文里“孤舟”和“江水”两个词都出现的。",
+      "gold_ids": [
+        "T0059c71aad6d",
+        "T1cc5cbfc295c",
+        "T29e6f7649b86"
+      ],
+      "status": "answered",
+      "cited": [
+        "T0059c71aad6d",
+        "T1cc5cbfc295c",
+        "T29e6f7649b86"
+      ],
+      "passed": true
+    },
+    {
+      "question": "我只记得诗里有“落照”和“红叶”这两个词，能帮我找找是哪首吗？",
+      "gold_ids": [
+        "T030d927ef4db"
+      ],
+      "status": "answered",
+      "cited": [
+        "T030d927ef4db"
+      ],
+      "passed": true
+    },
+    {
+      "question": "有没有哪首诗的正文里既有「疏钟」又有「野渡」？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "想找一首把“罗衣”和“杨花”都写进诗句的唐诗。",
+      "gold_ids": [
+        "T0118b1b9d20a",
+        "T10474cdf5624"
+      ],
+      "status": "answered",
+      "cited": [
+        "T0118b1b9d20a",
+        "T10474cdf5624"
+      ],
+      "passed": true
+    },
+    {
+      "question": "“松影”和“寒潭”在哪首诗的原文里一起出现过？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "哪首诗里写到了「竹林」，诗句中还出现了「蝴蝶」这个词？",
+      "gold_ids": [
+        "T1ec682a23562"
+      ],
+      "status": "answered",
+      "cited": [
+        "T1ec682a23562"
+      ],
+      "passed": true
+    },
+    {
+      "question": "帮我查查有没有一首唐诗，诗句里“渔火”和“归雁”两个词一个都不少。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "哪首唐诗里能同时读到“松声”和“竹影”？",
+      "gold_ids": [
+        "T2ad7bb362140"
+      ],
+      "status": "answered",
+      "cited": [
+        "T2ad7bb362140"
+      ],
+      "passed": true
+    },
+    {
+      "question": "除了「玉阶」，我记得诗里还有「残灯」。有哪首诗的原文对得上吗？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "诗里写了“片帆”，也写了“芦花”，这样的诗能找到吗？",
+      "gold_ids": [
+        "T0a0eee7ebce8"
+      ],
+      "status": "answered",
+      "cited": [
+        "T0a0eee7ebce8"
+      ],
+      "passed": true
+    },
+    {
+      "question": "找首诗给我吧，诗句里得有“青灯”，还得有“竹窗”。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "「泉声」和「翠微」都见于哪些唐诗的正文？",
+      "gold_ids": [
+        "T01f7ef6936a0",
+        "T1046e7f23336",
+        "T2d0fc99ead46",
+        "T33f141ea5117"
+      ],
+      "status": "answered",
+      "cited": [
+        "T01f7ef6936a0",
+        "T1046e7f23336",
+        "T2d0fc99ead46",
+        "T33f141ea5117"
+      ],
+      "passed": true
+    },
+    {
+      "question": "有没有人把“胡马”和“孤雁”这两个词写进同一首诗里？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "我在找一首含有“锦帐”的诗，诗里另一个能确定的词是“珠帘”。能帮我查一下吗？",
+      "gold_ids": [
+        "T2a9d9a208b53"
+      ],
+      "status": "answered",
+      "cited": [
+        "T2a9d9a208b53"
+      ],
+      "passed": true
+    },
+    {
+      "question": "包含「石径」这个词的唐诗里，有哪几首诗的正文也有「山门」？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "能举个“蝉声”和“孤峰”同在一首唐诗原文里的例子吗？",
+      "gold_ids": [
+        "T2d2034e0d2d6"
+      ],
+      "status": "answered",
+      "cited": [
+        "T2d2034e0d2d6"
+      ],
+      "passed": true
+    },
+    {
+      "question": "想核实一下，“明烛”和“玉笛”可曾出现在同一首诗的诗句里？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "想找一首正文里既写了“温泉”又写了“客舍”的唐诗，有没有这样的？",
+      "gold_ids": [
+        "T016e3e665b87"
+      ],
+      "status": "answered",
+      "cited": [
+        "T016e3e665b87"
+      ],
+      "passed": true
+    },
+    {
+      "question": "我记得「杏花」和「琵琶」在同一首唐诗里出现过，能按原字帮我查一下吗？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "哪首唐诗把“烟波”、“田园”和“鸣蝉”这三个词全写进了诗句里？",
+      "gold_ids": [
+        "T019788271df2"
+      ],
+      "status": "answered",
+      "cited": [
+        "T019788271df2"
+      ],
+      "passed": true
+    },
+    {
+      "question": "唐诗里有谁在一首诗中用过\"梧桐\"和\"牧童\"这两个原词？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "麻烦找找含有「寒笳」的唐诗，其中哪首正文还出现了「旅愁」？",
+      "gold_ids": [
+        "T019bba6c959f"
+      ],
+      "status": "answered",
+      "cited": [
+        "T019bba6c959f"
+      ],
+      "passed": true
+    },
+    {
+      "question": "如果“古寺”“春蚕”“新燕”三个词缺一不可，能找到符合的唐诗吗？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "我想查的那首唐诗，诗句里有\"白鸥\"，也有\"绿萝\"。能帮我找出来吗？",
+      "gold_ids": [
+        "T01bf2993e0c3"
+      ],
+      "status": "answered",
+      "cited": [
+        "T01bf2993e0c3"
+      ],
+      "passed": true
+    },
+    {
+      "question": "有没有一篇唐诗，光看正文就能找到“明镜”和“渔翁”这两个词？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "「岳阳」「云梦」「星河」都得是原诗里的字眼，哪首唐诗能把它们凑齐？",
+      "gold_ids": [
+        "T01cb2f8d1a45"
+      ],
+      "status": "answered",
+      "cited": [
+        "T01cb2f8d1a45"
+      ],
+      "passed": true
+    },
+    {
+      "question": "想核实一下，写到“芭蕉”的唐诗里，有哪首还直接用了“长城”这个词？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "请帮我找首唐诗，要求是\"石麟\"和\"铜雀\"都能在这首诗的原文中读到。",
+      "gold_ids": [
+        "T01cdf03298b4"
+      ],
+      "status": "answered",
+      "cited": [
+        "T01cdf03298b4"
+      ],
+      "passed": true
+    },
+    {
+      "question": "在同一首唐诗的诗句里能不能同时圈出「酒旗」、「松子」和「梨花」？",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "我只记得两个原词，一个是“红炉”，另一个是“乾坤”。它们一起出现在哪首唐诗里？",
+      "gold_ids": [
+        "T0198de4727e8"
+      ],
+      "status": "answered",
+      "cited": [
+        "T0198de4727e8"
+      ],
+      "passed": true
+    },
+    {
+      "question": "查一下唐诗正文中“玉门”与“桃李”有没有在同一篇中出现的例子。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    },
+    {
+      "question": "哪首唐诗用到了「开箱」这两个字，还原样写出了「一壶酒」？",
+      "gold_ids": [
+        "T01518b3998d3"
+      ],
+      "status": "answered",
+      "cited": [
+        "T01518b3998d3"
+      ],
+      "passed": true
+    },
+    {
+      "question": "能从唐诗里举个例子吗？诗里得有\"江潮\"，还得有\"烽火\"，两个都要是原词。",
+      "gold_ids": [],
+      "status": "refused",
+      "cited": [],
+      "passed": true
+    }
+  ],
+  "attribution": [
+    {
+      "kind": "pair",
+      "question": "写“海客乘天风”的那首诗里也有“一去无踪迹”吗？",
+      "quotes": [
+        "海客乘天风",
+        "一去无踪迹"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T05a6c8c4a0f1"
+      ],
+      "quote_ids": [
+        "T05a6c8c4a0f1",
+        "T05a6c8c4a0f1"
+      ],
+      "response": {
+        "answer": "《估客行》——李白 [T05a6c8c4a0f1]\n海客乘天風，將船遠行役。\n譬如雲中鳥，一去無蹤跡。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T05a6c8c4a0f1",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T05a6c8c4a0f1",
+            "indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "《宁哥来》这首诗中有“日映宫城雾半开”吗？",
+      "quotes": [
+        "日映宫城雾半开"
+      ],
+      "author": "",
+      "title": "宁哥来",
+      "gold_ids": [
+        "T01869a5c36b2"
+      ],
+      "quote_ids": [
+        "T01869a5c36b2"
+      ],
+      "response": {
+        "answer": "《寧哥來》——張祜 [T01869a5c36b2]\n日映宮城霧半開，太真簾下畏人猜。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T01869a5c36b2",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T01869a5c36b2",
+            "indices": [
+              1
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "“时无魏公子”是李白的诗句吗？",
+      "quotes": [
+        "时无魏公子"
+      ],
+      "author": "李白",
+      "title": "",
+      "gold_ids": [
+        "T07514d9291b0"
+      ],
+      "quote_ids": [
+        "T07514d9291b0"
+      ],
+      "response": {
+        "answer": "《送侯十一》——李白 [T07514d9291b0]\n時無魏公子，豈貴抱關人。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T07514d9291b0",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T07514d9291b0",
+            "indices": [
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "这两句都写夜雨，“电照满床书”和“点滴侵寒梦”能在同一首诗里找到吗？",
+      "quotes": [
+        "电照满床书",
+        "点滴侵寒梦"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T019c1402d1fd",
+        "T041f7d6dd6ef"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T019c1402d1fd",
+            "indices": [
+              2
+            ]
+          },
+          {
+            "id": "T041f7d6dd6ef",
+            "indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "读到“诗似冰壶见底清”，想问这句出自刘禹锡笔下吗？",
+      "quotes": [
+        "诗似冰壶见底清"
+      ],
+      "author": "刘禹锡",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T05ecdc0c22ec"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在刘禹锡的作品中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T05ecdc0c22ec",
+            "indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "《送人游南》中有一句是“行客思乡远”吗？",
+      "quotes": [
+        "行客思乡远"
+      ],
+      "author": "",
+      "title": "送人游南",
+      "gold_ids": [],
+      "quote_ids": [
+        "T086598b33106"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在《送人游南》中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T086598b33106",
+            "indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "我把“寒灯独夜人”抄在《宿诚禅师山房题赠》下面了，题目记对了吗？",
+      "quotes": [
+        "寒灯独夜人"
+      ],
+      "author": "",
+      "title": "宿诚禅师山房题赠",
+      "gold_ids": [],
+      "quote_ids": [
+        "T05916af0a210"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在《宿诚禅师山房题赠》中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T05916af0a210",
+            "indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "“唯爱门前双柳树”这句能在《忆远》里找到吗？",
+      "quotes": [
+        "唯爱门前双柳树"
+      ],
+      "author": "",
+      "title": "忆远",
+      "gold_ids": [
+        "T0b5cd5727b0b"
+      ],
+      "quote_ids": [
+        "T0b5cd5727b0b"
+      ],
+      "response": {
+        "answer": "《憶遠》——張籍 [T0b5cd5727b0b]\n唯愛門前雙柳樹，枝枝葉葉不相離。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T0b5cd5727b0b",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T0b5cd5727b0b",
+            "indices": [
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "《题杜秀才水亭》里写过“百里洲前客棹还”吗？",
+      "quotes": [
+        "百里洲前客棹还"
+      ],
+      "author": "",
+      "title": "题杜秀才水亭",
+      "gold_ids": [],
+      "quote_ids": [
+        "T0760f66d0fd9"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在《题杜秀才水亭》中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T0760f66d0fd9",
+            "indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "能帮我确认一下“四味清新香助茶”是不是郑谷写的吗？",
+      "quotes": [
+        "四味清新香助茶"
+      ],
+      "author": "郑谷",
+      "title": "",
+      "gold_ids": [
+        "T00a1de40f2ba"
+      ],
+      "quote_ids": [
+        "T00a1de40f2ba"
+      ],
+      "response": {
+        "answer": "《宗人惠四藥》——鄭谷 [T00a1de40f2ba]\n宗人忽惠西山藥，四味清新香助茶。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T00a1de40f2ba",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T00a1de40f2ba",
+            "indices": [
+              1
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "想核实一下，“啼涩饥喉咽”和“独立池边风雪多”写在同一首诗里吗？",
+      "quotes": [
+        "啼涩饥喉咽",
+        "独立池边风雪多"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T028f325d68db",
+        "T05b4e4534fa3"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T028f325d68db",
+            "indices": [
+              3
+            ]
+          },
+          {
+            "id": "T05b4e4534fa3",
+            "indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "写“门底桃源水”的诗和写“清泉流眼底”的诗是同一首吗？",
+      "quotes": [
+        "门底桃源水",
+        "清泉流眼底"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T09c6d67f731f",
+        "T08c0e152dbce"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T09c6d67f731f",
+            "indices": [
+              1
+            ]
+          },
+          {
+            "id": "T08c0e152dbce",
+            "indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "我记得“无端千树柳”是白居易的诗句，记得对吗？",
+      "quotes": [
+        "无端千树柳"
+      ],
+      "author": "白居易",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T09c4e0d38255"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在白居易的作品中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T09c4e0d38255",
+            "indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "李白写过“知音世所稀”这句吗？",
+      "quotes": [
+        "知音世所稀"
+      ],
+      "author": "李白",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T0848389dc990"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在李白的作品中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T0848389dc990",
+            "indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "“十岁佩觿娇稚子”是元稹的原句吗？",
+      "quotes": [
+        "十岁佩觿娇稚子"
+      ],
+      "author": "元稹",
+      "title": "",
+      "gold_ids": [
+        "T059bea8685de"
+      ],
+      "quote_ids": [
+        "T059bea8685de"
+      ],
+      "response": {
+        "answer": "《贈嚴童子》——元稹 [T059bea8685de]\n十歲佩觿嬌稚子，八行飛札老成人。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T059bea8685de",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T059bea8685de",
+            "indices": [
+              3
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "我给“落尽高天日”标的出处是《河亭晴望》，对不对？",
+      "quotes": [
+        "落尽高天日"
+      ],
+      "author": "",
+      "title": "河亭晴望",
+      "gold_ids": [],
+      "quote_ids": [
+        "T0905714905a0"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在《河亭晴望》中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T0905714905a0",
+            "indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "我只记得“苔色上春阁”和“此日南来使”，两句的出处是同一首诗吗？",
+      "quotes": [
+        "苔色上春阁",
+        "此日南来使"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T04442bd6cb58"
+      ],
+      "quote_ids": [
+        "T04442bd6cb58",
+        "T04442bd6cb58"
+      ],
+      "response": {
+        "answer": "《喜遠書》——許渾 [T04442bd6cb58]\n苔色上春閣，柳陰移晚窗。\n此日南來使，金盤魚一雙。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T04442bd6cb58",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T04442bd6cb58",
+            "indices": [
+              2,
+              4
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "我背的“半醉闲行湖岸东”和“十里沙堤明月中”出自同一首诗吗？",
+      "quotes": [
+        "半醉闲行湖岸东",
+        "十里沙堤明月中"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T054f102edb1a"
+      ],
+      "quote_ids": [
+        "T054f102edb1a",
+        "T054f102edb1a"
+      ],
+      "response": {
+        "answer": "《夜歸》——白居易 [T054f102edb1a]\n半醉閑行湖岸東，馬鞭敲鐙轡瓏璁。\n萬株松樹青山上，十里沙堤明月中。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T054f102edb1a",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T054f102edb1a",
+            "indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "《新笋》里有没有“参差出小栏”这句？",
+      "quotes": [
+        "参差出小栏"
+      ],
+      "author": "",
+      "title": "新笋",
+      "gold_ids": [
+        "T015e2d5ab343"
+      ],
+      "quote_ids": [
+        "T015e2d5ab343"
+      ],
+      "response": {
+        "answer": "《新笋》——齊己 [T015e2d5ab343]\n亂迸苔錢破，參差出小欄。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T015e2d5ab343",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T015e2d5ab343",
+            "indices": [
+              1
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "“几向双松石上弹”和“掀天羯鼓满长安”是同一首诗里的句子吗？",
+      "quotes": [
+        "几向双松石上弹",
+        "掀天羯鼓满长安"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T06d3b16b81e2"
+      ],
+      "quote_ids": [
+        "T06d3b16b81e2",
+        "T06d3b16b81e2"
+      ],
+      "response": {
+        "answer": "《贈琴客》——齊己 [T06d3b16b81e2]\n曾攜五老峰前過，幾向雙松石上彈。\n此境此身誰更愛，掀天羯鼓滿長安。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T06d3b16b81e2",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T06d3b16b81e2",
+            "indices": [
+              1,
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "有人把“闺中只是空相忆”署作王昌龄，这个署名对吗？",
+      "quotes": [
+        "闺中只是空相忆"
+      ],
+      "author": "王昌龄",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T09b49ea43ac4"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在王昌龄的作品中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T09b49ea43ac4",
+            "indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "想查查《滩声》的原句，里头写了“玉管朱弦可要听”吗？",
+      "quotes": [
+        "玉管朱弦可要听"
+      ],
+      "author": "",
+      "title": "滩声",
+      "gold_ids": [
+        "T06d589a50321"
+      ],
+      "quote_ids": [
+        "T06d589a50321"
+      ],
+      "response": {
+        "answer": "《灘聲》——白居易 [T06d589a50321]\n自從造得灘聲後，玉管朱弦可要聽。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T06d589a50321",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T06d589a50321",
+            "indices": [
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "老师提到的“久贫还往少”是在《寄浙东韩八评事》里吗？",
+      "quotes": [
+        "久贫还往少"
+      ],
+      "author": "",
+      "title": "寄浙东韩八评事",
+      "gold_ids": [],
+      "quote_ids": [
+        "T058a89de538f"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在《寄浙东韩八评事》中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T058a89de538f",
+            "indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "请帮我核对“梅花万里外”的作者是不是孟浩然。",
+      "quotes": [
+        "梅花万里外"
+      ],
+      "author": "孟浩然",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T055de3a82dd9"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在孟浩然的作品中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T055de3a82dd9",
+            "indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "“春愁如客何”这句归在刘长卿名下对不对？",
+      "quotes": [
+        "春愁如客何"
+      ],
+      "author": "刘长卿",
+      "title": "",
+      "gold_ids": [
+        "T08e15d017d92"
+      ],
+      "quote_ids": [
+        "T08e15d017d92"
+      ],
+      "response": {
+        "answer": "《清明日青龍寺上方》——劉長卿 [T08e15d017d92]\n已度清明節，春愁如客何。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T08e15d017d92",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T08e15d017d92",
+            "indices": [
+              4
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "背到“送客出柴门”时想起了“千里万里心”，这两句属于同一首诗吗？",
+      "quotes": [
+        "送客出柴门",
+        "千里万里心"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T001d88d48e8b",
+        "T03c341cccd00"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T001d88d48e8b",
+            "indices": [
+              1
+            ]
+          },
+          {
+            "id": "T03c341cccd00",
+            "indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "“郡中乞假来相访”和“云碓无人水自舂”能对上同一首诗吗？",
+      "quotes": [
+        "郡中乞假来相访",
+        "云碓无人水自舂"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T0a4440bebf31"
+      ],
+      "quote_ids": [
+        "T0a4440bebf31",
+        "T0a4440bebf31"
+      ],
+      "response": {
+        "answer": "《尋郭道士不遇》——白居易 [T0a4440bebf31]\n郡中乞假來相訪，洞裏朝元去不逢。\n藥爐有火丹應伏，雲碓無人水自舂。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T0a4440bebf31",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T0a4440bebf31",
+            "indices": [
+              1,
+              3
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "有句诗是“孤枕在西楼”，诗题是《思故人》吗？",
+      "quotes": [
+        "孤枕在西楼"
+      ],
+      "author": "",
+      "title": "思故人",
+      "gold_ids": [],
+      "quote_ids": [
+        "T08192ac79e37"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在《思故人》中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T08192ac79e37",
+            "indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "写“回首一悲哀”的诗人是杜甫吗？",
+      "quotes": [
+        "回首一悲哀"
+      ],
+      "author": "杜甫",
+      "title": "",
+      "gold_ids": [
+        "T02e4c831f92c"
+      ],
+      "quote_ids": [
+        "T02e4c831f92c"
+      ],
+      "response": {
+        "answer": "《遣愁》——杜甫 [T02e4c831f92c]\n兵戈與人事，回首一悲哀。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T02e4c831f92c",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T02e4c831f92c",
+            "indices": [
+              4
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "笔记上“灯火雨中船”旁边写着杜牧，作者标对了吗？",
+      "quotes": [
+        "灯火雨中船"
+      ],
+      "author": "杜牧",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T04ac36b757c9"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，没有在杜牧的作品中找到这句原文。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T04ac36b757c9",
+            "indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "author",
+      "question": "“成由勤俭破由奢”这句的作者是李商隐吗？",
+      "quotes": [
+        "成由勤俭破由奢"
+      ],
+      "author": "李商隐",
+      "title": "",
+      "gold_ids": [
+        "T02f50b848ab0"
+      ],
+      "quote_ids": [
+        "T02f50b848ab0"
+      ],
+      "response": {
+        "answer": "《詠史》——李商隱 [T02f50b848ab0]\n歷覽前賢國與家，成由勤儉破由奢。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T02f50b848ab0",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T02f50b848ab0",
+            "indices": [
+              1
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "我在核对《闻雷》的原文，里面有“惊枯草木开”吗？",
+      "quotes": [
+        "惊枯草木开"
+      ],
+      "author": "",
+      "title": "闻雷",
+      "gold_ids": [
+        "T08fe33f66f69"
+      ],
+      "quote_ids": [
+        "T08fe33f66f69"
+      ],
+      "response": {
+        "answer": "《聞雷》——白居易 [T08fe33f66f69]\n震蟄蟲蛇出，驚枯草木開。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T08fe33f66f69",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T08fe33f66f69",
+            "indices": [
+              3
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "title",
+      "question": "我想确认“满丛烟露月当楼”是否出自《题河中紫极宫》。",
+      "quotes": [
+        "满丛烟露月当楼"
+      ],
+      "author": "",
+      "title": "题河中紫极宫",
+      "gold_ids": [
+        "T02ea5d4f17f3"
+      ],
+      "quote_ids": [
+        "T02ea5d4f17f3"
+      ],
+      "response": {
+        "answer": "《題河中紫極宮》——溫庭筠 [T02ea5d4f17f3]\n曼倩不歸花落盡，滿叢煙露月當樓。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T02ea5d4f17f3",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T02ea5d4f17f3",
+            "indices": [
+              2
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "我把“芦花深泽静垂纶”和“直钩钓国更谁如”记成了同一首诗里的两句，这样记对吗？",
+      "quotes": [
+        "芦花深泽静垂纶",
+        "直钩钓国更谁如"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T02a381a65fa2",
+        "T05c251221bc6"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T02a381a65fa2",
+            "indices": [
+              1
+            ]
+          },
+          {
+            "id": "T05c251221bc6",
+            "indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "我摘录的“秋风满关树”和“江上正秋鸿”是不是出自同一首诗？",
+      "quotes": [
+        "秋风满关树",
+        "江上正秋鸿"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [],
+      "quote_ids": [
+        "T028cbc121b21",
+        "T05354c0e1936"
+      ],
+      "response": {
+        "answer": "按当前诗库核对，这几句没有在同一首诗中出现。",
+        "status": "refused",
+        "mode": "quote-check",
+        "reason": "attribution_mismatch",
+        "selected_id": null,
+        "usage": null,
+        "fallback": false,
+        "references": [],
+        "corrections": [
+          {
+            "id": "T028cbc121b21",
+            "indices": [
+              2
+            ]
+          },
+          {
+            "id": "T05354c0e1936",
+            "indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": true,
+        "positive_cited": false,
+        "unsupported_reference": false,
+        "positive_complete": false,
+        "corrected": true,
+        "positive_citation_f1": null,
+        "answered_without_joint_match": false
+      }
+    },
+    {
+      "kind": "pair",
+      "question": "“薄田供岁酒”跟“山厨夜火深”是从同一首诗里摘出来的吗？",
+      "quotes": [
+        "薄田供岁酒",
+        "山厨夜火深"
+      ],
+      "author": "",
+      "title": "",
+      "gold_ids": [
+        "T01971cad93a0"
+      ],
+      "quote_ids": [
+        "T01971cad93a0",
+        "T01971cad93a0"
+      ],
+      "response": {
+        "answer": "《歲暇題茅茨》——錢起 [T01971cad93a0]\n薄田供歲酒，喬木待新禽。\n溪路春雲重，山廚夜火深。",
+        "status": "answered",
+        "mode": "quote-check",
+        "reason": null,
+        "selected_id": "T01971cad93a0",
+        "usage": null,
+        "fallback": false,
+        "references": [
+          {
+            "id": "T01971cad93a0",
+            "indices": [
+              2,
+              3
+            ]
+          }
+        ],
+        "corrections": []
+      },
+      "score": {
+        "strict": true,
+        "explicit_refusal": false,
+        "positive_cited": true,
+        "unsupported_reference": false,
+        "positive_complete": true,
+        "corrected": false,
+        "positive_citation_f1": 1.0,
+        "answered_without_joint_match": false
+      }
+    }
+  ],
+  "passed": true
+}

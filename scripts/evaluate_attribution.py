@@ -10,7 +10,7 @@ import urllib.request
 
 from scripts.compare_retrieval import VALIDATION_FALLBACK, save
 from scripts.evaluate_passages import CORPUS_SHA
-from tangrag.core import ROOT, load_docs, norm
+from tangrag.core import CODE, ROOT, load_docs, norm
 from tangrag.evidence import QUOTE
 
 
@@ -23,7 +23,7 @@ ID = re.compile(r'\[(T[0-9a-f]{12})\]')
 
 def load_cases(suite='initial'):
     path, checksum, count = DATASETS[suite]
-    raw = (ROOT / path).read_bytes().replace(b'\r\n', b'\n')
+    raw = (CODE / path).read_bytes().replace(b'\r\n', b'\n')
     if hashlib.sha256(raw).hexdigest() != checksum:
         raise ValueError('Unexpected quotation dataset')
     if hashlib.sha256((ROOT / 'data/documents.jsonl').read_bytes()).hexdigest() != CORPUS_SHA:
